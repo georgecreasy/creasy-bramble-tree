@@ -27,6 +27,10 @@ dialog{background:#fffffff0}dialog::backdrop{background:#172f3429;backdrop-filte
 .viewport{display:block}#art{min-width:0}.fanSvg{max-width:100%}
 @media(prefers-reduced-motion:no-preference){#art .arc{animation:emerge .44s ease-out backwards} @keyframes emerge{from{opacity:.1}to{opacity:1}}}
 #plain .fanSvg{height:auto}
+.cert{width:fit-content;max-width:100%;margin:8px 0}.cert small{font-size:12px;letter-spacing:0;opacity:.8}.cert button{padding-block:7px}.cert [aria-pressed=false]{text-decoration:line-through;opacity:.7}
+.arc.off{pointer-events:none}.arc.off path{fill:#fff;fill-opacity:.15;stroke:#b4c0b6;stroke-width:.8}.arc.off text{display:none}
+@media(min-width:900px){.viewport{height:clamp(360px,calc(100dvh - 398px),800px)}}
+@media(max-width:600px){.cert button{padding:8px 9px}.cert small{font-size:11px}}
 </style>
 <header id=home><div><small>Family archive &nbsp; / &nbsp; East Anglia</small></div>
 <h1>Creasy <i>&amp;</i> Bramble</h1><div class=sub>Twelve generations &nbsp; · &nbsp; 123 named people &nbsp; · &nbsp; Censuses and registers</div>
@@ -49,7 +53,7 @@ dialog{background:#fffffff0}dialog::backdrop{background:#172f3429;backdrop-filte
     document.head.appendChild(tag);
     await new Promise((ok, no) => {
       const a = document.createElement('script');
-      a.src = 'app.js?v=2'; a.onload = ok; a.onerror = () => no(new Error('app.js did not load'));
+      a.src = 'app.js?v=3'; a.onload = ok; a.onerror = () => no(new Error('app.js did not load'));
       document.body.appendChild(a);
     });
   } catch (e) { fail(e.message); }
