@@ -1,7 +1,7 @@
 # Creasy & Bramble · Family archive
 
 An interactive family history for the Creasy, Howard, Bramble, Page and Chapman
-lines of Norfolk and East Anglia. Twelve generations, 108 named people, and a
+lines of Norfolk and East Anglia. Twelve generations, 123 named people, and a
 register reference behind every claim that has one.
 
 **Live site:** see the repository's Pages URL.
@@ -91,6 +91,24 @@ in the research notes for the transcription.
   last three at Woolwich — carry Smith as the maternal surname. The earlier
   doubt here was too cautious.
 
+**Answered by parish registers and censuses, December 2026**
+
+- **The Schild and Baxter chart holds up.** The 1821 Romsey, 1825 Farnborough
+  and 1850 Kennington marriages are all in the registers. Edwin Schild really
+  did marry at about 19 a wife some eight years older; an earlier note here
+  called that a misreading, and it was wrong. Mabel Smith's 1911 household
+  includes her grandmother Emma Crozier, born Clapham, who is Emma Jane Schild.
+- **Walter Rudd's father was Alfred Rudd**, named at Walter's 1875 marriage and
+  living with him in 1901.
+- **William Chapman and Edith Rudd were first cousins once removed.** Edith's
+  grandmother Mary Ann Chapman was the sister of William's father Robert. An
+  older theory had Walter Rudd as Edward Rudd's son; that part was wrong.
+- **Edward Rudd's wife was Maria Brewer**, not Reeve, baptised at Heckingham.
+- **Isaac John Rust Page was born about 1863**, not 1853, by four censuses.
+- **Sarah Coe was baptised in 1853**, not born in 1858.
+- **Alfred Rudd's mother was not Elizabeth Lincoln**, as contributed trees say.
+  She was born about 1813, too late for his 1830 baptism.
+
 **Still open**
 
 - **Sydney Augustine Bramble's own parents.** The handwritten chart traces
@@ -98,17 +116,24 @@ in the research notes for the transcription.
   surname, so the index cannot reach them.
 - **His 1959 remarriage at Battle**, in the same quarter Mabel died at Acle,
   is unexplained. It no longer undermines the parentage, but it is odd.
-- **Everything on the handwritten chart before 1877** is unverified. The
-  Schild, Baxter, Mann, Gibbard and Hawkes names are recorded as *Possible*
-  and carry the chart as their only source.
+- **Who married Sophia Gibbard?** The chart says James Smith, born 1820. The
+  1861 and 1871 censuses give her husband as Samuel Smith, born about 1833.
+  Their marriage entry would decide it.
+- **Edward Rudd's father.** His baptism says Thomas; his 1848 marriage entry
+  says Charles. Thomas is used, and the conflict is on the profile.
+- **Anne Hudson's age and parents.** The chart says born 1801; the 1841 census
+  says about 1813. Edmund Hudson and Hannah Constable are only a lead.
+- **Two fathers with the wrong surname.** Eliza Allen's father is entered as
+  John S[M_]ithen and Mary Ann Vout's as Charles Utting. Neither is explained.
+- **Richard Theobald's first wife.** He was a widower by 1861.
+- **William Hawkes** has not been found in any census, and the Hawkes and
+  Mann ancestors above the 1821 Romsey marriage still rest on the chart alone.
 - **The Baxter line has a gap the dates cannot support.** Simon Baxter born
   1657 and Captain Simon Baxter born 1730 are drawn as father and son, which
   is seventy-three years. A generation is probably missing, or a date misread.
   Francis Baxter, reportedly born 1628, is reached through that step.
-- **Two readings on the handwritten chart are certainly wrong**: Abigail Mann
-  with dates giving her 122 years, and Edwin Gerald Schild marrying at
-  seventeen a wife twelve years his senior. Both are left out or flagged
-  rather than recorded as fact.
+- **One reading on the handwritten chart is certainly wrong**: Abigail Mann,
+  with dates giving her 122 years. She is left out.
 
 ## A note on living people
 

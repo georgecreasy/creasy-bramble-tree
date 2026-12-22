@@ -534,7 +534,7 @@
    "status": "Likely",
    "facts": [
     "Work · Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses.",
-    "Sydney A married Mabel M Smith in Hampstead in late 1924. A Gordon S Bramble birth in Andover followed in early 1926. No document here names Sydney as Gordon’s father.",
+    "Sydney A married Mabel M Smith in Hampstead in late 1924. A Gordon S Bramble birth in Andover followed in early 1926.",
     "A 1969 Battle death entry for Sydney Augustine Bramble gives 6 May 1903 as his birthday. The index now ties that date to a single Marylebone birth, so the man is identified even though his link to Gordon is not.",
     "The 1921 census index lists Sidney Augustine Bramble, born in London in 1903, in Fareham, Hampshire. Neither his identity as the 1924 groom nor his relationship to Gordon is established.",
     "The Battle death entry gives 6 May 1903. The only matching birth registration in the index is Sydney Augustine Bramble at Marylebone in the second quarter of 1903. The 1969 death and the 1903 birth are very probably one man.",
@@ -588,7 +588,6 @@
    "dates": "1904 – 28 Jul 1959",
    "status": "Likely",
    "facts": [
-    "Work · Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses.",
     "The marriage index names Mabel M Smith. A death aged 55 in Acle and a Thorpe St Andrew burial for Mabel Mary Bramble fit the Norfolk lead.",
     "Gordon died on 27 July and Mabel on 28 July. The burial indexes give the same locality, without identifying a relationship. The match between the bride and the burial is provisional.",
     "Mabel M Bramble appears immediately before Gordon S Bramble at the same address in the 1939 index. Her indexed birth year of 1903 is compatible with a death aged 55 in July 1959. The index does not give her maiden name.",
@@ -596,7 +595,8 @@
     "The 1959 Battle remarriage described under Sydney weighs against treating Mabel as his widow. Her burial beside Gordon in Thorpe St Andrew remains the stronger evidence that she was Gordon’s mother.",
     "The handwritten chart gives her full name, Mabel Mary Smith, born 1904, and makes her the daughter of James Smith and Emma Jane Hawkes, who married at Chelsea in 1900.",
     "The chart gives her death as 1957. That is wrong. The index records Mabel M Bramble dying at Acle in the third quarter of 1959 aged 55, and the stated age confirms the 1904 birth, so it is the year of death the chart has mistaken, not the person.",
-    "She died in the same quarter as her son Gordon. Neither a shared cause nor any connection between the two deaths is established."
+    "She died in the same quarter as her son Gordon. Neither a shared cause nor any connection between the two deaths is established.",
+    "Found as a child. In 1911 she was 7, Mabel Mary, born at Chalk Farm, living in Kentish Town with her parents James and Emma Smith, her sister Daisy and her grandmother Emma Crozier."
    ],
    "src": [
     "20",
@@ -608,7 +608,9 @@
     "fb",
     "29",
     "hchart",
-    "55"
+    "55",
+    "120",
+    "fscen"
    ],
    "partner": "12",
    "parents": [
@@ -639,21 +641,19 @@
    "dates": "1888 – 1952",
    "status": "Likely",
    "facts": [
-    "Work · Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation.",
-    "Beryl’s registered surname was Page. George Frank Page appears on a 1910 marriage page with a Chapman, but the pairing is unclear. John L Page and Isaac G Page also married women named Chapman. None is securely linked to Beryl.",
-    "The 1921 census lists Isaac George Page, born in Great Yarmouth in 1888, in the Army. An Isaac G Page with the same birth year appears in Norwich in 1939 with Minnie S Page, born 1898. The link to Beryl remains open.",
+    "The 1921 census lists Isaac George Page, born in Great Yarmouth in 1888, in the Army. An Isaac G Page with the same birth year appears in Norwich in 1939 with Minnie S Page, born 1898.",
     "Isaac G Page died in Norwich in the second quarter of 1952 aged 64, which places his birth about 1888 and matches the Isaac George Page registered at Loddon in the first quarter of that year. The 1939 Register entry, the 1919 Yarmouth marriage and this death now describe one traceable man.",
-    "He is still only a candidate for Beryl’s father. No record yet names a child of his.",
     "The 1910 Norwich marriage page carries three transcribed names, George Frank Page, Hilda Maude Chapman and Ernest Albert Durrant. No Durrant birth with the maternal surname Chapman is registered in Norfolk, so the pairing on that page stays unresolved.",
     "If the Isaac George Page identification holds, the index pushes his line back a generation: his 1888 Loddon birth carries Rudd as his mother’s maiden surname. That would make a Page and a Rudd Beryl’s great-grandparents on this side, married in Norfolk before 1888.",
-    "This is a conditional gain, not a proven one. Nothing yet ties Isaac George Page to Beryl; the Rudd name hangs on an identification that still rests on a shared Norwich address in 1939.",
     "The Rudd marriage is found. Isaac Page married Amelia Rudd at Henstead in the third quarter of 1882, and the register page carries those two names and no others, so the pairing is certain rather than inferred. Henstead adjoins Loddon, where Isaac George was registered in 1888.",
     "A sister supports it. Rosetta Rudd Page was registered at Loddon in the third quarter of 1885 with the same maternal surname, carrying Rudd as a middle name in the way families often did. Two children at Loddon three years apart, to a couple married in the adjoining district, make a coherent household.",
     "Across the whole of England and Wales between 1885 and 1889 only four Page births carry Rudd as the maternal surname, and Isaac George at Loddon is the only Norfolk one; the others were registered at Banbury and Nottingham. Two other Norfolk Page and Rudd marriages exist, William Page to Fanny Elizabeth Rudd at Norwich in 1878 and Robert Page to Kate Rudd at Aylsham in 1883, so the Henstead couple is the best fit rather than the only possible one.",
     "Named at last. The framed family chart supplied in December 2026 names Isaac G Page, born 1888 and died 1952, as Beryl’s father, married to Minnie Chapman at Yarmouth in 1919. That is the same man this page had already assembled from the index as a candidate, reached independently and without the chart.",
     "The chart and the index agree at every point that can be checked: the 1888 birth, the 1919 Yarmouth marriage, the 1952 death, and the Rudd mother. Two sources that did not come from one another now describe the same man.",
     "The last doubt is narrowed rather than closed. Across the whole of Norfolk between 1912 and 1935 only two Page marriages have a Chapman spouse, and the other, John L Page and Elizabeth Chapman at Wayland in 1916, belongs to a family living twenty miles away in Watton. No Page birth with the maternal surname Chapman is registered anywhere in Norfolk between 1919 and 1933, so Beryl was an only child and a late one, born when her mother was 37.",
-    "Beryl’s birth certificate would still be the record that settles it outright."
+    "Beryl’s birth certificate would still be the record that settles it outright.",
+    "His baptism at Hardley on 19 March 1888 names his parents as Isaac John Rust Page and Amelia.",
+    "At 17 he joined the militia, in the 4th Battalion of the Norfolk Regiment. The index prints the year as 1806, evidently 1906. It names his parish as Hardley but his birthplace as Great Yarmouth, the same slip as the 1921 Army entry, so the two records are of one man."
    ],
    "src": [
     "10",
@@ -674,9 +674,12 @@
     "47",
     "chart",
     "57",
-    "58"
+    "58",
+    "78",
+    "112",
+    "fscen"
    ],
-   "partner": "",
+   "partner": "15",
    "parents": [
     "28",
     "29"
@@ -690,11 +693,14 @@
      "28",
      "29"
     ],
+    "Partner link": [
+     "15"
+    ],
     "Child links": [
      "7"
     ]
    },
-   "job": "Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation."
+   "job": "Soldier. Joined the 4th Battalion, Norfolk Regiment, in 1906 and was in the Army in 1921."
   },
   "15": {
    "id": "15",
@@ -702,19 +708,18 @@
    "dates": "1897 – 1958",
    "status": "Likely",
    "facts": [
-    "Work · Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation.",
     "Beryl’s birth entry gives Chapman as her mother’s maiden name. Elizabeth Chapman married John L Page in Wayland in 1916. Minnie Chapman married Isaac G Page in Yarmouth in 1919. These leads are not exhaustive.",
     "The 1921 index places John Leeder Page and Elizabeth Page in Watton, Wayland. A separate Page birth with the maternal surname Chapman was registered in Wayland in late 1921 (4b 387). Neither record connects that couple to Beryl.",
     "Minnie S Page died in Norwich Outer in the first quarter of 1958 aged 60, giving a birth about 1897 or 1898. That agrees with the 1939 Register, which indexes her birth year as 1898, and with Minnie Sarah Chapman, registered at Aylsham in the second quarter of 1897. The middle initial S recurs across all three.",
     "Across England and Wales between 1911 and 1950, Beryl is the only Page birth with the maternal surname Chapman registered in Norwich. If a Page and Chapman couple in the city had other children, the index does not show them.",
     "Minnie Sarah Chapman’s 1897 Aylsham birth also carries Rudd as her mother’s maiden surname, the same name found on Isaac George Page’s 1888 Loddon birth.",
-    "Two Rudd mothers in the same corner of Norfolk may mean the couple were cousins, which was common, or may mean nothing: Rudd is a frequent Norfolk surname and the two births are nine years and two districts apart. The coincidence is worth recording and worth distrusting until a Rudd marriage is found for each family.",
     "Two Chapman and Rudd marriages sit in Aylsham, and the index cannot choose between them. Frank Kendall Chapman married Emma Matilda Rudd in the third quarter of 1893, and William Chapman married Edith Rudd in the third quarter of 1896. Each register page carries only its own two names, so both are real pairings.",
     "The 1896 marriage fits the timing better, since Minnie Sarah was registered at Aylsham in the second quarter of 1897, roughly nine months later and as a likely first child. That is an argument from spacing alone and settles nothing.",
     "No sister exists to separate them. Minnie Sarah is the only Chapman girl registered at Aylsham with the maternal surname Rudd between 1895 and 1899. The free census transcripts hold no Norfolk coverage for these years, so the 1901 or 1911 household is the next test and needs a Findmypast or FamilySearch account rather than a payment.",
     "Named at last. The framed family chart names Minnie Chapman, born 1897 and died 1958, as Beryl’s mother, and places her as a daughter of William Chapman and Edith Rudd, married at Hackford in 1896.",
     "That settles a question this page could not. Two Chapman and Rudd marriages were confirmed at Aylsham, and the 1896 William and Edith marriage was preferred here on the spacing of the dates alone. The chart names it independently, and Hackford lies in the Aylsham registration district, which matches the reference already held.",
-    "Her own birth entry, Aylsham in the second quarter of 1897 with Rudd as the maternal surname, matches the chart exactly, as does her death at Norwich Outer in 1958 aged 60."
+    "Her own birth entry, Aylsham in the second quarter of 1897 with Rudd as the maternal surname, matches the chart exactly, as does her death at Norwich Outer in 1958 aged 60.",
+    "The two Rudd mothers in this family are now traced: Isaac’s mother Amelia was the daughter of Edward Rudd of Rockland, and Minnie’s mother Edith the daughter of Walter Rudd of Whitwell. No link between those two Rudd families has been found. Minnie’s own parents, William and Edith, were first cousins once removed through the Chapmans."
    ],
    "src": [
     "10",
@@ -735,7 +740,7 @@
     "50",
     "chart"
    ],
-   "partner": "",
+   "partner": "14",
    "parents": [
     "30",
     "31"
@@ -745,6 +750,9 @@
     "Parent links": [
      "30",
      "31"
+    ],
+    "Partner link": [
+     "14"
     ],
     "Child links": [
      "7"
@@ -758,10 +766,11 @@
    "dates": "c. 1861 · Framsden",
    "status": "Census",
    "facts": [
-    "Work · Unknown. Check the occupation columns of the 1911 Coddenham census under Creasey.",
     "The 1871 and 1881 censuses place Lionel with John and Sophia in Framsden. The surname appears as Creacey, Creasey and Creasy over four censuses.",
     "The 1894 Bosmere marriage page includes Ada Amelia Theobald. Their 1911 census suggests 1895, a close fit. The 1885 Hoxne marriage page contains no Ada. That earlier page is excluded as evidence of this marriage.",
-    "The couple lived in Pettaugh in 1901 and Coddenham in 1911. The war graves record for their son also names them."
+    "The couple lived in Pettaugh in 1901 and Coddenham in 1911. The war graves record for their son also names them.",
+    "He was an agricultural labourer at 20, in his father’s house at Framsden, and still one at Pettaugh in 1901.",
+    "By 1911 he was at Coddenham, still a labourer. The rest of the occupation is garbled in the index."
    ],
    "src": [
     "l1",
@@ -770,7 +779,9 @@
     "l4",
     "25",
     "W",
-    "G8XT-8ZQ"
+    "G8XT-8ZQ",
+    "100",
+    "fscen"
    ],
    "partner": "17",
    "parents": [
@@ -791,7 +802,7 @@
      "8L"
     ]
    },
-   "job": "Unknown. Check the occupation columns of the 1911 Coddenham census under Creasey."
+   "job": "Agricultural labourer, recorded in 1881 and 1901."
   },
   "17": {
    "id": "17",
@@ -799,16 +810,18 @@
    "dates": "c. 1870 · Pettaugh",
    "status": "Census",
    "facts": [
-    "Work · Unknown. Check the occupation columns of the 1911 Coddenham census under Creasey.",
     "Her family profile gives 10 July 1870. The 1881 census estimates 1871 and places her in Helmingham with Richard and Mary.",
-    "She shared the 1894 marriage page with Lionel. May Theobald was also in their 1911 household, a useful clue to Ada’s family name."
+    "She shared the 1894 marriage page with Lionel. May Theobald was also in their 1911 household, a useful clue to Ada’s family name.",
+    "An Ada Theobold, 22, born at Pettaugh, was a cook in domestic service at Witnesham in 1891. The name and birthplace fit; the age is about a year out."
    ],
    "src": [
     "P986-N55",
     "25",
     "c1",
     "c2",
-    "l4"
+    "l4",
+    "104",
+    "fscen"
    ],
    "partner": "16",
    "parents": [
@@ -829,7 +842,7 @@
      "8L"
     ]
    },
-   "job": "Unknown. Check the occupation columns of the 1911 Coddenham census under Creasey."
+   "job": "Possible cook in domestic service at Witnesham, 1891. The entry fits her but is not proved."
   },
   "18": {
    "id": "18",
@@ -837,13 +850,15 @@
    "dates": "c. 1870 · Sutton",
    "status": "Census",
    "facts": [
-    "Work · Unknown. Check the 1911 Sutton census schedule alongside daughter Nellie.",
     "The 1871 census places him with Charles and Lucy in Sutton. Eliza Ann Mann and Charles married in Woodbridge in 1894 according to their profiles.",
-    "He appears as Nellie’s father in the 1911 Sutton census. He shared his first name with both his father and a son."
+    "He appears as Nellie’s father in the 1911 Sutton census. He shared his first name with both his father and a son.",
+    "A farm worker all his life at Sutton, recorded as an agricultural labourer in 1891 and 1901 and a labourer on a farm in 1911."
    ],
    "src": [
     "G8X5-F2Z",
-    "n"
+    "n",
+    "105",
+    "fscen"
    ],
    "partner": "19",
    "parents": [
@@ -863,7 +878,7 @@
      "9"
     ]
    },
-   "job": "Unknown. Check the 1911 Sutton census schedule alongside daughter Nellie."
+   "job": "Agricultural labourer at Sutton, recorded in 1891, 1901 and 1911."
   },
   "19": {
    "id": "19",
@@ -965,14 +980,16 @@
    "dates": "c. 1821 – 1893",
    "status": "Census",
    "facts": [
-    "Work · Unknown. Look for the couple with Lionel in the 1871 Framsden census.",
     "The 1851 census gives Pettaugh as John’s birthplace. A likely 1841 entry at Hill House includes Lionel, Charlotte, Susan and William. John lived with Sophia and Susan in Pettaugh in 1851.",
-    "His profile records a Bosmere marriage in 1843 and a death in the same district in 1893. Lionel’s Framsden census entries name both parents. The connection to Samuel is less secure."
+    "His profile records a Bosmere marriage in 1843 and a death in the same district in 1893. Lionel’s Framsden census entries name both parents. The connection to Samuel is less secure.",
+    "He was an agricultural labourer in the censuses of 1851, 1871 and 1881. In 1851 Susan Creasy, 74, born at Debenham, was lodging with him."
    ],
    "src": [
     "G8XT-F2X",
     "l1",
-    "l2"
+    "l2",
+    "99",
+    "fscen"
    ],
    "partner": "33",
    "parents": [
@@ -992,7 +1009,7 @@
      "16"
     ]
    },
-   "job": "Unknown. Look for the couple with Lionel in the 1871 Framsden census."
+   "job": "Agricultural labourer, recorded in 1851, 1871 and 1881."
   },
   "33": {
    "id": "33",
@@ -1000,19 +1017,28 @@
    "dates": "c. 1823",
    "status": "Census",
    "facts": [
-    "Work · Unknown. Look for the couple with Lionel in the 1871 Framsden census.",
-    "John’s profile gives her birth surname as Taylor. The couple appear together in Pettaugh in 1851 and in Framsden in 1871 and 1881. Eliza Taylor also appears in the 1871 household."
+    "John’s profile gives her birth surname as Taylor. The couple appear together in Pettaugh in 1851 and in Framsden in 1871 and 1881. Eliza Taylor also appears in the 1871 household.",
+    "A Sophia Taylor was baptised at Otley on 18 May 1823, daughter of John and Frances. That matches the birthplace and age in her censuses, and an Eliza Taylor born at Otley was living with her in 1871."
    ],
    "src": [
     "G8XT-47N",
     "G8XT-F2X",
     "l1",
-    "l2"
+    "l2",
+    "109",
+    "fscen"
    ],
    "partner": "32",
-   "parents": [],
+   "parents": [
+    "66",
+    "67"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "66",
+     "67"
+    ],
     "Partner link": [
      "32"
     ],
@@ -1028,16 +1054,18 @@
    "dates": "1825 – c. 1908",
    "status": "Census",
    "facts": [
-    "Work · Unknown. Check the Helmingham household with Ada in the 1881 census.",
     "The 1881 and 1901 censuses place Richard and Mary together at Helmingham. Both give Coddenham as his birthplace. His tree reports a baptism on 20 February 1825 and a death in Helmingham in late 1908.",
-    "The Bosmere index pairs him with Mary Lee in late 1869. Their daughter Ada appears with them in 1881. The family also appears under Theobala and Theabould. The names of Richard’s parents still need a baptism check."
+    "The Bosmere index pairs him with Mary Lee in late 1869. Their daughter Ada appears with them in 1881. The family also appears under Theobala and Theabould. The names of Richard’s parents still need a baptism check.",
+    "In 1861 he was a farm servant at Framsden, working for Elizabeth Eade on 90 acres, and already a widower at 36. Mary was therefore his second wife. The name of the first is not yet known."
    ],
    "src": [
     "MZNK-6KV",
     "P986-N55",
     "rt81",
     "rt01",
-    "27"
+    "27",
+    "103",
+    "fscen"
    ],
    "partner": "35",
    "parents": [
@@ -1057,7 +1085,7 @@
      "17"
     ]
    },
-   "job": "Unknown. Check the Helmingham household with Ada in the 1881 census."
+   "job": "Farm servant in 1861; labourer at Helmingham in 1881."
   },
   "35": {
    "id": "35",
@@ -1106,12 +1134,14 @@
    "dates": "c. 1836 · Bury St Edmunds",
    "status": "Census",
    "facts": [
-    "Work · Unknown. Check the Sutton census household with son Charles in 1871.",
-    "The elder Charles reportedly married Lucy Foster in Woodbridge in 1858. Their 1871 Sutton household included Charlotte Foster and their young son Charles."
+    "The elder Charles reportedly married Lucy Foster in Woodbridge in 1858. Their 1871 Sutton household included Charlotte Foster and their young son Charles.",
+    "An agricultural labourer at Sutton in 1871. He had died by 1891, when Lucy was a widow."
    ],
    "src": [
     "G8X5-8DH",
-    "G8X5-F2Z"
+    "G8X5-F2Z",
+    "105",
+    "fscen"
    ],
    "partner": "37",
    "parents": [],
@@ -1124,7 +1154,7 @@
      "18"
     ]
    },
-   "job": "Unknown. Check the Sutton census household with son Charles in 1871."
+   "job": "Agricultural labourer at Sutton, recorded in 1871."
   },
   "37": {
    "id": "37",
@@ -1163,13 +1193,15 @@
    "dates": "c. 1840 – 1916",
    "status": "Census",
    "facts": [
-    "Work · Unknown. Check the 1881 Sutton census alongside daughter Eliza Ann.",
     "Born in Sutton according to his profile. He married Mary Ann Gooch in Woodbridge in 1861. His family appears in Sutton in several censuses.",
-    "The profile records his death in Suffolk on 29 March 1916. His daughter Eliza Ann lived in his household in 1891."
+    "The profile records his death in Suffolk on 29 March 1916. His daughter Eliza Ann lived in his household in 1891.",
+    "An agricultural labourer in 1871, he had become Sutton’s sub-postmaster by 1901 and still held the post in 1911, aged 71 and a widower."
    ],
    "src": [
     "G8X5-F1Y",
-    "G8X5-2WQ"
+    "G8X5-2WQ",
+    "106",
+    "fscen"
    ],
    "partner": "39",
    "parents": [],
@@ -1182,7 +1214,7 @@
      "19"
     ]
    },
-   "job": "Unknown. Check the 1881 Sutton census alongside daughter Eliza Ann."
+   "job": "Agricultural labourer in 1871; sub-postmaster of Sutton in 1901 and 1911."
   },
   "39": {
    "id": "39",
@@ -1277,13 +1309,16 @@
    "dates": "c. 1797",
    "status": "Possible",
    "facts": [
-    "Work · Unknown. Check the 1841 census for the Theobald couple and compare Richard’s Coddenham baptism.",
     "His profile places his birth in Needham, Norfolk, and later households in Pettaugh and Debenham, Suffolk. It names Thomas Theobald and Ann Brook as parents. The Suffolk and Norfolk place names need checking.",
-    "The profile associates a 6 November 1821 Coddenham marriage with Mildred True, while the family group names Amelia. The two women have not been merged."
+    "The profile associates a 6 November 1821 Coddenham marriage with Mildred True, while the family group names Amelia. The two women have not been merged.",
+    "He was an agricultural labourer at Pettaugh in 1851. In 1881, a widower of 84 lodging at Debenham, he is entered as a pauper.",
+    "The birthplace is settled. Four censuses give Needham or Needham Market, Suffolk, so his profile is wrong to put it in Norfolk."
    ],
    "src": [
     "9JN8-XXH",
-    "MZNK-6KV"
+    "MZNK-6KV",
+    "102",
+    "fscen"
    ],
    "partner": "69",
    "parents": [],
@@ -1296,7 +1331,7 @@
      "34"
     ]
    },
-   "job": "Unknown. Check the 1841 census for the Theobald couple and compare Richard’s Coddenham baptism."
+   "job": "Agricultural labourer at Pettaugh, recorded in 1851."
   },
   "69": {
    "id": "69",
@@ -1331,9 +1366,9 @@
    "dates": "c. 1813 – 1898",
    "status": "Likely",
    "facts": [
-    "Work · Unknown. Check Mary’s 1844 baptism and the 1851 Pettaugh census for Samuel’s occupation.",
     "Samuel’s Pettaugh baptism on 19 January 1813 names William and Deborah. In 1841 he was listed at Red House with Deborah and Lionel Kemp.",
-    "Mary Lea’s baptism names Samuel as father in 1844. Contributed profiles date the marriage to Eliza to 23 August 1846 in Kenton. The 1851 Pettaugh census lists them together. His profile gives a death around March 1898 in Bosmere."
+    "Mary Lea’s baptism names Samuel as father in 1844. Contributed profiles date the marriage to Eliza to 23 August 1846 in Kenton. The 1851 Pettaugh census lists them together. His profile gives a death around March 1898 in Bosmere.",
+    "An agricultural labourer at Pettaugh in 1851, and a farm labourer and widower there in 1871."
    ],
    "src": [
     "9JN4-WS2",
@@ -1341,7 +1376,9 @@
     "k41",
     "k51",
     "m44",
-    "9JN4-W35"
+    "9JN4-W35",
+    "108",
+    "fscen"
    ],
    "partner": "71",
    "parents": [
@@ -1361,7 +1398,7 @@
      "35"
     ]
    },
-   "job": "Unknown. Check Mary’s 1844 baptism and the 1851 Pettaugh census for Samuel’s occupation."
+   "job": "Agricultural labourer at Pettaugh, recorded in 1851 and 1871."
   },
   "71": {
    "id": "71",
@@ -1431,13 +1468,15 @@
    "dates": "c. 1790 – 1866",
    "status": "Likely",
    "facts": [
-    "Work · Unknown. Check the 1851 Sutton census with Mary Ann.",
     "His profile records a birthplace of Wickham Market and a death in Woodbridge in March 1866. A marriage index cited by the couple’s profiles dates their wedding to 24 May 1818 in Sutton.",
-    "His name was transcribed as Goach in the 1851 census."
+    "His name was transcribed as Goach in the 1851 census.",
+    "The 1851 census makes him an agricultural labourer of 61, born at Wickham, with Dinah, 53, and three children."
    ],
    "src": [
     "M8YL-C7L",
-    "M8YL-CWS"
+    "M8YL-CWS",
+    "107",
+    "fscen"
    ],
    "partner": "79",
    "parents": [],
@@ -1450,7 +1489,7 @@
      "39"
     ]
    },
-   "job": "Unknown. Check the 1851 Sutton census with Mary Ann."
+   "job": "Agricultural labourer at Sutton, recorded in 1851."
   },
   "79": {
    "id": "79",
@@ -2197,15 +2236,20 @@
    "id": "26",
    "name": "James Smith",
    "dates": "1877 – 1946",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "Mabel’s father on the handwritten chart, married to Emma Jane Hawkes at Chelsea in 1900.",
     "The marriage is in the index: Emma Jane Hawkes, Chelsea in the fourth quarter of 1900. Four names appear on that page of the register and James Smith is the only Smith among them, so the pairing is well supported but not proved outright, as a page of four names allows two possible pairings.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "Confirmed by the 1911 census, where he is Mabel’s father, aged 34, born at Rickmansworth, Hertfordshire. He was a fuelman in a railway company’s locomotive department.",
+    "A James Smith, 14, born in Hertfordshire, was a butcher’s assistant at Rickmansworth in 1891, living with his mother Sophia and stepfather John Howard. He is very probably the same person."
    ],
    "src": [
     "hchart",
-    "56"
+    "56",
+    "120",
+    "121",
+    "fscen"
    ],
    "partner": "27",
    "parents": [
@@ -2225,21 +2269,24 @@
      "13"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Fuelman in a railway locomotive department, recorded in 1911. Probably a butcher’s assistant at 14."
   },
   "27": {
    "id": "27",
    "name": "Emma Jane Hawkes",
    "dates": "b. 1877",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "Mabel’s mother on the handwritten chart, and a daughter of William Hawkes and Emma Jane Schild, who married at Kensington in 1877.",
     "Her own marriage at Chelsea in the fourth quarter of 1900 is confirmed in the index.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "The 1911 census has her in Kentish Town with James and their daughters, aged 33 and born in Bethnal Green. Her mother, by then Emma Crozier, was living with them."
    ],
    "src": [
     "hchart",
-    "56"
+    "56",
+    "120",
+    "fscen"
    ],
    "partner": "26",
    "parents": [
@@ -2264,17 +2311,27 @@
   "28": {
    "id": "28",
    "name": "Isaac John Rust Page",
-   "dates": "1853 – 1946",
+   "dates": "c. 1863 – 1946",
    "status": "Likely",
    "facts": [
-    "Isaac George’s father. The framed chart labels his box \"Isaac John Rust\", which is almost certainly an error or a shortening: he is shown as the son of Isaac Page and Sarah Rust, so Rust is his mother’s surname, carried as a name in the way Norfolk families often did. His children are all registered as Page.",
+    "Isaac George’s father. The framed chart labels his box \"Isaac John Rust\", which is a shortening: he is shown as the son of Isaac Page and Sarah Rust, so Rust is his mother’s surname, carried as a name in the way Norfolk families often did. His children are all registered as Page.",
     "His marriage to Amelia Rudd was already confirmed here before the chart appeared. Isaac Page married Amelia Rudd at Henstead in the third quarter of 1882 and the register page carries those two names and no others. The chart gives the place as Rockland St Mary, which lies in the Henstead registration district.",
-    "The working draft settles the name. Where the framed chart labels his box “Isaac John Rust”, the draft writes him out in full as Isaac John Rust Page, confirming that Page is the surname and Rust the middle name taken from his mother Sarah Rust. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "The working draft settles the name. Where the framed chart labels his box “Isaac John Rust”, the draft writes him out in full as Isaac John Rust Page, confirming that Page is the surname and Rust the middle name taken from his mother Sarah Rust. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Proved by his own baptism. He was baptised as an adult at Hardley on 23 November 1884, son of Isaac and Sarah, on the same day as his daughter Kate Ellen.",
+    "He was a brick maker at Hardley in 1884 and 1886, and a labourer in 1883, 1888 and 1895. His father-in-law Edward Rudd was a brickmaker too.",
+    "The chart’s birth year of 1853 is ten years too early. He was 8 in 1871, 17 in 1881, 27 in 1891 and 38 in 1901, and gave his age as 20 when he married in 1882. All of that points to about 1863.",
+    "He was a brick maker at Claxton in both 1891 and 1901."
    ],
    "src": [
     "chart",
     "45",
-    "draft"
+    "draft",
+    "77",
+    "78",
+    "79",
+    "110",
+    "111",
+    "fscen"
    ],
    "partner": "29",
    "parents": [
@@ -2295,18 +2352,19 @@
      "14R"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Brick maker at Hardley and Claxton, recorded from 1884 to 1901; labourer in 1883, 1888 and 1895."
   },
   "29": {
    "id": "29",
    "name": "Amelia Rudd",
    "dates": "1858 – 1943",
-   "status": "Family",
+   "status": "Likely",
    "facts": [
     "Isaac George’s mother, married at Rockland St Mary in 1882 on the chart and registered at Henstead in the third quarter of that year in the index, where the register page carries only her name and her husband’s.",
     "The chart names eight children: Kate 1883, Rossetta Rudd 1885, Isaac G 1888, Eliza 1891, Edward 1893, Beatrice and Russel both 1895 and both dying that year, and Patricia 1901 who died in 1909. Rosetta Rudd Page was found here in the index before the chart was supplied, which is a useful check on both.",
-    "The draft names her parents, Edward Rudd and Maria Reeve, and gives Patricia’s death as 1906 where the framed chart gives 1909. The two family documents disagree and neither has been checked. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
-    "Her baptism at Rockland St Mary on 4 November 1860 names her father as Edward Rudd, labourer, and her mother as Maria. That confirms the draft’s parents and gives Edward an occupation. She married at that same church in 1882. The draft’s birth year of 1858 and this 1860 baptism need not conflict, since children were often baptised late."
+    "The draft names her parents, Edward Rudd and Maria, whom it calls Reeve, and gives Patricia’s death as 1906 where the framed chart gives 1909. The two family documents disagree and neither has been checked. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Her baptism at Rockland St Mary on 4 November 1860 names her father as Edward Rudd, labourer, and her mother as Maria. That confirms the draft’s parents and gives Edward an occupation. She married at that same church in 1882. The draft’s birth year of 1858 and this 1860 baptism need not conflict, since children were often baptised late.",
+    "She was living with a married sister at Rockland in 1881, whose husband George Clarke was a brickmaker too."
    ],
    "src": [
     "chart",
@@ -2314,7 +2372,9 @@
     "46",
     "draft",
     "67",
-    "reg"
+    "reg",
+    "111",
+    "fscen"
    ],
    "partner": "28",
    "parents": [
@@ -2344,11 +2404,18 @@
    "status": "Likely",
    "facts": [
     "Minnie’s father. The chart gives his marriage to Edith Rudd as Hackford in 1896; the index records it at Aylsham in the third quarter of 1896, and the register page carries those two names only. Hackford lies in the Aylsham district, so the two descriptions agree.",
-    "This resolves a question left open here. Two Chapman and Rudd marriages were confirmed at Aylsham, the other being Frank Kendall Chapman and Emma Matilda Rudd in 1893, and nothing in the index chose between them. The chart names this couple as Minnie’s parents."
+    "This resolves a question left open here. Two Chapman and Rudd marriages were confirmed at Aylsham, the other being Frank Kendall Chapman and Emma Matilda Rudd in 1893, and nothing in the index chose between them. The chart names this couple as Minnie’s parents.",
+    "A William James Chapman was baptised at Hackford on 11 June 1877, son of Robert and Eliza. The year, parish and parents all match him.",
+    "He and Edith Rudd were related. Her father Walter was the son of Mary Ann Chapman, Robert’s sister, so William and Edith were first cousins once removed.",
+    "In 1911 he was a teamman, in charge of working horses, on a farm at Hindolveston, with Edith and five children. His brother Herbert was with them."
    ],
    "src": [
     "chart",
-    "48"
+    "48",
+    "76",
+    "92",
+    "119",
+    "fscen"
    ],
    "partner": "31",
    "parents": [
@@ -2368,19 +2435,20 @@
      "15"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Teamman on a farm at Hindolveston, recorded in 1911."
   },
   "31": {
    "id": "31",
    "name": "Edith Elizabeth Rudd",
    "dates": "1876 – 1958",
-   "status": "Family",
+   "status": "Likely",
    "facts": [
     "Minnie’s mother, married to William Chapman at Hackford in 1896.",
     "The chart names seven children: Ethel 1895, Minnie 1897, Willie 1902, Cecil 1904, Stanley 1905, Elsie 1907 and Kathleen 1909. Ethel is dated a year before the marriage, which the chart does not explain.",
     "Her daughter Minnie’s birth entry carries Rudd as the maternal surname, which matches.",
     "The draft names her parents, Walter Rudd, born 1855 and died 1921, and Sarah Coe. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
-    "Her baptism at Hackford All Saints on 23 July 1876 names her father as Walter Rudd, labourer, and her mother as Sarah, confirming the draft. It also gives her full name as Edith Elizabeth. She married William Chapman in that same parish twenty years later."
+    "Her baptism at Hackford All Saints on 23 July 1876 names her father as Walter Rudd, labourer, and her mother as Sarah, confirming the draft. It also gives her full name as Edith Elizabeth. She married William Chapman in that same parish twenty years later.",
+    "She was with William at Hindolveston in 1911, aged 35. The five children listed all match the family chart."
    ],
    "src": [
     "chart",
@@ -2388,7 +2456,9 @@
     "44",
     "draft",
     "68",
-    "reg"
+    "reg",
+    "119",
+    "fscen"
    ],
    "partner": "30",
    "parents": [
@@ -2416,11 +2486,14 @@
    "dates": "1820 – 1876?",
    "status": "Possible",
    "facts": [
-    "On the handwritten chart, married to Sophia Gibbard in 1852. Not yet checked against any record.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "On the handwritten chart, married to Sophia Gibbard in 1852.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "The records disagree with the chart. In 1861 and 1871 Sophia’s husband at Rickmansworth was Samuel Smith, a labourer born about 1833, not a James born in 1820. The chart’s name is kept here until the marriage entry is found."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "121",
+    "fscen"
    ],
    "partner": "53",
    "parents": [],
@@ -2433,19 +2506,22 @@
      "26"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Possible agricultural labourer. Sophia’s husband was one in 1861, but the census calls him Samuel."
   },
   "53": {
    "id": "53",
    "name": "Sophia Gibbard",
    "dates": "b. 1834",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
-    "On the handwritten chart, married to James Smith in 1852, and a daughter of James Gibbard and Ann Holliman. Not yet checked against any record.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "On the handwritten chart, married to James Smith in 1852, and a daughter of James Gibbard and Ann Holliman.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "A Sophia Gibbard, born at Chalfont about 1833, was living in Rickmansworth in 1851. As Sophia Smith she appears there in 1861, 1871 and 1881, by then a widow and a needlewoman, with a son James aged 3."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "121",
+    "fscen"
    ],
    "partner": "52",
    "parents": [
@@ -2465,7 +2541,7 @@
      "26"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Needlewoman at Rickmansworth, recorded in 1881."
   },
   "54": {
    "id": "54",
@@ -2473,11 +2549,14 @@
    "dates": "1853 – 1890?",
    "status": "Possible",
    "facts": [
-    "On the handwritten chart, married to Emma Jane Schild at Kensington in 1877. Not yet checked against any record. The death year is hard to read on the original.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "On the handwritten chart, married to Emma Jane Schild at Kensington in 1877. The death year is hard to read on the original.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "Emma’s later surname, Crozier, implies that he had died before 1911. He has not been found in a census."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "120",
+    "fscen"
    ],
    "partner": "55",
    "parents": [],
@@ -2496,13 +2575,18 @@
    "id": "55",
    "name": "Emma Jane Schild",
    "dates": "b. 1855",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
-    "On the handwritten chart, married to William Hawkes at Kensington in 1877, and a daughter of Edwin Gerald Schild and Anne Isabella Baxter. Not yet checked against any record.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "On the handwritten chart, married to William Hawkes at Kensington in 1877, and a daughter of Edwin Gerald Schild and Anne Isabella Baxter.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "She was baptised at Kensington in May 1875 as Emma Jane Mary Schild, daughter of Edwin and Annie, when she was about 20. In 1871 she was 16 and born in Clapham.",
+    "In 1911 Emma Crozier, 55, born in Clapham, was living with her daughter Emma Smith and granddaughter Mabel. The age and birthplace match, so she had evidently married again after William Hawkes."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "120",
+    "123",
+    "fscen"
    ],
    "partner": "54",
    "parents": [
@@ -2530,18 +2614,24 @@
    "dates": "1826 – 1898",
    "status": "Likely",
    "facts": [
-    "On the framed chart, married to Sarah Rust at Haveringland in 1848. The death year is indistinct on the original. Not yet checked against any record.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
     "The draft gives his death clearly as 1898, where the framed chart’s figure was indistinct and was read here as a doubtful 1859. 1898 is also the more coherent reading: his wife Sarah Rust died in 1896. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
     "The marriage on the chart is confirmed. Isaac Page married Sarah Rust at Haveringland St Peter on 10 November 1848.",
-    "His baptism at Saxlingham Nethergate on 22 January 1826 names his father as William Page, farmer, and his mother as Mary. That ties him to William Page and Mary Cockerill, who married in that same church ten years earlier, and confirms the chart’s line."
+    "His baptism at Saxlingham Nethergate on 22 January 1826 names his father as William Page, farmer, and his mother as Mary. That ties him to William Page and Mary Cockerill, who married in that same church ten years earlier, and confirms the chart’s line.",
+    "A farmer throughout: at his marriage in 1848, and at Brandiston from 1849 to 1856, where the last entry calls him a tenant farmer.",
+    "An Isaac Page was buried at Claxton in January 1898, the draft chart’s year and the parish where his son’s family then lived. The age given, 78, is six years too old, so this is probable and not certain.",
+    "The censuses follow him from farm to farm: Brandiston in 1851, East Tuddenham in 1871 and Rockland St Mary in 1881. His father William, 73, was living with him in 1851."
    ],
    "src": [
     "chart",
     "draft",
     "63",
     "66",
-    "reg"
+    "reg",
+    "80",
+    "81",
+    "110",
+    "fscen"
    ],
    "partner": "57",
    "parents": [
@@ -2561,7 +2651,7 @@
      "28"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Farmer at Brandiston, East Tuddenham and Rockland St Mary, 1848 to 1881."
   },
   "57": {
    "id": "57",
@@ -2569,19 +2659,32 @@
    "dates": "1828 – 1896",
    "status": "Likely",
    "facts": [
-    "On the framed chart, married to Isaac Page at Haveringland in 1848. Her surname passed to her son as a middle name, which is why his box on the chart reads Rust. Not yet checked against any record.",
+    "On the framed chart, married to Isaac Page at Haveringland in 1848. Her surname passed to her son as a middle name, which is why his box on the chart reads Rust.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
-    "Her marriage to Isaac Page at Haveringland on 10 November 1848 is in the parish register, as the chart has it. Her surname is the Rust that reappears as a middle name in her son Isaac John Rust Page."
+    "Her marriage to Isaac Page at Haveringland on 10 November 1848 is in the parish register, as the chart has it. Her surname is the Rust that reappears as a middle name in her son Isaac John Rust Page.",
+    "She was a servant when she married, and signed her own name. Her father was John Rust, innkeeper. A Sarah Rust born on 18 April 1828 was baptised at Buxton to John and Ann, which fits the chart’s birth year.",
+    "The 1851 and 1871 censuses both say she was born at Buxton, which confirms the 1828 baptism there. Her mother Ann was living with her in 1871."
    ],
    "src": [
     "chart",
     "63",
-    "reg"
+    "reg",
+    "80",
+    "82",
+    "110",
+    "fscen"
    ],
    "partner": "56",
-   "parents": [],
+   "parents": [
+    "114",
+    "115"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "114",
+     "115"
+    ],
     "Partner link": [
      "56"
     ],
@@ -2589,19 +2692,26 @@
      "28"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Servant, recorded at her marriage in 1848."
   },
   "60": {
    "id": "60",
    "name": "Robert Chapman",
    "dates": "b. 1835",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
-    "On the framed chart, married to Eliza Allen at Reepham in 1866. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "Confirmed. He was baptised at Whitwell on 24 January 1836, son of Henry Chapman, tailor, and Ann. When he married at Reepham on 19 September 1866 he was a brick maker living at Kerdiston, and the entry names his father as Henry Chapman, tailor. His age is given as 27, about three years too young.",
+    "At his children’s baptisms from 1867 to 1887 he is always a labourer.",
+    "The 1881 census finds him at Hackford, an agricultural labourer, with Eliza and their children, William among them aged 4."
    ],
    "src": [
-    "chart"
+    "chart",
+    "74",
+    "75",
+    "76",
+    "118",
+    "fscen"
    ],
    "partner": "61",
    "parents": [
@@ -2610,6 +2720,9 @@
    ],
    "gen": 6,
    "links": {
+    "Sister": [
+     "125"
+    ],
     "Parent links": [
      "120",
      "121"
@@ -2621,7 +2734,7 @@
      "30"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Brick maker in 1866; labourer, then agricultural labourer, 1867 to 1887."
   },
   "61": {
    "id": "61",
@@ -2629,16 +2742,21 @@
    "dates": "1842 – 1897",
    "status": "Likely",
    "facts": [
-    "On the framed chart, married to Robert Chapman at Reepham in 1866. Not yet checked against any record.",
+    "On the framed chart, married to Robert Chapman at Reepham in 1866.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
     "The two family charts disagree about her. The framed chart calls her Eliza Allen; the working draft calls her Eliza Parcey and gives her parents as William Parcey, born 1819, and Martha, born 1820. Both charts agree on her birth in 1842, her death in 1897 and the marriage at Reepham in 1866.",
     "The index settles it in favour of Allen. Robert Chapman’s marriage is registered at Aylsham in the third quarter of 1866, and that page of the register carries two names only, Robert Chapman and Eliza Allen. Reepham lies in the Aylsham district and the year matches, so this is the marriage and her surname was Allen.",
-    "The draft is the earlier, rougher document, so the likeliest explanation is an error the compiler corrected before making the framed version. The William Parcey and Martha couple are therefore not recorded here as her parents; they may belong elsewhere on the chart or to another family."
+    "The draft is the earlier, rougher document, so the likeliest explanation is an error the compiler corrected before making the framed version. The William Parcey and Martha couple are therefore not recorded here as her parents; they may belong elsewhere on the chart or to another family.",
+    "The full marriage entry gives her as Elizabeth Allen, 23, spinster, of Reepham. Her father is entered as John S[M_]ithen, labourer, the transcriber unsure of the reading. A father with a different surname is unexplained, and it is not Parcey either.",
+    "She was born at Sall about 1842, according to the 1881 census."
    ],
    "src": [
     "chart",
     "draft",
-    "60"
+    "60",
+    "75",
+    "118",
+    "fscen"
    ],
    "partner": "60",
    "parents": [],
@@ -2659,11 +2777,14 @@
    "dates": "b. 1790",
    "status": "Possible",
    "facts": [
-    "On the handwritten chart, partner of Ann Holliman and father of Sophia Gibbard. Not yet checked.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "On the handwritten chart, partner of Ann Holliman and father of Sophia Gibbard.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "A James Gibbard, labourer, and Ann were baptising children at Chalfont St Giles in 1827, the village Sophia gave as her birthplace. More than one James Gibbard lived there, so the match is not proved."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "122",
+    "fscen"
    ],
    "partner": "107",
    "parents": [],
@@ -2676,7 +2797,7 @@
      "53"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Possible labourer at Chalfont St Giles, 1827. More than one James Gibbard lived there."
   },
   "107": {
    "id": "107",
@@ -2706,14 +2827,19 @@
   "110": {
    "id": "110",
    "name": "Edwin Gerald Schild",
-   "dates": "1833 – 1890",
-   "status": "Possible",
+   "dates": "c. 1831 – 1890",
+   "status": "Likely",
    "facts": [
-    "On the handwritten chart, married to Anne Isabella Baxter in 1850. The dates as written make him seventeen at the marriage and his wife twelve years his senior, so at least one of the three figures is likely misread or mistaken. Not yet checked against any record.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "On the handwritten chart, married to Anne Isabella Baxter in 1850.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "The marriage is confirmed at Kennington on 29 October 1850, naming his father as John Schild and hers as William Baxter. The chart was right about the ages: he was 20 in the 1851 census and she was 28.",
+    "That census gives his occupation as nothing. In 1871 and 1881 he was a warehouseman, in Kensington and then Chelsea. He was born at St Anne, Soho."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "124",
+    "123",
+    "fscen"
    ],
    "partner": "111",
    "parents": [
@@ -2733,19 +2859,23 @@
      "55"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Warehouseman in Kensington and Chelsea, recorded in 1871 and 1881."
   },
   "111": {
    "id": "111",
    "name": "Anne Isabella Baxter",
    "dates": "1821 – 1894",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
-    "On the handwritten chart, married to Edwin Gerald Schild in 1850, and a daughter of William Dacier Baxter and Caroline Maria Mann. She is the point where the Baxter and Mann lines join this tree. Not yet checked.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "On the handwritten chart, married to Edwin Gerald Schild in 1850, and a daughter of William Dacier Baxter and Caroline Maria Mann. She is the point where the Baxter and Mann lines join this tree.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "Confirmed. She married Edwin at Kennington in 1850 as Anna Isabella Baxter, daughter of William, and was born in Marylebone. Her mother Caroline was living with them in 1881."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "124",
+    "123",
+    "fscen"
    ],
    "partner": "110",
    "parents": [
@@ -2773,18 +2903,23 @@
    "dates": "1778 – 1857",
    "status": "Likely",
    "facts": [
-    "On the framed chart, married to Mary Cockerill at Saxlingham in 1816. Not yet checked against any record.",
+    "On the framed chart, married to Mary Cockerill at Saxlingham in 1816.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
     "The marriage on the chart is confirmed. William Page married Mary Cockerill at Saxlingham Nethergate St Mary on 17 April 1816.",
     "His son Isaac’s baptism there in 1826 records him as a farmer. That is the first occupation in this line taken from a record rather than from family memory.",
-    "His own baptism at the same church on 29 May 1777 names his father as Isaac Page and his mother as Alice. The chart’s birth year of 1778 is a year out."
+    "His own baptism at the same church on 29 May 1777 names his father as Isaac Page and his mother as Alice. The chart’s birth year of 1778 is a year out.",
+    "He was styled yeoman at his daughter Mary Ann’s baptism in 1819, and farmer in 1820 and 1826. A yeoman usually farmed land of his own.",
+    "He was still living in 1851, aged 73, in his son Isaac’s house at Brandiston. The census gives his birthplace as Saxlingham Thorpe."
    ],
    "src": [
     "chart",
     "62",
     "66",
     "69",
-    "reg"
+    "reg",
+    "83",
+    "110",
+    "fscen"
    ],
    "partner": "113",
    "parents": [
@@ -2804,7 +2939,7 @@
      "56"
     ]
    },
-   "job": "Farmer, recorded at his son’s baptism at Saxlingham Nethergate in 1826."
+   "job": "Yeoman in 1819, farmer in 1820 and 1826, at Saxlingham Nethergate."
   },
   "113": {
    "id": "113",
@@ -2812,7 +2947,7 @@
    "dates": "1787 – 1830",
    "status": "Likely",
    "facts": [
-    "On the framed chart, married to William Page at Saxlingham in 1816. Not yet checked against any record.",
+    "On the framed chart, married to William Page at Saxlingham in 1816.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
     "Her marriage to William Page at Saxlingham Nethergate on 17 April 1816 is in the parish register, exactly as the chart has it."
    ],
@@ -2840,14 +2975,20 @@
    "dates": "b. 1808",
    "status": "Likely",
    "facts": [
-    "On the framed chart, married to Ann Hudson at Whitwell in 1831. Not yet checked against any record.",
+    "On the framed chart, married to Ann Hudson at Whitwell in 1831.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
-    "The marriage on the chart is confirmed by the register. Henry Chapman married Anne Hudson at Whitwell St Michael on 24 November 1831, entry 56. Both were of Whitwell, he a bachelor and she a spinster, married by banns. Anne could not write and signed with a mark. The witnesses were John Hudson, almost certainly her father or brother, and Maria F·, with H Bishop noted as a further witness."
+    "The marriage on the chart is confirmed by the register. Henry Chapman married Anne Hudson at Whitwell St Michael on 24 November 1831, entry 56. Both were of Whitwell, he a bachelor and she a spinster, married by banns. Anne could not write and signed with a mark. The witnesses were John Hudson, almost certainly her father or brother, and Maria F·, with H Bishop noted as a further witness.",
+    "The registers call him a tailor every time, from his first child’s baptism in 1832 to Harriet’s in 1843. Two of his children matter twice over here: Robert, and Mary Ann, whose granddaughter Edith Rudd married Robert’s son William.",
+    "In 1841 he was living at Three Corners, Whitwell, with Ann, five children and a William Hudson."
    ],
    "src": [
     "chart",
     "61",
-    "reg"
+    "reg",
+    "74",
+    "92",
+    "117",
+    "fscen"
    ],
    "partner": "121",
    "parents": [],
@@ -2857,27 +2998,34 @@
      "121"
     ],
     "Child links": [
-     "60"
+     "60",
+     "125"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Tailor at Whitwell, recorded at six baptisms from 1832 to 1843."
   },
   "121": {
    "id": "121",
    "name": "Ann Hudson",
-   "dates": "b. 1801",
+   "dates": "c. 1813?",
    "status": "Likely",
    "facts": [
-    "On the framed chart, married to Henry Chapman at Whitwell in 1831. Not yet checked against any record.",
+    "On the framed chart, married to Henry Chapman at Whitwell in 1831.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
     "Her marriage to Henry Chapman at Whitwell on 24 November 1831 is in the parish register. She was a spinster of Whitwell and signed with a mark, so she could not write. A John Hudson witnessed the marriage.",
-    "Her own baptism has not been found. One family fits the place exactly: Edmund Hudson and Hannah Constable of Hackford with Whitwell, who baptised Robert in 1791, Elizabeth in 1795, Philip in 1797 and Hannah in 1803, with a gap at 1801 where she would sit. That is suggestive and no more. No Ann or Anne Hudson was baptised at Whitwell or Hackford around 1801, so they are not recorded here as her parents."
+    "Her own baptism has not been found. One family fits the place exactly: Edmund Hudson and Hannah Constable of Hackford with Whitwell, who baptised Robert in 1791, Elizabeth in 1795, Philip in 1797 and Hannah in 1803, with a gap at 1801 where she would sit. That is suggestive and no more. No Ann or Anne Hudson was baptised at Whitwell or Hackford around 1801, so they are not recorded here as her parents.",
+    "Her second child was baptised John Hudson Chapman in 1833, carrying her maiden name. Edmund Hudson, still only a possible father, was a widower when he married Hannah Constable in 1790, and was buried at Whitwell in 1832 aged 79.",
+    "The 1841 census gives her age as 28, so she was born about 1813 and not in 1801 as the chart has it. A William Hudson, 47, was living with the family. He may be a relative, and he makes Edmund and Hannah less certain as her parents."
    ],
    "src": [
     "chart",
     "61",
     "73",
-    "reg"
+    "reg",
+    "74",
+    "98",
+    "117",
+    "fscen"
    ],
    "partner": "120",
    "parents": [],
@@ -2887,22 +3035,27 @@
      "120"
     ],
     "Child links": [
-     "60"
+     "60",
+     "125"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
   },
   "220": {
    "id": "220",
-   "name": "John Schild",
+   "name": "John Conrad Schild",
    "dates": "1803 – 1858",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the handwritten chart, married in 1832. His wife’s surname is written indistinctly and reads as Paddy. A Johann Schild born 1735 and a Charlotte Brooks born 1770 also appear on the chart in this area, but the lines joining them cannot be read with confidence, so they are left unplaced rather than guessed at.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "His full name was John Conrad Schild. He married Mary Paddy at Farnborough, Kent, on 3 November 1825, not in 1832 as the chart appears to say. The 1851 census has him at Kennington with Mary."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "125",
+    "124",
+    "fscen"
    ],
    "partner": "221",
    "parents": [],
@@ -2921,13 +3074,16 @@
    "id": "221",
    "name": "Mary Paddy",
    "dates": "b. 1802",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the handwritten chart, married to John Schild in 1832. The surname is hard to read and may not be Paddy.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "The chart’s surname was read correctly. The register has Mary Paddy, and the 1851 census says she was born in Kent."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "125",
+    "fscen"
    ],
    "partner": "220",
    "parents": [],
@@ -2946,13 +3102,18 @@
    "id": "222",
    "name": "William Dacier Baxter",
    "dates": "1796 – 1874",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the handwritten chart, married to Caroline Maria Mann at Romsey in 1821. The middle name Dacier is unusual and should make him easy to find in the records if the reading is right.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "Confirmed. He married Caroline Maria Mann at Romsey on 24 March 1821, exactly as the chart has it. One index entry styles him Esquire. His death was registered at Cheltenham in 1874."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "126",
+    "127",
+    "124",
+    "fscen"
    ],
    "partner": "223",
    "parents": [
@@ -2976,13 +3137,17 @@
    "id": "223",
    "name": "Caroline Maria Mann",
    "dates": "b. 1798",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
-    "On the handwritten chart, married to William Dacier Baxter at Romsey in 1821, and a daughter of John Mann and Anne Farrer. Not yet checked.",
-    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+    "On the handwritten chart, married to William Dacier Baxter at Romsey in 1821, and a daughter of John Mann and Anne Farrer.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
+    "Confirmed at her 1821 marriage. In 1881 she was 82, living in Chelsea with her daughter Annie Schild, and gave her birthplace as Pembroke in Wales."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "126",
+    "123",
+    "fscen"
    ],
    "partner": "222",
    "parents": [
@@ -3010,15 +3175,17 @@
    "dates": "1746 – 1830",
    "status": "Likely",
    "facts": [
-    "The oldest Page on the framed chart, partner of Sarah Hopus. Not yet checked against any record.",
+    "The oldest Page on the framed chart, partner of Sarah Hopus.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
-    "His marriage is recorded as Isaac Page to Alice Sayer at Newton Flotman St Mary on 24 February 1775, and his son William’s baptism at Saxlingham Nethergate in 1777 names the mother as Alice. The chart’s Sarah Hopus appears to be an error."
+    "His marriage is recorded as Isaac Page to Alice Sayer at Newton Flotman St Mary on 24 February 1775, and his son William’s baptism at Saxlingham Nethergate in 1777 names the mother as Alice. The chart’s Sarah Hopus appears to be an error.",
+    "He was buried at Saxlingham Nethergate on 6 December 1830 aged 84, exactly the chart’s 1746 to 1830. Every baptism of his children there from 1777 to 1797 names Alice as the mother."
    ],
    "src": [
     "chart",
     "69",
     "70",
-    "reg"
+    "reg",
+    "84"
    ],
    "partner": "225",
    "parents": [],
@@ -3036,17 +3203,19 @@
   "225": {
    "id": "225",
    "name": "Alice Sayer",
-   "dates": "m. 1775",
+   "dates": "c. 1756 – 1837",
    "status": "Likely",
    "facts": [
     "The chart calls Isaac Page’s wife Sarah Hopus. The registers say otherwise, and the chart is wrong here.",
     "Their son William Page was baptised at Saxlingham Nethergate on 29 May 1777 to Isaac Page and a mother named Alice, not Sarah. The only Isaac Page marriage recorded anywhere in Norfolk between 1765 and 1780 is to Alice Sayer, at Newton Flotman St Mary on 24 February 1775 — two years before that baptism.",
-    "The name Hopus is the other half of the evidence. It returns nothing at all in Norfolk across a century and a half of baptisms, and neither does Hopes. It is not a Norfolk surname, and looks like a misreading or a mishearing passed down the family."
+    "The name Hopus is the other half of the evidence. It returns nothing at all in Norfolk across a century and a half of baptisms, and neither does Hopes. It looks like a misreading or a mishearing passed down the family.",
+    "The case is now stronger. She is named as the mother at baptism after baptism from 1777 to 1797, several times as Alice Sayer, and was buried at Saxlingham Nethergate on 9 February 1837 aged 81."
    ],
    "src": [
     "69",
     "70",
-    "reg"
+    "reg",
+    "84"
    ],
    "partner": "224",
    "parents": [],
@@ -3366,17 +3535,22 @@
    "dates": "1827 – 1886",
    "status": "Likely",
    "facts": [
-    "Amelia’s father on the working draft, married to Maria Reeve. Not yet checked against any record.",
-    "A question worth testing: Walter Rudd, born 1855, who is Edith Rudd’s father on the same draft, falls in the right range to be Edward’s son. If he were, Amelia and Walter would be brother and sister, which would make Isaac George Page and Edith Rudd first cousins, and Beryl’s parents cousins once removed. The draft draws no line between them and nothing here supports it yet. It is a hypothesis, not a finding.",
     "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
     "Confirmed as Amelia’s father by her baptism at Rockland St Mary in 1860, which records him as a labourer.",
-    "The hypothesis that Walter Rudd was his son, which would have made Beryl’s parents cousins once removed, is wrong. The Walter Rudd baptised in 1857 was the son of Alfred Rudd and Mary Ann, at Whitwell, a different parish and a different father. The two Rudd lines are not joined here."
+    "Baptised at Rockland St Mary on 27 November 1825, son of Thomas Rudd, farmer, and Ann Warnes. He was a labourer until at least 1860 and a brickmaker by 1869, and was buried there in 1886 aged 59.",
+    "One conflict remains. His 1848 marriage entry names his father as Charles Rudd, farmer, not Thomas. No Edward son of Charles has been found, and the baptism fits his parish and his stated age of 22, so the marriage entry may be a slip.",
+    "He was a brickmaker in the 1871 census and a brickburner, the man who fired the kiln, in 1881."
    ],
    "src": [
     "draft",
     "67",
     "71",
-    "reg"
+    "reg",
+    "85",
+    "88",
+    "89",
+    "113",
+    "fscen"
    ],
    "partner": "59",
    "parents": [
@@ -3396,29 +3570,37 @@
      "29"
     ]
    },
-   "job": "Labourer, recorded at his daughter’s baptism at Rockland St Mary in 1860."
+   "job": "Labourer to 1860; brickmaker from 1869 and brickburner in 1881, at Rockland St Mary."
   },
   "59": {
    "id": "59",
-   "name": "Maria Reeve",
+   "name": "Maria Brewer",
    "dates": "1828 – 1902",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
-    "Amelia’s mother on the working draft. The forename is written small and could be Maria or Marin; Maria is the likelier reading. Not yet checked against any record.",
-    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
-    "Confirmed as Amelia’s mother, by forename only, at her baptism at Rockland St Mary in 1860.",
-    "Her surname is unsettled. The draft reads Reeve, but no Edward Rudd and Maria Reeve marriage is recorded in Norfolk. What is recorded is Edward Rudd and Maria Brewer at Rockland St Mary on 15 May 1848 — the right parish, the right forename and the right date. Brewer may be her maiden name, or a first husband’s. The draft’s Reeve is kept here as the name the family gave, flagged as unconfirmed."
+    "Amelia’s mother. The working draft calls her Maria Reeve. The register shows that she married Edward Rudd at Rockland St Mary on 15 May 1848 as Maria Brewer, spinster, aged 20. No Edward Rudd and Maria Reeve marriage has been found in Norfolk.",
+    "A Maria Brewer born on 4 March 1828 was baptised at Heckingham, daughter of Mary Brewer, a single woman of Haddiscoe. The age matches exactly. Her marriage entry names her father as Nelson Bullitude, labourer, which would fit a child born outside marriage.",
+    "The 1871 census gives her birthplace as Heckingham, which is where that Maria Brewer was baptised. The 1881 census says Bramerton instead."
    ],
    "src": [
     "draft",
     "67",
     "72",
-    "reg"
+    "reg",
+    "88",
+    "90",
+    "113",
+    "fscen"
    ],
    "partner": "58",
-   "parents": [],
+   "parents": [
+    "119"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "119"
+    ],
     "Partner link": [
      "58"
     ],
@@ -3434,19 +3616,30 @@
    "dates": "b. 1777",
    "status": "Likely",
    "facts": [
-    "Edward Rudd’s father on the working draft, partner of Ann Warnes. The oldest Rudd recorded. Not yet checked.",
     "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
-    "Confirmed, with a fuller name. Thomas Rogers Rudd married Ann Warnes at Surlingham St Mary on 5 November 1804. The draft gives only Thomas Rudd; the register adds Rogers."
+    "Confirmed, with a fuller name. Thomas Rogers Rudd married Ann Warnes at Surlingham St Mary on 5 November 1804. The draft gives only Thomas Rudd; the register adds Rogers.",
+    "He was a farmer at Rockland St Mary at every baptism from 1813 to 1825.",
+    "A Thomas Rogers Rudd was baptised at Wymondham on 24 April 1780, son of Joseph and Elizabeth. Joseph Rudd had married Elizabeth Rogers there eight months earlier. The full name is so unusual that this is very likely him, though the chart puts his birth three years earlier."
    ],
    "src": [
     "draft",
     "65",
-    "reg"
+    "reg",
+    "85",
+    "86",
+    "87"
    ],
    "partner": "117",
-   "parents": [],
+   "parents": [
+    "232",
+    "233"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "232",
+     "233"
+    ],
     "Partner link": [
      "117"
     ],
@@ -3454,7 +3647,7 @@
      "58"
     ]
    },
-   "job": "Unknown. Neither chart records occupations."
+   "job": "Farmer at Rockland St Mary, recorded from 1813 to 1825."
   },
   "117": {
    "id": "117",
@@ -3462,7 +3655,7 @@
    "dates": "1782 – 1841",
    "status": "Likely",
    "facts": [
-    "Edward Rudd’s mother on the working draft. The birth year is faint and could be 1782 or 1787. Not yet checked.",
+    "Edward Rudd’s mother on the working draft. The birth year is faint and could be 1782 or 1787.",
     "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
     "Confirmed. She married Thomas Rogers Rudd at Surlingham St Mary on 5 November 1804, which fits the draft’s birth year of about 1782."
    ],
@@ -3487,25 +3680,36 @@
   "62": {
    "id": "62",
    "name": "Walter Rudd",
-   "dates": "1855 – 1921",
+   "dates": "c. 1852 – 1921",
    "status": "Likely",
    "facts": [
-    "Edith’s father on the working draft, married to Sarah Coe. Not yet checked against any record. See Edward Rudd for the untested possibility that Walter was Edward’s son and Amelia’s brother.",
     "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
     "Confirmed. Walter Rudd married Sarah Coe at Booton St Michael the Archangel on 12 October 1875, and their daughter Edith was baptised at Hackford nine months later, where he is recorded as a labourer.",
-    "A Walter Rudd was baptised at Whitwell on 16 May 1857, son of Alfred Rudd, labourer, and Mary Ann. The parish and the age both fit, and it is probably him, but nothing yet proves it is the same man, so Alfred and Mary Ann are not recorded here as his parents."
+    "His parents are now settled. His marriage entry names his father as Alfred Rudd, labourer, which matches the Walter baptised at Whitwell on 16 May 1857 to Alfred and Mary Ann. Both he and Sarah signed with a mark.",
+    "He was a farm labourer at Whitwell in 1901 and 1911. In 1901 his father Alfred, 70, was living with him, which proves the link again. His ages put his birth about 1852, five years before his baptism."
    ],
    "src": [
     "draft",
     "64",
     "68",
     "71",
-    "reg"
+    "reg",
+    "91",
+    "101",
+    "115",
+    "fscen"
    ],
    "partner": "63",
-   "parents": [],
+   "parents": [
+    "124",
+    "125"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "124",
+     "125"
+    ],
     "Partner link": [
      "63"
     ],
@@ -3513,28 +3717,40 @@
      "31"
     ]
    },
-   "job": "Labourer, recorded at his daughter’s baptism at Hackford in 1876."
+   "job": "Farm labourer at Whitwell, recorded from 1875 to 1911."
   },
   "63": {
    "id": "63",
    "name": "Sarah Coe",
-   "dates": "1858 – 1957",
+   "dates": "bapt. 1853 – 1957?",
    "status": "Likely",
    "facts": [
-    "Edith’s mother on the working draft. The dates as written would make her 99 and would make her 18 when Edith was born in 1876. Neither is impossible, but neither is checked.",
     "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
-    "Confirmed. She married Walter Rudd at Booton on 12 October 1875 and is named as the mother at Edith’s baptism the following year."
+    "Confirmed. She married Walter Rudd at Booton on 12 October 1875 and is named as the mother at Edith’s baptism the following year.",
+    "Her father was Benjamin Coe, labourer. She was baptised at Booton on 7 August 1853, five years before the draft’s birth year. If the draft’s death in 1957 is right she would have been about 103, so that date needs checking.",
+    "She was 47 in 1901 and born at Booton, which agrees with the 1853 baptism."
    ],
    "src": [
     "draft",
     "64",
     "68",
-    "reg"
+    "reg",
+    "91",
+    "95",
+    "115",
+    "fscen"
    ],
    "partner": "62",
-   "parents": [],
+   "parents": [
+    "126",
+    "127"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "126",
+     "127"
+    ],
     "Partner link": [
      "62"
     ],
@@ -3543,6 +3759,426 @@
     ]
    },
    "job": "Unknown. Neither chart records occupations."
+  },
+  "114": {
+   "id": "114",
+   "name": "John Rust",
+   "dates": "Named in 1828 and 1848",
+   "status": "Likely",
+   "facts": [
+    "Named as Sarah’s father, an innkeeper, in her 1848 marriage entry.",
+    "Confirmed as the father at Sarah’s baptism at Buxton in 1828, with Ann as her mother. A John Rust married Ann Stibbens in Norwich in November 1827, five months before that birth, but nothing yet shows it is the same couple."
+   ],
+   "src": [
+    "80",
+    "82"
+   ],
+   "partner": "115",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "115"
+    ],
+    "Child links": [
+     "57"
+    ]
+   },
+   "job": "Innkeeper, recorded at his daughter’s marriage in 1848."
+  },
+  "115": {
+   "id": "115",
+   "name": "Ann Rust · maiden name unconfirmed",
+   "dates": "c. 1801 · Buxton",
+   "status": "Likely",
+   "facts": [
+    "Mother of the Sarah Rust baptised at Buxton in 1828. She may be the Ann Stibbens who married a John Rust in Norwich in 1827.",
+    "Confirmed. Ann Rust, 70, born at Buxton, was living with Isaac and Sarah Page at East Tuddenham in 1871."
+   ],
+   "src": [
+    "82",
+    "110",
+    "fscen"
+   ],
+   "partner": "114",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "114"
+    ],
+    "Child links": [
+     "57"
+    ]
+   },
+   "job": "Unknown. No record found gives one."
+  },
+  "232": {
+   "id": "232",
+   "name": "Joseph Rudd",
+   "dates": "Married 1779 · Wymondham",
+   "status": "Likely",
+   "facts": [
+    "Married Elizabeth Rogers by licence at Wymondham on 29 August 1779. Their son Thomas Rogers Rudd was baptised there the following April."
+   ],
+   "src": [
+    "87",
+    "86"
+   ],
+   "partner": "233",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "233"
+    ],
+    "Child links": [
+     "116"
+    ]
+   },
+   "job": "Unknown. The registers of the time do not give one."
+  },
+  "233": {
+   "id": "233",
+   "name": "Elizabeth Rogers",
+   "dates": "Married 1779 · Wymondham",
+   "status": "Likely",
+   "facts": [
+    "Her surname explains her son’s middle name, Rogers."
+   ],
+   "src": [
+    "87",
+    "86"
+   ],
+   "partner": "232",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "232"
+    ],
+    "Child links": [
+     "116"
+    ]
+   },
+   "job": "Unknown. The registers of the time do not give one."
+  },
+  "119": {
+   "id": "119",
+   "name": "Mary Brewer",
+   "dates": "Named in 1828 · Haddiscoe",
+   "status": "Likely",
+   "facts": [
+    "A single woman of Haddiscoe when her daughter Maria was baptised at Heckingham in March 1828.",
+    "Maria’s marriage entry names her father as Nelson Bullitude, labourer. Nothing else is known of him.",
+    "The match is now good: Edward Rudd’s wife gave her birthplace as Heckingham in 1871."
+   ],
+   "src": [
+    "90",
+    "88",
+    "113"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Child links": [
+     "59"
+    ]
+   },
+   "job": "Unknown. The 1828 baptism gives only that she was single."
+  },
+  "124": {
+   "id": "124",
+   "name": "Alfred Rudd",
+   "dates": "Baptised 1830 · Hackford",
+   "status": "Likely",
+   "facts": [
+    "Named as Walter’s father at the 1875 marriage and the 1857 baptism.",
+    "He was baptised at Hackford on 18 July 1830, son of William Rudd, hairdresser, and Elizabeth, and married Mary Ann Chapman there on Christmas Day 1851. Both made a mark.",
+    "An agricultural labourer in 1851 and 1871. He was living with his son Walter in 1901, aged 70."
+   ],
+   "src": [
+    "92",
+    "93",
+    "91",
+    "114",
+    "115",
+    "fscen"
+   ],
+   "partner": "125",
+   "parents": [
+    "248",
+    "249"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "248",
+     "249"
+    ],
+    "Partner link": [
+     "125"
+    ],
+    "Child links": [
+     "62"
+    ]
+   },
+   "job": "Agricultural labourer at Hackford, recorded from 1851 to 1875."
+  },
+  "125": {
+   "id": "125",
+   "name": "Mary Ann Chapman",
+   "dates": "Baptised 1832 · Whitwell",
+   "status": "Likely",
+   "facts": [
+    "Daughter of Henry Chapman, tailor, of Whitwell, according to her 1851 marriage entry. She was baptised there on 26 February 1832, the first child of Henry and Anne.",
+    "She was therefore the sister of Robert Chapman, and Henry and Anne appear in Beryl’s ancestry twice. They are shown once in the fan, above Robert, to avoid drawing the same people twice."
+   ],
+   "src": [
+    "92",
+    "74"
+   ],
+   "partner": "124",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Brother": [
+     "60"
+    ],
+    "Her parents": [
+     "120",
+     "121"
+    ],
+    "Partner link": [
+     "124"
+    ],
+    "Child links": [
+     "62"
+    ]
+   },
+   "job": "Unknown. Her marriage entry gives none."
+  },
+  "248": {
+   "id": "248",
+   "name": "William Rudd",
+   "dates": "Named 1828 to 1851 · Hackford",
+   "status": "Likely",
+   "facts": [
+    "Alfred’s father: a hairdresser at the baptisms of 1828, 1830 and 1832, and a barber in Alfred’s marriage entry.",
+    "He probably married Elizabeth Philipps at Hackford on 30 October 1827. Henry Bishop witnessed that wedding, a name that also appears beside Henry Chapman’s in 1831.",
+    "The 1851 and 1871 censuses both call him a hairdresser. His wife by 1851 was a much younger Elizabeth, born about 1813, who would have been 15 when his first child was baptised. She must be a second wife. Contributed trees show a marriage to an Elizabeth Lincoln in 1840, which has not been checked."
+   ],
+   "src": [
+    "93",
+    "92",
+    "94",
+    "114",
+    "fscen"
+   ],
+   "partner": "249",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "249"
+    ],
+    "Child links": [
+     "124"
+    ]
+   },
+   "job": "Hairdresser at Hackford, recorded from 1828 to 1871; also called a barber."
+  },
+  "249": {
+   "id": "249",
+   "name": "Elizabeth Philipps",
+   "dates": "Married 1827",
+   "status": "Possible",
+   "facts": [
+    "The baptisms call Alfred’s mother Elizabeth. This is the only nearby marriage found that fits, six months before the first baptism.",
+    "A son was named William Chapman Rudd in 1832, which hints at an older Chapman connection that has not been explained.",
+    "Contributed trees give Alfred’s mother as Elizabeth Lincoln. The ages rule that out: she was born about 1813 and he was baptised in 1830, after two years of children already born to William."
+   ],
+   "src": [
+    "94",
+    "93",
+    "114",
+    "fscen"
+   ],
+   "partner": "248",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "248"
+    ],
+    "Child links": [
+     "124"
+    ]
+   },
+   "job": "Unknown. No record found gives one."
+  },
+  "126": {
+   "id": "126",
+   "name": "Benjamin Coe",
+   "dates": "Baptised 1826",
+   "status": "Likely",
+   "facts": [
+    "Named as Sarah’s father at her 1853 baptism and 1875 marriage. He married Mary Ann Vout on 18 November 1849, naming his own father as Benjamin Coe, labourer.",
+    "Still an agricultural labourer at Booton in 1881, aged 54, born at Reepham Moor."
+   ],
+   "src": [
+    "91",
+    "95",
+    "96",
+    "97",
+    "116",
+    "fscen"
+   ],
+   "partner": "127",
+   "parents": [
+    "252",
+    "253"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "252",
+     "253"
+    ],
+    "Partner link": [
+     "127"
+    ],
+    "Child links": [
+     "63"
+    ]
+   },
+   "job": "Agricultural labourer at Booton, recorded from 1849 to 1881."
+  },
+  "127": {
+   "id": "127",
+   "name": "Mary Ann Vout",
+   "dates": "Married 1849",
+   "status": "Likely",
+   "facts": [
+    "Called Marianne at her children’s baptisms. Her marriage entry gives her father as Charles Utting, a different surname from her own, which is unexplained.",
+    "Born at Booton about 1828, according to the 1881 census."
+   ],
+   "src": [
+    "96",
+    "95",
+    "116",
+    "fscen"
+   ],
+   "partner": "126",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "126"
+    ],
+    "Child links": [
+     "63"
+    ]
+   },
+   "job": "Unknown. No record found gives one."
+  },
+  "252": {
+   "id": "252",
+   "name": "Benjamin Coe",
+   "dates": "Named 1826 to 1849",
+   "status": "Likely",
+   "facts": [
+    "The elder Benjamin, a labourer with Mary at the baptisms of 1826, 1829 and 1831, and at Booton by 1831."
+   ],
+   "src": [
+    "97",
+    "96"
+   ],
+   "partner": "253",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "253"
+    ],
+    "Child links": [
+     "126"
+    ]
+   },
+   "job": "Labourer, recorded in 1826, 1829, 1831 and 1849."
+  },
+  "253": {
+   "id": "253",
+   "name": "Mary Rudd",
+   "dates": "Named 1826 and 1829",
+   "status": "Likely",
+   "facts": [
+    "Her maiden name is given as Rudd at two baptisms. How she fits with the other Rudds near Reepham is not known."
+   ],
+   "src": [
+    "97"
+   ],
+   "partner": "252",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "252"
+    ],
+    "Child links": [
+     "126"
+    ]
+   },
+   "job": "Unknown. No record found gives one."
+  },
+  "66": {
+   "id": "66",
+   "name": "John Taylor",
+   "dates": "Named in 1823 · Otley",
+   "status": "Likely",
+   "facts": [
+    "Named as Sophia’s father at her baptism at Otley, Suffolk, in 1823."
+   ],
+   "src": [
+    "109"
+   ],
+   "partner": "67",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "67"
+    ],
+    "Child links": [
+     "33"
+    ]
+   },
+   "job": "Unknown. The baptism index gives none."
+  },
+  "67": {
+   "id": "67",
+   "name": "Frances · surname unknown",
+   "dates": "Named in 1823 · Otley",
+   "status": "Likely",
+   "facts": [
+    "Named as Sophia’s mother at her baptism at Otley, Suffolk, in 1823."
+   ],
+   "src": [
+    "109"
+   ],
+   "partner": "66",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "66"
+    ],
+    "Child links": [
+     "33"
+    ]
+   },
+   "job": "Unknown. The baptism index gives none."
   }
  },
  "R": [
@@ -3618,7 +4254,61 @@
   "1775 · 24 Feb · Isaac Page and Alice Sayer · marriage · Newton Flotman St Mary, Norfolk · the only Isaac Page marriage recorded in Norfolk 1765–1780 · archdeacon’s transcript",
   "1857 · 16 May · Walter Rudd · baptism · Whitwell St Michael, Norfolk · father Alfred Rudd, labourer; mother Mary Ann · parish register",
   "1848 · 15 May · Edward Rudd and Maria Brewer · marriage · Rockland St Mary, Norfolk · the parish where Amelia Rudd was baptised and later married · parish register",
-  "1791–1803 · Edmund Hudson and Hannah Constable of Hackford with Whitwell · baptisms of Robert 1791, Elizabeth 1795, Philip 1797 and Hannah 1803 · Whitwell St Michael, Norfolk · archdeacon’s transcripts"
+  "1791–1803 · Edmund Hudson and Hannah Constable of Hackford with Whitwell · baptisms of Robert 1791, Elizabeth 1795, Philip 1797 and Hannah 1803 · Whitwell St Michael, Norfolk · archdeacon’s transcripts",
+  "1832–1843 · Henry Chapman, tailor, and Ann · baptisms of Mary Anne 1832, John Hudson 1833, Robert 1836, Sarah Ann 1838, Henry 1840 and Harriet 1843 · Whitwell and Hackford, Norfolk · parish registers",
+  "1866 · 19 Sep · Robert Chapman of Kerdiston, brick maker, son of Henry Chapman, tailor · married Elizabeth Allen of Reepham, 23, father entered as John S[M_]ithen, labourer · Reepham, Norfolk · parish register",
+  "1867–1887 · Robert Chapman, labourer, and Eliza · eight or more children baptised at Reepham and Hackford, among them William James on 11 June 1877 · parish registers",
+  "1882 · 13 Aug · Isaac Page, labourer, son of Isaac Page, farmer · married Amelia Rudd, daughter of Edward Rudd, brickmaker · Rockland St Mary, Norfolk · parish register",
+  "1883–1895 · Isaac John Rust Page and Amelia · baptisms at Rockland St Mary, Hardley and Claxton, including Isaac George at Hardley on 19 March 1888 · brick maker 1884 and 1886, labourer 1883, 1888 and 1895 · parish registers",
+  "1884 · 23 Nov · Isaac John Rust Page · adult baptism, son of Isaac and Sarah · Hardley, Norfolk · the same day as his daughter Kate Ellen · parish register",
+  "1848 · 10 Nov · Isaac Page, farmer, son of William Page, farmer · married Sarah Rust, servant, daughter of John Rust, innkeeper · by licence, both signed · Haveringland, Norfolk · parish register",
+  "1849–1856 · Isaac Page and Sarah · baptisms at Brandiston, Norfolk · farming man 1849, farmer 1853 and 1855, tenant farmer 1856 · parish registers",
+  "1828 · Sarah Rust, born 18 April 1828 · baptism, daughter of John and Ann Rust · Buxton, Norfolk · parish register",
+  "1819–1826 · William Page and Mary Cockerill · baptisms at Saxlingham Nethergate · yeoman 1819, farmer 1820 and 1826 · parish registers",
+  "1777–1797 · Isaac Page and Alice Sayer · baptisms at Saxlingham Nethergate naming her as the mother throughout · Isaac buried there 6 December 1830 aged 84, Alice 9 February 1837 aged 81 · parish registers",
+  "1805–1825 · Thomas Rudd and Ann Warnes · baptisms at Surlingham and Rockland St Mary · farmer from 1813 · Edward, born 12 October 1825, baptised 27 November 1825 · parish registers",
+  "1780 · 24 Apr · Thomas Rogers Rudd · baptism, son of Joseph and Elizabeth · Wymondham, Norfolk · parish register",
+  "1779 · 29 Aug · Joseph Rudd and Elizabeth Rogers · marriage by licence · Wymondham, Norfolk · parish register",
+  "1848 · 15 May · Edward Rudd, 22, labourer · married Maria Brewer, 20 · Rockland St Mary · fathers entered as Charles Rudd, farmer, and Nelson Bullitude, labourer · parish register",
+  "1849–1869 · Edward Rudd and Maria · baptisms at Rockland St Mary · labourer to 1860, brickmaker 1869 · Edward buried there 1886 aged 59 · parish registers",
+  "1828 · 9 Mar · Maria Brewer, born 4 March 1828 · baptism, daughter of Mary Brewer of Haddiscoe, single woman · Heckingham, Norfolk · parish register",
+  "1875 · 12 Oct · Walter Rudd, labourer, son of Alfred Rudd, labourer · married Sarah Coe, daughter of Benjamin Coe, labourer · Booton, Norfolk · parish register",
+  "1851 · 25 Dec · Alfred Rudd, labourer, son of William Rudd, barber · married Mary Ann Chapman of Whitwell, daughter of Henry Chapman, tailor · Hackford, Norfolk · parish register",
+  "1828–1832 · William Rudd, hairdresser, and Elizabeth · baptisms of James 1828, Alfred 18 July 1830 and William Chapman 1832 · Hackford, Norfolk · parish registers",
+  "1827 · 30 Oct · William Rudd and Elizabeth Philipps · marriage · Hackford, Norfolk · Henry Bishop a witness · parish register",
+  "1853 · 7 Aug · Sarah Coe · baptism, daughter of Benjamin, labourer, and Marianne · Booton, Norfolk · parish register",
+  "1849 · 18 Nov · Benjamin Coe, labourer, son of Benjamin Coe, labourer · married Mary Ann Vout, father entered as Charles Utting · Booton, Norfolk · parish register",
+  "1826 · 15 Dec · Benjamin Coe · baptism, son of Benjamin, labourer, and Mary Rudd · Reepham, Norfolk · parish register",
+  "1782–1832 · Edmund Hudson · married Susanna Keeler 1782 and, a widower, Hannah Constable 11 May 1790 · buried 16 September 1832 aged 79 · Whitwell, Norfolk · parish register",
+  "1851, 1871 and 1881 · John Creasy, agricultural labourer · census · Pettaugh, then Framsden, Suffolk · FamilySearch index",
+  "1881, 1901 and 1911 · Lionel Creasy, labourer · census · Framsden, Pettaugh and Coddenham, Suffolk · FamilySearch index",
+  "1884 · Walter Rudd, labourer, and Sarah · baptisms at Whitwell, Norfolk · parish register",
+  "1851 and 1881 · Henry Theobald, agricultural labourer, later pauper, born Needham, Suffolk · census · Pettaugh, then Debenham · FamilySearch index",
+  "1861 and 1881 · Richard Theobald, farm servant and widower, then labourer · census · Framsden, then Helmingham, Suffolk · FamilySearch index",
+  "1891 · Ada Theobold, 22, cook, born Pettaugh · census · Witnesham, Suffolk · FamilySearch index",
+  "1871–1911 · Charles Cage, father and son, agricultural labourers · census · Sutton, Suffolk · FamilySearch index",
+  "1871, 1901 and 1911 · George Mann, agricultural labourer, then sub-postmaster · census · Sutton, Suffolk · FamilySearch index",
+  "1851 · William Goach, agricultural labourer, born Wickham · census · Sutton, Suffolk · FamilySearch index",
+  "1851 and 1871 · Samuel Kemp, agricultural labourer · census · Pettaugh, Suffolk · FamilySearch index",
+  "1823 · 18 May · Sophia Taylor · baptism, daughter of John and Frances · Otley, Suffolk · FamilySearch index",
+  "1851, 1871 and 1881 · Isaac Page, farmer · census · Brandiston, East Tuddenham, Rockland St Mary, Norfolk · FamilySearch index",
+  "1891 and 1901 · Isaac J R Page, brick maker, and Amelia · census · Claxton, Norfolk · FamilySearch index",
+  "1906 · Isaac George Page · militia attestation, 4th Battalion Norfolk Regiment, no. 5620 · birthplace given as Great Yarmouth, parish Hardley · FamilySearch index",
+  "1871 and 1881 · Edward Rudd, brickmaker and brickburner, and Maria · census · Rockland St Mary, Norfolk · FamilySearch index",
+  "1851 and 1871 · Alfred Rudd, agricultural labourer · William Rudd, hairdresser · census · Hackford, Norfolk · FamilySearch index",
+  "1901 and 1911 · Walter Rudd, farm labourer, and Sarah · census · Whitwell, Norfolk · father Alfred, 70, in the household in 1901 · FamilySearch index",
+  "1881 · Benjamin Coe, agricultural labourer, and Mary Ann · census · Booton, Norfolk · FamilySearch index",
+  "1841 · Henry and Ann Chapman with William Hudson, 47 · census · Three Corners, Whitwell, Norfolk · FamilySearch index",
+  "1881 · Robert Chapman, agricultural labourer, and Eliza · census · Hackford by Reepham, Norfolk · FamilySearch index",
+  "1911 · William Chapman, teamman on farm, and Edith · census · Hindolveston, Norfolk · FamilySearch index",
+  "1911 · James Smith, fuelman, railway locomotive department · Emma, Mabel Mary, Daisy and Emma Crozier · census · Kentish Town, London · FamilySearch index",
+  "1851–1891 · Sophia Gibbard, later Smith · census · Rickmansworth, Hertfordshire · wife of Samuel in 1861 and 1871, widowed needlewoman in 1881, with son James · FamilySearch index",
+  "1827 · 24 Aug · John Gibbard, son of James, labourer, and Ann · baptism · Chalfont St Giles, Buckinghamshire · FamilySearch index",
+  "1851, 1871 and 1881 · Edwin Gerald Schild, warehouseman, and Annie Isabella · census · Camberwell, Kensington, Chelsea · Caroline Baxter, 82, in the household in 1881 · FamilySearch index",
+  "1850 · 29 Oct · Edwin Gerald Schild, son of John, and Anna Isabella Baxter, daughter of William · marriage · Kennington, Surrey · FamilySearch index",
+  "1825 · 3 Nov · John Conrad Schild and Mary Paddy · marriage · Farnborough, Kent · FamilySearch index",
+  "1821 · 24 Mar · William Dacier Baxter and Caroline Maria Mann · marriage · Romsey, Hampshire · FamilySearch index",
+  "1874 · William Dacier Baxter, born about 1795 · death registered at Cheltenham, Gloucestershire · FamilySearch index"
  ],
  "S": {
   "F": [
@@ -3992,6 +4682,10 @@
   "reg": [
    "FreeREG parish register transcripts",
    "https://www.freereg.org.uk"
+  ],
+  "fscen": [
+   "FamilySearch census indexes",
+   "https://www.familysearch.org/"
   ]
  },
  "gens": [
@@ -4009,9 +4703,9 @@
   "8× great-grandparents",
   "9× great-grandparents"
  ],
- "intro": "Twelve generations under study. The maternal line now reaches Francis Baxter, reportedly born in 1628, through a handwritten family chart whose deeper steps are unverified. Reviewed in December 2026 against the civil registration index, and again in December 2026 against two family charts and a descendant tree supplied by the family. Beryl’s parents are now named.",
+ "intro": "Twelve generations under study. The maternal line now reaches Francis Baxter, reportedly born in 1628, through a handwritten family chart whose deeper steps are unverified. Reviewed in December 2026 against the civil registration index, and again in December 2026 against two family charts and a descendant tree supplied by the family. Beryl’s parents are now named, and in the same month parish registers and censuses added jobs for 25 people.",
  "guide": "Family indicates a family-confirmed relationship. Census means a household supports that link. Likely and Possible mark inferences. Open marks an unidentified person. Earlier branches depend on the proposed great-grandparent links. Dates marked c. are approximate. Index districts identify registrations, not necessarily the exact event location.",
- "notes": "The family supplied the birth dates and immediate family relationships. FamilySearch profiles are contributed trees. Census and burial links lead to transcriptions and may require a free account. Birth certificates for Raymond, Sheila and Beryl and the 1953 Bramble marriage certificate would test the most important gaps. No occupation or newspaper story is assigned solely from a shared name. December 2026 · The civil index was searched again at FreeBMD for Bramble, Page and Chapman, and the National Archives catalogue for Bramble service records. Gordon’s identity is now secure. The Sydney and Mabel link is weaker than before, and the Page and Chapman grandparents remain unidentified. December 2026 · second review. The family supplied a framed Page and Chapman chart, a handwritten Bramble, Smith and Baxter chart, and a three page descendant tree of Samuel Creasy printed in August 2009. None carries an author or a source. Each testable claim was checked against the free index before being recorded here: the 1924 Hampstead marriage, the four Bramble births, the 1900 Chelsea marriage and the 1959 Acle death were all confirmed, and the charts’ 1882 and 1896 Norfolk marriages matched references this research had already found on its own. One error was found, Mabel’s death year. The Victorian and Georgian steps on both charts are recorded as Possible and remain unchecked, and the Baxter line contains a gap that the dates cannot support. Living descendants listed on the 2009 Creasy tree have deliberately not been added.",
+ "notes": "The family supplied the birth dates and immediate family relationships. FamilySearch profiles are contributed trees. Census and burial links lead to transcriptions and may require a free account. Birth certificates for Raymond, Sheila and Beryl and the 1953 Bramble marriage certificate would test the most important gaps. No occupation or newspaper story is assigned solely from a shared name. December 2026 · The civil index was searched again at FreeBMD for Bramble, Page and Chapman, and the National Archives catalogue for Bramble service records. Gordon’s identity is now secure. The Sydney and Mabel link is weaker than before, and the Page and Chapman grandparents were still unidentified at that point. December 2026 · second review. The family supplied a framed Page and Chapman chart, a handwritten Bramble, Smith and Baxter chart, and a three page descendant tree of Samuel Creasy printed in August 2009. None carries an author or a source. Each testable claim was checked against the free index before being recorded here: the 1924 Hampstead marriage, the four Bramble births, the 1900 Chelsea marriage and the 1959 Acle death were all confirmed, and the charts’ 1882 and 1896 Norfolk marriages matched references this research had already found on its own. One error was found, Mabel’s death year. The Victorian and Georgian steps on both charts are recorded as Possible and remain unchecked, and the Baxter line contains a gap that the dates cannot support. Living descendants listed on the 2009 Creasy tree have deliberately not been added.",
  "reg": "Registration year and quarter, event, district, volume and page. Q1 begins in January, Q2 in April, Q3 in July and Q4 in October. The last surname on a birth entry is the mother’s maiden name when available. Some FreeBMD entries have only one transcription.",
  "events": [
   [
@@ -4034,6 +4728,13 @@
    "A name the family lost",
    "Isaac Page married Alice Sayer. The family chart calls his wife Sarah Hopus, a surname that appears nowhere in Norfolk. Their son William’s baptism names his mother as Alice, and this is the only Isaac Page marriage in the county in those years.",
    "224 225"
+  ],
+  [
+   "1779 · 29 Aug",
+   "Wymondham, Norfolk",
+   "Where the name Rogers came from",
+   "Joseph Rudd married Elizabeth Rogers. Their son was baptised Thomas Rogers Rudd the following April.",
+   "232 233 116"
   ],
   [
    "20 May 1785",
@@ -4064,13 +4765,6 @@
    "70 140 141"
   ],
   [
-   "1816",
-   "Saxlingham, Norfolk",
-   "A Page marriage on the chart",
-   "William Page married Mary Cockerill. Recorded on the framed family chart and not yet checked against a register.",
-   "112 113"
-  ],
-  [
    "1816 · 17 Apr",
    "Saxlingham Nethergate, Norfolk",
    "Page and Cockerill",
@@ -4092,11 +4786,25 @@
    "78 79"
   ],
   [
+   "1821 · 24 Mar",
+   "Romsey, Hampshire",
+   "An unusual name, found",
+   "William Dacier Baxter married Caroline Maria Mann, exactly as the family chart records.",
+   "222 223"
+  ],
+  [
    "19 Oct 1823",
    "Stonham Aspal",
    "Eliza’s baptism",
    "Eliza’s entry records both her September birth and October baptism.",
    "71"
+  ],
+  [
+   "1825 · 3 Nov",
+   "Farnborough, Kent",
+   "Schild and Paddy",
+   "John Conrad Schild married Mary Paddy, seven years earlier than the chart appears to say.",
+   "220 221"
   ],
   [
    "6 Dec 1825",
@@ -4111,6 +4819,13 @@
    "Married by banns, signed with a mark",
    "Henry Chapman married Anne Hudson at St Michael’s, both of the parish. Anne could not write and made her mark. A John Hudson stood witness.",
    "120 121"
+  ],
+  [
+   "1832 · 26 Feb",
+   "Whitwell, Norfolk",
+   "The tailor’s children",
+   "Henry Chapman, tailor, baptised his first child, Mary Anne. Robert followed in 1836. Mary Ann’s granddaughter would marry Robert’s son.",
+   "120 121 125"
   ],
   [
    "7 Dec 1834",
@@ -4155,11 +4870,25 @@
    "56 57"
   ],
   [
+   "1850 · 29 Oct",
+   "Kennington, Surrey",
+   "A young groom",
+   "Edwin Gerald Schild, about 19, married Anna Isabella Baxter, about eight years older.",
+   "110 111"
+  ],
+  [
    "1851",
    "Barham",
    "A birthplace clue",
    "The Pettaugh census lists Barham as Mary Kemp’s birthplace. It recurs in Mary Theobald’s later entries.",
    "35"
+  ],
+  [
+   "1851 · 25 Dec",
+   "Hackford, Norfolk",
+   "A Christmas wedding",
+   "Alfred Rudd, a barber’s son, married Mary Ann Chapman, the tailor’s daughter. Both signed with a mark.",
+   "124 125"
   ],
   [
    "1866 Q3",
@@ -4195,6 +4924,13 @@
    "Isaac Page marries Amelia Rudd",
    "The register page carries these two names and no others, which fixes the pairing. Henstead adjoins Loddon, where their probable son Isaac George was registered six years later. The family chart supplied in December 2026 names the parish, Rockland St Mary, which lies in the Henstead district, and names this couple as Isaac George’s parents.",
    "14"
+  ],
+  [
+   "1884 · 23 Nov",
+   "Hardley, Norfolk",
+   "Father and daughter baptised together",
+   "Isaac John Rust Page, a brick maker, was baptised as an adult on the same day as his daughter Kate Ellen.",
+   "28 29"
   ],
   [
    "1885 Q3",
@@ -4239,11 +4975,25 @@
    "8 8L 16 17"
   ],
   [
+   "1901",
+   "Sutton, Suffolk",
+   "The village post office",
+   "George Mann, once a farm labourer, was now Sutton’s sub-postmaster. He still held the post at 71.",
+   "38 39"
+  ],
+  [
    "1903 Q2",
    "Marylebone",
    "A birthday that matches",
    "The only Sydney Augustine Bramble birth in the index falls in the quarter that fits the 6 May 1903 given on the 1969 death entry.",
    "12"
+  ],
+  [
+   "1906",
+   "Norfolk",
+   "Into the militia at 17",
+   "Isaac George Page, a brick maker’s son, joined the 4th Battalion of the Norfolk Regiment.",
+   "14"
   ],
   [
    "1911",
@@ -4265,6 +5015,13 @@
    "Winifred’s middle name",
    "The census shows Winifred Hayes Brooker. The match to Sheila’s mother needs confirmation.",
    "11 22 23"
+  ],
+  [
+   "1911",
+   "Kentish Town, London",
+   "Three generations in three rooms",
+   "James Smith, a railway fuelman, lived with Emma, their daughters Mabel and Daisy, and Emma’s mother.",
+   "26 27 13 55"
   ],
   [
    "19 Apr 1918",
