@@ -1,0 +1,2884 @@
+{
+ "P": {
+  "1": {
+   "id": "1",
+   "name": "George Creasy",
+   "dates": "Chicago · United States",
+   "status": "Family",
+   "facts": [
+    "Work · US Director of Product Data Management at Quick Release. The company also records his Ford North America account and US East leadership roles.",
+    "George is Thomas’s brother and lives in Chicago.",
+    "After graduating from Warwick in 2015, George joined Quick Release in Britain. He moved to Michigan in 2017 to help start its US business. The company biography records his appointment as North American managing director in late 2023."
+   ],
+   "src": [
+    "F",
+    "Q"
+   ],
+   "partner": "",
+   "parents": [
+    "2",
+    "3"
+   ],
+   "gen": 1,
+   "links": {
+    "Parent links": [
+     "2",
+     "3"
+    ],
+    "Brother": [
+     "1T"
+    ]
+   },
+   "job": "US Director of Product Data Management at Quick Release. The company also records his Ford North America account and US East leadership roles."
+  },
+  "1T": {
+   "id": "1T",
+   "name": "Thomas Paul Gordon Creasy",
+   "dates": "20 Sep 1991",
+   "status": "Family",
+   "facts": [
+    "Work · Unknown.",
+    "Thomas is George’s brother."
+   ],
+   "src": [
+    "F",
+    "B"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 1,
+   "links": {
+    "Brother": [
+     "1"
+    ]
+   },
+   "job": "Unknown."
+  },
+  "2": {
+   "id": "2",
+   "name": "Paul Raymond Creasy",
+   "dates": "28 Sep 1961",
+   "status": "Family",
+   "facts": [
+    "Work · Unknown. The couple’s marriage certificate could give the occupation each reported at the time.",
+    "George’s father. Grew up around Norwich, Norfolk. His registration lists Howard as his mother’s maiden name.",
+    "Paul’s birth was registered in Norwich Outer in the fourth quarter of 1961."
+   ],
+   "src": [
+    "F",
+    "B",
+    "2",
+    "3"
+   ],
+   "partner": "",
+   "parents": [
+    "4",
+    "5"
+   ],
+   "gen": 2,
+   "links": {
+    "Parent links": [
+     "4",
+     "5"
+    ],
+    "Child links": [
+     "1"
+    ],
+    "Co-parent": [
+     "3"
+    ]
+   },
+   "job": "Unknown. The couple’s marriage certificate could give the occupation each reported at the time."
+  },
+  "3": {
+   "id": "3",
+   "name": "Karen Sandra Marilyn Bramble",
+   "dates": "2 Jan 1955",
+   "status": "Family",
+   "facts": [
+    "Work · Unknown. The couple’s marriage certificate could give the occupation each reported at the time.",
+    "George’s mother, also known as Karen Creasy. She grew up in the Norwich area. The birth index lists Page as her mother’s maiden name.",
+    "Karen was four when Gordon died in July 1959. Her parents’ marriage was registered in Norwich in 1953."
+   ],
+   "src": [
+    "F",
+    "B",
+    "1",
+    "4",
+    "9",
+    "g"
+   ],
+   "partner": "",
+   "parents": [
+    "6",
+    "7"
+   ],
+   "gen": 2,
+   "links": {
+    "Parent links": [
+     "6",
+     "7"
+    ],
+    "Child links": [
+     "1"
+    ],
+    "Co-parent": [
+     "2"
+    ]
+   },
+   "job": "Unknown. The couple’s marriage certificate could give the occupation each reported at the time."
+  },
+  "4": {
+   "id": "4",
+   "name": "Raymond F Creasy",
+   "dates": "1932 · Forehoe",
+   "status": "Family",
+   "facts": [
+    "Work · Unknown. Check the 1955 Norwich marriage entry, volume 4b, page 1399.",
+    "Paul’s father. The likely birth registration is July to September 1932 in Forehoe, Norfolk, with Cage as the maternal surname.",
+    "Joycelyn M appears on the same register page with the same surnames. They may have been twins.",
+    "Raymond and Sheila’s marriage was registered in Norwich in the last quarter of 1955. His birth certificate would test the proposed link to Frederick and Nellie."
+   ],
+   "src": [
+    "F",
+    "3",
+    "5",
+    "6",
+    "11"
+   ],
+   "partner": "5",
+   "parents": [
+    "8",
+    "9"
+   ],
+   "gen": 3,
+   "links": {
+    "Parent links": [
+     "8",
+     "9"
+    ],
+    "Partner link": [
+     "5"
+    ],
+    "Child links": [
+     "2"
+    ],
+    "Possible twin": [
+     "4J"
+    ]
+   },
+   "job": "Unknown. Check the 1955 Norwich marriage entry, volume 4b, page 1399."
+  },
+  "4J": {
+   "id": "4J",
+   "name": "Joycelyn M Creasy",
+   "dates": "1932 · Forehoe",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. First establish her identity from the Forehoe birth entry, then check a marriage record.",
+    "Possible twin or sibling of Raymond. Both births appear in the third quarter on page 245, with the maternal surname Cage. The index does not give their exact birthdays."
+   ],
+   "src": [
+    "5",
+    "6"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 3,
+   "links": {
+    "Possible twin": [
+     "4"
+    ]
+   },
+   "job": "Unknown. First establish her identity from the Forehoe birth entry, then check a marriage record."
+  },
+  "5": {
+   "id": "5",
+   "name": "Sheila F Howard",
+   "dates": "5 Nov 1937",
+   "status": "Family",
+   "facts": [
+    "Work · Unknown. Check the 1955 Norwich marriage entry, volume 4b, page 1399.",
+    "Sheila’s birth was registered in Norwich in the fourth quarter of 1937. The index lists Brooker as her mother’s maiden name.",
+    "Sheila’s marriage to Raymond was registered late in 1955. Thomas and Winifred married in Norwich four years before her birth. Her full birth entry would confirm their names."
+   ],
+   "src": [
+    "F",
+    "B",
+    "3",
+    "7",
+    "18"
+   ],
+   "partner": "4",
+   "parents": [
+    "10",
+    "11"
+   ],
+   "gen": 3,
+   "links": {
+    "Parent links": [
+     "10",
+     "11"
+    ],
+    "Partner link": [
+     "4"
+    ],
+    "Child links": [
+     "2"
+    ]
+   },
+   "job": "Unknown. Check the 1955 Norwich marriage entry, volume 4b, page 1399."
+  },
+  "6": {
+   "id": "6",
+   "name": "Gordon Sydney Bramble",
+   "dates": "1926? – 27 Jul 1959",
+   "status": "Family",
+   "facts": [
+    "Work · Unknown. A guest vocalist shared his name. The band credit establishes neither identity nor paid work. Check the 1953 marriage certificate.",
+    "Karen’s father. Gordon S and Beryl J married in Norwich in the second quarter of 1953. His Norwich death registration gives his age as 33. The burial index gives his full name and places his burial at Thorpe St Andrew, Norfolk.",
+    "The Andover birth with Smith as the maternal surname is the only Gordon Bramble birth in the index, so it is his. His marriage certificate could identify his father. Mabel Mary Bramble was buried in the same locality and died a day later. Neither their relationship nor a common cause is established.",
+    "Music lead only. A Norwich group, the Ace of Clubs Dance Band, lists a Gordon Bramble among its guest singers. No identifying date or relative ties that credit to this Gordon.",
+    "The 1939 Register index lists Gordon S Bramble, born 1926, and Mabel M Bramble, born 1903, at the same Norwich address in Blofield and Flegg Rural District. Their entries are consecutive. This supports a family connection but does not establish parentage.",
+    "A search of the whole England and Wales index from 1920 to 1965 returns one Gordon Bramble birth, one marriage and one death. The 1926 Andover birth, the 1953 Norwich marriage to Beryl J Page and the 1959 Norwich death aged 33 are therefore the same man, and his birth was registered in Hampshire, not Norfolk.",
+    "That matters because Bramble is an established Norfolk surname, with clusters at Aylsham, Yarmouth and Flegg through this period. Gordon did not come from those families. He arrived in Norfolk from elsewhere."
+   ],
+   "src": [
+    "F",
+    "4",
+    "8",
+    "9",
+    "g",
+    "m",
+    "D",
+    "gr39",
+    "ma39",
+    "fb",
+    "30"
+   ],
+   "partner": "7",
+   "parents": [
+    "12",
+    "13"
+   ],
+   "gen": 3,
+   "links": {
+    "Parent links": [
+     "12",
+     "13"
+    ],
+    "Partner link": [
+     "7"
+    ],
+    "Child links": [
+     "3"
+    ]
+   },
+   "job": "Unknown. A guest vocalist shared his name. The band credit establishes neither identity nor paid work. Check the 1953 marriage certificate."
+  },
+  "7": {
+   "id": "7",
+   "name": "Beryl Jean Page",
+   "dates": "6 Dec 1934",
+   "status": "Family",
+   "facts": [
+    "Work · Unknown. Check Beryl’s occupation on the 1953 Norwich marriage certificate.",
+    "Beryl’s birth was registered in Norwich in the fourth quarter of 1934. The index lists Chapman as her mother’s maiden name. Her marriage to Gordon was registered in the second quarter of 1953.",
+    "Her birth certificate is the best way to distinguish the three Norfolk marriage leads below. The first names of her parents remain open.",
+    "Isaac G and Minnie S Page shared a Norwich address in 1939. Beryl’s 1934 birth registration is in Norwich, making them a priority to check. No visible entry in the Norwich search tied Beryl to this couple.",
+    "Beryl stands alone in the index. No other Page birth in Norwich carries Chapman as the maternal surname between 1911 and 1950, so no sibling can be used to identify her parents. Her birth certificate remains the only direct route.",
+    "The General Register Office index gives her full name as Beryl Jean Page, registered in Norwich in the fourth quarter of 1934, volume 4b page 160, with Chapman as her mother’s maiden surname. The middle name is new.",
+    "Three Page girls were registered in Norwich in 1934: Beryl Jean in the December quarter, and Heather Sarah and Thelma in the June quarter. Running the same search with and without a maternal surname returns all three either way, so the two June girls have no maternal surname recorded at all. They are not evidence of Chapman sisters.",
+    "The index cannot name her father. Only the birth certificate itself carries the parents’ names, and the General Register Office offers this registration as a paper certificate only, with no digital copy."
+   ],
+   "src": [
+    "F",
+    "B",
+    "4",
+    "10",
+    "22",
+    "23",
+    "24",
+    "is39",
+    "mi39",
+    "fb",
+    "35",
+    "gro",
+    "40",
+    "44"
+   ],
+   "partner": "6",
+   "parents": [
+    "14",
+    "15"
+   ],
+   "gen": 3,
+   "links": {
+    "Parent links": [
+     "14",
+     "15"
+    ],
+    "Partner link": [
+     "6"
+    ],
+    "Child links": [
+     "3"
+    ]
+   },
+   "job": "Unknown. Check Beryl’s occupation on the 1953 Norwich marriage certificate."
+  },
+  "8": {
+   "id": "8",
+   "name": "Frederick James Creasy",
+   "dates": "1899 – likely 1962",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Compare the Woodbridge marriage certificate from 1925 with the 1939 Register in Norfolk.",
+    "Born in Pettaugh, Suffolk, according to the censuses. In 1901 he lived there with Lionel and Ada. In 1911 the family was in Coddenham, recorded as Creasey.",
+    "His marriage to Nelly F Cage was registered in Woodbridge in early 1925. The Norwich death of Frederick J aged 62 fits his birth year.",
+    "The Creasy and Cage entries for Harold L and Donald R in Blything precede the Forehoe registrations. They suggest a move from Suffolk to Norfolk."
+   ],
+   "src": [
+    "11",
+    "12",
+    "13",
+    "16",
+    "17",
+    "c1",
+    "c2",
+    "G8XT-7FB"
+   ],
+   "partner": "9",
+   "parents": [
+    "16",
+    "17"
+   ],
+   "gen": 4,
+   "links": {
+    "Parent links": [
+     "16",
+     "17"
+    ],
+    "Partner link": [
+     "9"
+    ],
+    "Child links": [
+     "4"
+    ],
+    "Brother": [
+     "8L"
+    ]
+   },
+   "job": "Unknown. Compare the Woodbridge marriage certificate from 1925 with the 1939 Register in Norfolk."
+  },
+  "8L": {
+   "id": "8L",
+   "name": "Lionel William Creasy",
+   "dates": "c. 1897 – 19 Apr 1918",
+   "status": "Likely",
+   "facts": [
+    "Work · Private, 2nd Battalion, Suffolk Regiment. Service is documented. The link to Frederick’s brother is likely. Civilian occupation unknown.",
+    "Frederick’s older brother appears as Lionel William Creasey in Coddenham in 1911. He was born in Pettaugh. The identification with the soldier below is likely.",
+    "The Suffolk roll lists a private in the 2nd Battalion, Suffolk Regiment. The war graves record names Lionel and Ada of Pettaugh as his parents. He died aged 21 and lies in Chocques Military Cemetery, France, grave III. C. 31."
+   ],
+   "src": [
+    "c1",
+    "c2",
+    "H",
+    "W"
+   ],
+   "partner": "",
+   "parents": [
+    "16",
+    "17"
+   ],
+   "gen": 4,
+   "links": {
+    "Parent links": [
+     "16",
+     "17"
+    ],
+    "Brother": [
+     "8"
+    ]
+   },
+   "job": "Private, 2nd Battalion, Suffolk Regiment. Service is documented. The link to Frederick’s brother is likely. Civilian occupation unknown."
+  },
+  "9": {
+   "id": "9",
+   "name": "Nellie Florence Cage",
+   "dates": "17 Aug 1902? – 1984",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Compare the Woodbridge marriage certificate from 1925 with the 1939 Register in Norfolk.",
+    "The census gives Sutton, Suffolk, as Nellie’s birthplace. Her 1911 household included George, Charles, Emma, William, Robert and Mary. The 1925 Woodbridge marriage index uses Nelly F.",
+    "The Woodbridge registration and Norwich Out death entry support 1902. The public tree gives 17 August 1903. The death index gives the same day in 1902. The birth certificate would settle the discrepancy."
+   ],
+   "src": [
+    "11",
+    "14",
+    "15",
+    "n",
+    "G8XT-7FB"
+   ],
+   "partner": "8",
+   "parents": [
+    "18",
+    "19"
+   ],
+   "gen": 4,
+   "links": {
+    "Parent links": [
+     "18",
+     "19"
+    ],
+    "Partner link": [
+     "8"
+    ],
+    "Child links": [
+     "4"
+    ]
+   },
+   "job": "Unknown. Compare the Woodbridge marriage certificate from 1925 with the 1939 Register in Norfolk."
+  },
+  "10": {
+   "id": "10",
+   "name": "Thomas C Howard",
+   "dates": "Married 1933",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. The 1933 marriage certificate could give both occupations and help identify Winifred.",
+    "The Norwich marriage register pairs Thomas C with Winifred H Brooker in the first quarter of 1933. The pair fits Sheila’s birth entry. His middle name, birthplace and occupation remain unresolved."
+   ],
+   "src": [
+    "7",
+    "18"
+   ],
+   "partner": "11",
+   "parents": [],
+   "gen": 4,
+   "links": {
+    "Partner link": [
+     "11"
+    ],
+    "Child links": [
+     "5"
+    ]
+   },
+   "job": "Unknown. The 1933 marriage certificate could give both occupations and help identify Winifred."
+  },
+  "11": {
+   "id": "11",
+   "name": "Winifred H Brooker",
+   "dates": "c. 1910 · Norfolk",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. The 1933 marriage certificate could give both occupations and help identify Winifred.",
+    "A third-quarter Mitford birth matches her initial. In 1911 a Winifred Hayes Brooker from Dereham lived with Robert Hayes and Faith Brooker. The census estimates 1911. She may be the woman who married Thomas in 1933.",
+    "The public tree calls Faith Eliza Baxter her mother. The unusual mix of surnames needs a birth certificate before the family links can be treated as established."
+   ],
+   "src": [
+    "7",
+    "18",
+    "19",
+    "w",
+    "G25P-BV6"
+   ],
+   "partner": "10",
+   "parents": [
+    "22",
+    "23"
+   ],
+   "gen": 4,
+   "links": {
+    "Parent links": [
+     "22",
+     "23"
+    ],
+    "Partner link": [
+     "10"
+    ],
+    "Child links": [
+     "5"
+    ]
+   },
+   "job": "Unknown. The 1933 marriage certificate could give both occupations and help identify Winifred."
+  },
+  "12": {
+   "id": "12",
+   "name": "Sydney A Bramble",
+   "dates": "Married 1924",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses.",
+    "Sydney A married Mabel M Smith in Hampstead in late 1924. A Gordon S Bramble birth in Andover followed in early 1926. No document here names Sydney as Gordon’s father.",
+    "A 1969 Battle death entry for Sydney Augustine Bramble gives 6 May 1903 as his birthday. The index now ties that date to a single Marylebone birth, so the man is identified even though his link to Gordon is not.",
+    "The 1921 census index lists Sidney Augustine Bramble, born in London in 1903, in Fareham, Hampshire. Neither his identity as the 1924 groom nor his relationship to Gordon is established.",
+    "The Battle death entry gives 6 May 1903. The only matching birth registration in the index is Sydney Augustine Bramble at Marylebone in the second quarter of 1903. The 1969 death and the 1903 birth are very probably one man.",
+    "A Second World War army service record is indexed for S A Bramble, service number 1421098, born 6 May 1903. It confirms the man existed and served. It names no wife or child.",
+    "Against the identification · Sidney A Bramble married Ivy Longley in Battle in the third quarter of 1959, the same quarter in which Mabel M Bramble died in Acle on 28 July. A remarriage within weeks of a wife’s death is unlikely. Either the 1924 couple had long separated, or the Hampstead marriage is not Gordon’s parents at all. This is now the weakest link in the Bramble line.",
+    "Ruled out · Joseph Bramble married Daisy Julia Banbury at Marylebone in 1901 and their children were registered in the same district. Their daughter Daisy Rosetta was registered in the last quarter of 1902, which leaves no room for a May 1903 birth to the same mother. Sydney Augustine belongs to a different Marylebone family.",
+    "A route to his parents is now closed. The General Register Office index records no mother’s maiden surname against the 1903 St Marylebone registration, so the index itself cannot name the woman who bore him. Only the certificate can."
+   ],
+   "src": [
+    "8",
+    "20",
+    "26",
+    "sid21",
+    "fb",
+    "wo",
+    "28",
+    "29",
+    "36",
+    "37",
+    "gro",
+    "43"
+   ],
+   "partner": "13",
+   "parents": [],
+   "gen": 4,
+   "links": {
+    "Partner link": [
+     "13"
+    ],
+    "Child links": [
+     "6"
+    ]
+   },
+   "job": "Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses."
+  },
+  "13": {
+   "id": "13",
+   "name": "Mabel Mary Smith",
+   "dates": "c. 1904 – 28 Jul 1959",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses.",
+    "The marriage index names Mabel M Smith. A death aged 55 in Acle and a Thorpe St Andrew burial for Mabel Mary Bramble fit the Norfolk lead.",
+    "Gordon died on 27 July and Mabel on 28 July. The burial indexes give the same locality, without identifying a relationship. The match between the bride and the burial is provisional.",
+    "Mabel M Bramble appears immediately before Gordon S Bramble at the same address in the 1939 index. Her indexed birth year of 1903 is compatible with a death aged 55 in July 1959. The index does not give her maiden name.",
+    "Births registered to a Bramble father with the maternal surname Smith in these years fall in two groups, Gordon at Andover in 1926 and three Woolwich registrations between 1928 and 1935. Nothing yet joins the Andover birth to the Woolwich ones, so Gordon has no confirmed brother or sister.",
+    "The 1959 Battle remarriage described under Sydney weighs against treating Mabel as his widow. Her burial beside Gordon in Thorpe St Andrew remains the stronger evidence that she was Gordon’s mother."
+   ],
+   "src": [
+    "20",
+    "21",
+    "m",
+    "g",
+    "ma39",
+    "gr39",
+    "fb",
+    "29"
+   ],
+   "partner": "12",
+   "parents": [],
+   "gen": 4,
+   "links": {
+    "Partner link": [
+     "12"
+    ],
+    "Child links": [
+     "6"
+    ]
+   },
+   "job": "Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses."
+  },
+  "14": {
+   "id": "14",
+   "name": "Given name unknown · Page",
+   "dates": "Norfolk leads",
+   "status": "Open",
+   "facts": [
+    "Work · Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation.",
+    "Beryl’s registered surname was Page. George Frank Page appears on a 1910 marriage page with a Chapman, but the pairing is unclear. John L Page and Isaac G Page also married women named Chapman. None is securely linked to Beryl.",
+    "The 1921 census lists Isaac George Page, born in Great Yarmouth in 1888, in the Army. An Isaac G Page with the same birth year appears in Norwich in 1939 with Minnie S Page, born 1898. The link to Beryl remains open.",
+    "Isaac G Page died in Norwich in the second quarter of 1952 aged 64, which places his birth about 1888 and matches the Isaac George Page registered at Loddon in the first quarter of that year. The 1939 Register entry, the 1919 Yarmouth marriage and this death now describe one traceable man.",
+    "He is still only a candidate for Beryl’s father. No record yet names a child of his.",
+    "The 1910 Norwich marriage page carries three transcribed names, George Frank Page, Hilda Maude Chapman and Ernest Albert Durrant. No Durrant birth with the maternal surname Chapman is registered in Norfolk, so the pairing on that page stays unresolved.",
+    "If the Isaac George Page identification holds, the index pushes his line back a generation: his 1888 Loddon birth carries Rudd as his mother’s maiden surname. That would make a Page and a Rudd Beryl’s great-grandparents on this side, married in Norfolk before 1888.",
+    "This is a conditional gain, not a proven one. Nothing yet ties Isaac George Page to Beryl; the Rudd name hangs on an identification that still rests on a shared Norwich address in 1939.",
+    "The Rudd marriage is found. Isaac Page married Amelia Rudd at Henstead in the third quarter of 1882, and the register page carries those two names and no others, so the pairing is certain rather than inferred. Henstead adjoins Loddon, where Isaac George was registered in 1888.",
+    "A sister supports it. Rosetta Rudd Page was registered at Loddon in the third quarter of 1885 with the same maternal surname, carrying Rudd as a middle name in the way families often did. Two children at Loddon three years apart, to a couple married in the adjoining district, make a coherent household.",
+    "Across the whole of England and Wales between 1885 and 1889 only four Page births carry Rudd as the maternal surname, and Isaac George at Loddon is the only Norfolk one; the others were registered at Banbury and Nottingham. Two other Norfolk Page and Rudd marriages exist, William Page to Fanny Elizabeth Rudd at Norwich in 1878 and Robert Page to Kate Rudd at Aylsham in 1883, so the Henstead couple is the best fit rather than the only possible one."
+   ],
+   "src": [
+    "10",
+    "22",
+    "23",
+    "24",
+    "census21",
+    "is39",
+    "mi39",
+    "fb",
+    "31",
+    "34",
+    "38",
+    "gro",
+    "41",
+    "45",
+    "46",
+    "47"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 4,
+   "links": {
+    "Child links": [
+     "7"
+    ]
+   },
+   "job": "Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation."
+  },
+  "15": {
+   "id": "15",
+   "name": "Given name unknown · Chapman",
+   "dates": "Norfolk leads",
+   "status": "Open",
+   "facts": [
+    "Work · Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation.",
+    "Beryl’s birth entry gives Chapman as her mother’s maiden name. Elizabeth Chapman married John L Page in Wayland in 1916. Minnie Chapman married Isaac G Page in Yarmouth in 1919. These leads are not exhaustive.",
+    "The 1921 index places John Leeder Page and Elizabeth Page in Watton, Wayland. A separate Page birth with the maternal surname Chapman was registered in Wayland in late 1921 (4b 387). Neither record connects that couple to Beryl.",
+    "Minnie S Page died in Norwich Outer in the first quarter of 1958 aged 60, giving a birth about 1897 or 1898. That agrees with the 1939 Register, which indexes her birth year as 1898, and with Minnie Sarah Chapman, registered at Aylsham in the second quarter of 1897. The middle initial S recurs across all three.",
+    "Across England and Wales between 1911 and 1950, Beryl is the only Page birth with the maternal surname Chapman registered in Norwich. If a Page and Chapman couple in the city had other children, the index does not show them.",
+    "Minnie Sarah Chapman’s 1897 Aylsham birth also carries Rudd as her mother’s maiden surname, the same name found on Isaac George Page’s 1888 Loddon birth.",
+    "Two Rudd mothers in the same corner of Norfolk may mean the couple were cousins, which was common, or may mean nothing: Rudd is a frequent Norfolk surname and the two births are nine years and two districts apart. The coincidence is worth recording and worth distrusting until a Rudd marriage is found for each family.",
+    "Two Chapman and Rudd marriages sit in Aylsham, and the index cannot choose between them. Frank Kendall Chapman married Emma Matilda Rudd in the third quarter of 1893, and William Chapman married Edith Rudd in the third quarter of 1896. Each register page carries only its own two names, so both are real pairings.",
+    "The 1896 marriage fits the timing better, since Minnie Sarah was registered at Aylsham in the second quarter of 1897, roughly nine months later and as a likely first child. That is an argument from spacing alone and settles nothing.",
+    "No sister exists to separate them. Minnie Sarah is the only Chapman girl registered at Aylsham with the maternal surname Rudd between 1895 and 1899. The free census transcripts hold no Norfolk coverage for these years, so the 1901 or 1911 household is the next test and needs a Findmypast or FamilySearch account rather than a payment."
+   ],
+   "src": [
+    "10",
+    "22",
+    "23",
+    "24",
+    "wat21",
+    "pgb",
+    "fb",
+    "32",
+    "33",
+    "35",
+    "gro",
+    "42",
+    "fc",
+    "48",
+    "49",
+    "50"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 4,
+   "links": {
+    "Child links": [
+     "7"
+    ]
+   },
+   "job": "Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation."
+  },
+  "16": {
+   "id": "16",
+   "name": "Lionel Creasy",
+   "dates": "c. 1861 · Framsden",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the occupation columns of the 1911 Coddenham census under Creasey.",
+    "The 1871 and 1881 censuses place Lionel with John and Sophia in Framsden. The surname appears as Creacey, Creasey and Creasy over four censuses.",
+    "The 1894 Bosmere marriage page includes Ada Amelia Theobald. Their 1911 census suggests 1895, a close fit. The 1885 Hoxne marriage page contains no Ada. That earlier page is excluded as evidence of this marriage.",
+    "The couple lived in Pettaugh in 1901 and Coddenham in 1911. The war graves record for their son also names them."
+   ],
+   "src": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "25",
+    "W",
+    "G8XT-8ZQ"
+   ],
+   "partner": "17",
+   "parents": [
+    "32",
+    "33"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "32",
+     "33"
+    ],
+    "Partner link": [
+     "17"
+    ],
+    "Child links": [
+     "8",
+     "8L"
+    ]
+   },
+   "job": "Unknown. Check the occupation columns of the 1911 Coddenham census under Creasey."
+  },
+  "17": {
+   "id": "17",
+   "name": "Ada Amelia Theobald",
+   "dates": "c. 1870 · Pettaugh",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the occupation columns of the 1911 Coddenham census under Creasey.",
+    "Her family profile gives 10 July 1870. The 1881 census estimates 1871 and places her in Helmingham with Richard and Mary.",
+    "She shared the 1894 marriage page with Lionel. May Theobald was also in their 1911 household, a useful clue to Ada’s family name."
+   ],
+   "src": [
+    "P986-N55",
+    "25",
+    "c1",
+    "c2",
+    "l4"
+   ],
+   "partner": "16",
+   "parents": [
+    "34",
+    "35"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "34",
+     "35"
+    ],
+    "Partner link": [
+     "16"
+    ],
+    "Child links": [
+     "8",
+     "8L"
+    ]
+   },
+   "job": "Unknown. Check the occupation columns of the 1911 Coddenham census under Creasey."
+  },
+  "18": {
+   "id": "18",
+   "name": "Charles Cage",
+   "dates": "c. 1870 · Sutton",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the 1911 Sutton census schedule alongside daughter Nellie.",
+    "The 1871 census places him with Charles and Lucy in Sutton. Eliza Ann Mann and Charles married in Woodbridge in 1894 according to their profiles.",
+    "He appears as Nellie’s father in the 1911 Sutton census. He shared his first name with both his father and a son."
+   ],
+   "src": [
+    "G8X5-F2Z",
+    "n"
+   ],
+   "partner": "19",
+   "parents": [
+    "36",
+    "37"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "36",
+     "37"
+    ],
+    "Partner link": [
+     "19"
+    ],
+    "Child links": [
+     "9"
+    ]
+   },
+   "job": "Unknown. Check the 1911 Sutton census schedule alongside daughter Nellie."
+  },
+  "19": {
+   "id": "19",
+   "name": "Eliza Ann Mann",
+   "dates": "c. 1874 · Sutton",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the 1911 Sutton census schedule alongside daughter Nellie.",
+    "The family profile reports 2 June 1874. The 1891 census places her with George and Mary Ann in Sutton. She married Charles Cage in 1894 according to the tree.",
+    "She appears under her married surname with Charles in 1901 and with Nellie in 1911."
+   ],
+   "src": [
+    "G8X5-2WQ",
+    "n"
+   ],
+   "partner": "18",
+   "parents": [
+    "38",
+    "39"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "38",
+     "39"
+    ],
+    "Partner link": [
+     "18"
+    ],
+    "Child links": [
+     "9"
+    ]
+   },
+   "job": "Unknown. Check the 1911 Sutton census schedule alongside daughter Nellie."
+  },
+  "22": {
+   "id": "22",
+   "name": "Robert Hayes",
+   "dates": "East Dereham · 1911",
+   "status": "Possible",
+   "facts": [
+    "Work · Farm labourer at Northall Green Farm, East Dereham, in 1911. Paul Brooker identifies the household with baby Winifred Hayes Brooker. Her link to Sheila remains provisional.",
+    "The census index identifies Robert as father of Winifred Hayes Brooker. Whether this is Sheila’s mother remains to be verified. The census does not establish a marriage to Faith."
+   ],
+   "src": [
+    "w",
+    "G25P-BV6",
+    "pb",
+    "scan"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 5,
+   "links": {
+    "Child links": [
+     "11"
+    ]
+   },
+   "job": "Farm labourer at Northall Green Farm, East Dereham, in 1911. Paul Brooker identifies the household with baby Winifred Hayes Brooker. Her link to Sheila remains provisional."
+  },
+  "23": {
+   "id": "23",
+   "name": "Faith Eliza Baxter",
+   "dates": "East Dereham · 1911",
+   "status": "Possible",
+   "facts": [
+    "Work · Housekeeper in Robert Hayes’s household in 1911. Paul Brooker also describes earlier work as a maid in London. The link to Sheila remains provisional.",
+    "Faith Brooker appears in the household with Gladys and Reginald Brooker. A contributed family tree links her to the name Faith Eliza Baxter. That identification is still provisional.",
+    "A published birth entry for Faith Eliza lists William Baxter and Harriet, formerly Barber. Paul Brooker links them to the 1911 household."
+   ],
+   "src": [
+    "w",
+    "G25P-BV6",
+    "pb",
+    "scan",
+    "bax",
+    "faithbirth"
+   ],
+   "partner": "",
+   "parents": [
+    "46",
+    "47"
+   ],
+   "gen": 5,
+   "links": {
+    "Child links": [
+     "11"
+    ],
+    "Parent links": [
+     "46",
+     "47"
+    ]
+   },
+   "job": "Housekeeper in Robert Hayes’s household in 1911. Paul Brooker also describes earlier work as a maid in London. The link to Sheila remains provisional."
+  },
+  "32": {
+   "id": "32",
+   "name": "John Creasy",
+   "dates": "c. 1821 – 1893",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Look for the couple with Lionel in the 1871 Framsden census.",
+    "The 1851 census gives Pettaugh as John’s birthplace. A likely 1841 entry at Hill House includes Lionel, Charlotte, Susan and William. John lived with Sophia and Susan in Pettaugh in 1851.",
+    "His profile records a Bosmere marriage in 1843 and a death in the same district in 1893. Lionel’s Framsden census entries name both parents. The connection to Samuel is less secure."
+   ],
+   "src": [
+    "G8XT-F2X",
+    "l1",
+    "l2"
+   ],
+   "partner": "33",
+   "parents": [
+    "64",
+    "65"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "64",
+     "65"
+    ],
+    "Partner link": [
+     "33"
+    ],
+    "Child links": [
+     "16"
+    ]
+   },
+   "job": "Unknown. Look for the couple with Lionel in the 1871 Framsden census."
+  },
+  "33": {
+   "id": "33",
+   "name": "Sophia Taylor",
+   "dates": "c. 1823",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Look for the couple with Lionel in the 1871 Framsden census.",
+    "John’s profile gives her birth surname as Taylor. The couple appear together in Pettaugh in 1851 and in Framsden in 1871 and 1881. Eliza Taylor also appears in the 1871 household."
+   ],
+   "src": [
+    "G8XT-47N",
+    "G8XT-F2X",
+    "l1",
+    "l2"
+   ],
+   "partner": "32",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "32"
+    ],
+    "Child links": [
+     "16"
+    ]
+   },
+   "job": "Unknown. Look for the couple with Lionel in the 1871 Framsden census."
+  },
+  "34": {
+   "id": "34",
+   "name": "Richard Theobald",
+   "dates": "1825 – c. 1908",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the Helmingham household with Ada in the 1881 census.",
+    "The 1881 and 1901 censuses place Richard and Mary together at Helmingham. Both give Coddenham as his birthplace. His tree reports a baptism on 20 February 1825 and a death in Helmingham in late 1908.",
+    "The Bosmere index pairs him with Mary Lee in late 1869. Their daughter Ada appears with them in 1881. The family also appears under Theobala and Theabould. The names of Richard’s parents still need a baptism check."
+   ],
+   "src": [
+    "MZNK-6KV",
+    "P986-N55",
+    "rt81",
+    "rt01",
+    "27"
+   ],
+   "partner": "35",
+   "parents": [
+    "68",
+    "69"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "68",
+     "69"
+    ],
+    "Partner link": [
+     "35"
+    ],
+    "Child links": [
+     "17"
+    ]
+   },
+   "job": "Unknown. Check the Helmingham household with Ada in the 1881 census."
+  },
+  "35": {
+   "id": "35",
+   "name": "Mary Lee / Lea",
+   "dates": "c. 1841–43 to c. 1913",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the Helmingham household with Ada in the 1881 census.",
+    "The marriage index uses Mary Lee. The 1881 and 1901 censuses name her husband Richard and give Barham as her birthplace, around 1841. A 1911 Helmingham entry gives Barham and 1843. The family profile reports a late 1913 death.",
+    "Mary Lea was baptised at Mickfield in 1844 to Samuel Kemp and Eliza Lea. Mary Kemp, born around 1843 at Barham, appears in their Pettaugh household in 1851 and with Samuel in 1861. The matching Barham entries support the connection. The 1869 marriage certificate is needed to verify that this is Richard’s wife."
+   ],
+   "src": [
+    "9JN4-WS2",
+    "P986-N55",
+    "27",
+    "mt81",
+    "mt01",
+    "mt11",
+    "m44",
+    "mk51",
+    "mk61"
+   ],
+   "partner": "34",
+   "parents": [
+    "70",
+    "71"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "70",
+     "71"
+    ],
+    "Partner link": [
+     "34"
+    ],
+    "Child links": [
+     "17"
+    ]
+   },
+   "job": "Unknown. Check the Helmingham household with Ada in the 1881 census."
+  },
+  "36": {
+   "id": "36",
+   "name": "Charles Cage",
+   "dates": "c. 1836 · Bury St Edmunds",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the Sutton census household with son Charles in 1871.",
+    "The elder Charles reportedly married Lucy Foster in Woodbridge in 1858. Their 1871 Sutton household included Charlotte Foster and their young son Charles."
+   ],
+   "src": [
+    "G8X5-8DH",
+    "G8X5-F2Z"
+   ],
+   "partner": "37",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "37"
+    ],
+    "Child links": [
+     "18"
+    ]
+   },
+   "job": "Unknown. Check the Sutton census household with son Charles in 1871."
+  },
+  "37": {
+   "id": "37",
+   "name": "Lucy Foster",
+   "dates": "c. 1840 · Sutton",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the Sutton census household with son Charles in 1871.",
+    "The family profile reports a Woodbridge marriage in 1858. The census lists Lucy with her son Charles in 1871 and 1881. Charlotte Foster appears in the 1871 household."
+   ],
+   "src": [
+    "G8X5-DXG",
+    "G8X5-F2Z"
+   ],
+   "partner": "36",
+   "parents": [
+    "75"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "75"
+    ],
+    "Partner link": [
+     "36"
+    ],
+    "Child links": [
+     "18"
+    ]
+   },
+   "job": "Unknown. Check the Sutton census household with son Charles in 1871."
+  },
+  "38": {
+   "id": "38",
+   "name": "George Mann",
+   "dates": "c. 1840 – 1916",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the 1881 Sutton census alongside daughter Eliza Ann.",
+    "Born in Sutton according to his profile. He married Mary Ann Gooch in Woodbridge in 1861. His family appears in Sutton in several censuses.",
+    "The profile records his death in Suffolk on 29 March 1916. His daughter Eliza Ann lived in his household in 1891."
+   ],
+   "src": [
+    "G8X5-F1Y",
+    "G8X5-2WQ"
+   ],
+   "partner": "39",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "39"
+    ],
+    "Child links": [
+     "19"
+    ]
+   },
+   "job": "Unknown. Check the 1881 Sutton census alongside daughter Eliza Ann."
+  },
+  "39": {
+   "id": "39",
+   "name": "Mary Ann Gooch",
+   "dates": "c. 1841 – 1909",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the 1881 Sutton census alongside daughter Eliza Ann.",
+    "Her profile places her birth in Sutton, her 1861 marriage in Woodbridge and her death there in September 1909.",
+    "She appears with William Gooch in 1841 and in George Mann’s household in 1871 and 1891. Dianna, indexed as Dinah, appears with the Mann family in 1871."
+   ],
+   "src": [
+    "G8X5-J6Y",
+    "M8YL-CWS"
+   ],
+   "partner": "38",
+   "parents": [
+    "78",
+    "79"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "78",
+     "79"
+    ],
+    "Partner link": [
+     "38"
+    ],
+    "Child links": [
+     "19"
+    ]
+   },
+   "job": "Unknown. Check the 1881 Sutton census alongside daughter Eliza Ann."
+  },
+  "64": {
+   "id": "64",
+   "name": "Samuel Creasey",
+   "dates": "c. 1783 – 1839",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Seek a Pettaugh baptism for John around 1821 that names his father and trade.",
+    "His profile places his birth in Pettaugh and his death and burial in Henley, Suffolk, in February 1839. Baptism indexes name a Samuel as father of Lionel, Jonathan and James.",
+    "The linked tree also assigns John to this family. A baptism naming John and his parents is still missing from this evidence."
+   ],
+   "src": [
+    "KC9X-6ZK",
+    "G8XT-F2X"
+   ],
+   "partner": "65",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "65"
+    ],
+    "Child links": [
+     "32"
+    ]
+   },
+   "job": "Unknown. Seek a Pettaugh baptism for John around 1821 that names his father and trade."
+  },
+  "65": {
+   "id": "65",
+   "name": "Susan · surname unknown",
+   "dates": "c. 1777 – 1853",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Check the 1851 Pettaugh census with John and Sophia.",
+    "The contributed tree lists Susan as John’s mother. A Susan appears in his 1841 and 1851 census households. Her maiden surname and relationship need independent confirmation."
+   ],
+   "src": [
+    "G8XT-F2X",
+    "K41Q-4LH"
+   ],
+   "partner": "64",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "64"
+    ],
+    "Child links": [
+     "32"
+    ]
+   },
+   "job": "Unknown. Check the 1851 Pettaugh census with John and Sophia."
+  },
+  "68": {
+   "id": "68",
+   "name": "Henry Theobald",
+   "dates": "c. 1797",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Check the 1841 census for the Theobald couple and compare Richard’s Coddenham baptism.",
+    "His profile places his birth in Needham, Norfolk, and later households in Pettaugh and Debenham, Suffolk. It names Thomas Theobald and Ann Brook as parents. The Suffolk and Norfolk place names need checking.",
+    "The profile associates a 6 November 1821 Coddenham marriage with Mildred True, while the family group names Amelia. The two women have not been merged."
+   ],
+   "src": [
+    "9JN8-XXH",
+    "MZNK-6KV"
+   ],
+   "partner": "69",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "69"
+    ],
+    "Child links": [
+     "34"
+    ]
+   },
+   "job": "Unknown. Check the 1841 census for the Theobald couple and compare Richard’s Coddenham baptism."
+  },
+  "69": {
+   "id": "69",
+   "name": "Amelia Maria True",
+   "dates": "c. 1800 · Crowfield",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Check the 1841 census for the Theobald couple and compare Richard’s Coddenham baptism.",
+    "The tree gives Crowfield, Suffolk, as her birthplace. An Amelia appears with Henry in Pettaugh in 1851. The profile reports a death before 1872.",
+    "Her identification with the Mildred in the 1821 marriage record is unresolved."
+   ],
+   "src": [
+    "LZX9-3P5",
+    "9JN8-XXH"
+   ],
+   "partner": "68",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "68"
+    ],
+    "Child links": [
+     "34"
+    ]
+   },
+   "job": "Unknown. Check the 1841 census for the Theobald couple and compare Richard’s Coddenham baptism."
+  },
+  "70": {
+   "id": "70",
+   "name": "Samuel Kemp",
+   "dates": "c. 1813 – 1898",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Check Mary’s 1844 baptism and the 1851 Pettaugh census for Samuel’s occupation.",
+    "Samuel’s Pettaugh baptism on 19 January 1813 names William and Deborah. In 1841 he was listed at Red House with Deborah and Lionel Kemp.",
+    "Mary Lea’s baptism names Samuel as father in 1844. Contributed profiles date the marriage to Eliza to 23 August 1846 in Kenton. The 1851 Pettaugh census lists them together. His profile gives a death around March 1898 in Bosmere."
+   ],
+   "src": [
+    "9JN4-WS2",
+    "k13",
+    "k41",
+    "k51",
+    "m44",
+    "9JN4-W35"
+   ],
+   "partner": "71",
+   "parents": [
+    "140",
+    "141"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "140",
+     "141"
+    ],
+    "Partner link": [
+     "71"
+    ],
+    "Child links": [
+     "35"
+    ]
+   },
+   "job": "Unknown. Check Mary’s 1844 baptism and the 1851 Pettaugh census for Samuel’s occupation."
+  },
+  "71": {
+   "id": "71",
+   "name": "Eliza Lea",
+   "dates": "c. 1823 – 1852",
+   "status": "Likely",
+   "facts": [
+    "Work · Possible servant in grocer John Mulliner’s household in 1841. The age discrepancy leaves the identification uncertain.",
+    "Eliza’s baptism names Edward Lea and Hannah. It records a birth on 25 September 1823 and baptism on 19 October at Stonham Aspal. A possible 1841 match worked as a servant in John Mulliner’s grocery household. The age is slightly different.",
+    "Mary’s baptism names Eliza as mother. Eliza’s profile reports an August 1846 marriage to Samuel Kemp at Kenton and burial in Pettaugh. The marriage transcription uses Lee."
+   ],
+   "src": [
+    "9JN4-WS2",
+    "e23",
+    "e41",
+    "trade",
+    "m44",
+    "k51",
+    "MZN3-7MJ"
+   ],
+   "partner": "70",
+   "parents": [
+    "142",
+    "143"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "142",
+     "143"
+    ],
+    "Partner link": [
+     "70"
+    ],
+    "Child links": [
+     "35"
+    ]
+   },
+   "job": "Possible servant in grocer John Mulliner’s household in 1841. The age discrepancy leaves the identification uncertain."
+  },
+  "75": {
+   "id": "75",
+   "name": "Charlotte Foster",
+   "dates": "c. 1804",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Check the Sutton census for Charlotte with Lucy in 1841.",
+    "Lucy’s profile identifies Charlotte as her mother. A Charlotte Foster appears with Charles and Lucy Cage and their children in Sutton in 1871, a possible three-generation household."
+   ],
+   "src": [
+    "G8X5-DXG",
+    "G8X5-F2Z"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Child links": [
+     "37"
+    ]
+   },
+   "job": "Unknown. Check the Sutton census for Charlotte with Lucy in 1841."
+  },
+  "78": {
+   "id": "78",
+   "name": "William Gooch",
+   "dates": "c. 1790 – 1866",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Check the 1851 Sutton census with Mary Ann.",
+    "His profile records a birthplace of Wickham Market and a death in Woodbridge in March 1866. A marriage index cited by the couple’s profiles dates their wedding to 24 May 1818 in Sutton.",
+    "His name was transcribed as Goach in the 1851 census."
+   ],
+   "src": [
+    "M8YL-C7L",
+    "M8YL-CWS"
+   ],
+   "partner": "79",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "79"
+    ],
+    "Child links": [
+     "39"
+    ]
+   },
+   "job": "Unknown. Check the 1851 Sutton census with Mary Ann."
+  },
+  "79": {
+   "id": "79",
+   "name": "Dianna Hines",
+   "dates": "c. 1798 – 1877",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Check the 1851 Sutton census with Mary Ann.",
+    "The tree places her birth in Tuddenham, Suffolk, and her death in Woodbridge in March 1877. She married William in Sutton on 24 May 1818.",
+    "Look for Dinah Gooch in the census. In 1871 she appears in her daughter’s married household with George Mann."
+   ],
+   "src": [
+    "M8YL-CWS",
+    "G8X5-J6Y"
+   ],
+   "partner": "78",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "78"
+    ],
+    "Child links": [
+     "39"
+    ]
+   },
+   "job": "Unknown. Check the 1851 Sutton census with Mary Ann."
+  },
+  "140": {
+   "id": "140",
+   "name": "William Kemp",
+   "dates": "c. 1785 · Coddenham?",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Check the original Pettaugh baptism of Samuel in January 1813 for a stated trade.",
+    "Samuel’s baptism names William. A family profile places William’s birth in Coddenham, his marriage to Deborah List in Pettaugh on 22 May 1809 and his death before 1841. The dates need parish confirmation."
+   ],
+   "src": [
+    "k13",
+    "MZF3-G3C"
+   ],
+   "partner": "141",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "141"
+    ],
+    "Child links": [
+     "70"
+    ]
+   },
+   "job": "Unknown. Check the original Pettaugh baptism of Samuel in January 1813 for a stated trade."
+  },
+  "141": {
+   "id": "141",
+   "name": "Deborah List",
+   "dates": "c. 1788 – 1858",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Check Deborah’s own entry at Red House, Pettaugh, in 1841.",
+    "Deborah is named in Samuel’s baptism. A Deborah Kemp lived at Red House, Pettaugh, with Samuel in 1841. Her profile places her in Winston in 1851 and reports a July 1858 death and burial at Pettaugh. List is from the contributed tree."
+   ],
+   "src": [
+    "k13",
+    "k41",
+    "LV71-FYJ"
+   ],
+   "partner": "140",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "140"
+    ],
+    "Child links": [
+     "70"
+    ]
+   },
+   "job": "Unknown. Check Deborah’s own entry at Red House, Pettaugh, in 1841."
+  },
+  "142": {
+   "id": "142",
+   "name": "Edward Lea",
+   "dates": "Baptised 1787? · buried 1860?",
+   "status": "Likely",
+   "facts": [
+    "Work · Labourer. Caroline Lea’s baptism at St Andrew’s, Mickfield, on 7 December 1834 names Edward and Hannah. The couple and village match the 1841 household. The register gives no industry.",
+    "The 1818 marriage and the baptism of Eliza identify Edward and Hannah. They appear on Mickfield Street in 1841 with Martha, Harriet and William.",
+    "A 1787 baptism names John and Martha but leaves the mother’s surname partly illegible. A possible burial on 11 November 1860 at St Andrew’s, Mickfield, gives age 78, suggesting birth around 1782. A late baptism or a different Edward could explain the gap."
+   ],
+   "src": [
+    "l18",
+    "wed",
+    "e23",
+    "le41",
+    "1787e",
+    "bur",
+    "MDMT-RS1",
+    "caro"
+   ],
+   "partner": "143",
+   "parents": [
+    "284",
+    "285"
+   ],
+   "gen": 8,
+   "links": {
+    "Parent links": [
+     "284",
+     "285"
+    ],
+    "Partner link": [
+     "143"
+    ],
+    "Child links": [
+     "71"
+    ]
+   },
+   "job": "Labourer. Caroline Lea’s baptism at St Andrew’s, Mickfield, on 7 December 1834 names Edward and Hannah. The couple and village match the 1841 household. The register gives no industry."
+  },
+  "143": {
+   "id": "143",
+   "name": "Hannah Bridwell",
+   "dates": "Baptised 1795? · buried 1863?",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. The 1834 baptism lists only the father’s work. Check Hannah’s own 1851 census entry.",
+    "Hannah married Edward on 2 February 1818 at Stonham Aspal. Her profile gives a baptism there on 23 August 1795. The 1841 census places the couple in Mickfield.",
+    "A Mickfield burial on 23 February 1863 names Hannah Lea of Pettaugh, aged 73. That implies a birth near 1790, so the baptism and burial dates remain provisional."
+   ],
+   "src": [
+    "l18",
+    "wed",
+    "le41",
+    "bur",
+    "MDMT-R3D"
+   ],
+   "partner": "142",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "142"
+    ],
+    "Child links": [
+     "71"
+    ]
+   },
+   "job": "Unknown. The 1834 baptism lists only the father’s work. Check Hannah’s own 1851 census entry."
+  },
+  "284": {
+   "id": "284",
+   "name": "John Lea",
+   "dates": "Married 1774 · Mickfield",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Look for a Mickfield will or estate inventory. A mark in the marriage register does not establish a trade.",
+    "John married Martha at St Andrew’s, Mickfield, on 9 November 1774. George Webber and Jonathan Godbolt witnessed the wedding. The transcription says Webber signed and the others made marks.",
+    "The same parental names appear in William’s 1785 and Edward’s 1787 baptisms. The link to the adult Edward who married in 1818 is plausible but unproved. John’s public profile lists no sources, so its estimated birth year is omitted."
+   ],
+   "src": [
+    "1774a",
+    "1774b",
+    "1785w",
+    "1787e",
+    "MDM1-53M"
+   ],
+   "partner": "285",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "285"
+    ],
+    "Child links": [
+     "142"
+    ]
+   },
+   "job": "Unknown. Look for a Mickfield will or estate inventory. A mark in the marriage register does not establish a trade."
+  },
+  "285": {
+   "id": "285",
+   "name": "Martha Sage",
+   "dates": "c. 1753? · buried 1803?",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Look for a Mickfield will or estate inventory. A mark in the marriage register does not establish a trade.",
+    "One marriage transcript reads Sage and another Saye. The 1785 baptism of William gives the parents as John Lea and Martha Sage, supporting Sage. Edward’s 1787 entry gives only a partial reading of her surname.",
+    "Martha Lea, aged 50, was buried in Stonham Aspal on 11 May 1803. William Lea, 19, was buried there the same day. Neither their relationship nor the cause is specified. The estimated birth year comes from the burial age."
+   ],
+   "src": [
+    "1774a",
+    "1774b",
+    "1785w",
+    "1787e",
+    "bur",
+    "MDM1-53X"
+   ],
+   "partner": "284",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "284"
+    ],
+    "Child links": [
+     "142"
+    ]
+   },
+   "job": "Unknown. Look for a Mickfield will or estate inventory. A mark in the marriage register does not establish a trade."
+  },
+  "46": {
+   "id": "46",
+   "name": "William Bennett Baxter",
+   "dates": "8 Jan 1846 · Gressenhall",
+   "status": "Possible",
+   "gen": 6,
+   "partner": "47",
+   "parents": [
+    "93"
+   ],
+   "links": {
+    "Parent links": [
+     "93"
+    ],
+    "Partner link": [
+     "47"
+    ],
+    "Child links": [
+     "23"
+    ]
+   },
+   "facts": [
+    "Work · Farm work at Northall Green reported in the family history. Exact role unverified.",
+    "Paul Brooker reports that William’s birth certificate identifies Eliza Baxter as his mother. William married Harriet Barber in Swanton Morley in 1866. Their daughter Faith’s birth entry names the couple.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Farm work at Northall Green reported in the family history. Exact role unverified.",
+   "src": [
+    "bax",
+    "faithbirth",
+    "hist"
+   ]
+  },
+  "47": {
+   "id": "47",
+   "name": "Harriet Barber",
+   "dates": "c. 1847 · Gressenhall",
+   "status": "Possible",
+   "gen": 6,
+   "partner": "46",
+   "parents": [
+    "95"
+   ],
+   "links": {
+    "Parent links": [
+     "95"
+    ],
+    "Partner link": [
+     "46"
+    ],
+    "Child links": [
+     "23"
+    ]
+   },
+   "facts": [
+    "Work · The family history describes farm employment at Northall Green without a precise role.",
+    "Faith’s birth entry gives her mother’s maiden name as Barber. Paul Brooker places the younger Harriet with grandparents James and Jemima. His later account identifies her mother as another Harriet. The younger Harriet’s own birth certificate is needed to check that step.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "The family history describes farm employment at Northall Green without a precise role.",
+   "src": [
+    "faithbirth",
+    "hist",
+    "bax"
+   ]
+  },
+  "93": {
+   "id": "93",
+   "name": "Eliza Baxter",
+   "dates": "Gressenhall · 1846",
+   "status": "Possible",
+   "gen": 7,
+   "partner": "",
+   "parents": [
+    "186",
+    "187"
+   ],
+   "links": {
+    "Parent links": [
+     "186",
+     "187"
+    ],
+    "Child links": [
+     "46"
+    ]
+   },
+   "facts": [
+    "Work · Possible domestic servant in the 1861 Hudson household. Identification uncertain.",
+    "Named as William’s mother according to his birth certificate as reported by Paul Brooker. The proposed link to Samuel and Frances needs her own baptism.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Possible domestic servant in the 1861 Hudson household. Identification uncertain.",
+   "src": [
+    "bax",
+    "hist"
+   ]
+  },
+  "95": {
+   "id": "95",
+   "name": "Harriet Barber",
+   "dates": "Baptised 16 Jul 1826 · Swanton Morley",
+   "status": "Possible",
+   "gen": 7,
+   "partner": "",
+   "parents": [
+    "190",
+    "191"
+   ],
+   "links": {
+    "Parent links": [
+     "190",
+     "191"
+    ],
+    "Child links": [
+     "47"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Entry 358 names James and Jemima. Paul Brooker identifies her as the younger Harriet’s mother. This baptism proves only the older Harriet’s parentage.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "barbap",
+    "hist"
+   ]
+  },
+  "186": {
+   "id": "186",
+   "name": "Samuel Baxter",
+   "dates": "East Dereham · 1818",
+   "status": "Possible",
+   "gen": 8,
+   "partner": "187",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "187"
+    ],
+    "Child links": [
+     "93"
+    ]
+   },
+   "facts": [
+    "Work · Bricklayer, recorded at two baptisms on 24 May 1818.",
+    "The parish transcript names Samuel and Frances at the baptisms of Henry and Thomas. It does not independently establish Eliza as their daughter.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Bricklayer, recorded at two baptisms on 24 May 1818.",
+   "src": [
+    "dere",
+    "hist"
+   ]
+  },
+  "187": {
+   "id": "187",
+   "name": "Frances Shilling",
+   "dates": "East Dereham · 1818",
+   "status": "Possible",
+   "gen": 8,
+   "partner": "186",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "186"
+    ],
+    "Child links": [
+     "93"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "The St Nicholas baptism transcript gives her maiden name in entries 465 and 466 for Thomas and Henry. The link to Eliza comes from Paul Brooker.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "dere",
+    "hist"
+   ]
+  },
+  "190": {
+   "id": "190",
+   "name": "James Alderton Barber",
+   "dates": "1803 · Swanton Morley",
+   "status": "Possible",
+   "gen": 8,
+   "partner": "191",
+   "parents": [
+    "381"
+   ],
+   "links": {
+    "Parent links": [
+     "381"
+    ],
+    "Partner link": [
+     "191"
+    ],
+    "Child links": [
+     "95"
+    ]
+   },
+   "facts": [
+    "Work · Labourer at Harriet’s baptism in 1826. Paul Brooker describes farm work.",
+    "Paul Brooker gives 28 April 1803 as the birth date. The marriage transcription calls James a widower when he married Jemima on 6 December 1825. The baptism of Harriet in 1826 names both parents.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Labourer at Harriet’s baptism in 1826. Paul Brooker describes farm work.",
+   "src": [
+    "barwed",
+    "barbap",
+    "hist"
+   ]
+  },
+  "191": {
+   "id": "191",
+   "name": "Jemima Harris",
+   "dates": "Married 6 Dec 1825 · Swanton Morley",
+   "status": "Possible",
+   "gen": 8,
+   "partner": "190",
+   "parents": [
+    "383"
+   ],
+   "links": {
+    "Parent links": [
+     "383"
+    ],
+    "Partner link": [
+     "190"
+    ],
+    "Child links": [
+     "95"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Entry 260 pairs Jemima Harris with James Barber. Their daughter Harriet was baptised the following July. The identification of Jemima’s mother rests on the published family history.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "barwed",
+    "barbap",
+    "hist"
+   ]
+  },
+  "381": {
+   "id": "381",
+   "name": "Sarah Barber",
+   "dates": "Swanton Morley · 1803",
+   "status": "Possible",
+   "gen": 9,
+   "partner": "",
+   "parents": [],
+   "links": {
+    "Child links": [
+     "190"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Paul Brooker identifies Sarah as James Alderton Barber’s mother. His middle name alone cannot identify his father.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "383": {
+   "id": "383",
+   "name": "Elizabeth Harris",
+   "dates": "Baptised 1768 · Swanton Morley",
+   "status": "Possible",
+   "gen": 9,
+   "partner": "",
+   "parents": [
+    "766",
+    "767"
+   ],
+   "links": {
+    "Parent links": [
+     "766",
+     "767"
+    ],
+    "Child links": [
+     "191"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Reported mother of Jemima. Paul Brooker traces Elizabeth to Solomon Harris and Elizabeth Bradfield. This step needs the original baptism entries.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "766": {
+   "id": "766",
+   "name": "Solomon Harris",
+   "dates": "Married 1767 · Swanton Morley",
+   "status": "Possible",
+   "gen": 10,
+   "partner": "767",
+   "parents": [
+    "1532",
+    "1533"
+   ],
+   "links": {
+    "Parent links": [
+     "1532",
+     "1533"
+    ],
+    "Partner link": [
+     "767"
+    ],
+    "Child links": [
+     "383"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Reported husband of Elizabeth Bradfield. His proposed father was also called Solomon. Check the marriage witnesses and baptisms before treating them as one family.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "767": {
+   "id": "767",
+   "name": "Elizabeth Bradfield",
+   "dates": "Baptised 1745 · East Dereham",
+   "status": "Possible",
+   "gen": 10,
+   "partner": "766",
+   "parents": [
+    "1534",
+    "1535"
+   ],
+   "links": {
+    "Parent links": [
+     "1534",
+     "1535"
+    ],
+    "Partner link": [
+     "766"
+    ],
+    "Child links": [
+     "383"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "The family history identifies her as the daughter of Allen and Rachel and reports her marriage in Swanton Morley in 1767.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "1532": {
+   "id": "1532",
+   "name": "Solomon Harris",
+   "dates": "Baptised 1702 · Swanton Morley",
+   "status": "Possible",
+   "gen": 11,
+   "partner": "1533",
+   "parents": [
+    "3064",
+    "3065"
+   ],
+   "links": {
+    "Parent links": [
+     "3064",
+     "3065"
+    ],
+    "Partner link": [
+     "1533"
+    ],
+    "Child links": [
+     "766"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Paul Brooker reports a 1725 marriage to Mary and identifies his parents as Francis and Thomasin. The parish images still need checking.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "1533": {
+   "id": "1533",
+   "name": "Mary · surname uncertain",
+   "dates": "Married 1725 · Swanton Morley",
+   "status": "Possible",
+   "gen": 11,
+   "partner": "1532",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "1532"
+    ],
+    "Child links": [
+     "766"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Paul Brooker suggests Aimes but reports that the handwriting is difficult to read. Her surname remains unresolved.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "1534": {
+   "id": "1534",
+   "name": "Allen Bradfield",
+   "dates": "East Dereham · 1745",
+   "status": "Possible",
+   "gen": 11,
+   "partner": "1535",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "1535"
+    ],
+    "Child links": [
+     "767"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Named in the family history as father of Elizabeth Bradfield, reportedly baptised in East Dereham in 1745.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "1535": {
+   "id": "1535",
+   "name": "Rachel · surname unknown",
+   "dates": "East Dereham · 1745",
+   "status": "Possible",
+   "gen": 11,
+   "partner": "1534",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "1534"
+    ],
+    "Child links": [
+     "767"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Named as Elizabeth Bradfield’s mother in the family history. Her maiden surname has not been established.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "3064": {
+   "id": "3064",
+   "name": "Francis Harris",
+   "dates": "Married 1701 · Swanton Morley",
+   "status": "Possible",
+   "gen": 12,
+   "partner": "3065",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "3065"
+    ],
+    "Child links": [
+     "1532"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Paul Brooker describes Francis as a widower at his marriage to Thomasin. A possible earlier marriage in 1682 is excluded from the timeline pending identification.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  },
+  "3065": {
+   "id": "3065",
+   "name": "Thomasin · surname uncertain",
+   "dates": "Married 1701 · Swanton Morley",
+   "status": "Possible",
+   "gen": 12,
+   "partner": "3064",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "3064"
+    ],
+    "Child links": [
+     "1532"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Reported mother of Solomon Harris, baptised in 1702. The researcher queried the surname reading, so it remains open.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  }
+ },
+ "R": [
+  "1955 Q1 · Karen S M Bramble · birth · Page · Norwich 4b 794",
+  "1961 Q4 · Paul R Creasy · birth · Howard · Norwich Outer 4b 1106",
+  "1955 Q4 · Raymond F Creasy and Sheila F Howard · marriage · Norwich 4b 1399",
+  "1953 Q2 · Gordon S Bramble and Beryl J Page · marriage · Norwich 4b 1326",
+  "1932 Q3 · Raymond F Creasy · birth · Cage · Forehoe 4b 245",
+  "1932 Q3 · Joycelyn M Creasy · birth · Cage · Forehoe 4b 245",
+  "1937 Q4 · Sheila F Howard · birth · Brooker · Norwich 4b 155",
+  "1926 Q1 · Gordon S Bramble · birth · Smith · Andover 2c 385",
+  "1959 Q3 · Gordon S Bramble · death aged 33 · Norwich 4b 445",
+  "1934 Q4 · Beryl J Page · birth · Chapman · Norwich 4b 160",
+  "1925 Q1 · Frederick J Creasy and Nelly F Cage · marriage, cross-checked under Cage · Woodbridge 4a 1465",
+  "1899 Q3 · Frederick James Creasy · possible birth · Bosmere 4a 903",
+  "1962 Q1 · Frederick J Creasy · death aged 62 · Norwich 4b 798",
+  "1902 Q4 · Nellie Florence Cage · possible birth · Woodbridge 4a 1051",
+  "1984 · Nellie Florence Creasy · death, birth given as 17 Aug 1902 · Norwich Out 10 1995",
+  "1926 Q2 · Harold L Creasy · birth · Cage · Blything 4a 1786",
+  "1927 Q4 · Donald R Creasy · birth · Cage · Blything 4a 1557",
+  "1933 Q1 · Thomas C Howard and Winifred H Brooker · marriage · Norwich 4b 260",
+  "1910 Q3 · Winifred H Brooker · possible birth · Mitford 4b 228",
+  "1924 Q4 · Sydney A Bramble and Mabel M Smith · marriage · Hampstead 1a 1550",
+  "1959 Q3 · Mabel M Bramble · death aged 55 · Acle 4b 287",
+  "1910 Q2 · George Frank Page · marriage page includes Chapman, pairing unclear · Norwich 4b 216",
+  "1916 Q4 · John L Page and Elizabeth Chapman · marriage · Wayland 4b 567",
+  "1919 Q4 · Isaac G Page and Minnie Chapman · marriage · Yarmouth 4b 68",
+  "1894 Q4 · Lionel Creasey and Ada Amelia Theobald · marriage page, two possible pairings · Bosmere 4a 1563",
+  "1969 Q2 · Sydney Augustine Bramble · death, possible namesake · Battle 5h 48",
+  "1869 Q4 · Richard Theobald and Mary Lee · marriage index · Bosmere 4a 1199",
+  "1903 Q2 · Sydney Augustine Bramble · birth · Marylebone 1a 544",
+  "1959 Q3 · Sidney A Bramble and Ivy Longley · marriage · Battle 5h 75",
+  "1920–1965 · Gordon Bramble · a single birth, marriage and death in the whole England and Wales index",
+  "1952 Q2 · Isaac G Page · death aged 64 · Norwich 4b 482",
+  "1958 Q1 · Minnie S Page · death aged 60 · Norwich Outer 4b 839",
+  "1897 Q2 · Minnie Sarah Chapman · possible birth · Aylsham 4b 81",
+  "1888 Q1 · Isaac George Page · possible birth · Loddon 4b 248",
+  "1911–1950 · Page births with the maternal surname Chapman · Beryl is the only one registered in Norwich",
+  "1901 Q3 · Joseph Bramble and Daisy Julia Banbury · marriage · Marylebone 1a 1409",
+  "1902 Q4 · Daisy Rosetta Bramble · birth · Pancras 1b 27",
+  "1910 Q2 · Norwich 4b 216 · the page carries George Frank Page, Hilda Maude Chapman and Ernest Albert Durrant",
+  "1934 Q4 · Harold J Bramble and Phyllis M Bloomfield · marriage · Norwich 4b 435",
+  "1934 Q4 · Beryl Jean Page · birth · Norwich 4b 160 · mother’s maiden surname Chapman",
+  "1888 Q1 · Isaac George Page · birth · Loddon 4b 248 · mother’s maiden surname Rudd",
+  "1897 Q2 · Minnie Sarah Chapman · birth · Aylsham 4b 81 · mother’s maiden surname Rudd",
+  "1903 Q2 · Sydney Augustine Bramble · birth · St Marylebone 1a 544 · no mother’s maiden surname recorded",
+  "1934 · three Page girls born in Norwich · Beryl Jean, Heather Sarah and Thelma · only Beryl carries a recorded maternal surname",
+  "1882 Q3 · Isaac Page and Amelia Rudd · marriage · Henstead 4b 305 · the register page carries these two names only",
+  "1885 Q3 · Rosetta Rudd Page · birth · Loddon 4b 212 · mother’s maiden surname Rudd",
+  "1885–1889 · Page births with the maternal surname Rudd · four in England and Wales · only Isaac George at Loddon is in Norfolk, the rest at Banbury and Nottingham",
+  "1896 Q3 · William Chapman and Edith Rudd · marriage · Aylsham 4b 148 · the register page carries these two names only",
+  "1893 Q3 · Frank Kendall Chapman and Emma Matilda Rudd · marriage · Aylsham 4b 141 · the register page carries these two names only",
+  "1895–1899 · Chapman girls with the maternal surname Rudd registered at Aylsham · Minnie Sarah is the only one"
+ ],
+ "S": {
+  "F": [
+   "Family account",
+   ""
+  ],
+  "B": [
+   "Family birth dates",
+   ""
+  ],
+  "Q": [
+   "Quick Release biography",
+   "https://www.quickrelease.co.uk/key-qrians"
+  ],
+  "W": [
+   "War graves entry",
+   "https://astreetnearyou.org/person/166119/Private--Creasy"
+  ],
+  "H": [
+   "Suffolk roll of honour",
+   "https://debenham-ops.org.uk/ui334.htm"
+  ],
+  "D": [
+   "Norwich band history",
+   "https://musicfromtheeastzone.com/bands_artists/ACE_OF_CLUBS_DANCE_BAND__THE.htm"
+  ],
+  "g": [
+   "Gordon’s burial index",
+   "https://www.familysearch.org/ark:/61903/1:1:QVKC-2PL2"
+  ],
+  "m": [
+   "Mabel’s burial index",
+   "https://www.familysearch.org/ark:/61903/1:1:QVKC-2PLG"
+  ],
+  "c1": [
+   "1901 census",
+   "https://www.familysearch.org/ark:/61903/1:1:XSV6-K65"
+  ],
+  "c2": [
+   "1911 census",
+   "https://www.familysearch.org/ark:/61903/1:1:X7G2-DS9"
+  ],
+  "l1": [
+   "1871 census",
+   "https://www.familysearch.org/ark:/61903/1:1:VFNC-2PQ"
+  ],
+  "l2": [
+   "1881 census",
+   "https://www.familysearch.org/ark:/61903/1:1:Q27D-G1NM"
+  ],
+  "l3": [
+   "1901 census",
+   "https://www.familysearch.org/ark:/61903/1:1:XSV6-K6K"
+  ],
+  "l4": [
+   "1911 census",
+   "https://www.familysearch.org/ark:/61903/1:1:X7G2-D9B"
+  ],
+  "w": [
+   "1911 Dereham",
+   "https://www.familysearch.org/ark:/61903/1:1:X7R9-9YJ"
+  ],
+  "n": [
+   "1911 Sutton",
+   "https://www.familysearch.org/ark:/61903/1:1:X7G5-B65"
+  ],
+  "G8XT-7FB": [
+   "FamilySearch G8XT-7FB",
+   "https://ancestors.familysearch.org/en/G8XT-7FB"
+  ],
+  "G25P-BV6": [
+   "FamilySearch G25P-BV6",
+   "https://ancestors.familysearch.org/en/G25P-BV6"
+  ],
+  "G8XT-8ZQ": [
+   "FamilySearch G8XT-8ZQ",
+   "https://ancestors.familysearch.org/en/G8XT-8ZQ"
+  ],
+  "P986-N55": [
+   "FamilySearch P986-N55",
+   "https://ancestors.familysearch.org/en/P986-N55"
+  ],
+  "G8X5-F2Z": [
+   "FamilySearch G8X5-F2Z",
+   "https://ancestors.familysearch.org/en/G8X5-F2Z"
+  ],
+  "G8X5-2WQ": [
+   "FamilySearch G8X5-2WQ",
+   "https://ancestors.familysearch.org/en/G8X5-2WQ"
+  ],
+  "G8XT-F2X": [
+   "FamilySearch G8XT-F2X",
+   "https://ancestors.familysearch.org/en/G8XT-F2X"
+  ],
+  "G8XT-47N": [
+   "FamilySearch G8XT-47N",
+   "https://ancestors.familysearch.org/en/G8XT-47N"
+  ],
+  "MZNK-6KV": [
+   "FamilySearch MZNK-6KV",
+   "https://ancestors.familysearch.org/en/MZNK-6KV"
+  ],
+  "9JN4-WS2": [
+   "FamilySearch 9JN4-WS2",
+   "https://ancestors.familysearch.org/en/9JN4-WS2"
+  ],
+  "G8X5-8DH": [
+   "FamilySearch G8X5-8DH",
+   "https://ancestors.familysearch.org/en/G8X5-8DH"
+  ],
+  "G8X5-DXG": [
+   "FamilySearch G8X5-DXG",
+   "https://ancestors.familysearch.org/en/G8X5-DXG"
+  ],
+  "G8X5-F1Y": [
+   "FamilySearch G8X5-F1Y",
+   "https://ancestors.familysearch.org/en/G8X5-F1Y"
+  ],
+  "G8X5-J6Y": [
+   "FamilySearch G8X5-J6Y",
+   "https://ancestors.familysearch.org/en/G8X5-J6Y"
+  ],
+  "M8YL-CWS": [
+   "FamilySearch M8YL-CWS",
+   "https://ancestors.familysearch.org/en/M8YL-CWS"
+  ],
+  "KC9X-6ZK": [
+   "FamilySearch KC9X-6ZK",
+   "https://ancestors.familysearch.org/en/KC9X-6ZK"
+  ],
+  "K41Q-4LH": [
+   "FamilySearch K41Q-4LH",
+   "https://ancestors.familysearch.org/en/K41Q-4LH"
+  ],
+  "9JN8-XXH": [
+   "FamilySearch 9JN8-XXH",
+   "https://ancestors.familysearch.org/en/9JN8-XXH"
+  ],
+  "LZX9-3P5": [
+   "FamilySearch LZX9-3P5",
+   "https://ancestors.familysearch.org/en/LZX9-3P5"
+  ],
+  "M8YL-C7L": [
+   "FamilySearch M8YL-C7L",
+   "https://ancestors.familysearch.org/en/M8YL-C7L"
+  ],
+  "m44": [
+   "Mary’s baptism",
+   "https://www.familysearch.org/ark:/61903/1:1:JM5F-FFV"
+  ],
+  "e23": [
+   "Eliza’s baptism",
+   "https://www.familysearch.org/ark:/61903/1:1:J71N-JB5"
+  ],
+  "e41": [
+   "Grocer’s household",
+   "https://www.familysearch.org/ark:/61903/1:1:M738-B41"
+  ],
+  "rt81": [
+   "1881 Richard",
+   "https://www.familysearch.org/ark:/61903/1:1:Q27D-G1PX"
+  ],
+  "rt01": [
+   "1901 Richard",
+   "https://www.familysearch.org/ark:/61903/1:1:XSV6-VDV"
+  ],
+  "mt81": [
+   "1881 Mary",
+   "https://www.familysearch.org/ark:/61903/1:1:Q27D-G15Z"
+  ],
+  "mt01": [
+   "1901 Mary",
+   "https://www.familysearch.org/ark:/61903/1:1:XSV6-VDK"
+  ],
+  "mt11": [
+   "1911 Mary",
+   "https://www.familysearch.org/ark:/61903/1:1:X7G2-FWR"
+  ],
+  "mk51": [
+   "1851 Mary Kemp",
+   "https://www.familysearch.org/ark:/61903/1:1:SGRD-NP7"
+  ],
+  "mk61": [
+   "1861 Mary Kemp",
+   "https://www.familysearch.org/ark:/61903/1:1:M78W-35R"
+  ],
+  "k13": [
+   "Samuel’s baptism",
+   "https://www.familysearch.org/ark:/61903/1:1:J7W3-KV4"
+  ],
+  "k41": [
+   "1841 Red House",
+   "https://www.familysearch.org/ark:/61903/1:1:M733-1SZ"
+  ],
+  "k51": [
+   "1851 Pettaugh",
+   "https://www.familysearch.org/ark:/61903/1:1:SGRD-NPQ"
+  ],
+  "l18": [
+   "1818 marriage",
+   "https://www.familysearch.org/ark:/61903/1:1:N28V-YZX"
+  ],
+  "le41": [
+   "1841 Mickfield",
+   "https://www.familysearch.org/ark:/61903/1:1:M738-YQ3"
+  ],
+  "1774a": [
+   "St Andrew’s marriage",
+   "https://www.freereg.org.uk/search_records/68570dcd865574b5db379de8/john-lea-martha-sage-marriage-suffolk-mickfield-1774-11-09"
+  ],
+  "1774b": [
+   "Alternate reading",
+   "https://www.freereg.org.uk/search_records/664caa11f493fd97610f6857/john-lea-martha-saye-marriage-suffolk-mickfield-1774-11-09"
+  ],
+  "1785w": [
+   "William’s baptism",
+   "https://www.freereg.org.uk/search_records/68570d49865574b5db376626/william-lea-william-sage-baptism-suffolk-mickfield-1785-05-20"
+  ],
+  "1787e": [
+   "Edward’s baptism",
+   "https://www.freereg.org.uk/search_records/68570d4a865574b5db37669c/edward-lea-edward-ja-baptism-suffolk-mickfield-1787-05-28"
+  ],
+  "bur": [
+   "Parish burials",
+   "https://www.tabourdeux-ons.org.uk/debenham/Transcriptions/LeaBurials.html"
+  ],
+  "wed": [
+   "Marriage transcript",
+   "https://www.tabourdeux-ons.org.uk/debenham/Transcriptions/LeaMarriages_1754-1837.html"
+  ],
+  "trade": [
+   "Stonham household study",
+   "https://www.tabourdeux-ons.org.uk/debenham/g0/p883.htm"
+  ],
+  "9JN4-W35": [
+   "FamilySearch 9JN4-W35",
+   "https://ancestors.familysearch.org/en/9JN4-W35"
+  ],
+  "MZN3-7MJ": [
+   "FamilySearch MZN3-7MJ",
+   "https://ancestors.familysearch.org/en/MZN3-7MJ"
+  ],
+  "MZF3-G3C": [
+   "FamilySearch MZF3-G3C",
+   "https://ancestors.familysearch.org/en/MZF3-G3C"
+  ],
+  "LV71-FYJ": [
+   "FamilySearch LV71-FYJ",
+   "https://ancestors.familysearch.org/en/LV71-FYJ"
+  ],
+  "MDMT-RS1": [
+   "FamilySearch MDMT-RS1",
+   "https://ancestors.familysearch.org/en/MDMT-RS1"
+  ],
+  "MDMT-R3D": [
+   "FamilySearch MDMT-R3D",
+   "https://ancestors.familysearch.org/en/MDMT-R3D"
+  ],
+  "MDM1-53M": [
+   "FamilySearch MDM1-53M",
+   "https://ancestors.familysearch.org/en/MDM1-53M"
+  ],
+  "MDM1-53X": [
+   "FamilySearch MDM1-53X",
+   "https://ancestors.familysearch.org/en/MDM1-53X"
+  ],
+  "caro": [
+   "1834 baptism · FreeREG",
+   "https://www.freereg.org.uk/search_records/68570d63865574b5db37749b/caroline-lea-baptism-suffolk-mickfield-1834-12-07"
+  ],
+  "pb": [
+   "Paul Brooker · Act 12",
+   "https://paulbrooker.posthaven.com/odyssey-of-y-act-12-l-fgc51036-lineage-arrives-in-norfolk-east-anglia-reginald-john-brooker-1939-ce"
+  ],
+  "scan": [
+   "1911 household image",
+   "https://phaven-prod.s3.amazonaws.com/files/image_part/asset/3455485/oSEPVW7mvZuQ-b-xB3vcgZt3yqE/medium_rg14_11520_0499_03.jpg"
+  ],
+  "hist": [
+   "Paul Brooker · Swanton Morley",
+   "https://paulbrooker.posthaven.com/tag/harris"
+  ],
+  "bax": [
+   "Paul Brooker · Baxter and Hudson",
+   "https://paulbrooker.posthaven.com/the-baxter-hudson-enigma"
+  ],
+  "faithbirth": [
+   "Faith’s birth entry",
+   "https://phaven-prod.s3.amazonaws.com/files/image_part/asset/2141424/T9w2etKJT4NPTkQXlh5UicF4R0Y/medium_faith.JPG"
+  ],
+  "barwed": [
+   "Swanton Morley marriages · 260",
+   "https://www.tinstaafl.co.uk/eandwhmi/norfolk/church%20pages/swanton_morley.htm"
+  ],
+  "barbap": [
+   "Swanton Morley baptisms · 358",
+   "https://tinstaafl.co.uk/nbp/Church_Pages/swanton_morley.htm"
+  ],
+  "dere": [
+   "Dereham baptisms · 465 and 466",
+   "https://tinstaafl.co.uk/nbp/Church_Pages/dereham_east.htm"
+  ],
+  "gr39": [
+   "Gordon S · 1939 Register",
+   "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F6536%2F6536J%2F009%2F05"
+  ],
+  "ma39": [
+   "Mabel M · 1939 Register",
+   "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F6536%2F6536J%2F009%2F04"
+  ],
+  "is39": [
+   "Isaac G · 1939 Register",
+   "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F6510%2F6510F%2F003%2F17"
+  ],
+  "mi39": [
+   "Minnie S · 1939 Register",
+   "https://www.findmypast.co.uk/transcript?id=TNA%2FR39%2F6510%2F6510F%2F003%2F18"
+  ],
+  "sid21": [
+   "1921 · Bramble search",
+   "https://www.findmypast.co.uk/search/results?firstName=Sydney&lastName=Bramble&firstname_variants=true&datasetname=1921+Census+of+England+%26+Wales&sid=117"
+  ],
+  "wat21": [
+   "1921 · Watton search",
+   "https://www.findmypast.co.uk/search/results?lastname=page&datasetname=1921%20census%20of%20england%20%26%20wales&county=norfolk&parishmv=watton&sid=999"
+  ],
+  "census21": [
+   "1921 census index",
+   "https://www.findmypast.co.uk/discover/census-land-and-surveys/census/1921-census-of-england-and-wales"
+  ],
+  "pgb": [
+   "FreeBMD · Page and Chapman",
+   "https://www.freebmd2.org.uk/"
+  ],
+  "fb": [
+   "FreeBMD civil index",
+   "https://www.freebmd2.org.uk/"
+  ],
+  "wo": [
+   "Army service record index · WO 423/1131247",
+   "https://discovery.nationalarchives.gov.uk/results/r?_q=Bramble%201903&_hb=tna"
+  ],
+  "cwgc": [
+   "Norwich civilian war dead",
+   "https://www.cwgc.org/find-records/find-war-dead/casualty-details/3146185/phyllis-mildred-bramble/"
+  ],
+  "gro": [
+   "GRO online index (birth)",
+   "https://www.gro.gov.uk/gro/content/certificates/indexes_search.asp"
+  ],
+  "fc": [
+   "FreeCEN census index",
+   "https://www.freecen.org.uk/"
+  ]
+ },
+ "gens": [
+  "",
+  "George and Thomas",
+  "Parents",
+  "Grandparents and their siblings",
+  "Great-grandparents and their siblings",
+  "2× great-grandparents",
+  "3× great-grandparents",
+  "4× great-grandparents",
+  "5× great-grandparents",
+  "6× great-grandparents",
+  "7× great-grandparents",
+  "8× great-grandparents",
+  "9× great-grandparents"
+ ],
+ "intro": "Twelve generations under study. The proposed Howard and Brooker branch reaches a reported marriage in 1701 in Swanton Morley. The link through Winifred and several earlier steps remain unverified. Reviewed in December 2026 against the civil registration index. The maternal Bramble and Page branches were the focus.",
+ "guide": "Family indicates a family-confirmed relationship. Census means a household supports that link. Likely and Possible mark inferences. Open marks an unidentified person. Earlier branches depend on the proposed great-grandparent links. Dates marked c. are approximate. Index districts identify registrations, not necessarily the exact event location.",
+ "notes": "The family supplied the birth dates and immediate family relationships. FamilySearch profiles are contributed trees. Census and burial links lead to transcriptions and may require a free account. Birth certificates for Raymond, Sheila and Beryl and the 1953 Bramble marriage certificate would test the most important gaps. No occupation or newspaper story is assigned solely from a shared name. December 2026 · The civil index was searched again at FreeBMD for Bramble, Page and Chapman, and the National Archives catalogue for Bramble service records. Gordon’s identity is now secure. The Sydney and Mabel link is weaker than before, and the Page and Chapman grandparents remain unidentified.",
+ "reg": "Registration year and quarter, event, district, volume and page. Q1 begins in January, Q2 in April, Q3 in July and Q4 in October. The last surname on a birth entry is the mother’s maiden name when available. Some FreeBMD entries have only one transcription.",
+ "events": [
+  [
+   "1701",
+   "Swanton Morley",
+   "The oldest proposed marriage",
+   "Paul Brooker reports that Francis Harris married Thomasin here. Her surname and the descent to Sheila still need verification.",
+   "3064 3065"
+  ],
+  [
+   "9 Nov 1774",
+   "Mickfield",
+   "A marriage by mark",
+   "John and Martha’s parish entry says one witness signed. The couple and the other witness made marks.",
+   "284 285"
+  ],
+  [
+   "20 May 1785",
+   "Mickfield",
+   "A sibling helps resolve a surname",
+   "William’s baptism gives Martha’s surname as Sage, supporting one of two readings of the marriage.",
+   "284 285"
+  ],
+  [
+   "28 May 1787",
+   "Mickfield",
+   "An uncertain link",
+   "Edward’s baptism names John and Martha. The mother’s surname is incomplete and Edward’s later age is uncertain.",
+   "142 284 285"
+  ],
+  [
+   "11 May 1803",
+   "Stonham Aspal",
+   "Two burials on one day",
+   "The register lists Martha and William Lea. Their kinship and the identification of Martha remain open.",
+   "285"
+  ],
+  [
+   "19 Jan 1813",
+   "Pettaugh",
+   "Samuel’s baptism",
+   "William and Deborah appear as Samuel Kemp’s parents.",
+   "70 140 141"
+  ],
+  [
+   "2 Feb 1818",
+   "Stonham Aspal",
+   "The Lea and Bridwell wedding",
+   "A local transcript agrees with the marriage index on the names and date.",
+   "142 143"
+  ],
+  [
+   "24 May 1818",
+   "Sutton",
+   "William and Dianna",
+   "The Gooch and Hines profiles cite a marriage in Sutton in the same year as the Lea wedding.",
+   "78 79"
+  ],
+  [
+   "19 Oct 1823",
+   "Stonham Aspal",
+   "Eliza’s baptism",
+   "Eliza’s entry records both her September birth and October baptism.",
+   "71"
+  ],
+  [
+   "6 Dec 1825",
+   "Swanton Morley",
+   "A widower remarries",
+   "The parish transcript pairs James Barber and Jemima Harris. Their daughter Harriet’s baptism the next July records James as a labourer.",
+   "190 191 95"
+  ],
+  [
+   "7 Dec 1834",
+   "Mickfield",
+   "A father’s occupation",
+   "At Caroline’s baptism, the parish clerk recorded Edward Lea as a labourer. The names Edward and Hannah and the village match the household found seven years later.",
+   "142 143"
+  ],
+  [
+   "1841",
+   "Pettaugh",
+   "Red House and Hill House",
+   "The Kemp and Creasy households appear separately in the parish long before their descendants’ proposed connection.",
+   "70 32"
+  ],
+  [
+   "13 Oct 1844",
+   "Mickfield",
+   "Mary’s baptism",
+   "The entry names both parents. Linking Mary to the later Theobald household remains a separate question.",
+   "35 70 71"
+  ],
+  [
+   "8 Jan 1846",
+   "Gressenhall",
+   "William’s workhouse birth",
+   "Paul Brooker reports that William’s birth certificate names Eliza Baxter as his mother.",
+   "46 93"
+  ],
+  [
+   "23 Aug 1846",
+   "Kenton",
+   "A later wedding",
+   "The family profiles date Samuel and Eliza’s marriage nearly two years after Mary’s baptism.",
+   "70 71"
+  ],
+  [
+   "1851",
+   "Barham",
+   "A birthplace clue",
+   "The Pettaugh census lists Barham as Mary Kemp’s birthplace. It recurs in Mary Theobald’s later entries.",
+   "35"
+  ],
+  [
+   "1871",
+   "Framsden",
+   "Creacey in the census",
+   "Lionel’s parents appear as John and Sophia. A decade later their surname is indexed as Creasey.",
+   "16 32 33"
+  ],
+  [
+   "1881",
+   "Helmingham",
+   "Ada at home",
+   "Ada Theobald appears with Richard and Mary before her own marriage.",
+   "17 34 35"
+  ],
+  [
+   "1882 Q3",
+   "Henstead",
+   "Isaac Page marries Amelia Rudd",
+   "The register page carries these two names and no others, which fixes the pairing. Henstead adjoins Loddon, where their probable son Isaac George was registered six years later.",
+   "14"
+  ],
+  [
+   "1885 Q3",
+   "Loddon",
+   "Rosetta Rudd Page",
+   "A daughter registered at Loddon with the maternal surname Rudd, carrying it as a middle name. She is the strongest sign that the Henstead couple settled in the Loddon district.",
+   "14"
+  ],
+  [
+   "1888 Q1",
+   "Loddon",
+   "A Rudd mother",
+   "Isaac George Page’s birth was registered at Loddon with Rudd as his mother’s maiden surname, a generation beyond anything previously recorded on this line.",
+   "14"
+  ],
+  [
+   "1896 Q3",
+   "Aylsham",
+   "William Chapman marries Edith Rudd",
+   "One of two Chapman and Rudd marriages at Aylsham. Minnie Sarah was registered nine months later, which fits this couple better than the 1893 one, without proving it.",
+   "15"
+  ],
+  [
+   "1897 Q2",
+   "Aylsham",
+   "A second Rudd mother",
+   "Minnie Sarah Chapman’s birth at Aylsham carries the same maternal surname, Rudd. Whether the two families touch is unresolved.",
+   "15"
+  ],
+  [
+   "1901",
+   "Pettaugh",
+   "Two young brothers",
+   "The household includes Frederick and the older boy recorded as Leonel.",
+   "8 8L 16 17"
+  ],
+  [
+   "1903 Q2",
+   "Marylebone",
+   "A birthday that matches",
+   "The only Sydney Augustine Bramble birth in the index falls in the quarter that fits the 6 May 1903 given on the 1969 death entry.",
+   "12"
+  ],
+  [
+   "1911",
+   "Coddenham",
+   "A second census",
+   "Frederick James and Lionel William appear together again. Their surname is now written Creasey.",
+   "8 8L"
+  ],
+  [
+   "1911",
+   "Sutton",
+   "The Cage household",
+   "Nellie lived with Charles and Eliza Ann and six other named household members.",
+   "9 18 19"
+  ],
+  [
+   "1911",
+   "East Dereham",
+   "Winifred’s middle name",
+   "The census shows Winifred Hayes Brooker. The match to Sheila’s mother needs confirmation.",
+   "11 22 23"
+  ],
+  [
+   "19 Apr 1918",
+   "Chocques",
+   "A private aged 21",
+   "The soldier’s parents and home village match the Coddenham family. The cemetery reference is III. C. 31. This is his burial site.",
+   "8L"
+  ],
+  [
+   "1924 Q4",
+   "Hampstead",
+   "Possible Bramble marriage",
+   "The marriage registration names Sydney A Bramble and Mabel M Smith. Their link to Gordon is provisional.",
+   "12 13"
+  ],
+  [
+   "1925 Q1",
+   "Woodbridge",
+   "Two Suffolk branches meet",
+   "Frederick J Creasy and Nelly F Cage share a marriage entry in the Woodbridge district.",
+   "8 9"
+  ],
+  [
+   "1926 Q1",
+   "Andover",
+   "A birth candidate",
+   "Gordon S Bramble’s birth registration lists Smith. The match with Norwich needs more evidence.",
+   "6"
+  ],
+  [
+   "1932 Q3",
+   "Forehoe",
+   "Possible twins",
+   "Raymond and Joycelyn share a registration page and maternal surname. Forehoe was a district, so no precise point is shown.",
+   "4 4J"
+  ],
+  [
+   "1934 and 1937",
+   "Norwich",
+   "Two grandmothers",
+   "Beryl’s and Sheila’s birth registrations give the maternal surnames Chapman and Brooker respectively.",
+   "7 5"
+  ],
+  [
+   "1934 Q4",
+   "Norwich",
+   "A Bramble household already in the city",
+   "Harold J Bramble married Phyllis M Bloomfield in Norwich. She was killed in the raid of 30 July 1940 at Horns Lane. This family is not Gordon’s, but it shows Bramble was an established Norfolk name.",
+   "6"
+  ],
+  [
+   "1934 Q4",
+   "Norwich",
+   "Beryl Jean",
+   "The General Register Office index gives Beryl her full name for the first time: Beryl Jean Page, Norwich 4b 160, mother’s maiden surname Chapman.",
+   "7"
+  ],
+  [
+   "1939",
+   "Norwich",
+   "Two consecutive Bramble entries",
+   "The 1939 Register index places Mabel M and Gordon S Bramble at the same address. Their relationship is still unconfirmed.",
+   "6 13"
+  ],
+  [
+   "1952 and 1958",
+   "Norwich",
+   "The Page couple’s deaths",
+   "Isaac G Page died in 1952 aged 64 and Minnie S Page in 1958 aged 60. The ages fit the 1888 Loddon birth and the 1897 Aylsham birth.",
+   "14 15"
+  ],
+  [
+   "1953 and 1955",
+   "Norwich",
+   "Two marriages",
+   "Both pairs of grandparents registered their marriages in Norwich two years apart.",
+   "6 7 4 5"
+  ],
+  [
+   "27–28 Jul 1959",
+   "Thorpe St Andrew",
+   "Two burial records",
+   "Gordon and Mabel died on consecutive days. Both indexes name this burial locality. They do not establish a shared cause.",
+   "6 13"
+  ],
+  [
+   "1959 Q3",
+   "Battle",
+   "A remarriage that does not fit",
+   "Sidney A Bramble married Ivy Longley in the same quarter that Mabel M Bramble died in Acle. The timing argues against reading Mabel as his widow.",
+   "12 13"
+  ],
+  [
+   "2017",
+   "Michigan",
+   "Across the Atlantic",
+   "George moved to Michigan to help start Quick Release’s US business. Only the state is established.",
+   "1"
+  ],
+  [
+   "Today",
+   "Chicago",
+   "The next chapter",
+   "George now lives in Chicago. The map shows only the city.",
+   "1"
+  ]
+ ],
+ "chapters": [
+  [
+   "A mark in the register",
+   "In Mickfield in 1774, John Lea and Martha signed their marriage entry with marks. Eleven years later, a baptism gives us something the wedding entry leaves unclear, Martha’s surname, Sage. Whether their son Edward was the labourer in Caroline’s baptism is still an open question.",
+   "284 285 142"
+  ],
+  [
+   "Two jobs in one cottage",
+   "The 1911 census puts Robert Hayes and Faith Brooker under one roof at Northall Green. He worked on the farm. She kept house. The clue connecting them to this tree is an eight-month-old girl, Winifred Hayes Brooker. The 1933 marriage certificate could help establish whether she became Sheila’s mother.",
+   "22 23 11"
+  ],
+  [
+   "Two brothers in Coddenham",
+   "In 1911, Lionel William and Frederick James appear together under the spelling Creasey. Seven years later a private with Lionel’s name and matching parents died in France. Frederick’s likely marriage entry turns up in Woodbridge in 1925, alongside Nelly F Cage.",
+   "8L 8 9"
+  ],
+  [
+   "One Gordon in the whole index",
+   "Searching the England and Wales index for Gordon Bramble across forty five years returns three entries and no more. A birth at Andover in 1926, a marriage in Norwich in 1953 and a death in Norwich in 1959 aged thirty three. They have to be the same man. So Karen’s father was registered in Hampshire and came to Norfolk later, which rules out the long established Bramble families of Aylsham and Yarmouth. What carried him there is still unknown.",
+   "6 12 13"
+  ],
+  [
+   "From Britain to Michigan",
+   "George joined Quick Release in Britain after university. In 2017 he moved to Michigan to help launch the US business. The family story now reaches Chicago.",
+   "1"
+  ],
+  [
+   "Two mothers named Rudd",
+   "Searching the General Register Office index rather than the volunteer transcripts added a maternal surname to both halves of the Norfolk lead. Isaac George Page, born at Loddon in 1888, and Minnie Sarah Chapman, born at Aylsham in 1897, each had a mother born Rudd. If this couple are Beryl’s parents, the tree gains a generation on both sides at once. The same search closed a door elsewhere: Sydney Augustine Bramble’s 1903 Marylebone registration carries no maternal surname at all, so his parents cannot be reached through the index. Beryl’s own entry gave up her middle name, Jean, and nothing more. Her father’s name is written only on the certificate.",
+   "7 12 14 15"
+  ],
+  [
+   "The Rudds of Henstead and Aylsham",
+   "Chasing the two Rudd mothers cost nothing and moved one line and not the other. On the Page side the marriage is now certain in itself: Isaac Page married Amelia Rudd at Henstead in 1882, on a register page that carries no other names, and a daughter, Rosetta Rudd Page, was registered at Loddon in 1885 with Rudd carried as her middle name. Isaac George followed at Loddon in 1888, the only Norfolk Page birth with a Rudd mother in those years. On the Chapman side the trail forks. Two Chapman men married Rudd women at Aylsham, Frank Kendall in 1893 and William in 1896, and Minnie Sarah, born there in 1897, could belong to either. Only a census household will say which, and the free transcripts do not cover Norfolk. Every step of this still hangs on Isaac and Minnie being Beryl’s parents, which no record has yet shown.",
+   "7 14 15"
+  ]
+ ]
+}
