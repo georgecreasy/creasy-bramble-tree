@@ -2301,17 +2301,20 @@
    "id": "29",
    "name": "Amelia Rudd",
    "dates": "1858 – 1943",
-   "status": "Likely",
+   "status": "Family",
    "facts": [
     "Isaac George’s mother, married at Rockland St Mary in 1882 on the chart and registered at Henstead in the third quarter of that year in the index, where the register page carries only her name and her husband’s.",
     "The chart names eight children: Kate 1883, Rossetta Rudd 1885, Isaac G 1888, Eliza 1891, Edward 1893, Beatrice and Russel both 1895 and both dying that year, and Patricia 1901 who died in 1909. Rosetta Rudd Page was found here in the index before the chart was supplied, which is a useful check on both.",
-    "The draft names her parents, Edward Rudd and Maria Reeve, and gives Patricia’s death as 1906 where the framed chart gives 1909. The two family documents disagree and neither has been checked. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "The draft names her parents, Edward Rudd and Maria Reeve, and gives Patricia’s death as 1906 where the framed chart gives 1909. The two family documents disagree and neither has been checked. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Her baptism at Rockland St Mary on 4 November 1860 names her father as Edward Rudd, labourer, and her mother as Maria. That confirms the draft’s parents and gives Edward an occupation. She married at that same church in 1882. The draft’s birth year of 1858 and this 1860 baptism need not conflict, since children were often baptised late."
    ],
    "src": [
     "chart",
     "45",
     "46",
-    "draft"
+    "draft",
+    "67",
+    "reg"
    ],
    "partner": "28",
    "parents": [
@@ -2369,20 +2372,23 @@
   },
   "31": {
    "id": "31",
-   "name": "Edith Rudd",
+   "name": "Edith Elizabeth Rudd",
    "dates": "1876 – 1958",
-   "status": "Likely",
+   "status": "Family",
    "facts": [
     "Minnie’s mother, married to William Chapman at Hackford in 1896.",
     "The chart names seven children: Ethel 1895, Minnie 1897, Willie 1902, Cecil 1904, Stanley 1905, Elsie 1907 and Kathleen 1909. Ethel is dated a year before the marriage, which the chart does not explain.",
     "Her daughter Minnie’s birth entry carries Rudd as the maternal surname, which matches.",
-    "The draft names her parents, Walter Rudd, born 1855 and died 1921, and Sarah Coe. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "The draft names her parents, Walter Rudd, born 1855 and died 1921, and Sarah Coe. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Her baptism at Hackford All Saints on 23 July 1876 names her father as Walter Rudd, labourer, and her mother as Sarah, confirming the draft. It also gives her full name as Edith Elizabeth. She married William Chapman in that same parish twenty years later."
    ],
    "src": [
     "chart",
     "48",
     "44",
-    "draft"
+    "draft",
+    "68",
+    "reg"
    ],
    "partner": "30",
    "parents": [
@@ -2522,15 +2528,20 @@
    "id": "56",
    "name": "Isaac Page",
    "dates": "1826 – 1898",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the framed chart, married to Sarah Rust at Haveringland in 1848. The death year is indistinct on the original. Not yet checked against any record.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
-    "The draft gives his death clearly as 1898, where the framed chart’s figure was indistinct and was read here as a doubtful 1859. 1898 is also the more coherent reading: his wife Sarah Rust died in 1896. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "The draft gives his death clearly as 1898, where the framed chart’s figure was indistinct and was read here as a doubtful 1859. 1898 is also the more coherent reading: his wife Sarah Rust died in 1896. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "The marriage on the chart is confirmed. Isaac Page married Sarah Rust at Haveringland St Peter on 10 November 1848.",
+    "His baptism at Saxlingham Nethergate on 22 January 1826 names his father as William Page, farmer, and his mother as Mary. That ties him to William Page and Mary Cockerill, who married in that same church ten years earlier, and confirms the chart’s line."
    ],
    "src": [
     "chart",
-    "draft"
+    "draft",
+    "63",
+    "66",
+    "reg"
    ],
    "partner": "57",
    "parents": [
@@ -2556,13 +2567,16 @@
    "id": "57",
    "name": "Sarah Rust",
    "dates": "1828 – 1896",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the framed chart, married to Isaac Page at Haveringland in 1848. Her surname passed to her son as a middle name, which is why his box on the chart reads Rust. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "Her marriage to Isaac Page at Haveringland on 10 November 1848 is in the parish register, as the chart has it. Her surname is the Rust that reappears as a middle name in her son Isaac John Rust Page."
    ],
    "src": [
-    "chart"
+    "chart",
+    "63",
+    "reg"
    ],
    "partner": "56",
    "parents": [],
@@ -2757,13 +2771,20 @@
    "id": "112",
    "name": "William Page",
    "dates": "1778 – 1857",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the framed chart, married to Mary Cockerill at Saxlingham in 1816. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "The marriage on the chart is confirmed. William Page married Mary Cockerill at Saxlingham Nethergate St Mary on 17 April 1816.",
+    "His son Isaac’s baptism there in 1826 records him as a farmer. That is the first occupation in this line taken from a record rather than from family memory.",
+    "His own baptism at the same church on 29 May 1777 names his father as Isaac Page and his mother as Alice. The chart’s birth year of 1778 is a year out."
    ],
    "src": [
-    "chart"
+    "chart",
+    "62",
+    "66",
+    "69",
+    "reg"
    ],
    "partner": "113",
    "parents": [
@@ -2783,19 +2804,22 @@
      "56"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Farmer, recorded at his son’s baptism at Saxlingham Nethergate in 1826."
   },
   "113": {
    "id": "113",
    "name": "Mary Cockerill",
    "dates": "1787 – 1830",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the framed chart, married to William Page at Saxlingham in 1816. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "Her marriage to William Page at Saxlingham Nethergate on 17 April 1816 is in the parish register, exactly as the chart has it."
    ],
    "src": [
-    "chart"
+    "chart",
+    "62",
+    "reg"
    ],
    "partner": "112",
    "parents": [],
@@ -2814,13 +2838,16 @@
    "id": "120",
    "name": "Henry Chapman",
    "dates": "b. 1808",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the framed chart, married to Ann Hudson at Whitwell in 1831. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "The marriage on the chart is confirmed by the register. Henry Chapman married Anne Hudson at Whitwell St Michael on 24 November 1831, entry 56. Both were of Whitwell, he a bachelor and she a spinster, married by banns. Anne could not write and signed with a mark. The witnesses were John Hudson, almost certainly her father or brother, and Maria F·, with H Bishop noted as a further witness."
    ],
    "src": [
-    "chart"
+    "chart",
+    "61",
+    "reg"
    ],
    "partner": "121",
    "parents": [],
@@ -2839,13 +2866,18 @@
    "id": "121",
    "name": "Ann Hudson",
    "dates": "b. 1801",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the framed chart, married to Henry Chapman at Whitwell in 1831. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "Her marriage to Henry Chapman at Whitwell on 24 November 1831 is in the parish register. She was a spinster of Whitwell and signed with a mark, so she could not write. A John Hudson witnessed the marriage.",
+    "Her own baptism has not been found. One family fits the place exactly: Edmund Hudson and Hannah Constable of Hackford with Whitwell, who baptised Robert in 1791, Elizabeth in 1795, Philip in 1797 and Hannah in 1803, with a gap at 1801 where she would sit. That is suggestive and no more. No Ann or Anne Hudson was baptised at Whitwell or Hackford around 1801, so they are not recorded here as her parents."
    ],
    "src": [
-    "chart"
+    "chart",
+    "61",
+    "73",
+    "reg"
    ],
    "partner": "120",
    "parents": [],
@@ -2976,13 +3008,17 @@
    "id": "224",
    "name": "Isaac Page",
    "dates": "1746 – 1830",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "The oldest Page on the framed chart, partner of Sarah Hopus. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "His marriage is recorded as Isaac Page to Alice Sayer at Newton Flotman St Mary on 24 February 1775, and his son William’s baptism at Saxlingham Nethergate in 1777 names the mother as Alice. The chart’s Sarah Hopus appears to be an error."
    ],
    "src": [
-    "chart"
+    "chart",
+    "69",
+    "70",
+    "reg"
    ],
    "partner": "225",
    "parents": [],
@@ -2999,15 +3035,18 @@
   },
   "225": {
    "id": "225",
-   "name": "Sarah Hopus",
-   "dates": "b. 1750",
-   "status": "Possible",
+   "name": "Alice Sayer",
+   "dates": "m. 1775",
+   "status": "Likely",
    "facts": [
-    "The oldest Page wife on the framed chart. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "The chart calls Isaac Page’s wife Sarah Hopus. The registers say otherwise, and the chart is wrong here.",
+    "Their son William Page was baptised at Saxlingham Nethergate on 29 May 1777 to Isaac Page and a mother named Alice, not Sarah. The only Isaac Page marriage recorded anywhere in Norfolk between 1765 and 1780 is to Alice Sayer, at Newton Flotman St Mary on 24 February 1775 — two years before that baptism.",
+    "The name Hopus is the other half of the evidence. It returns nothing at all in Norfolk across a century and a half of baptisms, and neither does Hopes. It is not a Norfolk surname, and looks like a misreading or a mishearing passed down the family."
    ],
    "src": [
-    "chart"
+    "69",
+    "70",
+    "reg"
    ],
    "partner": "224",
    "parents": [],
@@ -3325,14 +3364,19 @@
    "id": "58",
    "name": "Edward Rudd",
    "dates": "1827 – 1886",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "Amelia’s father on the working draft, married to Maria Reeve. Not yet checked against any record.",
     "A question worth testing: Walter Rudd, born 1855, who is Edith Rudd’s father on the same draft, falls in the right range to be Edward’s son. If he were, Amelia and Walter would be brother and sister, which would make Isaac George Page and Edith Rudd first cousins, and Beryl’s parents cousins once removed. The draft draws no line between them and nothing here supports it yet. It is a hypothesis, not a finding.",
-    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Confirmed as Amelia’s father by her baptism at Rockland St Mary in 1860, which records him as a labourer.",
+    "The hypothesis that Walter Rudd was his son, which would have made Beryl’s parents cousins once removed, is wrong. The Walter Rudd baptised in 1857 was the son of Alfred Rudd and Mary Ann, at Whitwell, a different parish and a different father. The two Rudd lines are not joined here."
    ],
    "src": [
-    "draft"
+    "draft",
+    "67",
+    "71",
+    "reg"
    ],
    "partner": "59",
    "parents": [
@@ -3352,7 +3396,7 @@
      "29"
     ]
    },
-   "job": "Unknown. Neither chart records occupations."
+   "job": "Labourer, recorded at his daughter’s baptism at Rockland St Mary in 1860."
   },
   "59": {
    "id": "59",
@@ -3361,10 +3405,15 @@
    "status": "Possible",
    "facts": [
     "Amelia’s mother on the working draft. The forename is written small and could be Maria or Marin; Maria is the likelier reading. Not yet checked against any record.",
-    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Confirmed as Amelia’s mother, by forename only, at her baptism at Rockland St Mary in 1860.",
+    "Her surname is unsettled. The draft reads Reeve, but no Edward Rudd and Maria Reeve marriage is recorded in Norfolk. What is recorded is Edward Rudd and Maria Brewer at Rockland St Mary on 15 May 1848 — the right parish, the right forename and the right date. Brewer may be her maiden name, or a first husband’s. The draft’s Reeve is kept here as the name the family gave, flagged as unconfirmed."
    ],
    "src": [
-    "draft"
+    "draft",
+    "67",
+    "72",
+    "reg"
    ],
    "partner": "58",
    "parents": [],
@@ -3381,15 +3430,18 @@
   },
   "116": {
    "id": "116",
-   "name": "Thomas Rudd",
+   "name": "Thomas Rogers Rudd",
    "dates": "b. 1777",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "Edward Rudd’s father on the working draft, partner of Ann Warnes. The oldest Rudd recorded. Not yet checked.",
-    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Confirmed, with a fuller name. Thomas Rogers Rudd married Ann Warnes at Surlingham St Mary on 5 November 1804. The draft gives only Thomas Rudd; the register adds Rogers."
    ],
    "src": [
-    "draft"
+    "draft",
+    "65",
+    "reg"
    ],
    "partner": "117",
    "parents": [],
@@ -3408,13 +3460,16 @@
    "id": "117",
    "name": "Ann Warnes",
    "dates": "1782 – 1841",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "Edward Rudd’s mother on the working draft. The birth year is faint and could be 1782 or 1787. Not yet checked.",
-    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Confirmed. She married Thomas Rogers Rudd at Surlingham St Mary on 5 November 1804, which fits the draft’s birth year of about 1782."
    ],
    "src": [
-    "draft"
+    "draft",
+    "65",
+    "reg"
    ],
    "partner": "116",
    "parents": [],
@@ -3433,13 +3488,19 @@
    "id": "62",
    "name": "Walter Rudd",
    "dates": "1855 – 1921",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "Edith’s father on the working draft, married to Sarah Coe. Not yet checked against any record. See Edward Rudd for the untested possibility that Walter was Edward’s son and Amelia’s brother.",
-    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Confirmed. Walter Rudd married Sarah Coe at Booton St Michael the Archangel on 12 October 1875, and their daughter Edith was baptised at Hackford nine months later, where he is recorded as a labourer.",
+    "A Walter Rudd was baptised at Whitwell on 16 May 1857, son of Alfred Rudd, labourer, and Mary Ann. The parish and the age both fit, and it is probably him, but nothing yet proves it is the same man, so Alfred and Mary Ann are not recorded here as his parents."
    ],
    "src": [
-    "draft"
+    "draft",
+    "64",
+    "68",
+    "71",
+    "reg"
    ],
    "partner": "63",
    "parents": [],
@@ -3452,19 +3513,23 @@
      "31"
     ]
    },
-   "job": "Unknown. Neither chart records occupations."
+   "job": "Labourer, recorded at his daughter’s baptism at Hackford in 1876."
   },
   "63": {
    "id": "63",
    "name": "Sarah Coe",
    "dates": "1858 – 1957",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "Edith’s mother on the working draft. The dates as written would make her 99 and would make her 18 when Edith was born in 1876. Neither is impossible, but neither is checked.",
-    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
+    "Confirmed. She married Walter Rudd at Booton on 12 October 1875 and is named as the mother at Edith’s baptism the following year."
    ],
    "src": [
-    "draft"
+    "draft",
+    "64",
+    "68",
+    "reg"
    ],
    "partner": "62",
    "parents": [],
@@ -3540,7 +3605,20 @@
   "1912–1935 · Page marriages with a Chapman spouse across the whole of Norfolk · only two, John L Page and Elizabeth Chapman at Wayland in 1916 and Isaac G Page and Minnie Chapman at Yarmouth in 1919",
   "1919–1933 · Page births with the maternal surname Chapman · none registered anywhere in Norfolk, so Beryl has no indexed sibling",
   "2009 · Descendant text tree of Samuel Creasy, printed 19 August 2009 · a family compilation naming dates, churches and register offices, with no sources attached to any entry",
-  "1866 Q3 · Robert Chapman and Eliza Allen · marriage · Aylsham 4b 140 · the register page carries these two names only, which settles the surname the two family charts disagree on"
+  "1866 Q3 · Robert Chapman and Eliza Allen · marriage · Aylsham 4b 140 · the register page carries these two names only, which settles the surname the two family charts disagree on",
+  "1831 · 24 Nov · Henry Chapman and Anne Hudson · marriage · Whitwell St Michael, Norfolk, entry 56 · both of Whitwell, bachelor and spinster, by banns · she signed with a mark · witnesses John Hudson and Maria F·, with H Bishop · parish register",
+  "1816 · 17 Apr · William Page and Mary Cockerill · marriage · Saxlingham Nethergate St Mary, Norfolk · parish register",
+  "1848 · 10 Nov · Isaac Page and Sarah Rust · marriage · Haveringland St Peter, Norfolk · parish register",
+  "1875 · 12 Oct · Walter Rudd and Sarah Coe · marriage · Booton St Michael the Archangel, Norfolk · parish register",
+  "1804 · 5 Nov · Thomas Rogers Rudd and Ann Warnes · marriage · Surlingham St Mary, Norfolk · parish register",
+  "1826 · 22 Jan · Isaac Page · baptism · Saxlingham Nethergate St Mary, Norfolk · father William Page, farmer; mother Mary · parish register",
+  "1860 · 4 Nov · Amelia Rudd · baptism · Rockland St Mary, Norfolk · father Edward Rudd, labourer; mother Maria · parish register",
+  "1876 · 23 Jul · Edith Elizabeth Rudd · baptism · Hackford (Eynesford) All Saints, Norfolk · father Walter Rudd, labourer; mother Sarah · parish register",
+  "1777 · 29 May · William Page · baptism · Saxlingham Nethergate St Mary, Norfolk · father Isaac Page; mother Alice · parish register",
+  "1775 · 24 Feb · Isaac Page and Alice Sayer · marriage · Newton Flotman St Mary, Norfolk · the only Isaac Page marriage recorded in Norfolk 1765–1780 · archdeacon’s transcript",
+  "1857 · 16 May · Walter Rudd · baptism · Whitwell St Michael, Norfolk · father Alfred Rudd, labourer; mother Mary Ann · parish register",
+  "1848 · 15 May · Edward Rudd and Maria Brewer · marriage · Rockland St Mary, Norfolk · the parish where Amelia Rudd was baptised and later married · parish register",
+  "1791–1803 · Edmund Hudson and Hannah Constable of Hackford with Whitwell · baptisms of Robert 1791, Elizabeth 1795, Philip 1797 and Hannah 1803 · Whitwell St Michael, Norfolk · archdeacon’s transcripts"
  ],
  "S": {
   "F": [
@@ -3910,6 +3988,10 @@
   "draft": [
    "Handwritten working draft of the Page and Chapman chart",
    ""
+  ],
+  "reg": [
+   "FreeREG parish register transcripts",
+   "https://www.freereg.org.uk"
   ]
  },
  "gens": [
@@ -3947,6 +4029,13 @@
    "284 285"
   ],
   [
+   "1775",
+   "Newton Flotman, Norfolk",
+   "A name the family lost",
+   "Isaac Page married Alice Sayer. The family chart calls his wife Sarah Hopus, a surname that appears nowhere in Norfolk. Their son William’s baptism names his mother as Alice, and this is the only Isaac Page marriage in the county in those years.",
+   "224 225"
+  ],
+  [
    "20 May 1785",
    "Mickfield",
    "A sibling helps resolve a surname",
@@ -3982,6 +4071,13 @@
    "112 113"
   ],
   [
+   "1816 · 17 Apr",
+   "Saxlingham Nethergate, Norfolk",
+   "Page and Cockerill",
+   "William Page married Mary Cockerill, exactly as the family chart records. Their son Isaac was baptised in the same church ten years later, his father entered as a farmer.",
+   "112 113"
+  ],
+  [
    "2 Feb 1818",
    "Stonham Aspal",
    "The Lea and Bridwell wedding",
@@ -4008,6 +4104,13 @@
    "A widower remarries",
    "The parish transcript pairs James Barber and Jemima Harris. Their daughter Harriet’s baptism the next July records James as a labourer.",
    "190 191 95"
+  ],
+  [
+   "1831 · 24 Nov",
+   "Whitwell, Norfolk",
+   "Married by banns, signed with a mark",
+   "Henry Chapman married Anne Hudson at St Michael’s, both of the parish. Anne could not write and made her mark. A John Hudson stood witness.",
+   "120 121"
   ],
   [
    "7 Dec 1834",
@@ -4045,10 +4148,10 @@
    "70 71"
   ],
   [
-   "1848",
+   "1848 · 10 Nov",
    "Haveringland, Norfolk",
    "Page and Rust",
-   "Isaac Page married Sarah Rust. Their son carried his mother’s surname as a middle name, which is why the chart labels his box Rust.",
+   "Isaac Page married Sarah Rust at St Peter’s, exactly as the family chart records. Her surname came down to their son as a middle name, Isaac John Rust Page.",
    "56 57"
   ],
   [
@@ -4071,6 +4174,13 @@
    "Creacey in the census",
    "Lionel’s parents appear as John and Sophia. A decade later their surname is indexed as Creasey.",
    "16 32 33"
+  ],
+  [
+   "1875 · 12 Oct",
+   "Booton, Norfolk",
+   "Rudd and Coe",
+   "Walter Rudd married Sarah Coe. Their daughter Edith Elizabeth was baptised at Hackford the next summer, and married William Chapman in that church in 1896.",
+   "62 63"
   ],
   [
    "1881",

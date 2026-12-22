@@ -1,7 +1,7 @@
 # Creasy & Bramble · Family archive
 
 An interactive family history for the Creasy, Howard, Bramble, Page and Chapman
-lines of Norfolk and East Anglia. Twelve generations, 106 named people, and a
+lines of Norfolk and East Anglia. Twelve generations, 108 named people, and a
 register reference behind every claim that has one.
 
 **Live site:** see the repository's Pages URL.

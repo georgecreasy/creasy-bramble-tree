@@ -62,9 +62,16 @@ function timeline(){
  view.innerHTML='<h2>Family timeline</h2>'+rows.join('')
 }
 function work(){
- let found=['186','190','142','22','23','8L','1'],leads=['46','47','93','71','6']
- view.innerHTML='<h2>Working lives</h2><p>Seven documented roles. Some family connections are still provisional.</p>'+[found,leads].map((list,i)=>(i?'<h3>Unconfirmed leads</h3>':'')+list.map(k=>'<button class="glass job" data-person="'+k+'"><small>Generation '+P[k].gen+' · '+P[k].status+'</small><h3>'+P[k].name+' ↗</h3>'+P[k].job+'</button>').join('')).join('')+'<h3>Still to identify</h3><div class=quick>'+people.filter(x=>!found.includes(x.id)&&!leads.includes(x.id)).map(x=>'<button class=pill data-person="'+x.id+'">'+esc(x.name)+'</button>').join('')+'</div>'
+ // Derived from the data, so a newly sourced occupation appears here without a code change.
+ const has=k=>P[k].job&&!/^Unknown/i.test(P[k].job)
+ const hearsay=k=>/^Possible/i.test(P[k].job)||/family history describes|reported in the family/i.test(P[k].job)
+ const ids=Object.keys(P).filter(has).sort((a,b)=>P[a].gen-P[b].gen||P[a].name.localeCompare(P[b].name))
+ let found=ids.filter(k=>!hearsay(k)),leads=ids.filter(hearsay)
+ const n=found.length,words='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ')
+ const count=(n<words.length?words[n]:n)+' documented role'+(n==1?'':'s')
+ view.innerHTML='<h2>Working lives</h2><p>'+count.charAt(0).toUpperCase()+count.slice(1)+'. Some family connections are still provisional.</p>'+[found,leads].map((list,i)=>(i?'<h3>Unconfirmed leads</h3>':'')+list.map(k=>'<button class="glass job" data-person="'+k+'"><small>Generation '+P[k].gen+' · '+P[k].status+'</small><h3>'+P[k].name+' ↗</h3>'+P[k].job+'</button>').join('')).join('')+'<h3>Still to identify</h3><div class=quick>'+people.filter(x=>!found.includes(x.id)&&!leads.includes(x.id)).map(x=>'<button class=pill data-person="'+x.id+'">'+esc(x.name)+'</button>').join('')+'</div>'
 }
+
 
 function render(){
  let term=q.value.toLowerCase().trim()
