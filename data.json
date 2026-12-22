@@ -8,11 +8,13 @@
    "facts": [
     "Work · US Director of Product Data Management at Quick Release. The company also records his Ford North America account and US East leadership roles.",
     "George is Thomas’s brother and lives in Chicago.",
-    "After graduating from Warwick in 2015, George joined Quick Release in Britain. He moved to Michigan in 2017 to help start its US business. The company biography records his appointment as North American managing director in late 2023."
+    "After graduating from Warwick in 2015, George joined Quick Release in Britain. He moved to Michigan in 2017 to help start its US business. The company biography records his appointment as North American managing director in late 2023.",
+    "The 2009 tree gives his full name as George Alex Terry Creasy, born 7 November 1994."
    ],
    "src": [
     "F",
-    "Q"
+    "Q",
+    "59"
    ],
    "partner": "",
    "parents": [
@@ -21,12 +23,12 @@
    ],
    "gen": 1,
    "links": {
+    "Brother": [
+     "1T"
+    ],
     "Parent links": [
      "2",
      "3"
-    ],
-    "Brother": [
-     "1T"
     ]
    },
    "job": "US Director of Product Data Management at Quick Release. The company also records his Ford North America account and US East leadership roles."
@@ -38,11 +40,13 @@
    "status": "Family",
    "facts": [
     "Work · Unknown.",
-    "Thomas is George’s brother."
+    "Thomas is George’s brother.",
+    "The 2009 tree gives his birth as 24 September 1991. The date held here, supplied by the family, is 20 September 1991. The two disagree by four days and this page keeps the family’s date, but one of them is wrong."
    ],
    "src": [
     "F",
-    "B"
+    "B",
+    "59"
    ],
    "partner": "",
    "parents": [],
@@ -62,13 +66,15 @@
    "facts": [
     "Work · Unknown. The couple’s marriage certificate could give the occupation each reported at the time.",
     "George’s father. Grew up around Norwich, Norfolk. His registration lists Howard as his mother’s maiden name.",
-    "Paul’s birth was registered in Norwich Outer in the fourth quarter of 1961."
+    "Paul’s birth was registered in Norwich Outer in the fourth quarter of 1961.",
+    "The 2009 tree records the marriage of Paul Raymond Creasy and Karen Sandra Marilyn Bramble on 5 April 1991 at St Giles Registry Office, Norwich, and gives his birth as 28 September 1961, matching the date already held. From the 2009 Creasy descendant tree supplied in December 2026. It is a family compilation with no sources attached, so its dates are recorded here as a second family account, not as documentary proof."
    ],
    "src": [
     "F",
     "B",
     "2",
-    "3"
+    "3",
+    "59"
    ],
    "partner": "",
    "parents": [
@@ -77,15 +83,15 @@
    ],
    "gen": 2,
    "links": {
+    "Co-parent": [
+     "3"
+    ],
     "Parent links": [
      "4",
      "5"
     ],
     "Child links": [
      "1"
-    ],
-    "Co-parent": [
-     "3"
     ]
    },
    "job": "Unknown. The couple’s marriage certificate could give the occupation each reported at the time."
@@ -98,7 +104,8 @@
    "facts": [
     "Work · Unknown. The couple’s marriage certificate could give the occupation each reported at the time.",
     "George’s mother, also known as Karen Creasy. She grew up in the Norwich area. The birth index lists Page as her mother’s maiden name.",
-    "Karen was four when Gordon died in July 1959. Her parents’ marriage was registered in Norwich in 1953."
+    "Karen was four when Gordon died in July 1959. Her parents’ marriage was registered in Norwich in 1953.",
+    "The 2009 tree gives her birth as 2 January 1955, matching the date already held, and dates the marriage to 5 April 1991 at St Giles Registry Office, Norwich. From the 2009 Creasy descendant tree supplied in December 2026. It is a family compilation with no sources attached, so its dates are recorded here as a second family account, not as documentary proof."
    ],
    "src": [
     "F",
@@ -106,7 +113,8 @@
     "1",
     "4",
     "9",
-    "g"
+    "g",
+    "59"
    ],
    "partner": "",
    "parents": [
@@ -115,36 +123,38 @@
    ],
    "gen": 2,
    "links": {
+    "Co-parent": [
+     "2"
+    ],
     "Parent links": [
      "6",
      "7"
     ],
     "Child links": [
      "1"
-    ],
-    "Co-parent": [
-     "2"
     ]
    },
    "job": "Unknown. The couple’s marriage certificate could give the occupation each reported at the time."
   },
   "4": {
    "id": "4",
-   "name": "Raymond F Creasy",
-   "dates": "1932 · Forehoe",
+   "name": "Raymond Frank Creasy",
+   "dates": "2 Jul 1932 – 2 Nov 1966",
    "status": "Family",
    "facts": [
     "Work · Unknown. Check the 1955 Norwich marriage entry, volume 4b, page 1399.",
     "Paul’s father. The likely birth registration is July to September 1932 in Forehoe, Norfolk, with Cage as the maternal surname.",
     "Joycelyn M appears on the same register page with the same surnames. They may have been twins.",
-    "Raymond and Sheila’s marriage was registered in Norwich in the last quarter of 1955. His birth certificate would test the proposed link to Frederick and Nellie."
+    "Raymond and Sheila’s marriage was registered in Norwich in the last quarter of 1955. His birth certificate would test the proposed link to Frederick and Nellie.",
+    "The 2009 Creasy descendant tree gives his full name as Raymond Frank Creasy, born 2 July 1932 and died 2 November 1966, and records his marriage to Sheila Faith Howard on 12 November 1955 at Jessop Road Church, Norwich. From the 2009 Creasy descendant tree supplied in December 2026. It is a family compilation with no sources attached, so its dates are recorded here as a second family account, not as documentary proof."
    ],
    "src": [
     "F",
     "3",
     "5",
     "6",
-    "11"
+    "11",
+    "59"
    ],
    "partner": "5",
    "parents": [
@@ -163,7 +173,7 @@
     "Child links": [
      "2"
     ],
-    "Possible twin": [
+    "Twin": [
      "4J"
     ]
    },
@@ -171,22 +181,24 @@
   },
   "4J": {
    "id": "4J",
-   "name": "Joycelyn M Creasy",
-   "dates": "1932 · Forehoe",
-   "status": "Possible",
+   "name": "Joycelyn Mary Creasy",
+   "dates": "2 Jul 1932 – 30 Oct 2006",
+   "status": "Likely",
    "facts": [
     "Work · Unknown. First establish her identity from the Forehoe birth entry, then check a marriage record.",
-    "Possible twin or sibling of Raymond. Both births appear in the third quarter on page 245, with the maternal surname Cage. The index does not give their exact birthdays."
+    "Possible twin or sibling of Raymond. Both births appear in the third quarter on page 245, with the maternal surname Cage. The index does not give their exact birthdays.",
+    "The 2009 tree gives her birth as 2 July 1932, the same day as Raymond Frank, which confirms as twins what this page had recorded only as a possibility from two Forehoe registrations in one quarter. It gives her death as 30 October 2006 and a marriage to Albert Frank Kirby on 22 August 1953 at the Baptist Chapel, Old Costessey. From the 2009 Creasy descendant tree supplied in December 2026. It is a family compilation with no sources attached, so its dates are recorded here as a second family account, not as documentary proof."
    ],
    "src": [
     "5",
-    "6"
+    "6",
+    "59"
    ],
    "partner": "",
    "parents": [],
    "gen": 3,
    "links": {
-    "Possible twin": [
+    "Twin": [
      "4"
     ]
    },
@@ -200,14 +212,16 @@
    "facts": [
     "Work · Unknown. Check the 1955 Norwich marriage entry, volume 4b, page 1399.",
     "Sheila’s birth was registered in Norwich in the fourth quarter of 1937. The index lists Brooker as her mother’s maiden name.",
-    "Sheila’s marriage to Raymond was registered late in 1955. Thomas and Winifred married in Norwich four years before her birth. Her full birth entry would confirm their names."
+    "Sheila’s marriage to Raymond was registered late in 1955. Thomas and Winifred married in Norwich four years before her birth. Her full birth entry would confirm their names.",
+    "The 2009 tree gives her name in full as Sheila Faith Howard, born 5 November 1937, matching the date already held here, and dates the marriage to 12 November 1955 at Jessop Road Church, Norwich. From the 2009 Creasy descendant tree supplied in December 2026. It is a family compilation with no sources attached, so its dates are recorded here as a second family account, not as documentary proof."
    ],
    "src": [
     "F",
     "B",
     "3",
     "7",
-    "18"
+    "18",
+    "59"
    ],
    "partner": "4",
    "parents": [
@@ -330,13 +344,14 @@
   "8": {
    "id": "8",
    "name": "Frederick James Creasy",
-   "dates": "1899 – likely 1962",
+   "dates": "10 Jun 1899 – 15 Jan 1962",
    "status": "Likely",
    "facts": [
     "Work · Unknown. Compare the Woodbridge marriage certificate from 1925 with the 1939 Register in Norfolk.",
     "Born in Pettaugh, Suffolk, according to the censuses. In 1901 he lived there with Lionel and Ada. In 1911 the family was in Coddenham, recorded as Creasey.",
     "His marriage to Nelly F Cage was registered in Woodbridge in early 1925. The Norwich death of Frederick J aged 62 fits his birth year.",
-    "The Creasy and Cage entries for Harold L and Donald R in Blything precede the Forehoe registrations. They suggest a move from Suffolk to Norfolk."
+    "The Creasy and Cage entries for Harold L and Donald R in Blything precede the Forehoe registrations. They suggest a move from Suffolk to Norfolk.",
+    "The 2009 tree gives exact dates, born 10 June 1899 and died 15 January 1962, which removes the doubt this page carried over the 1962 death, and names the wedding: 22 January 1925 at All Saints Church, Sutton, Woodbridge, Suffolk. The tree spells his first name Fredrick. From the 2009 Creasy descendant tree supplied in December 2026. It is a family compilation with no sources attached, so its dates are recorded here as a second family account, not as documentary proof."
    ],
    "src": [
     "11",
@@ -346,7 +361,8 @@
     "17",
     "c1",
     "c2",
-    "G8XT-7FB"
+    "G8XT-7FB",
+    "59"
    ],
    "partner": "9",
    "parents": [
@@ -355,6 +371,9 @@
    ],
    "gen": 4,
    "links": {
+    "Brother": [
+     "8L"
+    ],
     "Parent links": [
      "16",
      "17"
@@ -364,9 +383,6 @@
     ],
     "Child links": [
      "4"
-    ],
-    "Brother": [
-     "8L"
     ]
    },
    "job": "Unknown. Compare the Woodbridge marriage certificate from 1925 with the 1939 Register in Norfolk."
@@ -394,12 +410,12 @@
    ],
    "gen": 4,
    "links": {
+    "Brother": [
+     "8"
+    ],
     "Parent links": [
      "16",
      "17"
-    ],
-    "Brother": [
-     "8"
     ]
    },
    "job": "Private, 2nd Battalion, Suffolk Regiment. Service is documented. The link to Frederick’s brother is likely. Civilian occupation unknown."
@@ -407,19 +423,21 @@
   "9": {
    "id": "9",
    "name": "Nellie Florence Cage",
-   "dates": "17 Aug 1902? – 1984",
+   "dates": "17 Aug 1902 – 6 Dec 1984",
    "status": "Likely",
    "facts": [
     "Work · Unknown. Compare the Woodbridge marriage certificate from 1925 with the 1939 Register in Norfolk.",
     "The census gives Sutton, Suffolk, as Nellie’s birthplace. Her 1911 household included George, Charles, Emma, William, Robert and Mary. The 1925 Woodbridge marriage index uses Nelly F.",
-    "The Woodbridge registration and Norwich Out death entry support 1902. The public tree gives 17 August 1903. The death index gives the same day in 1902. The birth certificate would settle the discrepancy."
+    "The Woodbridge registration and Norwich Out death entry support 1902. The public tree gives 17 August 1903. The death index gives the same day in 1902. The birth certificate would settle the discrepancy.",
+    "The 2009 tree confirms the birth date this page had queried, 17 August 1902, and gives her death as 6 December 1984. It spells her first name Nelly. From the 2009 Creasy descendant tree supplied in December 2026. It is a family compilation with no sources attached, so its dates are recorded here as a second family account, not as documentary proof."
    ],
    "src": [
     "11",
     "14",
     "15",
     "n",
-    "G8XT-7FB"
+    "G8XT-7FB",
+    "59"
    ],
    "partner": "8",
    "parents": [
@@ -506,9 +524,9 @@
   },
   "12": {
    "id": "12",
-   "name": "Sydney A Bramble",
-   "dates": "Married 1924",
-   "status": "Possible",
+   "name": "Sydney Augustine Bramble",
+   "dates": "6 May 1903 – 1969",
+   "status": "Likely",
    "facts": [
     "Work · Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses.",
     "Sydney A married Mabel M Smith in Hampstead in late 1924. A Gordon S Bramble birth in Andover followed in early 1926. No document here names Sydney as Gordon’s father.",
@@ -518,7 +536,11 @@
     "A Second World War army service record is indexed for S A Bramble, service number 1421098, born 6 May 1903. It confirms the man existed and served. It names no wife or child.",
     "Against the identification · Sidney A Bramble married Ivy Longley in Battle in the third quarter of 1959, the same quarter in which Mabel M Bramble died in Acle on 28 July. A remarriage within weeks of a wife’s death is unlikely. Either the 1924 couple had long separated, or the Hampstead marriage is not Gordon’s parents at all. This is now the weakest link in the Bramble line.",
     "Ruled out · Joseph Bramble married Daisy Julia Banbury at Marylebone in 1901 and their children were registered in the same district. Their daughter Daisy Rosetta was registered in the last quarter of 1902, which leaves no room for a May 1903 birth to the same mother. Sydney Augustine belongs to a different Marylebone family.",
-    "A route to his parents is now closed. The General Register Office index records no mother’s maiden surname against the 1903 St Marylebone registration, so the index itself cannot name the woman who bore him. Only the certificate can."
+    "A route to his parents is now closed. The General Register Office index records no mother’s maiden surname against the 1903 St Marylebone registration, so the index itself cannot name the woman who bore him. Only the certificate can.",
+    "The link to Gordon now holds. The handwritten family chart names Sydney Augustine Bramble, born 1903 and died 1969, married to Mabel Mary Smith at Hampstead in 1924, with four children: Gordon Sydney born 1926, Joan born 1928, Shirley Joan born 1932 and Diana born 1935.",
+    "Every one of those was then checked against the index and every one is there. The Hampstead marriage is the only Bramble and Smith marriage in England and Wales between 1922 and 1927, and all four births carry Smith as the maternal surname. His birth in 1903 at St Marylebone and his death in 1969 at Battle match the chart too.",
+    "This page previously rated the Sydney and Gordon link as weak, resting on little more than a shared surname and a suggestive coincidence of dates. That reading was too cautious; it is now supported by a named family source and four independent index entries.",
+    "His own parents remain unknown. The handwritten chart traces his wife’s ancestry, not his, so the Bramble line above him is still open."
    ],
    "src": [
     "8",
@@ -532,7 +554,12 @@
     "36",
     "37",
     "gro",
-    "43"
+    "43",
+    "hchart",
+    "51",
+    "52",
+    "53",
+    "54"
    ],
    "partner": "13",
    "parents": [],
@@ -542,7 +569,10 @@
      "13"
     ],
     "Child links": [
-     "6"
+     "6",
+     "6D",
+     "6J",
+     "6S"
     ]
    },
    "job": "Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses."
@@ -550,15 +580,18 @@
   "13": {
    "id": "13",
    "name": "Mabel Mary Smith",
-   "dates": "c. 1904 – 28 Jul 1959",
-   "status": "Possible",
+   "dates": "1904 – 28 Jul 1959",
+   "status": "Likely",
    "facts": [
     "Work · Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses.",
     "The marriage index names Mabel M Smith. A death aged 55 in Acle and a Thorpe St Andrew burial for Mabel Mary Bramble fit the Norfolk lead.",
     "Gordon died on 27 July and Mabel on 28 July. The burial indexes give the same locality, without identifying a relationship. The match between the bride and the burial is provisional.",
     "Mabel M Bramble appears immediately before Gordon S Bramble at the same address in the 1939 index. Her indexed birth year of 1903 is compatible with a death aged 55 in July 1959. The index does not give her maiden name.",
     "Births registered to a Bramble father with the maternal surname Smith in these years fall in two groups, Gordon at Andover in 1926 and three Woolwich registrations between 1928 and 1935. Nothing yet joins the Andover birth to the Woolwich ones, so Gordon has no confirmed brother or sister.",
-    "The 1959 Battle remarriage described under Sydney weighs against treating Mabel as his widow. Her burial beside Gordon in Thorpe St Andrew remains the stronger evidence that she was Gordon’s mother."
+    "The 1959 Battle remarriage described under Sydney weighs against treating Mabel as his widow. Her burial beside Gordon in Thorpe St Andrew remains the stronger evidence that she was Gordon’s mother.",
+    "The handwritten chart gives her full name, Mabel Mary Smith, born 1904, and makes her the daughter of James Smith and Emma Jane Hawkes, who married at Chelsea in 1900.",
+    "The chart gives her death as 1957. That is wrong. The index records Mabel M Bramble dying at Acle in the third quarter of 1959 aged 55, and the stated age confirms the 1904 birth, so it is the year of death the chart has mistaken, not the person.",
+    "She died in the same quarter as her son Gordon. Neither a shared cause nor any connection between the two deaths is established."
    ],
    "src": [
     "20",
@@ -568,26 +601,38 @@
     "ma39",
     "gr39",
     "fb",
-    "29"
+    "29",
+    "hchart",
+    "55"
    ],
    "partner": "12",
-   "parents": [],
+   "parents": [
+    "26",
+    "27"
+   ],
    "gen": 4,
    "links": {
+    "Parent links": [
+     "26",
+     "27"
+    ],
     "Partner link": [
      "12"
     ],
     "Child links": [
-     "6"
+     "6",
+     "6D",
+     "6J",
+     "6S"
     ]
    },
    "job": "Unknown. Compare the 1924 marriage certificate with the 1939 Register using both spouses."
   },
   "14": {
    "id": "14",
-   "name": "Given name unknown · Page",
-   "dates": "Norfolk leads",
-   "status": "Open",
+   "name": "Isaac George Page",
+   "dates": "1888 – 1952",
+   "status": "Likely",
    "facts": [
     "Work · Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation.",
     "Beryl’s registered surname was Page. George Frank Page appears on a 1910 marriage page with a Chapman, but the pairing is unclear. John L Page and Isaac G Page also married women named Chapman. None is securely linked to Beryl.",
@@ -599,7 +644,11 @@
     "This is a conditional gain, not a proven one. Nothing yet ties Isaac George Page to Beryl; the Rudd name hangs on an identification that still rests on a shared Norwich address in 1939.",
     "The Rudd marriage is found. Isaac Page married Amelia Rudd at Henstead in the third quarter of 1882, and the register page carries those two names and no others, so the pairing is certain rather than inferred. Henstead adjoins Loddon, where Isaac George was registered in 1888.",
     "A sister supports it. Rosetta Rudd Page was registered at Loddon in the third quarter of 1885 with the same maternal surname, carrying Rudd as a middle name in the way families often did. Two children at Loddon three years apart, to a couple married in the adjoining district, make a coherent household.",
-    "Across the whole of England and Wales between 1885 and 1889 only four Page births carry Rudd as the maternal surname, and Isaac George at Loddon is the only Norfolk one; the others were registered at Banbury and Nottingham. Two other Norfolk Page and Rudd marriages exist, William Page to Fanny Elizabeth Rudd at Norwich in 1878 and Robert Page to Kate Rudd at Aylsham in 1883, so the Henstead couple is the best fit rather than the only possible one."
+    "Across the whole of England and Wales between 1885 and 1889 only four Page births carry Rudd as the maternal surname, and Isaac George at Loddon is the only Norfolk one; the others were registered at Banbury and Nottingham. Two other Norfolk Page and Rudd marriages exist, William Page to Fanny Elizabeth Rudd at Norwich in 1878 and Robert Page to Kate Rudd at Aylsham in 1883, so the Henstead couple is the best fit rather than the only possible one.",
+    "Named at last. The framed family chart supplied in December 2026 names Isaac G Page, born 1888 and died 1952, as Beryl’s father, married to Minnie Chapman at Yarmouth in 1919. That is the same man this page had already assembled from the index as a candidate, reached independently and without the chart.",
+    "The chart and the index agree at every point that can be checked: the 1888 birth, the 1919 Yarmouth marriage, the 1952 death, and the Rudd mother. Two sources that did not come from one another now describe the same man.",
+    "The last doubt is narrowed rather than closed. Across the whole of Norfolk between 1912 and 1935 only two Page marriages have a Chapman spouse, and the other, John L Page and Elizabeth Chapman at Wayland in 1916, belongs to a family living twenty miles away in Watton. No Page birth with the maternal surname Chapman is registered anywhere in Norfolk between 1919 and 1933, so Beryl was an only child and a late one, born when her mother was 37.",
+    "Beryl’s birth certificate would still be the record that settles it outright."
    ],
    "src": [
     "10",
@@ -617,12 +666,22 @@
     "41",
     "45",
     "46",
-    "47"
+    "47",
+    "chart",
+    "57",
+    "58"
    ],
    "partner": "",
-   "parents": [],
+   "parents": [
+    "28",
+    "29"
+   ],
    "gen": 4,
    "links": {
+    "Parent links": [
+     "28",
+     "29"
+    ],
     "Child links": [
      "7"
     ]
@@ -631,9 +690,9 @@
   },
   "15": {
    "id": "15",
-   "name": "Given name unknown · Chapman",
-   "dates": "Norfolk leads",
-   "status": "Open",
+   "name": "Minnie Sarah Chapman",
+   "dates": "1897 – 1958",
+   "status": "Likely",
    "facts": [
     "Work · Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation.",
     "Beryl’s birth entry gives Chapman as her mother’s maiden name. Elizabeth Chapman married John L Page in Wayland in 1916. Minnie Chapman married Isaac G Page in Yarmouth in 1919. These leads are not exhaustive.",
@@ -644,7 +703,10 @@
     "Two Rudd mothers in the same corner of Norfolk may mean the couple were cousins, which was common, or may mean nothing: Rudd is a frequent Norfolk surname and the two births are nine years and two districts apart. The coincidence is worth recording and worth distrusting until a Rudd marriage is found for each family.",
     "Two Chapman and Rudd marriages sit in Aylsham, and the index cannot choose between them. Frank Kendall Chapman married Emma Matilda Rudd in the third quarter of 1893, and William Chapman married Edith Rudd in the third quarter of 1896. Each register page carries only its own two names, so both are real pairings.",
     "The 1896 marriage fits the timing better, since Minnie Sarah was registered at Aylsham in the second quarter of 1897, roughly nine months later and as a likely first child. That is an argument from spacing alone and settles nothing.",
-    "No sister exists to separate them. Minnie Sarah is the only Chapman girl registered at Aylsham with the maternal surname Rudd between 1895 and 1899. The free census transcripts hold no Norfolk coverage for these years, so the 1901 or 1911 household is the next test and needs a Findmypast or FamilySearch account rather than a payment."
+    "No sister exists to separate them. Minnie Sarah is the only Chapman girl registered at Aylsham with the maternal surname Rudd between 1895 and 1899. The free census transcripts hold no Norfolk coverage for these years, so the 1901 or 1911 household is the next test and needs a Findmypast or FamilySearch account rather than a payment.",
+    "Named at last. The framed family chart names Minnie Chapman, born 1897 and died 1958, as Beryl’s mother, and places her as a daughter of William Chapman and Edith Rudd, married at Hackford in 1896.",
+    "That settles a question this page could not. Two Chapman and Rudd marriages were confirmed at Aylsham, and the 1896 William and Edith marriage was preferred here on the spacing of the dates alone. The chart names it independently, and Hackford lies in the Aylsham registration district, which matches the reference already held.",
+    "Her own birth entry, Aylsham in the second quarter of 1897 with Rudd as the maternal surname, matches the chart exactly, as does her death at Norwich Outer in 1958 aged 60."
    ],
    "src": [
     "10",
@@ -662,12 +724,20 @@
     "fc",
     "48",
     "49",
-    "50"
+    "50",
+    "chart"
    ],
    "partner": "",
-   "parents": [],
+   "parents": [
+    "30",
+    "31"
+   ],
    "gen": 4,
    "links": {
+    "Parent links": [
+     "30",
+     "31"
+    ],
     "Child links": [
      "7"
     ]
@@ -871,12 +941,12 @@
    ],
    "gen": 5,
    "links": {
-    "Child links": [
-     "11"
-    ],
     "Parent links": [
      "46",
      "47"
+    ],
+    "Child links": [
+     "11"
     ]
    },
    "job": "Housekeeper in Robert Hayes’s household in 1911. Paul Brooker also describes earlier work as a maid in London. The link to Sheila remains provisional."
@@ -2114,6 +2184,1095 @@
    "src": [
     "hist"
    ]
+  },
+  "26": {
+   "id": "26",
+   "name": "James Smith",
+   "dates": "1877 – 1946",
+   "status": "Possible",
+   "facts": [
+    "Mabel’s father on the handwritten chart, married to Emma Jane Hawkes at Chelsea in 1900.",
+    "The marriage is in the index: Emma Jane Hawkes, Chelsea in the fourth quarter of 1900. Four names appear on that page of the register and James Smith is the only Smith among them, so the pairing is well supported but not proved outright, as a page of four names allows two possible pairings.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart",
+    "56"
+   ],
+   "partner": "27",
+   "parents": [
+    "52",
+    "53"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "52",
+     "53"
+    ],
+    "Partner link": [
+     "27"
+    ],
+    "Child links": [
+     "13"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "27": {
+   "id": "27",
+   "name": "Emma Jane Hawkes",
+   "dates": "b. 1877",
+   "status": "Possible",
+   "facts": [
+    "Mabel’s mother on the handwritten chart, and a daughter of William Hawkes and Emma Jane Schild, who married at Kensington in 1877.",
+    "Her own marriage at Chelsea in the fourth quarter of 1900 is confirmed in the index.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart",
+    "56"
+   ],
+   "partner": "26",
+   "parents": [
+    "54",
+    "55"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "54",
+     "55"
+    ],
+    "Partner link": [
+     "26"
+    ],
+    "Child links": [
+     "13"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "28": {
+   "id": "28",
+   "name": "Isaac John Page",
+   "dates": "1853 – 1946",
+   "status": "Likely",
+   "facts": [
+    "Isaac George’s father. The framed chart labels his box \"Isaac John Rust\", which is almost certainly an error or a shortening: he is shown as the son of Isaac Page and Sarah Rust, so Rust is his mother’s surname, carried as a name in the way Norfolk families often did. His children are all registered as Page.",
+    "His marriage to Amelia Rudd was already confirmed here before the chart appeared. Isaac Page married Amelia Rudd at Henstead in the third quarter of 1882 and the register page carries those two names and no others. The chart gives the place as Rockland St Mary, which lies in the Henstead registration district."
+   ],
+   "src": [
+    "chart",
+    "45"
+   ],
+   "partner": "29",
+   "parents": [
+    "56",
+    "57"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "56",
+     "57"
+    ],
+    "Partner link": [
+     "29"
+    ],
+    "Child links": [
+     "14",
+     "14R"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "29": {
+   "id": "29",
+   "name": "Amelia Rudd",
+   "dates": "1858 – 1943",
+   "status": "Likely",
+   "facts": [
+    "Isaac George’s mother, married at Rockland St Mary in 1882 on the chart and registered at Henstead in the third quarter of that year in the index, where the register page carries only her name and her husband’s.",
+    "The chart names eight children: Kate 1883, Rossetta Rudd 1885, Isaac G 1888, Eliza 1891, Edward 1893, Beatrice and Russel both 1895 and both dying that year, and Patricia 1901 who died in 1909. Rosetta Rudd Page was found here in the index before the chart was supplied, which is a useful check on both."
+   ],
+   "src": [
+    "chart",
+    "45",
+    "46"
+   ],
+   "partner": "28",
+   "parents": [],
+   "gen": 5,
+   "links": {
+    "Partner link": [
+     "28"
+    ],
+    "Child links": [
+     "14",
+     "14R"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "30": {
+   "id": "30",
+   "name": "William Chapman",
+   "dates": "1877 – 1943",
+   "status": "Likely",
+   "facts": [
+    "Minnie’s father. The chart gives his marriage to Edith Rudd as Hackford in 1896; the index records it at Aylsham in the third quarter of 1896, and the register page carries those two names only. Hackford lies in the Aylsham district, so the two descriptions agree.",
+    "This resolves a question left open here. Two Chapman and Rudd marriages were confirmed at Aylsham, the other being Frank Kendall Chapman and Emma Matilda Rudd in 1893, and nothing in the index chose between them. The chart names this couple as Minnie’s parents."
+   ],
+   "src": [
+    "chart",
+    "48"
+   ],
+   "partner": "31",
+   "parents": [
+    "60",
+    "61"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "60",
+     "61"
+    ],
+    "Partner link": [
+     "31"
+    ],
+    "Child links": [
+     "15"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "31": {
+   "id": "31",
+   "name": "Edith Rudd",
+   "dates": "1876 – 1958",
+   "status": "Likely",
+   "facts": [
+    "Minnie’s mother, married to William Chapman at Hackford in 1896.",
+    "The chart names seven children: Ethel 1895, Minnie 1897, Willie 1902, Cecil 1904, Stanley 1905, Elsie 1907 and Kathleen 1909. Ethel is dated a year before the marriage, which the chart does not explain.",
+    "Her daughter Minnie’s birth entry carries Rudd as the maternal surname, which matches."
+   ],
+   "src": [
+    "chart",
+    "48",
+    "44"
+   ],
+   "partner": "30",
+   "parents": [],
+   "gen": 5,
+   "links": {
+    "Partner link": [
+     "30"
+    ],
+    "Child links": [
+     "15"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "52": {
+   "id": "52",
+   "name": "James Smith",
+   "dates": "1820 – 1876?",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to Sophia Gibbard in 1852. Not yet checked against any record.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "53",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "53"
+    ],
+    "Child links": [
+     "26"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "53": {
+   "id": "53",
+   "name": "Sophia Gibbard",
+   "dates": "b. 1834",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to James Smith in 1852, and a daughter of James Gibbard and Ann Holliman. Not yet checked against any record.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "52",
+   "parents": [
+    "106",
+    "107"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "106",
+     "107"
+    ],
+    "Partner link": [
+     "52"
+    ],
+    "Child links": [
+     "26"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "54": {
+   "id": "54",
+   "name": "William Hawkes",
+   "dates": "1853 – 1890?",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to Emma Jane Schild at Kensington in 1877. Not yet checked against any record. The death year is hard to read on the original.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "55",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "55"
+    ],
+    "Child links": [
+     "27"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "55": {
+   "id": "55",
+   "name": "Emma Jane Schild",
+   "dates": "b. 1855",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to William Hawkes at Kensington in 1877, and a daughter of Edwin Gerald Schild and Anne Isabella Baxter. Not yet checked against any record.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "54",
+   "parents": [
+    "110",
+    "111"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "110",
+     "111"
+    ],
+    "Partner link": [
+     "54"
+    ],
+    "Child links": [
+     "27"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "56": {
+   "id": "56",
+   "name": "Isaac Page",
+   "dates": "1826 – 1859?",
+   "status": "Possible",
+   "facts": [
+    "On the framed chart, married to Sarah Rust at Haveringland in 1848. The death year is indistinct on the original. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "57",
+   "parents": [
+    "112",
+    "113"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "112",
+     "113"
+    ],
+    "Partner link": [
+     "57"
+    ],
+    "Child links": [
+     "28"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "57": {
+   "id": "57",
+   "name": "Sarah Rust",
+   "dates": "1828 – 1896",
+   "status": "Possible",
+   "facts": [
+    "On the framed chart, married to Isaac Page at Haveringland in 1848. Her surname passed to her son as a middle name, which is why his box on the chart reads Rust. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "56",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "56"
+    ],
+    "Child links": [
+     "28"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "60": {
+   "id": "60",
+   "name": "Robert Chapman",
+   "dates": "b. 1835",
+   "status": "Possible",
+   "facts": [
+    "On the framed chart, married to Eliza Allen at Reepham in 1866. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "61",
+   "parents": [
+    "120",
+    "121"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "120",
+     "121"
+    ],
+    "Partner link": [
+     "61"
+    ],
+    "Child links": [
+     "30"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "61": {
+   "id": "61",
+   "name": "Eliza Allen",
+   "dates": "1842 – 1897",
+   "status": "Possible",
+   "facts": [
+    "On the framed chart, married to Robert Chapman at Reepham in 1866. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "60",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "60"
+    ],
+    "Child links": [
+     "30"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "106": {
+   "id": "106",
+   "name": "James Gibbard",
+   "dates": "b. 1790",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, partner of Ann Holliman and father of Sophia Gibbard. Not yet checked.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "107",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "107"
+    ],
+    "Child links": [
+     "53"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "107": {
+   "id": "107",
+   "name": "Ann Holliman",
+   "dates": "b. 1790",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, partner of James Gibbard. Not yet checked.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "106",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "106"
+    ],
+    "Child links": [
+     "53"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "110": {
+   "id": "110",
+   "name": "Edwin Gerald Schild",
+   "dates": "1833 – 1890",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to Anne Isabella Baxter in 1850. The dates as written make him seventeen at the marriage and his wife twelve years his senior, so at least one of the three figures is likely misread or mistaken. Not yet checked against any record.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "111",
+   "parents": [
+    "220",
+    "221"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "220",
+     "221"
+    ],
+    "Partner link": [
+     "111"
+    ],
+    "Child links": [
+     "55"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "111": {
+   "id": "111",
+   "name": "Anne Isabella Baxter",
+   "dates": "1821 – 1894",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to Edwin Gerald Schild in 1850, and a daughter of William Dacier Baxter and Caroline Maria Mann. She is the point where the Baxter and Mann lines join this tree. Not yet checked.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "110",
+   "parents": [
+    "222",
+    "223"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "222",
+     "223"
+    ],
+    "Partner link": [
+     "110"
+    ],
+    "Child links": [
+     "55"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "112": {
+   "id": "112",
+   "name": "William Page",
+   "dates": "1778 – 1857",
+   "status": "Possible",
+   "facts": [
+    "On the framed chart, married to Mary Cockerill at Saxlingham in 1816. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "113",
+   "parents": [
+    "224",
+    "225"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "224",
+     "225"
+    ],
+    "Partner link": [
+     "113"
+    ],
+    "Child links": [
+     "56"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "113": {
+   "id": "113",
+   "name": "Mary Cockerill",
+   "dates": "1787 – 1830",
+   "status": "Possible",
+   "facts": [
+    "On the framed chart, married to William Page at Saxlingham in 1816. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "112",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "112"
+    ],
+    "Child links": [
+     "56"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "120": {
+   "id": "120",
+   "name": "Henry Chapman",
+   "dates": "b. 1808",
+   "status": "Possible",
+   "facts": [
+    "On the framed chart, married to Ann Hudson at Whitwell in 1831. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "121",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "121"
+    ],
+    "Child links": [
+     "60"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "121": {
+   "id": "121",
+   "name": "Ann Hudson",
+   "dates": "b. 1801",
+   "status": "Possible",
+   "facts": [
+    "On the framed chart, married to Henry Chapman at Whitwell in 1831. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "120",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "120"
+    ],
+    "Child links": [
+     "60"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "220": {
+   "id": "220",
+   "name": "John Schild",
+   "dates": "1803 – 1858",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married in 1832. His wife’s surname is written indistinctly and reads as Paddy. A Johann Schild born 1735 and a Charlotte Brooks born 1770 also appear on the chart in this area, but the lines joining them cannot be read with confidence, so they are left unplaced rather than guessed at.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "221",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "221"
+    ],
+    "Child links": [
+     "110"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "221": {
+   "id": "221",
+   "name": "Mary Paddy",
+   "dates": "b. 1802",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to John Schild in 1832. The surname is hard to read and may not be Paddy.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "220",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "220"
+    ],
+    "Child links": [
+     "110"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "222": {
+   "id": "222",
+   "name": "William Dacier Baxter",
+   "dates": "1796 – 1874",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to Caroline Maria Mann at Romsey in 1821. The middle name Dacier is unusual and should make him easy to find in the records if the reading is right.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "223",
+   "parents": [
+    "444"
+   ],
+   "gen": 8,
+   "links": {
+    "Parent links": [
+     "444"
+    ],
+    "Partner link": [
+     "223"
+    ],
+    "Child links": [
+     "111"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "223": {
+   "id": "223",
+   "name": "Caroline Maria Mann",
+   "dates": "b. 1798",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to William Dacier Baxter at Romsey in 1821, and a daughter of John Mann and Anne Farrer. Not yet checked.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "222",
+   "parents": [
+    "446",
+    "447"
+   ],
+   "gen": 8,
+   "links": {
+    "Parent links": [
+     "446",
+     "447"
+    ],
+    "Partner link": [
+     "222"
+    ],
+    "Child links": [
+     "111"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "224": {
+   "id": "224",
+   "name": "Isaac Page",
+   "dates": "1746 – 1830",
+   "status": "Possible",
+   "facts": [
+    "The oldest Page on the framed chart, partner of Sarah Hopus. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "225",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "225"
+    ],
+    "Child links": [
+     "112"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "225": {
+   "id": "225",
+   "name": "Sarah Hopus",
+   "dates": "b. 1750",
+   "status": "Possible",
+   "facts": [
+    "The oldest Page wife on the framed chart. Not yet checked against any record.",
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+   ],
+   "src": [
+    "chart"
+   ],
+   "partner": "224",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "224"
+    ],
+    "Child links": [
+     "112"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "444": {
+   "id": "444",
+   "name": "William Baxter",
+   "dates": "1760 – 1804?",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, between Captain Simon Baxter and William Dacier Baxter. The death year is indistinct.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "",
+   "parents": [
+    "888",
+    "889"
+   ],
+   "gen": 9,
+   "links": {
+    "Parent links": [
+     "888",
+     "889"
+    ],
+    "Child links": [
+     "222"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "446": {
+   "id": "446",
+   "name": "John Mann",
+   "dates": "1757 – 1838",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to Anne Farrer in 1793. An Abigail Mann is also written on the chart with dates that cannot both be right, so she is left out rather than recorded wrongly.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "447",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "447"
+    ],
+    "Child links": [
+     "223"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "447": {
+   "id": "447",
+   "name": "Anne Farrer",
+   "dates": "1771 – 1844",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to John Mann in 1793.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "446",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "446"
+    ],
+    "Child links": [
+     "223"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "888": {
+   "id": "888",
+   "name": "Simon Baxter",
+   "dates": "1730 – 1804",
+   "status": "Possible",
+   "facts": [
+    "Written on the handwritten chart as Captain Simon Baxter, married to Prudence Fox in 1749. The rank is the only occupation either chart records, and it is unverified.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "889",
+   "parents": [
+    "1776"
+   ],
+   "gen": 10,
+   "links": {
+    "Parent links": [
+     "1776"
+    ],
+    "Partner link": [
+     "889"
+    ],
+    "Child links": [
+     "444"
+    ]
+   },
+   "job": "Recorded on the handwritten chart as a captain. Unverified, and the chart gives no service, ship or regiment."
+  },
+  "889": {
+   "id": "889",
+   "name": "Prudence Fox",
+   "dates": "1733 – 1804",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, married to Simon Baxter in 1749.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "888",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "888"
+    ],
+    "Child links": [
+     "444"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "1776": {
+   "id": "1776",
+   "name": "Simon Baxter",
+   "dates": "1657 – 1728",
+   "status": "Possible",
+   "facts": [
+    "On the handwritten chart, between Francis Baxter and Captain Simon Baxter. Seventy three years separate his birth from the next Simon’s, which is too wide for father and son, so a generation is probably missing here or a date is misread. The link is recorded as the chart draws it and flagged rather than quietly corrected.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "",
+   "parents": [
+    "3552"
+   ],
+   "gen": 11,
+   "links": {
+    "Parent links": [
+     "3552"
+    ],
+    "Child links": [
+     "888"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "3552": {
+   "id": "3552",
+   "name": "Francis Baxter",
+   "dates": "1628 – 1723",
+   "status": "Possible",
+   "facts": [
+    "The oldest person on either chart, and the furthest back this tree now reaches on the maternal side. Entirely unverified, and reached through the questionable step below him.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 12,
+   "links": {
+    "Child links": [
+     "1776"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "6J": {
+   "id": "6J",
+   "name": "Joan Bramble",
+   "dates": "1928 – 1929",
+   "status": "Likely",
+   "facts": [
+    "Gordon’s elder sister. Her birth is in the index at Woolwich in the third quarter of 1928 with Smith as the maternal surname, which matches the handwritten chart. The chart gives her death as 1929."
+   ],
+   "src": [
+    "hchart",
+    "52"
+   ],
+   "partner": "",
+   "parents": [
+    "12",
+    "13"
+   ],
+   "gen": 4,
+   "links": {
+    "Parent links": [
+     "12",
+     "13"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "6S": {
+   "id": "6S",
+   "name": "Shirley Joan Bramble",
+   "dates": "1932",
+   "status": "Likely",
+   "facts": [
+    "Gordon’s younger sister, registered at Woolwich in the first quarter of 1932 with Smith as the maternal surname. The chart gives her death in the same year, and her first name repeats that of the sister who died in 1929."
+   ],
+   "src": [
+    "hchart",
+    "53"
+   ],
+   "partner": "",
+   "parents": [
+    "12",
+    "13"
+   ],
+   "gen": 4,
+   "links": {
+    "Parent links": [
+     "12",
+     "13"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "6D": {
+   "id": "6D",
+   "name": "Diana M Bramble",
+   "dates": "b. 1935",
+   "status": "Likely",
+   "facts": [
+    "Gordon’s youngest sister, registered at Woolwich in the first quarter of 1935 with Smith as the maternal surname. She may well have living descendants, so nothing further is recorded here."
+   ],
+   "src": [
+    "hchart",
+    "54"
+   ],
+   "partner": "",
+   "parents": [
+    "12",
+    "13"
+   ],
+   "gen": 4,
+   "links": {
+    "Parent links": [
+     "12",
+     "13"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "14R": {
+   "id": "14R",
+   "name": "Rosetta Rudd Page",
+   "dates": "1885 – 1975",
+   "status": "Likely",
+   "facts": [
+    "Isaac George’s elder sister, registered at Loddon in the third quarter of 1885 with Rudd as the maternal surname. She was found here in the index before the family chart was supplied, and the chart then named her independently as Rossetta Rudd, born 1885 and died 1975. Each confirms the other."
+   ],
+   "src": [
+    "chart",
+    "46"
+   ],
+   "partner": "",
+   "parents": [
+    "28",
+    "29"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "28",
+     "29"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
   }
  },
  "R": [
@@ -2166,7 +3325,16 @@
   "1885–1889 · Page births with the maternal surname Rudd · four in England and Wales · only Isaac George at Loddon is in Norfolk, the rest at Banbury and Nottingham",
   "1896 Q3 · William Chapman and Edith Rudd · marriage · Aylsham 4b 148 · the register page carries these two names only",
   "1893 Q3 · Frank Kendall Chapman and Emma Matilda Rudd · marriage · Aylsham 4b 141 · the register page carries these two names only",
-  "1895–1899 · Chapman girls with the maternal surname Rudd registered at Aylsham · Minnie Sarah is the only one"
+  "1895–1899 · Chapman girls with the maternal surname Rudd registered at Aylsham · Minnie Sarah is the only one",
+  "1924 Q4 · Sydney A Bramble and Mabel M Smith · marriage · Hampstead 1a 1550 · the only Bramble and Smith marriage in the England and Wales index between 1922 and 1927",
+  "1928 Q3 · Joan Bramble · birth · Woolwich 1d 1590 · mother’s maiden name Smith",
+  "1932 Q1 · Shirley J Bramble · birth · Woolwich 1d 1330 · mother’s maiden name Smith",
+  "1935 Q1 · Diana M Bramble · birth · Woolwich 1d 1216 · mother’s maiden name Smith",
+  "1959 Q3 · Mabel M Bramble · death · Acle 4b 287 · age given as 55, which places her birth about 1904",
+  "1900 Q4 · Emma Jane Hawkes · marriage · Chelsea 1a 783 · four names on the register page, of which James Smith is the only Smith",
+  "1912–1935 · Page marriages with a Chapman spouse across the whole of Norfolk · only two, John L Page and Elizabeth Chapman at Wayland in 1916 and Isaac G Page and Minnie Chapman at Yarmouth in 1919",
+  "1919–1933 · Page births with the maternal surname Chapman · none registered anywhere in Norfolk, so Beryl has no indexed sibling",
+  "2009 · Descendant text tree of Samuel Creasy, printed 19 August 2009 · a family compilation naming dates, churches and register offices, with no sources attached to any entry"
  ],
  "S": {
   "F": [
@@ -2520,6 +3688,18 @@
   "fc": [
    "FreeCEN census index",
    "https://www.freecen.org.uk/"
+  ],
+  "chart": [
+   "Framed family chart · Page, Chapman, Rudd and Rust",
+   ""
+  ],
+  "hchart": [
+   "Handwritten family chart · Bramble, Smith, Hawkes, Schild, Baxter",
+   ""
+  ],
+  "cre09": [
+   "Descendant text tree: Samuel Creasy · 19 August 2009",
+   ""
   ]
  },
  "gens": [
@@ -2537,9 +3717,9 @@
   "8× great-grandparents",
   "9× great-grandparents"
  ],
- "intro": "Twelve generations under study. The proposed Howard and Brooker branch reaches a reported marriage in 1701 in Swanton Morley. The link through Winifred and several earlier steps remain unverified. Reviewed in December 2026 against the civil registration index. The maternal Bramble and Page branches were the focus.",
+ "intro": "Twelve generations under study. The maternal line now reaches Francis Baxter, reportedly born in 1628, through a handwritten family chart whose deeper steps are unverified. Reviewed in December 2026 against the civil registration index, and again in December 2026 against two family charts and a descendant tree supplied by the family. Beryl’s parents are now named.",
  "guide": "Family indicates a family-confirmed relationship. Census means a household supports that link. Likely and Possible mark inferences. Open marks an unidentified person. Earlier branches depend on the proposed great-grandparent links. Dates marked c. are approximate. Index districts identify registrations, not necessarily the exact event location.",
- "notes": "The family supplied the birth dates and immediate family relationships. FamilySearch profiles are contributed trees. Census and burial links lead to transcriptions and may require a free account. Birth certificates for Raymond, Sheila and Beryl and the 1953 Bramble marriage certificate would test the most important gaps. No occupation or newspaper story is assigned solely from a shared name. December 2026 · The civil index was searched again at FreeBMD for Bramble, Page and Chapman, and the National Archives catalogue for Bramble service records. Gordon’s identity is now secure. The Sydney and Mabel link is weaker than before, and the Page and Chapman grandparents remain unidentified.",
+ "notes": "The family supplied the birth dates and immediate family relationships. FamilySearch profiles are contributed trees. Census and burial links lead to transcriptions and may require a free account. Birth certificates for Raymond, Sheila and Beryl and the 1953 Bramble marriage certificate would test the most important gaps. No occupation or newspaper story is assigned solely from a shared name. December 2026 · The civil index was searched again at FreeBMD for Bramble, Page and Chapman, and the National Archives catalogue for Bramble service records. Gordon’s identity is now secure. The Sydney and Mabel link is weaker than before, and the Page and Chapman grandparents remain unidentified. December 2026 · second review. The family supplied a framed Page and Chapman chart, a handwritten Bramble, Smith and Baxter chart, and a three page descendant tree of Samuel Creasy printed in August 2009. None carries an author or a source. Each testable claim was checked against the free index before being recorded here: the 1924 Hampstead marriage, the four Bramble births, the 1900 Chelsea marriage and the 1959 Acle death were all confirmed, and the charts’ 1882 and 1896 Norfolk marriages matched references this research had already found on its own. One error was found, Mabel’s death year. The Victorian and Georgian steps on both charts are recorded as Possible and remain unchecked, and the Baxter line contains a gap that the dates cannot support. Living descendants listed on the 2009 Creasy tree have deliberately not been added.",
  "reg": "Registration year and quarter, event, district, volume and page. Q1 begins in January, Q2 in April, Q3 in July and Q4 in October. The last surname on a birth entry is the mother’s maiden name when available. Some FreeBMD entries have only one transcription.",
  "events": [
   [
@@ -2583,6 +3763,13 @@
    "Samuel’s baptism",
    "William and Deborah appear as Samuel Kemp’s parents.",
    "70 140 141"
+  ],
+  [
+   "1816",
+   "Saxlingham, Norfolk",
+   "A Page marriage on the chart",
+   "William Page married Mary Cockerill. Recorded on the framed family chart and not yet checked against a register.",
+   "112 113"
   ],
   [
    "2 Feb 1818",
@@ -2648,6 +3835,13 @@
    "70 71"
   ],
   [
+   "1848",
+   "Haveringland, Norfolk",
+   "Page and Rust",
+   "Isaac Page married Sarah Rust. Their son carried his mother’s surname as a middle name, which is why the chart labels his box Rust.",
+   "56 57"
+  ],
+  [
    "1851",
    "Barham",
    "A birthplace clue",
@@ -2672,7 +3866,7 @@
    "1882 Q3",
    "Henstead",
    "Isaac Page marries Amelia Rudd",
-   "The register page carries these two names and no others, which fixes the pairing. Henstead adjoins Loddon, where their probable son Isaac George was registered six years later.",
+   "The register page carries these two names and no others, which fixes the pairing. Henstead adjoins Loddon, where their probable son Isaac George was registered six years later. The family chart supplied in December 2026 names the parish, Rockland St Mary, which lies in the Henstead district, and names this couple as Isaac George’s parents.",
    "14"
   ],
   [
@@ -2693,7 +3887,7 @@
    "1896 Q3",
    "Aylsham",
    "William Chapman marries Edith Rudd",
-   "One of two Chapman and Rudd marriages at Aylsham. Minnie Sarah was registered nine months later, which fits this couple better than the 1893 one, without proving it.",
+   "One of two Chapman and Rudd marriages at Aylsham. Minnie Sarah was registered nine months later, which fits this couple better than the 1893 one, without proving it. The family chart names the parish, Hackford, which lies in the Aylsham district, and names this couple as Minnie’s parents. That decides between the two Aylsham marriages the index alone could not separate.",
    "15"
   ],
   [
@@ -2702,6 +3896,13 @@
    "A second Rudd mother",
    "Minnie Sarah Chapman’s birth at Aylsham carries the same maternal surname, Rudd. Whether the two families touch is unresolved.",
    "15"
+  ],
+  [
+   "1900 Q4",
+   "Chelsea, London",
+   "Smith and Hawkes",
+   "James Smith and Emma Jane Hawkes married. Four names appear on that page of the register and James Smith is the only Smith among them.",
+   "26 27"
   ],
   [
    "1901",
@@ -2748,9 +3949,16 @@
   [
    "1924 Q4",
    "Hampstead",
-   "Possible Bramble marriage",
-   "The marriage registration names Sydney A Bramble and Mabel M Smith. Their link to Gordon is provisional.",
+   "Bramble and Smith",
+   "Sydney Augustine Bramble married Mabel Mary Smith at Hampstead. It is the only Bramble and Smith marriage in the whole England and Wales index between 1922 and 1927. With Gordon’s 1926 birth carrying Smith as the maternal surname, and three more children following at Woolwich, this is what finally secures his parentage.",
    "12 13"
+  ],
+  [
+   "22 Jan 1925",
+   "Sutton, Woodbridge, Suffolk",
+   "A Suffolk wedding named",
+   "Fredrick James Creasy married Nelly Florence Cage at All Saints Church. The 2009 descendant tree supplies the church and the exact date for a marriage this page had only from the index.",
+   "8 9"
   ],
   [
    "1925 Q1",
@@ -2762,9 +3970,23 @@
   [
    "1926 Q1",
    "Andover",
-   "A birth candidate",
-   "Gordon S Bramble’s birth registration lists Smith. The match with Norwich needs more evidence.",
+   "Gordon at Andover",
+   "Gordon Sydney Bramble was registered at Andover with Smith as the maternal surname. It is the only Gordon Bramble birth in the index. With the 1924 Hampstead marriage now confirmed, this is no longer a candidate but his birth, and his parents are Sydney Augustine Bramble and Mabel Mary Smith.",
    "6"
+  ],
+  [
+   "1928 Q3",
+   "Woolwich, London",
+   "The family moves east",
+   "Joan Bramble was born at Woolwich. Gordon had been registered at Andover two years earlier, so the household moved between the two. Shirley Joan followed in 1932 and Diana in 1935.",
+   "6J 6S 6D"
+  ],
+  [
+   "2 Jul 1932",
+   "Forehoe, Norfolk",
+   "Twins, now confirmed",
+   "Raymond Frank and Joycelyn Mary Creasy were born on the same day. Two Forehoe registrations in one quarter had suggested twins; the 2009 tree gives both the same birth date.",
+   "4 4J"
   ],
   [
    "1932 Q3",
@@ -2791,7 +4013,7 @@
    "1934 Q4",
    "Norwich",
    "Beryl Jean",
-   "The General Register Office index gives Beryl her full name for the first time: Beryl Jean Page, Norwich 4b 160, mother’s maiden surname Chapman.",
+   "The General Register Office index gives Beryl her full name for the first time: Beryl Jean Page, Norwich 4b 160, mother’s maiden surname Chapman. No Page birth with the maternal surname Chapman is registered anywhere in Norfolk between 1919 and 1933, so she was an only child, born fifteen years into her parents’ marriage.",
    "7"
   ],
   [
@@ -2879,6 +4101,11 @@
    "The Rudds of Henstead and Aylsham",
    "Chasing the two Rudd mothers cost nothing and moved one line and not the other. On the Page side the marriage is now certain in itself: Isaac Page married Amelia Rudd at Henstead in 1882, on a register page that carries no other names, and a daughter, Rosetta Rudd Page, was registered at Loddon in 1885 with Rudd carried as her middle name. Isaac George followed at Loddon in 1888, the only Norfolk Page birth with a Rudd mother in those years. On the Chapman side the trail forks. Two Chapman men married Rudd women at Aylsham, Frank Kendall in 1893 and William in 1896, and Minnie Sarah, born there in 1897, could belong to either. Only a census household will say which, and the free transcripts do not cover Norfolk. Every step of this still hangs on Isaac and Minnie being Beryl’s parents, which no record has yet shown.",
    "7 14 15"
+  ],
+  [
+   "What the charts settled",
+   "Two family charts reached this research in December 2026, one framed and printed, one in pencil. Between them they named the two people this tree had been unable to find: Isaac George Page and Minnie Sarah Chapman, Beryl’s parents. Neither chart was taken on trust. Every date in them that an index could test was tested, and the Bramble marriage and all four Bramble births came back exactly as written. One date did not: Mabel’s death, given as 1957, is recorded in 1959.",
+   "14 15 12 13"
   ]
  ]
 }

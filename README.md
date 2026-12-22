@@ -1,7 +1,7 @@
 # Creasy & Bramble · Family archive
 
 An interactive family history for the Creasy, Howard, Bramble, Page and Chapman
-lines of Norfolk and East Anglia. Twelve generations, 65 named people, and a
+lines of Norfolk and East Anglia. Twelve generations, 100 named people, and a
 register reference behind every claim that has one.
 
 **Live site:** see the repository's Pages URL.
@@ -63,21 +63,59 @@ python3 -m http.server 8731
 
 ## Open questions
 
-- **Beryl Jean Page's parents.** Her 1934 Norwich birth gives Chapman as the
-  maternal surname and nothing more. Isaac G Page and Minnie S Page shared a
-  Norwich address in 1939 and are the leading candidates, but *no record
-  connects them to Beryl*. Her birth certificate would settle it. Everything
-  on the Page and Chapman lines beyond her hangs on this single unproven step.
-- **Which Aylsham couple Minnie Sarah Chapman belongs to.** Two Chapman men
-  married Rudd women there: Frank Kendall Chapman to Emma Matilda Rudd in 1893,
-  William Chapman to Edith Rudd in 1896. The 1896 marriage fits her 1897 birth
-  better, but only on spacing. A census household would decide it.
-- **Sydney Augustine Bramble's link to Gordon.** He is identified as a man —
-  born 6 May 1903 at St Marylebone, a Second World War service record, died at
-  Battle in 1969 — but his 1959 remarriage at Battle, weeks after Mabel's
-  death, argues against the 1924 Hampstead marriage being Gordon's parents.
-  His 1903 registration carries no maternal surname, so the index cannot reach
-  his own parents either.
-- **Gordon Sydney Bramble is secure.** Exactly one Gordon Bramble birth,
-  marriage and death exists in the whole England and Wales index. He was born
-  in Hampshire, not Norfolk — the Norfolk Bramble clusters are not his family.
+Three of the four questions that stood here were answered in December 2026,
+when the family supplied a framed Page and Chapman chart, a handwritten
+Bramble and Smith chart, and a 2009 descendant tree of Samuel Creasy. None of
+the three carries an author or a source, so every testable claim in them was
+checked against the free index before being recorded. See `family-docs.md`
+in the research notes for the transcription.
+
+**Answered**
+
+- **Beryl Jean Page's parents** are Isaac George Page (1888–1952) and Minnie
+  Sarah Chapman (1897–1958). The framed chart names them; the index confirms
+  the 1888 Loddon birth, the 1919 Yarmouth marriage, the 1897 Aylsham birth
+  and both deaths. Only two Page marriages in all Norfolk between 1912 and
+  1935 have a Chapman spouse, and the other belongs to a Watton family. No
+  Page birth with the maternal surname Chapman is registered anywhere in
+  Norfolk between 1919 and 1933, so Beryl was an only child. Her birth
+  certificate would still settle it outright; everything here is inference
+  from two independent sources agreeing, not a single document.
+- **Minnie Sarah Chapman belongs to the 1896 Aylsham couple**, William
+  Chapman and Edith Rudd, married at Hackford. The chart names them, which
+  decides what the index alone could not.
+- **Sydney Augustine Bramble is Gordon's father.** The 1924 Hampstead
+  marriage to Mabel Mary Smith is the only Bramble and Smith marriage in
+  England and Wales between 1922 and 1927, and all four of their children —
+  Gordon 1926 at Andover, Joan 1928, Shirley Joan 1932 and Diana 1935, the
+  last three at Woolwich — carry Smith as the maternal surname. The earlier
+  doubt here was too cautious.
+
+**Still open**
+
+- **Sydney Augustine Bramble's own parents.** The handwritten chart traces
+  his wife's ancestry, not his. His 1903 registration carries no maternal
+  surname, so the index cannot reach them.
+- **His 1959 remarriage at Battle**, in the same quarter Mabel died at Acle,
+  is unexplained. It no longer undermines the parentage, but it is odd.
+- **Everything on the handwritten chart before 1877** is unverified. The
+  Schild, Baxter, Mann, Gibbard and Hawkes names are recorded as *Possible*
+  and carry the chart as their only source.
+- **The Baxter line has a gap the dates cannot support.** Simon Baxter born
+  1657 and Captain Simon Baxter born 1730 are drawn as father and son, which
+  is seventy-three years. A generation is probably missing, or a date misread.
+  Francis Baxter, reportedly born 1628, is reached through that step.
+- **Two readings on the handwritten chart are certainly wrong**: Abigail Mann
+  with dates giving her 122 years, and Edwin Gerald Schild marrying at
+  seventeen a wife twelve years his senior. Both are left out or flagged
+  rather than recorded as fact.
+
+## A note on living people
+
+The 2009 Creasy descendant tree lists roughly a hundred living people with
+exact dates of birth. **They have deliberately not been loaded into
+`data.json`**, which is published. Only the direct line already present —
+George, Thomas, Paul and Karen — appears. Anyone adding to this repository
+should keep that line: a published tree with full birth dates and mothers'
+maiden names for living relatives is a standing identity-verification risk,
+and it is not the contributors' information to publish.
