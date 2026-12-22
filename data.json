@@ -163,6 +163,9 @@
    ],
    "gen": 3,
    "links": {
+    "Twin": [
+     "4J"
+    ],
     "Parent links": [
      "8",
      "9"
@@ -172,9 +175,6 @@
     ],
     "Child links": [
      "2"
-    ],
-    "Twin": [
-     "4J"
     ]
    },
    "job": "Unknown. Check the 1955 Norwich marriage entry, volume 4b, page 1399."
@@ -277,6 +277,11 @@
    ],
    "gen": 3,
    "links": {
+    "Sisters": [
+     "6J",
+     "6S",
+     "6D"
+    ],
     "Parent links": [
      "12",
      "13"
@@ -286,11 +291,6 @@
     ],
     "Child links": [
      "3"
-    ],
-    "Sisters": [
-     "6J",
-     "6S",
-     "6D"
     ]
    },
    "job": "Unknown. A guest vocalist shared his name. The band credit establishes neither identity nor paid work. Check the 1953 marriage certificate."
@@ -683,15 +683,15 @@
    ],
    "gen": 4,
    "links": {
+    "Sister": [
+     "14R"
+    ],
     "Parent links": [
      "28",
      "29"
     ],
     "Child links": [
      "7"
-    ],
-    "Sister": [
-     "14R"
     ]
    },
    "job": "Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation."
@@ -2263,16 +2263,18 @@
   },
   "28": {
    "id": "28",
-   "name": "Isaac John Page",
+   "name": "Isaac John Rust Page",
    "dates": "1853 – 1946",
    "status": "Likely",
    "facts": [
     "Isaac George’s father. The framed chart labels his box \"Isaac John Rust\", which is almost certainly an error or a shortening: he is shown as the son of Isaac Page and Sarah Rust, so Rust is his mother’s surname, carried as a name in the way Norfolk families often did. His children are all registered as Page.",
-    "His marriage to Amelia Rudd was already confirmed here before the chart appeared. Isaac Page married Amelia Rudd at Henstead in the third quarter of 1882 and the register page carries those two names and no others. The chart gives the place as Rockland St Mary, which lies in the Henstead registration district."
+    "His marriage to Amelia Rudd was already confirmed here before the chart appeared. Isaac Page married Amelia Rudd at Henstead in the third quarter of 1882 and the register page carries those two names and no others. The chart gives the place as Rockland St Mary, which lies in the Henstead registration district.",
+    "The working draft settles the name. Where the framed chart labels his box “Isaac John Rust”, the draft writes him out in full as Isaac John Rust Page, confirming that Page is the surname and Rust the middle name taken from his mother Sarah Rust. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
    ],
    "src": [
     "chart",
-    "45"
+    "45",
+    "draft"
    ],
    "partner": "29",
    "parents": [
@@ -2302,17 +2304,26 @@
    "status": "Likely",
    "facts": [
     "Isaac George’s mother, married at Rockland St Mary in 1882 on the chart and registered at Henstead in the third quarter of that year in the index, where the register page carries only her name and her husband’s.",
-    "The chart names eight children: Kate 1883, Rossetta Rudd 1885, Isaac G 1888, Eliza 1891, Edward 1893, Beatrice and Russel both 1895 and both dying that year, and Patricia 1901 who died in 1909. Rosetta Rudd Page was found here in the index before the chart was supplied, which is a useful check on both."
+    "The chart names eight children: Kate 1883, Rossetta Rudd 1885, Isaac G 1888, Eliza 1891, Edward 1893, Beatrice and Russel both 1895 and both dying that year, and Patricia 1901 who died in 1909. Rosetta Rudd Page was found here in the index before the chart was supplied, which is a useful check on both.",
+    "The draft names her parents, Edward Rudd and Maria Reeve, and gives Patricia’s death as 1906 where the framed chart gives 1909. The two family documents disagree and neither has been checked. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
    ],
    "src": [
     "chart",
     "45",
-    "46"
+    "46",
+    "draft"
    ],
    "partner": "28",
-   "parents": [],
+   "parents": [
+    "58",
+    "59"
+   ],
    "gen": 5,
    "links": {
+    "Parent links": [
+     "58",
+     "59"
+    ],
     "Partner link": [
      "28"
     ],
@@ -2364,17 +2375,26 @@
    "facts": [
     "Minnie’s mother, married to William Chapman at Hackford in 1896.",
     "The chart names seven children: Ethel 1895, Minnie 1897, Willie 1902, Cecil 1904, Stanley 1905, Elsie 1907 and Kathleen 1909. Ethel is dated a year before the marriage, which the chart does not explain.",
-    "Her daughter Minnie’s birth entry carries Rudd as the maternal surname, which matches."
+    "Her daughter Minnie’s birth entry carries Rudd as the maternal surname, which matches.",
+    "The draft names her parents, Walter Rudd, born 1855 and died 1921, and Sarah Coe. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
    ],
    "src": [
     "chart",
     "48",
-    "44"
+    "44",
+    "draft"
    ],
    "partner": "30",
-   "parents": [],
+   "parents": [
+    "62",
+    "63"
+   ],
    "gen": 5,
    "links": {
+    "Parent links": [
+     "62",
+     "63"
+    ],
     "Partner link": [
      "30"
     ],
@@ -2501,14 +2521,16 @@
   "56": {
    "id": "56",
    "name": "Isaac Page",
-   "dates": "1826 – 1859?",
+   "dates": "1826 – 1898",
    "status": "Possible",
    "facts": [
     "On the framed chart, married to Sarah Rust at Haveringland in 1848. The death year is indistinct on the original. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "The draft gives his death clearly as 1898, where the framed chart’s figure was indistinct and was read here as a doubtful 1859. 1898 is also the more coherent reading: his wife Sarah Rust died in 1896. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
    ],
    "src": [
-    "chart"
+    "chart",
+    "draft"
    ],
    "partner": "57",
    "parents": [
@@ -2591,13 +2613,18 @@
    "id": "61",
    "name": "Eliza Allen",
    "dates": "1842 – 1897",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [
     "On the framed chart, married to Robert Chapman at Reepham in 1866. Not yet checked against any record.",
-    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart."
+    "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
+    "The two family charts disagree about her. The framed chart calls her Eliza Allen; the working draft calls her Eliza Parcey and gives her parents as William Parcey, born 1819, and Martha, born 1820. Both charts agree on her birth in 1842, her death in 1897 and the marriage at Reepham in 1866.",
+    "The index settles it in favour of Allen. Robert Chapman’s marriage is registered at Aylsham in the third quarter of 1866, and that page of the register carries two names only, Robert Chapman and Eliza Allen. Reepham lies in the Aylsham district and the year matches, so this is the marriage and her surname was Allen.",
+    "The draft is the earlier, rougher document, so the likeliest explanation is an error the compiler corrected before making the framed version. The William Parcey and Martha couple are therefore not recorded here as her parents; they may belong elsewhere on the chart or to another family."
    ],
    "src": [
-    "chart"
+    "chart",
+    "draft",
+    "60"
    ],
    "partner": "60",
    "parents": [],
@@ -3197,12 +3224,12 @@
    ],
    "gen": 3,
    "links": {
+    "Brother": [
+     "6"
+    ],
     "Parent links": [
      "12",
      "13"
-    ],
-    "Brother": [
-     "6"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
@@ -3226,12 +3253,12 @@
    ],
    "gen": 3,
    "links": {
+    "Brother": [
+     "6"
+    ],
     "Parent links": [
      "12",
      "13"
-    ],
-    "Brother": [
-     "6"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
@@ -3255,12 +3282,12 @@
    ],
    "gen": 3,
    "links": {
+    "Brother": [
+     "6"
+    ],
     "Parent links": [
      "12",
      "13"
-    ],
-    "Brother": [
-     "6"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
@@ -3284,15 +3311,173 @@
    ],
    "gen": 4,
    "links": {
+    "Brother": [
+     "14"
+    ],
     "Parent links": [
      "28",
      "29"
-    ],
-    "Brother": [
-     "14"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
+  },
+  "58": {
+   "id": "58",
+   "name": "Edward Rudd",
+   "dates": "1827 – 1886",
+   "status": "Possible",
+   "facts": [
+    "Amelia’s father on the working draft, married to Maria Reeve. Not yet checked against any record.",
+    "A question worth testing: Walter Rudd, born 1855, who is Edith Rudd’s father on the same draft, falls in the right range to be Edward’s son. If he were, Amelia and Walter would be brother and sister, which would make Isaac George Page and Edith Rudd first cousins, and Beryl’s parents cousins once removed. The draft draws no line between them and nothing here supports it yet. It is a hypothesis, not a finding.",
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+   ],
+   "src": [
+    "draft"
+   ],
+   "partner": "59",
+   "parents": [
+    "116",
+    "117"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "116",
+     "117"
+    ],
+    "Partner link": [
+     "59"
+    ],
+    "Child links": [
+     "29"
+    ]
+   },
+   "job": "Unknown. Neither chart records occupations."
+  },
+  "59": {
+   "id": "59",
+   "name": "Maria Reeve",
+   "dates": "1828 – 1902",
+   "status": "Possible",
+   "facts": [
+    "Amelia’s mother on the working draft. The forename is written small and could be Maria or Marin; Maria is the likelier reading. Not yet checked against any record.",
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+   ],
+   "src": [
+    "draft"
+   ],
+   "partner": "58",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "58"
+    ],
+    "Child links": [
+     "29"
+    ]
+   },
+   "job": "Unknown. Neither chart records occupations."
+  },
+  "116": {
+   "id": "116",
+   "name": "Thomas Rudd",
+   "dates": "b. 1777",
+   "status": "Possible",
+   "facts": [
+    "Edward Rudd’s father on the working draft, partner of Ann Warnes. The oldest Rudd recorded. Not yet checked.",
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+   ],
+   "src": [
+    "draft"
+   ],
+   "partner": "117",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "117"
+    ],
+    "Child links": [
+     "58"
+    ]
+   },
+   "job": "Unknown. Neither chart records occupations."
+  },
+  "117": {
+   "id": "117",
+   "name": "Ann Warnes",
+   "dates": "1782 – 1841",
+   "status": "Possible",
+   "facts": [
+    "Edward Rudd’s mother on the working draft. The birth year is faint and could be 1782 or 1787. Not yet checked.",
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+   ],
+   "src": [
+    "draft"
+   ],
+   "partner": "116",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "116"
+    ],
+    "Child links": [
+     "58"
+    ]
+   },
+   "job": "Unknown. Neither chart records occupations."
+  },
+  "62": {
+   "id": "62",
+   "name": "Walter Rudd",
+   "dates": "1855 – 1921",
+   "status": "Possible",
+   "facts": [
+    "Edith’s father on the working draft, married to Sarah Coe. Not yet checked against any record. See Edward Rudd for the untested possibility that Walter was Edward’s son and Amelia’s brother.",
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+   ],
+   "src": [
+    "draft"
+   ],
+   "partner": "63",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "63"
+    ],
+    "Child links": [
+     "31"
+    ]
+   },
+   "job": "Unknown. Neither chart records occupations."
+  },
+  "63": {
+   "id": "63",
+   "name": "Sarah Coe",
+   "dates": "1858 – 1957",
+   "status": "Possible",
+   "facts": [
+    "Edith’s mother on the working draft. The dates as written would make her 99 and would make her 18 when Edith was born in 1876. Neither is impossible, but neither is checked.",
+    "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out."
+   ],
+   "src": [
+    "draft"
+   ],
+   "partner": "62",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "62"
+    ],
+    "Child links": [
+     "31"
+    ]
+   },
+   "job": "Unknown. Neither chart records occupations."
   }
  },
  "R": [
@@ -3354,7 +3539,8 @@
   "1900 Q4 · Emma Jane Hawkes · marriage · Chelsea 1a 783 · four names on the register page, of which James Smith is the only Smith",
   "1912–1935 · Page marriages with a Chapman spouse across the whole of Norfolk · only two, John L Page and Elizabeth Chapman at Wayland in 1916 and Isaac G Page and Minnie Chapman at Yarmouth in 1919",
   "1919–1933 · Page births with the maternal surname Chapman · none registered anywhere in Norfolk, so Beryl has no indexed sibling",
-  "2009 · Descendant text tree of Samuel Creasy, printed 19 August 2009 · a family compilation naming dates, churches and register offices, with no sources attached to any entry"
+  "2009 · Descendant text tree of Samuel Creasy, printed 19 August 2009 · a family compilation naming dates, churches and register offices, with no sources attached to any entry",
+  "1866 Q3 · Robert Chapman and Eliza Allen · marriage · Aylsham 4b 140 · the register page carries these two names only, which settles the surname the two family charts disagree on"
  ],
  "S": {
   "F": [
@@ -3720,6 +3906,10 @@
   "cre09": [
    "Descendant text tree: Samuel Creasy · 19 August 2009",
    ""
+  ],
+  "draft": [
+   "Handwritten working draft of the Page and Chapman chart",
+   ""
   ]
  },
  "gens": [
@@ -3867,6 +4057,13 @@
    "A birthplace clue",
    "The Pettaugh census lists Barham as Mary Kemp’s birthplace. It recurs in Mary Theobald’s later entries.",
    "35"
+  ],
+  [
+   "1866 Q3",
+   "Reepham, Norfolk",
+   "A surname decided by two names on a page",
+   "Robert Chapman married Eliza Allen. The family’s framed chart calls her Allen and its handwritten draft calls her Parcey. The register page at Aylsham carries two names only, Robert Chapman and Eliza Allen, which settles it.",
+   "60 61"
   ],
   [
    "1871",
