@@ -286,6 +286,11 @@
     ],
     "Child links": [
      "3"
+    ],
+    "Sisters": [
+     "6J",
+     "6S",
+     "6D"
     ]
    },
    "job": "Unknown. A guest vocalist shared his name. The band credit establishes neither identity nor paid work. Check the 1953 marriage certificate."
@@ -684,6 +689,9 @@
     ],
     "Child links": [
      "7"
+    ],
+    "Sister": [
+     "14R"
     ]
    },
    "job": "Unknown. Identify Beryl’s parents on her birth certificate before matching any occupation."
@@ -3187,11 +3195,14 @@
     "12",
     "13"
    ],
-   "gen": 4,
+   "gen": 3,
    "links": {
     "Parent links": [
      "12",
      "13"
+    ],
+    "Brother": [
+     "6"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
@@ -3213,11 +3224,14 @@
     "12",
     "13"
    ],
-   "gen": 4,
+   "gen": 3,
    "links": {
     "Parent links": [
      "12",
      "13"
+    ],
+    "Brother": [
+     "6"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
@@ -3239,11 +3253,14 @@
     "12",
     "13"
    ],
-   "gen": 4,
+   "gen": 3,
    "links": {
     "Parent links": [
      "12",
      "13"
+    ],
+    "Brother": [
+     "6"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
@@ -3265,11 +3282,14 @@
     "28",
     "29"
    ],
-   "gen": 5,
+   "gen": 4,
    "links": {
     "Parent links": [
      "28",
      "29"
+    ],
+    "Brother": [
+     "14"
     ]
    },
    "job": "Unknown. The family charts record no occupations."
