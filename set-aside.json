@@ -740,6 +740,94 @@
    "src": [
     "hist"
    ]
+  },
+  "dereham-186": {
+   "id": "186",
+   "name": "Samuel Baxter",
+   "dates": "East Dereham · 1818",
+   "status": "Possible",
+   "gen": 8,
+   "partner": "187",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "187"
+    ],
+    "Child links": [
+     "93"
+    ]
+   },
+   "facts": [
+    "Work · Bricklayer, recorded at two baptisms on 24 May 1818.",
+    "The parish transcript names Samuel and Frances at the baptisms of Henry and Thomas. It does not independently establish Eliza as their daughter.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Bricklayer, recorded at two baptisms on 24 May 1818.",
+   "src": [
+    "dere",
+    "hist"
+   ],
+   "vitals": {
+    "Work": "Bricklayer",
+    "Home": "East Dereham, Norfolk"
+   },
+   "story": [
+    "Samuel was a bricklayer at East Dereham, who had two sons, Henry and Thomas, baptised on the same day in May 1818. He has been put forward as Eliza Baxter’s father, but the evidence is thin: in 1861 Eliza gave a different birthplace and an age that does not match."
+   ],
+   "life": [
+    {
+     "when": "1818",
+     "what": "Two sons baptised on 24 May; a bricklayer.",
+     "src": []
+    },
+    {
+     "when": "1861",
+     "what": "Eliza’s census entry does not fit this family.",
+     "src": [
+      146
+     ]
+    }
+   ]
+  },
+  "dereham-187": {
+   "id": "187",
+   "name": "Frances Shilling",
+   "dates": "East Dereham · 1818",
+   "status": "Possible",
+   "gen": 8,
+   "partner": "186",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "186"
+    ],
+    "Child links": [
+     "93"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "The St Nicholas baptism transcript gives her maiden name in entries 465 and 466 for Thomas and Henry. The link to Eliza comes from Paul Brooker.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "dere",
+    "hist"
+   ],
+   "vitals": {
+    "Home": "East Dereham, Norfolk"
+   },
+   "story": [
+    "Frances Shilling was the wife of Samuel Baxter, the Dereham bricklayer. The baptism register names her when her sons Thomas and Henry were christened together in May 1818. Whether she was Eliza’s mother is not proved."
+   ],
+   "life": [
+    {
+     "when": "1818",
+     "what": "Two sons baptised on 24 May.",
+     "src": []
+    }
+   ]
   }
  },
  "events": [
@@ -874,5 +962,6 @@
    "In 1911, Lionel William and Frederick James appear together under the spelling Creasey. Seven years later a private with Lionel’s name and matching parents died in France. Frederick’s likely marriage entry turns up in Woodbridge in 1925, alongside Nelly F Cage.",
    "8L 8 9"
   ]
- ]
+ ],
+ "why_dereham_baxters": "Samuel Baxter and Frances Shilling of East Dereham were replaced in December 2026 as parents of Eliza Baxter (93). Their Eliza was baptised in 1820 at Dereham; ours was 36 and born at Runhall in 1861, which fits Eliza, daughter of James and Hannah, baptised at next-door Yaxham in 1824."
 }

@@ -266,7 +266,7 @@ function fun(){
  +fig('Beryl’s double ancestor','Henry Chapman, the Whitwell tailor, is on both sides of Minnie Chapman’s family.',loop)
  +fig('The biggest families','Children found so far for each couple. There may have been more.',broods)
  +fig('Half lived to '+half+' or older','Each dot is one of '+grown.length+' adults whose ages we can work out. '+over+' reached 80. Children who died young are mostly missing, and faint dots are unproved links.',deaths)
- +fig('How much is still missing','Everyone has twice as many ancestors with each step back. Every link beyond the 5× greats is unproved.',found)
+ +fig('How much is still missing','Everyone has twice as many ancestors with each step back. Most links beyond the 5× greats are unproved.',found)
  +fig('The ones left behind','How many years someone lived on after their husband or wife. '+wives.length+' wives and '+men.length+' husbands outlived the other.',widows)
  +fig('Children came at around '+mean([...dads,...mums]),'How old people were when the child in our direct line was born. Fathers averaged '+mean(dads)+' and mothers '+mean(mums)+'. Many had older children too.',parents)
  +fig('Every life we can measure',L.length+' people whose birth and death years are both known or likely. '+esc(nice(old.k))+' lived longest, to about '+old.age+'.',span,1)

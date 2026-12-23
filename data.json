@@ -931,7 +931,8 @@
     "The link to Gordon now holds. The handwritten family chart names Sydney Augustine Bramble, born 1903 and died 1969, married to Mabel Mary Smith at Hampstead in 1924, with four children: Gordon Sydney born 1926, Joan born 1928, Shirley Joan born 1932 and Diana born 1935.",
     "Every one of those was then checked against the index and every one is there. The Hampstead marriage is the only Bramble and Smith marriage in England and Wales between 1922 and 1927, and all four births carry Smith as the maternal surname. His birth in 1903 at St Marylebone and his death in 1969 at Battle match the chart too.",
     "This page previously rated the Sydney and Gordon link as weak, resting on little more than a shared surname and a suggestive coincidence of dates. That reading was too cautious; it is now supported by a named family source and four independent index entries.",
-    "His own parents remain unknown. The handwritten chart traces his wife’s ancestry, not his, so the Bramble line above him is still open."
+    "His own parents remain unknown. The handwritten chart traces his wife’s ancestry, not his, so the Bramble line above him is still open.",
+    "A lead only: a Bramble family at Bournemouth used the rare middle name Augustine in 1881, and one son had moved to Marylebone by 1901. No record joins Sydney to them."
    ],
    "src": [
     "8",
@@ -975,6 +976,7 @@
    },
    "story": [
     "Sydney’s birth was registered in Marylebone with no mother’s maiden name, which usually means his parents were not married. Nobody has yet found out who they were.",
+    "In April 1911 a Sidney Bramble of seven, born in London, was at school in Sunninghill, Berkshire. He was staying with a road foreman, Thomas Cooper, and his wife, entered as a visitor, with no parent in the house. The age and birthplace fit Sydney exactly, and it looks as though he had been boarded out. It is probably him.",
     "At 18 he was at Fareham in Hampshire, a district full of forts and barracks. In late 1924 he married Mabel Smith at Hampstead, and four children followed: Gordon at Andover, then Joan, Shirley and Diana at Woolwich, the home of the Royal Artillery.",
     "An army file survives for him at the National Archives. His service number falls in the block used by the Royal Artillery, which fits those addresses, though no record read so far names his regiment. The file is open to the public and has not yet been read.",
     "By 1939 Mabel and Gordon were living near Norwich. In the summer of 1959, the same quarter in which both of them died, a Sidney A. Bramble married Ivy Longley at Battle in Sussex. It is probably him, because Sydney himself died in that district ten years later. If so, he and Mabel had presumably parted."
@@ -982,10 +984,25 @@
    "background": "Woolwich lived by its Arsenal. The number employed there rose from 16,886 to 23,050 in a single year, 1936 to 1937, as Britain rearmed.",
    "life": [
     {
+     "when": "Second World War",
+     "what": "Army service file, no. 1421098.",
+     "src": [
+      141,
+      142
+     ]
+    },
+    {
      "when": "1903",
      "what": "Birth registered at Marylebone.",
      "src": [
       43
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "Probably the Sidney Bramble, 7, living with the Cooper family at Sunninghill.",
+     "src": [
+      292
      ]
     },
     {
@@ -1003,14 +1020,6 @@
       52,
       53,
       54
-     ]
-    },
-    {
-     "when": "Second World War",
-     "what": "Army service file, no. 1421098.",
-     "src": [
-      141,
-      142
      ]
     },
     {
@@ -1484,26 +1493,40 @@
     "scan"
    ],
    "partner": "",
-   "parents": [],
+   "parents": [
+    "44",
+    "45"
+   ],
    "gen": 5,
    "links": {
+    "Parent links": [
+     "44",
+     "45"
+    ],
     "Child links": [
      "11"
     ]
    },
    "job": "Farm labourer at Northall Green Farm, East Dereham, in 1911. Paul Brooker identifies the household with baby Winifred Hayes Brooker. Her link to Sheila remains provisional.",
    "vitals": {
-    "Born": "About 1884, Lancashire; reportedly Wigan",
+    "Born": "About 1884, Wigan, Lancashire",
     "Work": "Farm labourer",
     "Home": "Northall Green, East Dereham, in 1911"
    },
    "story": [
-    "Robert was born in Lancashire but reportedly came to Norfolk, his mother’s home county, as a small child. In 1911 he was 27, single, and working on a farm at Northall Green outside East Dereham.",
+    "Robert was born at Wigan to Norfolk parents, who had come home by the time he was grown. At 16 he was a carter for builders at East Dereham. In 1911 he was 27, single, and working on a farm at Northall Green outside East Dereham.",
     "He headed a five-roomed household and signed the census form himself. With him were his housekeeper Faith Brooker, who was married to someone else, and three children. The youngest, eight-month-old Winifred Hayes Brooker, was entered as his daughter.",
     "Whether that baby grew up to be Sheila’s mother is very likely but unproved, so Robert’s place in the tree is still marked Possible."
    ],
    "background": "East Dereham was a market town of 5,729 people in 1911, joined to the railway since the 1840s.",
    "life": [
+    {
+     "when": "1901",
+     "what": "A builders’ carter at East Dereham, aged 16.",
+     "src": [
+      304
+     ]
+    },
     {
      "when": "1911",
      "what": "Labourer on a farm, Northall Green.",
@@ -1592,9 +1615,10 @@
   "36": {
    "id": "36",
    "name": "Charles Cage",
-   "dates": "c. 1836 · Bury St Edmunds",
+   "dates": "c. 1836 · Thurston",
    "status": "Census",
    "facts": [
+    "His 1861 birthplace, Thurston, points to the boy baptised there in 1836. The 1858 marriage certificate, which should name his father, has not been bought.",
     "The elder Charles reportedly married Lucy Foster in Woodbridge in 1858. Their 1871 Sutton household included Charlotte Foster and their young son Charles.",
     "An agricultural labourer at Sutton in 1871. He had died by 1891, when Lucy was a widow."
    ],
@@ -1605,9 +1629,14 @@
     "fscen"
    ],
    "partner": "37",
-   "parents": [],
+   "parents": [
+    "73"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "73"
+    ],
     "Partner link": [
      "37"
     ],
@@ -1617,16 +1646,31 @@
    },
    "job": "Agricultural labourer at Sutton, recorded in 1871.",
    "vitals": {
-    "Born": "About 1836, Bury St Edmunds",
+    "Born": "About 1836, Thurston, near Bury St Edmunds",
     "Married": "1858, Woodbridge district, reportedly",
     "Work": "Agricultural labourer",
     "Died": "Before 1891"
    },
    "story": [
-    "Charles came from Bury St Edmunds and settled on the other side of the county, at Sutton, where he worked on the land. In 1871 he and Lucy had their young son Charles at home and Charlotte Foster, very probably Lucy’s mother.",
+    "Charles was a woodman when he first appears at Sutton in 1861, lodging with his wife Lucy’s mother. He said then that he came from Thurston, a village just outside Bury St Edmunds; ten years later he said Bury itself.",
+    "A Charles Cage was baptised at Thurston in June 1836, the son of Mary Ann Cage, with no father named. He is very probably the same man.",
     "He had died by 1891. When his third son married in 1894 the newspapers called him the late Charles Cage."
    ],
    "life": [
+    {
+     "when": "1836",
+     "what": "Probably baptised at Thurston on 12 June.",
+     "src": [
+      283
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Woodman at Leam Pit Field, Sutton, aged 24.",
+     "src": [
+      282
+     ]
+    },
     {
      "when": "1871",
      "what": "Agricultural labourer at Sutton.",
@@ -1647,7 +1691,7 @@
    "id": "37",
    "name": "Lucy Foster",
    "dates": "c. 1840 · Sutton",
-   "status": "Census",
+   "status": "Likely",
    "facts": [
     "Work · Unknown. Check the Sutton census household with son Charles in 1871.",
     "The family profile reports a Woodbridge marriage in 1858. The census lists Lucy with her son Charles in 1871 and 1881. Charlotte Foster appears in the 1871 household."
@@ -1658,11 +1702,13 @@
    ],
    "partner": "36",
    "parents": [
+    "74",
     "75"
    ],
    "gen": 6,
    "links": {
     "Parent links": [
+     "74",
      "75"
     ],
     "Partner link": [
@@ -1674,15 +1720,37 @@
    },
    "job": "Unknown. Check the Sutton census household with son Charles in 1871.",
    "vitals": {
-    "Born": "About 1838, Sutton, Suffolk",
+    "Born": "About 1840, Sutton, Suffolk",
     "Married": "1858, Woodbridge district, reportedly",
     "Died": "Probably 5 December 1919, Tattingstone Infirmary, aged 81"
    },
    "story": [
+    "Lucy was the daughter of Joseph and Charlotte Foster. Her father died while she was small, and at 11 she was living with her widowed mother on parish help.",
     "Lucy lived her whole life in one village, but it was not a quiet one. On 30 April 1885 a neighbour, George Knappett, slapped her face twice in a quarrel over words. He was charged with assaulting her daughter Keziah too, and admitted hitting Lucy.",
     "She was widowed before 1891 and lived on for almost 30 years. In December 1919 a Lucy Cage of Sutton, a widow of 81 who is almost certainly her, fell and broke her thigh. She died of the shock in Tattingstone Infirmary, and a coroner’s inquest was held."
    ],
    "life": [
+    {
+     "when": "1841",
+     "what": "Aged 1, at Sutton with her parents.",
+     "src": [
+      279
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Aged 11, with her widowed mother.",
+     "src": [
+      280
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "At Leam Pit Field with Charles and her mother.",
+     "src": [
+      282
+     ]
+    },
     {
      "when": "1871",
      "what": "At Sutton with Charles and their son.",
@@ -1723,9 +1791,16 @@
     "fscen"
    ],
    "partner": "39",
-   "parents": [],
+   "parents": [
+    "76",
+    "77"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "76",
+     "77"
+    ],
     "Partner link": [
      "39"
     ],
@@ -1742,12 +1817,27 @@
     "Died": "29 March 1916, at the Post Office, aged 76"
    },
    "story": [
+    "At 11 George was living with Edgar Turner, a farm labourer of 26 who was his brother, probably his half-brother.",
     "George is one of the few people in this tree who can be seen climbing. In 1871 he was a farm labourer. By 1875 he was Sutton’s postmaster and shopkeeper, and he held the post office for at least 36 years.",
     "It put him at the centre of village life. One evening in 1885 William Brundall burst into his office covered in blood and dirt with George Knappett chasing him, and George Mann gave evidence in court. Knappett had assaulted Lucy Cage the same day. Nine years later George’s only daughter married Lucy’s son.",
     "He died at the Post Office in March 1916. That July his smallholding in Post Office Lane went to auction: a brick and tiled house, farm buildings, a well, and nearly six acres of land. For a man who began as a labourer, owning it outright was a real achievement."
    ],
    "background": "In 1883 the letter box at Sutton closed at seven in the evening. Eight years earlier the morning post was coming from Woodbridge at ten to seven.",
    "life": [
+    {
+     "when": "1841",
+     "what": "Aged 1, in John and Sarah Man’s household at Sutton.",
+     "src": [
+      284
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Aged 11, living with his brother Edgar Turner.",
+     "src": [
+      285
+     ]
+    },
     {
      "when": "1871",
      "what": "Agricultural labourer at Sutton.",
@@ -1862,33 +1952,66 @@
   },
   "75": {
    "id": "75",
-   "name": "Charlotte Foster",
-   "dates": "c. 1804",
-   "status": "Possible",
+   "name": "Charlotte Clow",
+   "dates": "c. 1804 – after 1871",
+   "status": "Likely",
    "facts": [
     "Work · Unknown. Check the Sutton census for Charlotte with Lucy in 1841.",
-    "Lucy’s profile identifies Charlotte as her mother. A Charlotte Foster appears with Charles and Lucy Cage and their children in Sutton in 1871, a possible three-generation household."
+    "The 1851 census, which states relationships, lists Lucy as her daughter. Her 1822 marriage gives her maiden name, Clow."
    ],
    "src": [
     "G8X5-DXG",
     "G8X5-F2Z"
    ],
-   "partner": "",
+   "partner": "74",
    "parents": [],
    "gen": 7,
    "links": {
     "Child links": [
      "37"
+    ],
+    "Partner link": [
+     "74"
     ]
    },
    "job": "Unknown. Check the Sutton census for Charlotte with Lucy in 1841.",
    "vitals": {
-    "Born": "About 1804"
+    "Born": "About 1804, Melton, Suffolk",
+    "Married": "Joseph Foster, 16 July 1822, Sutton"
    },
    "story": [
-    "Charlotte is known from one census. In 1871 she was at Sutton with Charles and Lucy Cage and their children. A contributed tree names her as Lucy’s mother, which would make it a home of three generations. No record seen so far states the relationship."
+    "Charlotte was born at Melton and married Joseph Foster at Sutton in 1822. In 1841 they had five children at home, Lucy the youngest at one.",
+    "Ten years later she was a widow of 47 with five children in the house, and the census describes her as a pauper. By 1861 her daughter Lucy and son-in-law Charles Cage were living with her at Leam Pit Field, and in 1871 she was living with them."
    ],
    "life": [
+    {
+     "when": "1822",
+     "what": "Married Joseph Foster at Sutton.",
+     "src": [
+      281
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Sutton with Joseph and five children.",
+     "src": [
+      279
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "A widow and pauper, with Lucy.",
+     "src": [
+      280
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Lucy and Charles Cage in her household.",
+     "src": [
+      282
+     ]
+    },
     {
      "when": "1871",
      "what": "At Sutton with the Cage family.",
@@ -2146,7 +2269,7 @@
    },
    "facts": [
     "Work · Possible domestic servant in the 1861 Hudson household. Identification uncertain.",
-    "Named as William’s mother according to his birth certificate as reported by Paul Brooker. The proposed link to Samuel and Frances needs her own baptism.",
+    "Named as William’s mother according to his birth certificate as reported by Paul Brooker. The link to James and Hannah rests on her age and birthplace.",
     "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
    ],
    "job": "Housekeeper to Robert Hudson at Swanton Morley, 1861.",
@@ -2159,11 +2282,18 @@
     "Home": "Woodgate, Swanton Morley"
    },
    "story": [
-    "Eliza had William at Gressenhall in January 1846 and never married his father. In 1861 she was housekeeper to Robert Hudson, 83, at Swanton Morley. The census calls her unmarried and her children, William and Faith, his grandchildren.",
+    "Eliza had William at Gressenhall in January 1846 and never married his father. In 1861 she was housekeeper to Robert Hudson, 83, at Swanton Morley. The census calls her unmarried and her children, William and a girl of 12 whose name is read as Faith or Martha, his grandchildren.",
     "The banns book shows her about to marry Robert’s son John, a labourer. They were read on three Sundays in December, but no wedding has been found. The year is missing from the image. The dates fit 1861, and John Hudson is said to have died around the end of that year, which may be the sad explanation.",
-    "Her parents are uncertain. She gave her birthplace as Runhall in 1861, which does not fit the Dereham family she has been linked to."
+    "She gave her birthplace as Runhall in 1861 and her age as 36. That fits Eliza, daughter of James and Hannah Baxter, baptised at the next village, Yaxham, in 1824."
    ],
    "life": [
+    {
+     "when": "1824",
+     "what": "Probably baptised at Yaxham.",
+     "src": [
+      302
+     ]
+    },
     {
      "when": "1846",
      "what": "Son William born at Gressenhall.",
@@ -2230,94 +2360,6 @@
      "src": [
       212
      ]
-    }
-   ]
-  },
-  "186": {
-   "id": "186",
-   "name": "Samuel Baxter",
-   "dates": "East Dereham · 1818",
-   "status": "Possible",
-   "gen": 8,
-   "partner": "187",
-   "parents": [],
-   "links": {
-    "Partner link": [
-     "187"
-    ],
-    "Child links": [
-     "93"
-    ]
-   },
-   "facts": [
-    "Work · Bricklayer, recorded at two baptisms on 24 May 1818.",
-    "The parish transcript names Samuel and Frances at the baptisms of Henry and Thomas. It does not independently establish Eliza as their daughter.",
-    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
-   ],
-   "job": "Bricklayer, recorded at two baptisms on 24 May 1818.",
-   "src": [
-    "dere",
-    "hist"
-   ],
-   "vitals": {
-    "Work": "Bricklayer",
-    "Home": "East Dereham, Norfolk"
-   },
-   "story": [
-    "Samuel was a bricklayer at East Dereham, who had two sons, Henry and Thomas, baptised on the same day in May 1818. He has been put forward as Eliza Baxter’s father, but the evidence is thin: in 1861 Eliza gave a different birthplace and an age that does not match."
-   ],
-   "life": [
-    {
-     "when": "1818",
-     "what": "Two sons baptised on 24 May; a bricklayer.",
-     "src": []
-    },
-    {
-     "when": "1861",
-     "what": "Eliza’s census entry does not fit this family.",
-     "src": [
-      146
-     ]
-    }
-   ]
-  },
-  "187": {
-   "id": "187",
-   "name": "Frances Shilling",
-   "dates": "East Dereham · 1818",
-   "status": "Possible",
-   "gen": 8,
-   "partner": "186",
-   "parents": [],
-   "links": {
-    "Partner link": [
-     "186"
-    ],
-    "Child links": [
-     "93"
-    ]
-   },
-   "facts": [
-    "Work · Unknown.",
-    "The St Nicholas baptism transcript gives her maiden name in entries 465 and 466 for Thomas and Henry. The link to Eliza comes from Paul Brooker.",
-    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
-   ],
-   "job": "Unknown.",
-   "src": [
-    "dere",
-    "hist"
-   ],
-   "vitals": {
-    "Home": "East Dereham, Norfolk"
-   },
-   "story": [
-    "Frances Shilling was the wife of Samuel Baxter, the Dereham bricklayer. The baptism register names her when her sons Thomas and Henry were christened together in May 1818. Whether she was Eliza’s mother is not proved."
-   ],
-   "life": [
-    {
-     "when": "1818",
-     "what": "Two sons baptised on 24 May.",
-     "src": []
     }
    ]
   },
@@ -3027,7 +3069,8 @@
     "The marriage is in the index: Emma Jane Hawkes, Chelsea in the fourth quarter of 1900. Four names appear on that page of the register and James Smith is the only Smith among them, so the pairing is well supported but not proved outright, as a page of four names allows two possible pairings.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
     "Confirmed by the 1911 census, where he is Mabel’s father, aged 34, born at Rickmansworth, Hertfordshire. He was a fuelman in a railway company’s locomotive department.",
-    "A James Smith, 14, born in Hertfordshire, was a butcher’s assistant at Rickmansworth in 1891, living with his mother Sophia and stepfather John Howard. He is very probably the same person."
+    "A James Smith, 14, born in Hertfordshire, was a butcher’s assistant at Rickmansworth in 1891, living with his mother Sophia and stepfather John Howard. He is very probably the same person.",
+    "His baptism at Rickmansworth on 26 August 1877 names his parents as Samuel and Sophia Smith. A second James Smith of about the same age was born there, so the match rests on Sophia, who appears with him in 1881 and 1891."
    ],
    "src": [
     "hchart",
@@ -3056,7 +3099,7 @@
    },
    "job": "Fuelman in a railway locomotive department, recorded in 1911. Probably a butcher’s assistant at 14.",
    "vitals": {
-    "Born": "About 1877, Rickmansworth, Hertfordshire",
+    "Born": "Baptised 26 August 1877, Rickmansworth, Hertfordshire",
     "Married": "Late 1900, Chelsea",
     "Work": "Fuelman, railway locomotive department",
     "Died": "1946, according to the family chart"
@@ -3066,6 +3109,13 @@
     "He moved to London and married Emma Hawkes at Chelsea in late 1900. By 1911 he was a fuelman in a railway company’s locomotive department, living in Kentish Town with Emma, their daughters Mabel and Daisy, and his mother-in-law. The census does not say which railway."
    ],
    "life": [
+    {
+     "when": "1877",
+     "what": "Baptised at Rickmansworth, son of Samuel and Sophia.",
+     "src": [
+      286
+     ]
+    },
     {
      "when": "1881",
      "what": "Aged 3, with his widowed mother at Rickmansworth.",
@@ -3506,13 +3556,13 @@
   },
   "52": {
    "id": "52",
-   "name": "James Smith",
-   "dates": "1820 – 1876?",
-   "status": "Possible",
+   "name": "Samuel Smith",
+   "dates": "c. 1833 – by 1881",
+   "status": "Likely",
    "facts": [
     "On the handwritten chart, married to Sophia Gibbard in 1852.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
-    "The records disagree with the chart. In 1861 and 1871 Sophia’s husband at Rickmansworth was Samuel Smith, a labourer born about 1833, not a James born in 1820. The chart’s name is kept here until the marriage entry is found."
+    "The chart’s name, James Smith born 1820, was replaced in December 2026. James’s 1877 baptism and the 1861 and 1871 censuses all give Samuel. The marriage entry has not been found."
    ],
    "src": [
     "hchart",
@@ -3520,9 +3570,16 @@
     "fscen"
    ],
    "partner": "53",
-   "parents": [],
+   "parents": [
+    "104",
+    "105"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "104",
+     "105"
+    ],
     "Partner link": [
      "53"
     ],
@@ -3530,22 +3587,44 @@
      "26"
     ]
    },
-   "job": "Possible agricultural labourer. Sophia’s husband was one in 1861, but the census calls him Samuel.",
+   "job": "Agricultural labourer at Rickmansworth, 1861.",
    "vitals": {
-    "Married": "Sophia Gibbard, 1852, according to the family chart",
-    "Work": "Labourer, if he is the man in the census",
+    "Born": "About 1833, Rickmansworth, Hertfordshire",
+    "Married": "Sophia Gibbard, by 1861",
+    "Work": "Agricultural labourer",
     "Died": "By 1881"
    },
    "story": [
-    "The family chart calls Sophia’s husband James Smith, born in 1820. The census disagrees: in 1861 and 1871 the man she was living with at Rickmansworth was Samuel Smith, a labourer born about 1833.",
-    "The chart may have the wrong name, or Sophia may have married twice. Her marriage entry would settle it. Whoever he was, he had died by 1881, leaving a son James of three."
+    "The family chart calls Sophia’s husband James Smith, born in 1820. The records say otherwise. Their son James was baptised at Rickmansworth in August 1877 as the son of Samuel and Sophia, and Samuel is the husband in both the 1861 and 1871 censuses.",
+    "Samuel was a farm labourer from Rickmansworth, living at Scotts Bridge in 1861. At 17 he had been working for carriers, in the house of a brewer named Thomas Smith who was probably his father. He died before the 1881 census, when James was three."
    ],
    "life": [
+    {
+     "when": "1851",
+     "what": "Aged 17, at Rickmansworth with Thomas and Sarah.",
+     "src": [
+      288
+     ]
+    },
     {
      "when": "1861–71",
      "what": "Samuel Smith, labourer, with Sophia at Rickmansworth.",
      "src": [
       121
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Farm labourer at Scotts Bridge, Rickmansworth, with Sophia.",
+     "src": [
+      287
+     ]
+    },
+    {
+     "when": "1877",
+     "what": "Son James baptised at Rickmansworth.",
+     "src": [
+      286
      ]
     },
     {
@@ -3563,7 +3642,7 @@
    "dates": "b. 1834",
    "status": "Likely",
    "facts": [
-    "On the handwritten chart, married to James Smith in 1852, and a daughter of James Gibbard and Ann Holliman.",
+    "On the handwritten chart, married to James Smith in 1852, and a daughter of James Gibbard and Ann Holliman. The records name her husband as Samuel.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
     "A Sophia Gibbard, born at Chalfont about 1833, was living in Rickmansworth in 1851. As Sophia Smith she appears there in 1861, 1871 and 1881, by then a widow and a needlewoman, with a son James aged 3."
    ],
@@ -3596,16 +3675,30 @@
     "Work": "Needlewoman"
    },
    "story": [
-    "Sophia was born at Chalfont and had moved the few miles to Rickmansworth by the time she was 18. She married a labourer called Smith.",
+    "Sophia was born at Chalfont St Giles and lost her mother when she was about eight. By 18 she had moved the few miles to Rickmansworth. She married a farm labourer, Samuel Smith.",
     "By 1881 she was a widow, sewing for a living, with a three-year-old son. Ten years later she had married again, to John Howard, and her son James was working for a butcher."
    ],
    "background": "Needlework was one of the few trades a widow could do at home with a small child. It was notoriously badly paid: thirty years earlier some London needlewomen were working 18 hours a day for about three shillings a week.",
    "life": [
     {
+     "when": "1841",
+     "what": "Aged 8, at Chalfont St Giles, soon after her mother died.",
+     "src": [
+      290
+     ]
+    },
+    {
      "when": "1851",
      "what": "At Rickmansworth, unmarried.",
      "src": [
       121
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "At Rickmansworth with Samuel and their daughter Sarah.",
+     "src": [
+      287
      ]
     },
     {
@@ -4133,12 +4226,13 @@
   "106": {
    "id": "106",
    "name": "James Gibbard",
-   "dates": "b. 1790",
-   "status": "Possible",
+   "dates": "c. 1802 – after 1841",
+   "status": "Likely",
    "facts": [
     "On the handwritten chart, partner of Ann Holliman and father of Sophia Gibbard.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
-    "A James Gibbard, labourer, and Ann were baptising children at Chalfont St Giles in 1827, the village Sophia gave as her birthplace. More than one James Gibbard lived there, so the match is not proved."
+    "A James Gibbard, labourer, and Ann were baptising children at Chalfont St Giles in 1827, the village Sophia gave as her birthplace. More than one James Gibbard lived there, so the match is not proved.",
+    "The 1827 marriage names both of the couple on the chart. Burial records and censuses put their births about 1802 and 1804, not 1790."
    ],
    "src": [
     "hchart",
@@ -4158,11 +4252,13 @@
    },
    "job": "Possible labourer at Chalfont St Giles, 1827. More than one James Gibbard lived there.",
    "vitals": {
-    "Born": "1790, according to the family chart",
-    "Home": "Chalfont St Giles, Buckinghamshire"
+    "Born": "About 1802",
+    "Home": "Chalfont St Giles, Buckinghamshire",
+    "Married": "3 November 1827, Chalfont St Giles"
    },
    "story": [
-    "James is named on the family chart as Sophia’s father. A labourer called James Gibbard was baptising children at Chalfont St Giles with his wife Ann in 1827, a few years before Sophia was born in the area. More than one James Gibbard lived there, so he is a strong candidate and no more."
+    "James married Ann Holliman at Chalfont St Giles in November 1827, which confirms the couple named on the family chart. The chart’s birth year of 1790 is about twelve years too early.",
+    "Ann died in March 1841. That summer’s census finds James alone with six children aged from 12 down to one, Sophia among them."
    ],
    "background": "Chalfont St Giles is where the poet John Milton sheltered from the plague and finished Paradise Lost.",
    "life": [
@@ -4172,14 +4268,28 @@
      "src": [
       122
      ]
+    },
+    {
+     "when": "1827",
+     "what": "Married Ann Holliman at Chalfont St Giles.",
+     "src": [
+      289
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "A widower with six children at Chalfont St Giles.",
+     "src": [
+      290
+     ]
     }
    ]
   },
   "107": {
    "id": "107",
    "name": "Ann Holliman",
-   "dates": "b. 1790",
-   "status": "Possible",
+   "dates": "c. 1804 – Mar 1841",
+   "status": "Likely",
    "facts": [
     "On the handwritten chart, partner of James Gibbard. Not yet checked.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
@@ -4200,10 +4310,12 @@
    },
    "job": "Unknown. The family charts record no occupations.",
    "vitals": {
-    "Born": "1790, according to the family chart"
+    "Born": "About 1804",
+    "Married": "3 November 1827, Chalfont St Giles, Buckinghamshire",
+    "Buried": "11 March 1841, Chalfont St Giles, aged 37"
    },
    "story": [
-    "Ann Holliman is a name on the family chart, given as James Gibbard’s partner and Sophia’s mother. The wife of the James Gibbard at Chalfont St Giles in 1827 was indeed called Ann, but her maiden name has not been found."
+    "Ann married James Gibbard at Chalfont St Giles in 1827. She was buried there on 11 March 1841, aged 37, leaving a houseful of young children. Sophia was about eight."
    ],
    "life": [
     {
@@ -4211,6 +4323,20 @@
      "what": "An Ann, wife of James Gibbard, at Chalfont St Giles.",
      "src": [
       122
+     ]
+    },
+    {
+     "when": "1827",
+     "what": "Married James Gibbard at Chalfont St Giles.",
+     "src": [
+      289
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "Buried on 11 March, aged 37.",
+     "src": [
+      291
      ]
     }
    ]
@@ -4463,7 +4589,7 @@
   "113": {
    "id": "113",
    "name": "Mary Cockerill",
-   "dates": "c. 1787 – early 1830",
+   "dates": "Jan 1788 – early 1830",
    "status": "Likely",
    "facts": [
     "On the framed chart, married to William Page at Saxlingham in 1816.",
@@ -4476,9 +4602,16 @@
     "reg"
    ],
    "partner": "112",
-   "parents": [],
+   "parents": [
+    "226",
+    "227"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "226",
+     "227"
+    ],
     "Partner link": [
      "112"
     ],
@@ -4488,15 +4621,23 @@
    },
    "job": "Unknown. The family charts record no occupations.",
    "vitals": {
-    "Born": "About 1787, probably Hempnall, Norfolk",
+    "Born": "Baptised 29 January 1788, Hempnall, Norfolk",
     "Married": "17 April 1816, Saxlingham Nethergate",
     "Died": "Early 1830, Saxlingham, in her 43rd year"
    },
    "story": [
     "Mary grew up in a pub. Her father William Cockerill kept the King’s Head at Hempnall from at least 1794. When she was about five he put a notice in the Norwich paper offering a guinea for the name of whoever had done something at the window while two gentlemen sat drinking inside. The preview cuts off before saying what.",
-    "She married William Page, a yeoman ten years older, in 1816. She died early in 1830. Her death notice is what finally revealed her father’s name."
+    "She married William Page, a yeoman ten years older, in 1816. She died early in 1830. Her death notice is what finally revealed her father’s name.",
+    "Her mother, Phillis Halfnight, died when Mary was ten."
    ],
    "life": [
+    {
+     "when": "1788",
+     "what": "Baptised at Hempnall, daughter of William and Phillis.",
+     "src": [
+      266
+     ]
+    },
     {
      "when": "1816",
      "what": "Married William Page.",
@@ -4524,7 +4665,7 @@
   "120": {
    "id": "120",
    "name": "Henry Chapman",
-   "dates": "b. 1808",
+   "dates": "c. 1807 – after 1861",
    "status": "Likely",
    "facts": [
     "On the framed chart, married to Ann Hudson at Whitwell in 1831.",
@@ -4543,9 +4684,16 @@
     "fscen"
    ],
    "partner": "121",
-   "parents": [],
+   "parents": [
+    "240",
+    "241"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "240",
+     "241"
+    ],
     "Partner link": [
      "121"
     ],
@@ -4556,7 +4704,7 @@
    },
    "job": "Tailor at Whitwell, recorded at six baptisms from 1832 to 1843.",
    "vitals": {
-    "Born": "About 1808",
+    "Born": "About 1807, West Acre, Norfolk",
     "Married": "24 November 1831, Whitwell, Norfolk",
     "Work": "Tailor",
     "Home": "Three Corners, Whitwell"
@@ -4564,6 +4712,7 @@
    "story": [
     "Henry was the village tailor at Whitwell, just outside Reepham. He married Ann Hudson in November 1831, and their first child was baptised only three months later.",
     "In 1841 they were living at a spot called Three Corners with five children and a William Hudson, probably one of Ann’s relatives.",
+    "By 1851 the family had moved to Castle Acre, where Henry carried on as a tailor. He told the census he was born next door at West Acre. Ann had died by 1861 and he had a second wife, Hannah.",
     "He is Beryl’s ancestor twice over. His son Robert was the father of William Chapman, and his daughter Mary Ann was the grandmother of William’s wife, Edith."
    ],
    "background": "Village tailors often worked in their customers’ homes, moving from house to house. It was skilled work, but among the worst paid of the big trades.",
@@ -4588,20 +4737,34 @@
      "src": [
       117
      ]
+    },
+    {
+     "when": "1851",
+     "what": "Tailor at Castle Acre with Ann and five children.",
+     "src": [
+      298
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Tailor at Castle Acre with a second wife, Hannah.",
+     "src": [
+      299
+     ]
     }
    ]
   },
   "121": {
    "id": "121",
    "name": "Ann Hudson",
-   "dates": "c. 1813?",
+   "dates": "c. 1812 – by 1861",
    "status": "Likely",
    "facts": [
     "On the framed chart, married to Henry Chapman at Whitwell in 1831.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
     "Her marriage to Henry Chapman at Whitwell on 24 November 1831 is in the parish register. She was a spinster of Whitwell and signed with a mark, so she could not write. A John Hudson witnessed the marriage.",
-    "Her own baptism has not been found. One family fits the place exactly: Edmund Hudson and Hannah Constable of Hackford with Whitwell, who baptised Robert in 1791, Elizabeth in 1795, Philip in 1797 and Hannah in 1803, with a gap at 1801 where she would sit. That is suggestive and no more. No Ann or Anne Hudson was baptised at Whitwell or Hackford around 1801, so they are not recorded here as her parents.",
-    "Her second child was baptised John Hudson Chapman in 1833, carrying her maiden name. Edmund Hudson, still only a possible father, was a widower when he married Hannah Constable in 1790, and was buried at Whitwell in 1832 aged 79.",
+    "A baptism that fits has now been found: Anne, daughter of William Hudson and Mary Rudd, at Reepham in May 1812. The 1851 census says she was born at Reepham about 1813. An earlier suggestion, Edmund Hudson and Hannah Constable of Hackford, is set aside.",
+    "Her second child was baptised John Hudson Chapman in 1833, carrying her maiden name.",
     "The 1841 census gives her age as 28, so she was born about 1813 and not in 1801 as the chart has it. A William Hudson, 47, was living with the family. He may be a relative, and he makes Edmund and Hannah less certain as her parents."
    ],
    "src": [
@@ -4615,9 +4778,16 @@
     "fscen"
    ],
    "partner": "120",
-   "parents": [],
+   "parents": [
+    "242",
+    "243"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "242",
+     "243"
+    ],
     "Partner link": [
      "120"
     ],
@@ -4628,13 +4798,13 @@
    },
    "job": "Unknown. The family charts record no occupations.",
    "vitals": {
-    "Born": "About 1813",
+    "Born": "About 1812, Reepham, Norfolk",
     "Married": "24 November 1831, Whitwell, Norfolk",
     "Children": "Mary Ann, John Hudson, Robert, Sarah Ann, Henry and Harriet"
    },
    "story": [
     "Ann married Henry Chapman, the Whitwell tailor, when she was about 18. She could not write and signed with a mark, and a John Hudson stood as witness. Her second child was christened John Hudson Chapman, keeping her family name going.",
-    "She had six children in eleven years. Her own parents have not been identified."
+    "She had six children in eleven years. Her parents were probably William Hudson and Mary Rudd, who had a daughter Anne baptised at Reepham in 1812."
    ],
    "life": [
     {
@@ -4656,6 +4826,13 @@
      "what": "Aged 28, with William Hudson in the house.",
      "src": [
       117
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Castle Acre, aged 38, born at Reepham.",
+     "src": [
+      298
      ]
     }
    ]
@@ -4965,11 +5142,12 @@
    "vitals": {
     "Born": "About 1746",
     "Married": "24 February 1775, Newton Flotman, Norfolk",
-    "Buried": "6 December 1830, Saxlingham Nethergate, aged 84"
+    "Buried": "6 December 1830, Saxlingham Nethergate, aged 84",
+    "Died": "26 November 1830, aged 84"
    },
    "story": [
     "Isaac was already living at Saxlingham when he married Alice Sayer in 1775. Their children were baptised there for the next twenty years. Three of the next five generations would give a son his name.",
-    "He died in 1830, the same year as his daughter-in-law Mary. His burial entry says he had been living at “Cawton”, a place nobody has yet identified."
+    "He died on 26 November 1830, the same year as his daughter-in-law Mary. The burial register says he had been living at “Cawton”, which puzzled everyone until his gravestone turned up in a transcript: it says Cawston, near Reepham. The stone also carries a verse telling the mourner not to complain at God’s will."
    ],
    "life": [
     {
@@ -4991,6 +5169,13 @@
      "what": "Buried on 6 December.",
      "src": [
       84
+     ]
+    },
+    {
+     "when": "1830",
+     "what": "Gravestone: late of Cawston, aged 84.",
+     "src": [
+      270
      ]
     }
    ]
@@ -5027,10 +5212,12 @@
    "vitals": {
     "Born": "About 1756",
     "Married": "24 February 1775, Newton Flotman, Norfolk",
-    "Buried": "9 February 1837, Saxlingham Nethergate, aged 81"
+    "Buried": "9 February 1837, Saxlingham Nethergate, aged 81",
+    "Died": "3 February 1837, aged 81"
    },
    "story": [
-    "Alice was nearly lost to the family. The framed chart calls Isaac Page’s wife Sarah Hopus, a name that appears nowhere in Norfolk’s registers. The parish books say Alice, over and over, from 1777 to 1797. She married at about 19 and was a widow for her last six years."
+    "Alice was nearly lost to the family. The framed chart calls Isaac Page’s wife Sarah Hopus, a name that appears nowhere in Norfolk’s registers. The parish books say Alice, over and over, from 1777 to 1797. She married at about 19 and was a widow for her last six years.",
+    "She shares Isaac’s gravestone at Saxlingham. They had already buried their daughter Elizabeth there in 1822, aged 31, under a stone with a long and loving verse."
    ],
    "life": [
     {
@@ -5052,6 +5239,13 @@
      "what": "Buried on 9 February.",
      "src": [
       84
+     ]
+    },
+    {
+     "when": "1837",
+     "what": "Died on 3 February, aged 81; shares Isaac’s gravestone at Saxlingham Nethergate.",
+     "src": [
+      270
      ]
     }
    ]
@@ -5695,11 +5889,13 @@
    ],
    "partner": "58",
    "parents": [
+    "118",
     "119"
    ],
    "gen": 6,
    "links": {
     "Parent links": [
+     "118",
      "119"
     ],
     "Partner link": [
@@ -5711,12 +5907,12 @@
    },
    "job": "Unknown. Neither chart records occupations.",
    "vitals": {
-    "Born": "4 March 1828, Heckingham, Norfolk",
+    "Born": "4 March 1828, Heckingham workhouse, Norfolk",
     "Married": "15 May 1848, Rockland St Mary",
     "Died": "1902, according to the family chart"
    },
    "story": [
-    "Maria was the daughter of Mary Brewer, a single woman. When she married Edward Rudd at 20 she named a father the baptism had left out: Nelson Bullitude, labourer.",
+    "Maria was born in a workhouse. The minutes of the Heckingham House of Industry for March 1828 record that Mary Brewer of Haddiscoe had been delivered of a girl, “since named Maria”. The baptism names no father. When she married Edward Rudd at 20 she supplied one: Nelson Bullitude, labourer.",
     "She had at least seven children between 1849 and 1869. In 1875 she was at the centre of a small scandal in a Norwich pub, when Edward attacked a man for talking to her. The newspapers took care to say that she had done nothing wrong."
    ],
    "life": [
@@ -5725,6 +5921,13 @@
      "what": "Baptised at Heckingham.",
      "src": [
       90
+     ]
+    },
+    {
+     "when": "1828",
+     "what": "Born in the Heckingham House of Industry.",
+     "src": [
+      271
      ]
     },
     {
@@ -6288,7 +6491,7 @@
    "status": "Likely",
    "facts": [
     "A single woman of Haddiscoe when her daughter Maria was baptised at Heckingham in March 1828.",
-    "Maria’s marriage entry names her father as Nelson Bullitude, labourer. Nothing else is known of him.",
+    "Maria’s marriage entry names her father as Nelson Bullitude, labourer. One man of that rare name has been found in Norfolk.",
     "The match is now good: Edward Rudd’s wife gave her birthplace as Heckingham in 1871."
    ],
    "src": [
@@ -6296,12 +6499,15 @@
     "88",
     "113"
    ],
-   "partner": "",
+   "partner": "118",
    "parents": [],
    "gen": 7,
    "links": {
     "Child links": [
      "59"
+    ],
+    "Partner link": [
+     "118"
     ]
    },
    "job": "Unknown. The 1828 baptism gives only that she was single.",
@@ -6309,7 +6515,8 @@
     "Home": "Haddiscoe, Norfolk"
    },
    "story": [
-    "Mary was a single woman from Haddiscoe whose daughter Maria was born on 4 March 1828 and baptised at Heckingham five days later. The register names no father. Twenty years on, Maria named him as Nelson Bullitude, a labourer."
+    "Mary was a single woman from Haddiscoe. In March 1828 she was in the Heckingham House of Industry, the workhouse for that corner of Norfolk, when her daughter Maria was born. The clerk noted the birth in the minutes, next to another unmarried mother’s baby boy.",
+    "The baptism register names no father. Twenty years on, Maria named him as Nelson Bullitude, a labourer."
    ],
    "background": "Heckingham was the site of the district’s workhouse, which may be why a Haddiscoe woman had her baby baptised there. No record seen says so.",
    "life": [
@@ -6318,6 +6525,13 @@
      "what": "Daughter Maria baptised at Heckingham.",
      "src": [
       90
+     ]
+    },
+    {
+     "when": "1828",
+     "what": "Gave birth in the Heckingham workhouse.",
+     "src": [
+      271
      ]
     },
     {
@@ -6744,9 +6958,16 @@
     "fscen"
    ],
    "partner": "126",
-   "parents": [],
+   "parents": [
+    "254",
+    "255"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "254",
+     "255"
+    ],
     "Partner link": [
      "126"
     ],
@@ -6756,16 +6977,23 @@
    },
    "job": "Unknown. No record found gives one.",
    "vitals": {
-    "Born": "About 1828, Booton, Norfolk",
+    "Born": "Baptised 24 January 1828, Booton, Norfolk",
     "Married": "18 November 1849, Booton",
     "Children": "Ann Elizabeth, Sarah, Jane, Mary and Edward",
     "Buried": "7 September 1890, Booton, aged 62"
    },
    "story": [
-    "Mary Ann, whom the parish clerk usually wrote as Marianne, was born, married and buried at Booton. She signed her wedding entry with a mark. Her father is entered as Charles Utting, a yeoman, though her own surname was Vout. She may have been born before her parents married, or outside marriage altogether."
+    "Mary Ann, whom the parish clerk usually wrote as Marianne, was born, married and buried at Booton. She signed her wedding entry with a mark. Her father is entered as Charles Utting, a yeoman, though her own surname was Vout. Her baptism explains it: she was the daughter of Elizabeth Vout, a single woman, and she kept her mother’s name."
    ],
    "background": "Booton had 241 people in 1845, most of them tenants of the Elwin family.",
    "life": [
+    {
+     "when": "1828",
+     "what": "Baptised at Booton, daughter of Elizabeth Vout.",
+     "src": [
+      293
+     ]
+    },
     {
      "when": "1849",
      "what": "Married Benjamin Coe.",
@@ -6850,7 +7078,7 @@
   "253": {
    "id": "253",
    "name": "Mary Rudd",
-   "dates": "Named 1826 and 1829",
+   "dates": "1 Feb 1805 – Mar 1849?",
    "status": "Likely",
    "facts": [
     "Her maiden name is given as Rudd at two baptisms. How she fits with the other Rudds near Reepham is not known."
@@ -6859,9 +7087,16 @@
     "97"
    ],
    "partner": "252",
-   "parents": [],
+   "parents": [
+    "506",
+    "507"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "506",
+     "507"
+    ],
     "Partner link": [
      "252"
     ],
@@ -6871,15 +7106,22 @@
    },
    "job": "Unknown. No record found gives one.",
    "vitals": {
-    "Born": "About 1802 to 1805",
+    "Born": "1 February 1805, Reepham, Norfolk",
     "Married": "3 November 1823, Great Witchingham, Norfolk",
     "Buried": "Probably 14 March 1849, Booton, aged 47"
    },
    "story": [
-    "Mary married with the consent of Henry Rudd, probably her father, which suggests she was under 21. She was probably widowed in 1835 and lost her eldest girl the same month. A Mary Coe was buried at Booton in March 1849, eight months before her son Benjamin’s wedding.",
+    "Mary was the daughter of Henry Rudd and Mary Frost. She was 18 when she married, so her father had to consent. She was probably widowed in 1835 and lost her eldest girl the same month. A Mary Coe was buried at Booton in March 1849, eight months before her son Benjamin’s wedding.",
     "Hers is a third Rudd line in the family. No link has been found between her, the hairdressers of Hackford and the brickmakers of Rockland."
    ],
    "life": [
+    {
+     "when": "1805",
+     "what": "Baptised at Reepham on 3 February.",
+     "src": [
+      297
+     ]
+    },
     {
      "when": "1823",
      "what": "Married Benjamin Coe.",
@@ -7126,7 +7368,8 @@
    "story": [
     "Emily was the daughter of Mary Ann Creasy, a single woman. The 2009 family tree has 19 December 1841 as her birthday, but that was the day she was baptised. At nine she was living at Framsden with her mother, her little sister Isabella and her uncle Arthur.",
     "History then repeated itself. At 21 she had George without being married. That September the Suffolk Chronicle reported that an Emily Creasy of Witnesham, probably her, had won a court order making George Reynolds of Swilland support a child. He was disputing it.",
-    "In the same year she married Caleb Durrant, a farm labourer, and he brought George up as his own. They were still together at Framsden in 1911, after 48 years, when Caleb was 76 and drawing his old age pension. They had an eight-year-old boy boarding with them who had been born in a Surrey workhouse district."
+    "In the same year she married Caleb Durrant, a farm labourer, and he brought George up as his own. They were still together at Framsden in 1911, after 48 years, when Caleb was 75 or 76 and drawing his old age pension. They had an eight-year-old boy boarding with them who had been born in a Surrey workhouse district.",
+    "Caleb died at Framsden in January 1914. The notice in the paper calls him simply the husband of Emily Durrant."
    ],
    "life": [
     {
@@ -7177,6 +7420,13 @@
      "what": "At Framsden, aged 69.",
      "src": [
       245
+     ]
+    },
+    {
+     "when": "1914",
+     "what": "Caleb died at Framsden on 27 January, aged 78.",
+     "src": [
+      278
      ]
     }
    ]
@@ -7319,7 +7569,8 @@
    },
    "story": [
     "Samuel is the head of the family’s own 2009 tree, and the oldest Creasy found so far. He was a sawyer at Framsden, cutting timber into planks by hand.",
-    "He married Maria in December 1818. The 2009 tree names ten of their children, and the registers add a son called Samuel. In 1851 he was 58, with four of them still at home. The youngest was six."
+    "He married Maria in December 1818. The 2009 tree names ten of their children, and the registers add a son called Samuel. In 1851 he was 58, with four of them still at home. The youngest was six.",
+    "His son Jeremiah was no stranger to the magistrates: drunk at Debenham in 1869, tried for armed night poaching at Brandeston in 1870 and found not guilty, and charged over game again in 1883."
    ],
    "life": [
     {
@@ -7342,6 +7593,13 @@
      "what": "Sawyer at Framsden, aged 58.",
      "src": [
       248
+     ]
+    },
+    {
+     "when": "1870",
+     "what": "His son Jeremiah cleared of armed night poaching.",
+     "src": [
+      308
      ]
     }
    ],
@@ -7374,7 +7632,8 @@
    },
    "story": [
     "Maria came from Witnesham, a few miles south of Framsden. Her maiden name is a small puzzle. Four baptisms call her Garrod, the marriage index says Garrett, and the 2009 family tree says Goddard. Garrod has the most support.",
-    "She had at least eleven children between 1819 and the 1840s."
+    "She had at least eleven children between 1819 and the 1840s.",
+    "In 1881, aged 81, she still headed her own household at Framsden, on an allowance from the parish."
    ],
    "life": [
     {
@@ -7397,13 +7656,20 @@
      "src": [
       248
      ]
+    },
+    {
+     "when": "1881",
+     "what": "A widow of 81 at Framsden, supported by the parish.",
+     "src": [
+      275
+     ]
     }
    ]
   },
   "34": {
    "id": "34",
    "name": "Emanuel Thurlow",
-   "dates": "1842 – after 1911",
+   "dates": "1842 – 26 June 1913",
    "status": "Census",
    "facts": [
     "The marriage year comes from the 1911 census. Contributed trees say he died in 1913, which has not been checked."
@@ -7432,11 +7698,13 @@
     "Born": "Framsden, Suffolk",
     "Baptised": "27 March 1842",
     "Married": "Sarah Goodwin, 1863",
-    "Work": "Agricultural labourer"
+    "Work": "Agricultural labourer",
+    "Died": "26 June 1913, Framsden"
    },
    "story": [
     "Emanuel was born at Framsden and was still living there at 69. He worked on the land for at least forty years. The clerks spelled his name Immanuel, Emmanuel and Emanuel.",
-    "He married Sarah Goodwin in 1863. In June 1907 they lost their daughter Jane, who was 41. Four years later, at 69, he was still a farm labourer, living near the church with Sarah, a son and a daughter-in-law."
+    "He married Sarah Goodwin in 1863. In June 1907 they lost their daughter Jane, who was 41. Four years later, at 69, he was still a farm labourer, living near the church with Sarah, a son and a daughter-in-law.",
+    "He was fined five shillings in 1874 for being drunk on the highway. He died at Framsden in June 1913, having lived his whole life in the village."
    ],
    "life": [
     {
@@ -7461,6 +7729,13 @@
      ]
     },
     {
+     "when": "1874",
+     "what": "Fined 5 shillings and costs for being drunk on the highway.",
+     "src": [
+      277
+     ]
+    },
+    {
      "when": "1881–1901",
      "what": "At Framsden.",
      "src": [
@@ -7472,6 +7747,13 @@
      "what": "Farm labourer, aged 69.",
      "src": [
       252
+     ]
+    },
+    {
+     "when": "1913",
+     "what": "Died on 26 June, aged 72.",
+     "src": [
+      276
      ]
     }
    ]
@@ -7814,7 +8096,8 @@
     "Home": "Framsden, Suffolk"
    },
    "story": [
-    "Isaac is known from one record, the baptism of his daughter Eliza in May 1819. His wife Hannah outlived him by many years."
+    "Isaac first appears at the baptisms of his children, among them Eliza in May 1819.",
+    "In 1861 he was still working on the land at 71, with Hannah beside him. Ten years later she was a widow."
    ],
    "life": [
     {
@@ -7823,12 +8106,19 @@
      "src": [
       256
      ]
+    },
+    {
+     "when": "1861",
+     "what": "Farm labourer at Framsden, aged 71, with Hannah.",
+     "src": [
+      274
+     ]
     }
    ]
   },
   "139": {
    "id": "139",
-   "name": "Hannah Fulcher · maiden name unknown",
+   "name": "Hannah Manning",
    "dates": "c. 1789 – after 1871",
    "status": "Census",
    "facts": [
@@ -7851,9 +8141,17 @@
     "Born": "About 1789, Framsden, Suffolk"
    },
    "story": [
-    "Hannah was born at Framsden in about 1789, the year the French Revolution began. In 1871, aged 82, she was living there with her daughter Eliza and son-in-law William Thurlow. Her great-granddaughter Jane, who would marry George Creasy, was five and lived in the same village."
+    "Hannah Manning was born at Framsden in about 1789, the year the French Revolution began. In 1871, aged 82, she was living there with her daughter Eliza and son-in-law William Thurlow. Her great-granddaughter Jane, who would marry George Creasy, was five and lived in the same village.",
+    "For a long time only her first name was known. The baptisms of two of her other children, in 1815 and 1833, give her maiden name."
    ],
    "life": [
+    {
+     "when": "1815–33",
+     "what": "Baptisms of her children name her as Hannah Manning.",
+     "src": [
+      273
+     ]
+    },
     {
      "when": "1819",
      "what": "Daughter Eliza baptised.",
@@ -7866,6 +8164,1181 @@
      "what": "Aged 82, with Eliza and William.",
      "src": [
       255
+     ]
+    }
+   ]
+  },
+  "226": {
+   "id": "226",
+   "name": "William Cockerill",
+   "dates": "c. 1751 – 15 Nov 1825",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "266",
+    "267",
+    "268",
+    "269"
+   ],
+   "partner": "227",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "227"
+    ],
+    "Child links": [
+     "113"
+    ]
+   },
+   "job": "Innkeeper of the King’s Head, Hempnall.",
+   "vitals": {
+    "Born": "About 1751",
+    "Married": "13 August 1777, Newton Flotman, Norfolk",
+    "Work": "Innkeeper, the King’s Head, Hempnall",
+    "Died": "15 November 1825, aged 74"
+   },
+   "story": [
+    "William kept the King’s Head at Hempnall. He was living at Saxlingham when he married Phillis Halfnight in 1777, and by 1782 they were having children baptised at Hempnall.",
+    "Phillis died in 1798. A William Cockerill married Sarah Long at Hempnall only weeks later, and it may well be him: his gravestone at Saxlingham speaks to a wife he left behind and asks her to love his children."
+   ],
+   "life": [
+    {
+     "when": "1777",
+     "what": "Married Phillis Halfnight at Newton Flotman.",
+     "src": [
+      267
+     ]
+    },
+    {
+     "when": "1788",
+     "what": "Daughter Mary baptised at Hempnall.",
+     "src": [
+      266
+     ]
+    },
+    {
+     "when": "1798",
+     "what": "Phillis buried at Saxlingham.",
+     "src": [
+      269
+     ]
+    },
+    {
+     "when": "1825",
+     "what": "Died, aged 74; gravestone at Saxlingham Nethergate.",
+     "src": [
+      268
+     ]
+    }
+   ]
+  },
+  "227": {
+   "id": "227",
+   "name": "Phillis Halfnight",
+   "dates": "m. 1777 – May 1798",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "266",
+    "267",
+    "269"
+   ],
+   "partner": "226",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "226"
+    ],
+    "Child links": [
+     "113"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "13 August 1777, Newton Flotman, Norfolk",
+    "Buried": "13 May 1798, Saxlingham Nethergate"
+   },
+   "story": [
+    "Phillis came from Newton Flotman. She named her first son Philemon Halfnight Cockerill, so her own surname lived on in him, and had at least six more children at Hempnall while William ran the inn.",
+    "She was buried at Saxlingham in May 1798, when her daughter Mary was ten."
+   ],
+   "life": [
+    {
+     "when": "1777",
+     "what": "Married William Cockerill at Newton Flotman.",
+     "src": [
+      267
+     ]
+    },
+    {
+     "when": "1788",
+     "what": "Daughter Mary baptised at Hempnall.",
+     "src": [
+      266
+     ]
+    },
+    {
+     "when": "1798",
+     "what": "Buried at Saxlingham Nethergate.",
+     "src": [
+      269
+     ]
+    }
+   ]
+  },
+  "118": {
+   "id": "118",
+   "name": "Nelson Bultitude",
+   "dates": "1803 – 1831?",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "272"
+   ],
+   "partner": "119",
+   "parents": [
+    "236",
+    "237"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "236",
+     "237"
+    ],
+    "Partner link": [
+     "119"
+    ],
+    "Child links": [
+     "59"
+    ]
+   },
+   "job": "Labourer, according to his daughter’s marriage entry.",
+   "vitals": {
+    "Baptised": "10 July 1803, Ashby St Mary, Norfolk",
+    "Work": "Labourer, according to his daughter"
+   },
+   "story": [
+    "Maria Brewer named her father as Nelson Bullitude when she married in 1848. It is a very unusual name, and only one has been found in the Norfolk registers: Nelson Baltitude, baptised at Ashby St Mary in 1803, a few miles from the workhouse where Maria was born.",
+    "He would have been 24 at the time. A man of the name was buried at East Dereham in February 1831, but that is not proved to be him."
+   ],
+   "life": [
+    {
+     "when": "1803",
+     "what": "Baptised at Ashby St Mary.",
+     "src": [
+      272
+     ]
+    }
+   ]
+  },
+  "236": {
+   "id": "236",
+   "name": "Samuel Bultitude",
+   "dates": "Named in 1803",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "272"
+   ],
+   "partner": "237",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "237"
+    ],
+    "Child links": [
+     "118"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Ashby St Mary, Norfolk"
+   },
+   "story": [
+    "Samuel is known from one record: the baptism of his son Nelson at Ashby St Mary in 1803. He belongs here only if that Nelson was Maria Brewer’s father."
+   ],
+   "life": [
+    {
+     "when": "1803",
+     "what": "Son Nelson baptised.",
+     "src": [
+      272
+     ]
+    }
+   ]
+  },
+  "237": {
+   "id": "237",
+   "name": "Susanna Atkins",
+   "dates": "Named in 1803",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "272"
+   ],
+   "partner": "236",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "236"
+    ],
+    "Child links": [
+     "118"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Ashby St Mary, Norfolk"
+   },
+   "story": [
+    "Susanna is named, with her maiden name, at the baptism of her son Nelson in July 1803. Two years later the whole country would be naming boys Nelson. She was early."
+   ],
+   "life": [
+    {
+     "when": "1803",
+     "what": "Son Nelson baptised.",
+     "src": [
+      272
+     ]
+    }
+   ]
+  },
+  "74": {
+   "id": "74",
+   "name": "Joseph Foster",
+   "dates": "c. 1801 – by 1851",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "279",
+    "280",
+    "281"
+   ],
+   "partner": "75",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "75"
+    ],
+    "Child links": [
+     "37"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1801, Suffolk",
+    "Married": "Charlotte Clow, 16 July 1822, Sutton",
+    "Died": "Before the 1851 census"
+   },
+   "story": [
+    "Joseph married Charlotte Clow at Sutton in 1822. In 1841 he was about 40, living there with Charlotte and five children from William, 18, to Lucy, 1.",
+    "He was dead by 1851, leaving Charlotte to depend on the parish. Lucy’s own baptism has not been found, so the link rests on the two censuses."
+   ],
+   "life": [
+    {
+     "when": "1822",
+     "what": "Married Charlotte Clow at Sutton.",
+     "src": [
+      281
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Sutton with Charlotte and five children.",
+     "src": [
+      279
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Charlotte is a widow.",
+     "src": [
+      280
+     ]
+    }
+   ]
+  },
+  "73": {
+   "id": "73",
+   "name": "Mary Ann Cage",
+   "dates": "Named in 1836",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "283"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Child links": [
+     "36"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Thurston, Suffolk"
+   },
+   "story": [
+    "Mary Ann had a son, Charles, baptised at Thurston in June 1836. No father was named. Charles’s age and birthplace in the 1861 census fit that boy, and the only rival baptised in the village was buried as a baby."
+   ],
+   "life": [
+    {
+     "when": "1836",
+     "what": "Son Charles baptised at Thurston.",
+     "src": [
+      283
+     ]
+    }
+   ]
+  },
+  "76": {
+   "id": "76",
+   "name": "John Man",
+   "dates": "c. 1810 · Sutton",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "284",
+    "307"
+   ],
+   "partner": "77",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "77"
+    ],
+    "Child links": [
+     "38"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1810, Suffolk",
+    "Home": "Sutton, Suffolk"
+   },
+   "story": [
+    "John headed the Sutton household where George, aged one, was living in 1841. With them were Sarah, about 40, and three boys called Turner.",
+    "The 1841 census does not state relationships, so John is probably George’s father but not certainly.",
+    "In March 1838 a labourer called John Mann of Sutton was taken to court by his wife Sarah for a breach of the peace. He could find nobody to stand surety for him and was sent to the Woodbridge House of Correction. It is probably the same couple."
+   ],
+   "life": [
+    {
+     "when": "1838",
+     "what": "Probably the couple in court, after Sarah charged John with a breach of the peace.",
+     "src": [
+      307
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Sutton with Sarah, George and the Turner boys.",
+     "src": [
+      284
+     ]
+    }
+   ]
+  },
+  "77": {
+   "id": "77",
+   "name": "Sarah Man",
+   "dates": "c. 1801 · Sutton",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "284",
+    "285",
+    "307"
+   ],
+   "partner": "76",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "76"
+    ],
+    "Child links": [
+     "38"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1801, Suffolk",
+    "Home": "Sutton, Suffolk"
+   },
+   "story": [
+    "Sarah seems to have been married before, to a man called Turner. In 1841 three Turner boys were living with her, John Man and the baby George. Ten years later George, 11, was with the eldest, Edgar Turner, who called him his brother."
+   ],
+   "life": [
+    {
+     "when": "1838",
+     "what": "Probably the couple in court, after Sarah charged John with a breach of the peace.",
+     "src": [
+      307
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Sutton with John Man, George and three Turner boys.",
+     "src": [
+      284
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "George is with Edgar Turner, his brother.",
+     "src": [
+      285
+     ]
+    }
+   ]
+  },
+  "104": {
+   "id": "104",
+   "name": "Thomas Smith",
+   "dates": "c. 1802 · Rickmansworth",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "288"
+   ],
+   "partner": "105",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "105"
+    ],
+    "Child links": [
+     "52"
+    ]
+   },
+   "job": "Brewer at Rickmansworth, 1851.",
+   "vitals": {
+    "Born": "About 1802, Rickmansworth, Hertfordshire",
+    "Work": "Brewer"
+   },
+   "story": [
+    "Thomas was a brewer at Rickmansworth. In 1851 he was 49 and had a son, Samuel, 17, at home. That Samuel’s age and birthplace match the man who married Sophia Gibbard, though no record yet joins the two directly."
+   ],
+   "life": [
+    {
+     "when": "1851",
+     "what": "Brewer at Rickmansworth, aged 49.",
+     "src": [
+      288
+     ]
+    }
+   ]
+  },
+  "105": {
+   "id": "105",
+   "name": "Sarah Smith",
+   "dates": "Named in 1851",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "288"
+   ],
+   "partner": "104",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "104"
+    ],
+    "Child links": [
+     "52"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Rickmansworth, Hertfordshire"
+   },
+   "story": [
+    "Sarah was the wife of Thomas Smith the brewer in 1851. Her maiden name has not been found."
+   ],
+   "life": [
+    {
+     "when": "1851",
+     "what": "At Rickmansworth with Thomas and Samuel.",
+     "src": [
+      288
+     ]
+    }
+   ]
+  },
+  "255": {
+   "id": "255",
+   "name": "Elizabeth Vout",
+   "dates": "c. 1809 – after 1851",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "293",
+    "294"
+   ],
+   "partner": "254",
+   "parents": [
+    "510",
+    "511"
+   ],
+   "gen": 8,
+   "links": {
+    "Parent links": [
+     "510",
+     "511"
+    ],
+    "Partner link": [
+     "254"
+    ],
+    "Child links": [
+     "127"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1809, Salle, Norfolk",
+    "Home": "Booton, Norfolk"
+   },
+   "story": [
+    "Elizabeth’s daughter Mary Anne was baptised at Booton in January 1828. Elizabeth was not married and the register names no father.",
+    "She never did marry, at least by 1851, when she was 42 and still living with her parents Edward and Barbara. They had helped to raise Mary Anne."
+   ],
+   "life": [
+    {
+     "when": "1828",
+     "what": "Daughter Mary Anne baptised at Booton.",
+     "src": [
+      293
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Unmarried, with her parents at Booton.",
+     "src": [
+      294
+     ]
+    }
+   ]
+  },
+  "254": {
+   "id": "254",
+   "name": "Charles Utting",
+   "dates": "Named in 1849",
+   "status": "Possible",
+   "facts": [],
+   "src": [],
+   "partner": "255",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "255"
+    ],
+    "Child links": [
+     "127"
+    ]
+   },
+   "job": "Yeoman, according to his daughter’s marriage entry.",
+   "vitals": {
+    "Work": "Yeoman, according to his daughter’s marriage entry"
+   },
+   "story": [
+    "Charles exists here only because Mary Ann Vout named him as her father when she married in 1849. The entry calls him a yeoman. Her baptism names no father, and several men called Charles Utting lived in Norfolk."
+   ],
+   "life": [
+    {
+     "when": "1849",
+     "what": "Named as Mary Ann’s father.",
+     "src": []
+    }
+   ]
+  },
+  "510": {
+   "id": "510",
+   "name": "Edward Vout",
+   "dates": "1783 – after 1851",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "294",
+    "295"
+   ],
+   "partner": "511",
+   "parents": [
+    "1020",
+    "1021"
+   ],
+   "gen": 9,
+   "links": {
+    "Parent links": [
+     "1020",
+     "1021"
+    ],
+    "Partner link": [
+     "511"
+    ],
+    "Child links": [
+     "255"
+    ]
+   },
+   "job": "Agricultural labourer at Booton, 1851.",
+   "vitals": {
+    "Born": "About 1783, Salle, Norfolk",
+    "Married": "21 February 1809, Salle",
+    "Work": "Agricultural labourer"
+   },
+   "story": [
+    "Edward was a farm labourer from Salle who settled at Booton. By 1851 he was 67 and listed as a pauper, meaning the parish was helping to keep him, with his wife Barbara and their unmarried daughter Elizabeth."
+   ],
+   "life": [
+    {
+     "when": "1809",
+     "what": "Married Barbara Fuller at Salle.",
+     "src": [
+      295
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Pauper and farm labourer at Booton, aged 67.",
+     "src": [
+      294
+     ]
+    }
+   ]
+  },
+  "511": {
+   "id": "511",
+   "name": "Barbara Fuller",
+   "dates": "c. 1785 – after 1851",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "294",
+    "295"
+   ],
+   "partner": "510",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "510"
+    ],
+    "Child links": [
+     "255"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1785, Sharrington, Norfolk",
+    "Married": "21 February 1809, Salle"
+   },
+   "story": [
+    "Barbara came from Sharrington, near Holt, and married Edward Vout at Salle in 1809. In 1851 they had been married for 42 years."
+   ],
+   "life": [
+    {
+     "when": "1809",
+     "what": "Married Edward Vout at Salle.",
+     "src": [
+      295
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Booton, aged 66.",
+     "src": [
+      294
+     ]
+    }
+   ]
+  },
+  "1020": {
+   "id": "1020",
+   "name": "William Vout",
+   "dates": "Named in 1783",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "296"
+   ],
+   "partner": "1021",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "1021"
+    ],
+    "Child links": [
+     "510"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Norfolk"
+   },
+   "story": [
+    "William is named as the father at an Edward Vout’s baptism in 1783. The year fits our Edward, but the index does not show the parish."
+   ],
+   "life": [
+    {
+     "when": "1783",
+     "what": "Son Edward baptised.",
+     "src": [
+      296
+     ]
+    }
+   ]
+  },
+  "1021": {
+   "id": "1021",
+   "name": "Mary Vout",
+   "dates": "Named in 1783",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "296"
+   ],
+   "partner": "1020",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "1020"
+    ],
+    "Child links": [
+     "510"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Norfolk"
+   },
+   "story": [
+    "Mary is named as Edward Vout’s mother at a Norfolk baptism in 1783. Her maiden name is not known."
+   ],
+   "life": [
+    {
+     "when": "1783",
+     "what": "Son Edward baptised.",
+     "src": [
+      296
+     ]
+    }
+   ]
+  },
+  "506": {
+   "id": "506",
+   "name": "Henry Rudd",
+   "dates": "Named 1805 and 1823",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "297"
+   ],
+   "partner": "507",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "507"
+    ],
+    "Child links": [
+     "253"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Reepham, Norfolk"
+   },
+   "story": [
+    "Henry’s daughter Mary was baptised at Reepham in February 1805. When she married under age in 1823 he had to give his consent, and he made his mark in the register as a witness.",
+    "The Rudds of Reepham were numerous, and no link has been found between Henry and William Rudd, the Hackford hairdresser who is also in this tree."
+   ],
+   "life": [
+    {
+     "when": "1805",
+     "what": "Daughter Mary baptised at Reepham.",
+     "src": [
+      297
+     ]
+    }
+   ]
+  },
+  "507": {
+   "id": "507",
+   "name": "Mary Frost",
+   "dates": "Named in 1805",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "297"
+   ],
+   "partner": "506",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "506"
+    ],
+    "Child links": [
+     "253"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Reepham, Norfolk"
+   },
+   "story": [
+    "The Reepham clergyman had the useful habit of writing down mothers’ maiden names. His entry for Henry Rudd’s baby in February 1805 calls the mother Mary, “late Frost”."
+   ],
+   "life": [
+    {
+     "when": "1805",
+     "what": "Daughter Mary baptised at Reepham.",
+     "src": [
+      297
+     ]
+    }
+   ]
+  },
+  "240": {
+   "id": "240",
+   "name": "John Chapman",
+   "dates": "Named in 1806",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "300"
+   ],
+   "partner": "241",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "241"
+    ],
+    "Child links": [
+     "120"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "West Acre, Norfolk"
+   },
+   "story": [
+    "John is named as the father at Henry Chapman’s baptism at West Acre in 1806. The tailor of Whitwell gave West Acre as his birthplace, and this is the only Henry Chapman found baptised there at the right time."
+   ],
+   "life": [
+    {
+     "when": "1806",
+     "what": "Henry baptised at West Acre.",
+     "src": [
+      300
+     ]
+    }
+   ]
+  },
+  "241": {
+   "id": "241",
+   "name": "Maria Gipson",
+   "dates": "Named in 1806",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "300"
+   ],
+   "partner": "240",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "240"
+    ],
+    "Child links": [
+     "120"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "West Acre, Norfolk"
+   },
+   "story": [
+    "Maria’s maiden name is given at Henry’s baptism in 1806. The link to the tailor rests on his age and his birthplace in the census."
+   ],
+   "life": [
+    {
+     "when": "1806",
+     "what": "Henry baptised at West Acre.",
+     "src": [
+      300
+     ]
+    }
+   ]
+  },
+  "242": {
+   "id": "242",
+   "name": "William Hudson",
+   "dates": "Named in 1812",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "301"
+   ],
+   "partner": "243",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "243"
+    ],
+    "Child links": [
+     "121"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Reepham, Norfolk"
+   },
+   "story": [
+    "William is named as the father of Anne, baptised at Reepham in May 1812. She is the only Ann Hudson of the right age found there. A William Hudson was living with Ann and Henry Chapman in 1841."
+   ],
+   "life": [
+    {
+     "when": "1812",
+     "what": "Anne baptised at Reepham.",
+     "src": [
+      301
+     ]
+    }
+   ]
+  },
+  "243": {
+   "id": "243",
+   "name": "Mary Rudd",
+   "dates": "Named in 1812",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "301"
+   ],
+   "partner": "242",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "242"
+    ],
+    "Child links": [
+     "121"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Reepham, Norfolk"
+   },
+   "story": [
+    "This Mary Rudd is named at Anne Hudson’s baptism in 1812. She cannot be the Mary Rudd who married Benjamin Coe, who was then seven. The surname was common around Reepham."
+   ],
+   "life": [
+    {
+     "when": "1812",
+     "what": "Anne baptised at Reepham.",
+     "src": [
+      301
+     ]
+    }
+   ]
+  },
+  "186": {
+   "id": "186",
+   "name": "James Baxter",
+   "dates": "m. 1822",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "302",
+    "303"
+   ],
+   "partner": "187",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "187"
+    ],
+    "Child links": [
+     "93"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Probably 1822, Norwich St Augustine",
+    "Home": "Yaxham, then Runhall, Norfolk"
+   },
+   "story": [
+    "James and his wife Hannah had a daughter Eliza baptised at Yaxham in 1824. Eliza the housekeeper was 36 in 1861 and said she was born at Runhall, the next village, so this family fits her much better than the Dereham bricklayer previously shown here.",
+    "It is a good match on age and place, not yet a proof."
+   ],
+   "life": [
+    {
+     "when": "1822",
+     "what": "Probably married Hannah Howard in Norwich.",
+     "src": [
+      303
+     ]
+    },
+    {
+     "when": "1824",
+     "what": "Daughter Eliza baptised at Yaxham.",
+     "src": [
+      302
+     ]
+    }
+   ]
+  },
+  "187": {
+   "id": "187",
+   "name": "Hannah Howard",
+   "dates": "m. 1822",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "302",
+    "303"
+   ],
+   "partner": "186",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "186"
+    ],
+    "Child links": [
+     "93"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Probably 1822, Norwich St Augustine"
+   },
+   "story": [
+    "A Hannah Howard married James Baxter in Norwich in 1822, two years before James and Hannah Baxter had Eliza baptised at Yaxham. Nothing links her to the Thomas Howard on this same side of the tree."
+   ],
+   "life": [
+    {
+     "when": "1822",
+     "what": "Probably married James Baxter in Norwich.",
+     "src": [
+      303
+     ]
+    },
+    {
+     "when": "1824",
+     "what": "Daughter Eliza baptised at Yaxham.",
+     "src": [
+      302
+     ]
+    }
+   ]
+  },
+  "44": {
+   "id": "44",
+   "name": "Richard Edward Tilney Hayes",
+   "dates": "c. 1860 · Bramerton",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "304",
+    "305",
+    "306"
+   ],
+   "partner": "45",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "45"
+    ],
+    "Child links": [
+     "22"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1860, Bramerton, Norfolk",
+    "Married": "13 April 1879, Surlingham, Norfolk"
+   },
+   "story": [
+    "Richard was brought up in his grandfather Samuel Hayes’s house; he was there aged one in 1861. He married Pamela Bullmore at Surlingham in 1879, and they went north for a while, because their son Robert was born at Wigan. By 1901 they were at East Dereham.",
+    "He was certainly Robert’s father. His place in the tree still depends on whether Robert was Winifred’s father."
+   ],
+   "life": [
+    {
+     "when": "1861",
+     "what": "Aged 1, with his grandfather Samuel Hayes.",
+     "src": [
+      306
+     ]
+    },
+    {
+     "when": "1879",
+     "what": "Married Pamela Bullmore at Surlingham.",
+     "src": [
+      305
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "At East Dereham with Robert, 16.",
+     "src": [
+      304
+     ]
+    }
+   ]
+  },
+  "45": {
+   "id": "45",
+   "name": "Pamela Elizabeth Bullmore",
+   "dates": "m. 1879",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "305"
+   ],
+   "partner": "44",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "44"
+    ],
+    "Child links": [
+     "22"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "13 April 1879, Surlingham, Norfolk"
+   },
+   "story": [
+    "Pamela married Richard Hayes at Surlingham in April 1879. Clerks struggled with her name: the marriage index has Pamlea."
+   ],
+   "life": [
+    {
+     "when": "1879",
+     "what": "Married Richard Hayes at Surlingham.",
+     "src": [
+      305
      ]
     }
    ]
@@ -8136,7 +9609,50 @@
   "1874 · Julius Goodwin, born about 1806 · death registered at Bosmere, Suffolk · FamilySearch 2JXG-4N6",
   "1874 · William Thurlow, born about 1807 · death registered at Bosmere, Suffolk · FamilySearch 2JX5-LBV",
   "1860 · 12 June · William Dacier Baxter the younger, about 21, son of William Dacier Baxter, and Elizabeth Bell · marriage, New Malton, Yorkshire; he was buried on 15 September 1870 · FamilySearch",
-  "1937 · January to March · Sarah Rudd, 84 · death, Aylsham district, Norfolk, volume 4b, page 116 · GRO index"
+  "1937 · January to March · Sarah Rudd, 84 · death, Aylsham district, Norfolk, volume 4b, page 116 · GRO index",
+  "29 January 1788 · Mary Cockrill, daughter of William and Phillis · baptism, Hempnall, Norfolk · FamilySearch VNN5-NZP",
+  "13 August 1777 · William Cockerill and Phillis Halfnight · marriage, Newton Flotman, Norfolk · FamilySearch 27HD-W2Q",
+  "15 November 1825 · William Cockerill, late of Hempnall, aged 74 · gravestone, Saxlingham Nethergate, transcript S.56 · FamilySearch 3Q9M-CS2G-K3HS",
+  "13 May 1798 · Phillis, wife of William Cockerill · burial, Saxlingham Nethergate · FamilySearch JD7H-CJ7",
+  "26 November 1830 and 3 February 1837 · Isaac Page, late of Cawston, 84, and Alice his wife, 81 · gravestone, Saxlingham Nethergate, transcript N.64; their daughter Elizabeth, 1822, N.70 · FamilySearch 3Q9M-CS2G-K347",
+  "10 March 1828 · Mary Brewer of Haddiscoe, a daughter since named Maria · minutes, Heckingham House of Industry, Norfolk, image 600 · FamilySearch S3HT-6LKW-NSV",
+  "10 July 1803 · Nelson Baltitude, son of Samuel and Susanna Atkins · baptism, Ashby St Mary, Norfolk · FamilySearch JQQW-59N",
+  "1815 and 1833 · John and Emma, children of Isaac Fulcher and Hannah Manning · baptisms, Cretingham and Framsden, Suffolk · FamilySearch N5B3-ZFV and JSLX-H7Z",
+  "1861 · Isaac Fulcher, 71, and Hannah, 70 · census, Framsden, piece 1156 folio 9 · FamilySearch M78W-94N",
+  "1881 · Maria Creasy, widow, 81, supported by the parish · census, Framsden, piece 1861 folio 11 · FamilySearch Q27D-PM92",
+  "26 June 1913 · Emmanuel Thurlow of Framsden, aged 72 · death notice, Suffolk Chronicle, 25 July 1913, page 2 · British Newspaper Archive preview",
+  "5 September 1874 · Emmanuel Thurlow of Framsden, drunk on the highway · Norwich Mercury, page 6 · British Newspaper Archive preview",
+  "27 January 1914 · Caleb Durrant, husband of Emily, aged 78, at Framsden · death notice, East Anglian Daily Times, 13 and 20 March 1914 · British Newspaper Archive preview",
+  "1841 · Joseph and Charlotte Foster with William, James, Mary, Charlotte and Lucy, 1 · census, Sutton, piece 1041 · FamilySearch M73W-RBR",
+  "1851 · Charlotte Foster, widow, with her daughter Lucy, 11 · census, Sutton, piece 1801 folio 442 · FamilySearch SGRJ-QW6",
+  "16 July 1822 · Joseph Foster and Charlotte Clow · marriage, Sutton, Suffolk · FamilySearch N28J-NX6",
+  "1861 · Charles Cage, 24, born Thurston, with Lucy · census, Leam Pit Field, Sutton, piece 1169 folio 93 · FamilySearch M78Y-YXR",
+  "12 June 1836 · Charles Cage, son of Mary Ann Cage · baptism, Thurston, Suffolk · FamilySearch NKS5-LM4",
+  "1841 · John and Sarah Man, George, 1, and three Turner boys · census, Sutton, piece 1041 folio 17 · FamilySearch M73W-TH3",
+  "1851 · George Man, 11, brother of Edgar Turner · census, Sutton, piece 1801 folio 437 · FamilySearch SGRN-18Z",
+  "26 August 1877 · James Smith, son of Samuel and Sophia · baptism, Rickmansworth, Hertfordshire · FamilySearch N8P2-7LQ",
+  "1861 · Samuel Smith, 28, and Sophia, born Chalfont St Giles · census, Scotts Bridge, Rickmansworth, piece 835 folio 11 · FamilySearch M7NB-3QF",
+  "1851 · Samuel Smith, 17, son of Thomas, brewer, and Sarah · census, Rickmansworth, piece 1714 folio 423 · FamilySearch SGPJ-WYB",
+  "3 November 1827 · James Gibberd and Ann Holliman · marriage, Chalfont St Giles, Buckinghamshire; banns from 23 September · FamilySearch 685F-GT5H",
+  "1841 · James Gibbert with Sophia, 8, and five other children · census, Chalfont St Giles, piece 46 · FamilySearch M7QV-YZW",
+  "11 March 1841 · Ann Gibbard, aged 37 · burial, Chalfont St Giles · FamilySearch 685W-VNDC",
+  "1911 · Sidney Bramble, 7, born London, at the home of Thomas Cooper · census, Sunninghill, Berkshire, RG14/06703 · FamilySearch X7LV-LG8",
+  "24 January 1828 · Mary Anne, daughter of Elizabeth Vout · baptism, Booton, Norfolk, entry 65 · FamilySearch N6LN-Z86",
+  "1851 · Edward Vaut, 67, Barbara, 66, and their daughter Elizabeth, 42 · census, Booton, piece 1811 folio 37 · FamilySearch SGX8-DC6",
+  "21 February 1809 · Edward Vout and Barbara Fuller · marriage, Salle, Norfolk · FamilySearch NFRM-BJ5",
+  "1783 · Edward Vout, son of William and Mary · baptism, Norfolk · FamilySearch 27ZV-5GH",
+  "3 February 1805 · Mary, daughter of Henry Rudd and Mary, late Frost · baptism, Reepham register, image 37 · FamilySearch S3HT-DRZS-4PC",
+  "1851 · Henry Chapman, 42, tailor, born West Acre, and Ann, 38, born Reepham · census, Castle Acre, piece 1828 folio 280 · FamilySearch SG6P-3Q6",
+  "1861 · Henry Chapman, 54, tailor, with Hannah, 41 · census, Dales Green, Castle Acre, piece 1252 folio 77 · FamilySearch M7NH-68L",
+  "28 September 1806 · Henry, son of John Chapman and Maria Gipson · baptism, West Acre, Norfolk · FamilySearch N58W-LFS",
+  "10 May 1812 · Anne Dewing, daughter of William Hudson and Mary Rudd · baptism, Reepham, Norfolk · FamilySearch N2TY-LXX",
+  "1824 · Eliza Baxter, daughter of James and Hannah · baptism, Yaxham, Norfolk · FamilySearch J7XK-YP1",
+  "1822 · James Baxter and Hannah Howard · marriage, Norwich St Augustine · FamilySearch NXX8-ZYH",
+  "1901 · Robert Hayes, 16, carter for builders, son of Richard · census, East Dereham · FamilySearch XSFR-SFC",
+  "13 April 1879 · Richard Edward Tilney Hayes and Pamela Elizabeth Bullmore · marriage, Surlingham, Norfolk · FamilySearch N2P5-V35",
+  "1861 · Richard Edward Hayes, 1, born Bramerton, grandson of Samuel Hayes · census, Henstead district, piece 1225 folio 93 · FamilySearch M7XT-ZHK",
+  "17 March 1838 · John Mann of Sutton, labourer, charged by his wife Sarah · Suffolk Chronicle, page 3 · British Newspaper Archive preview",
+  "23 October 1869, 2 April 1870 and 14 April 1883 · Jeremiah Creasy of Framsden · Norwich Mercury, Framlingham Weekly News and Thetford & Watton Times · British Newspaper Archive previews"
  ],
  "S": {
   "F": [
@@ -9518,6 +11034,87 @@
    "match": [
     "Yarmouth"
    ]
+  },
+  {
+   "name": "Newton Flotman",
+   "map": "n",
+   "lat": 52.537,
+   "lon": 1.2608,
+   "match": [
+    "Newton Flotman"
+   ]
+  },
+  {
+   "name": "West Acre",
+   "map": "n",
+   "lat": 52.7059,
+   "lon": 0.6318,
+   "match": [
+    "West Acre"
+   ]
+  },
+  {
+   "name": "Castle Acre",
+   "map": "n",
+   "lat": 52.704,
+   "lon": 0.6879,
+   "match": [
+    "Castle Acre"
+   ]
+  },
+  {
+   "name": "Salle",
+   "map": "n",
+   "lat": 52.7803,
+   "lon": 1.1262,
+   "match": [
+    "Salle"
+   ]
+  },
+  {
+   "name": "Rickmansworth",
+   "map": "e",
+   "lat": 51.6402,
+   "lon": -0.4736,
+   "match": [
+    "Rickmansworth"
+   ]
+  },
+  {
+   "name": "Chalfont St Giles",
+   "map": "e",
+   "lat": 51.6321,
+   "lon": -0.5698,
+   "match": [
+    "Chalfont St Giles"
+   ]
+  },
+  {
+   "name": "Thurston",
+   "map": "s",
+   "lat": 52.253,
+   "lon": 0.8135,
+   "match": [
+    "Thurston"
+   ]
+  },
+  {
+   "name": "Surlingham",
+   "map": "n",
+   "lat": 52.6071,
+   "lon": 1.4151,
+   "match": [
+    "Surlingham"
+   ]
+  },
+  {
+   "name": "Yaxham",
+   "map": "n",
+   "lat": 52.6564,
+   "lon": 0.9686,
+   "match": [
+    "Yaxham"
+   ]
   }
  ],
  "fun": {
@@ -9782,6 +11379,32 @@
     "text": "Walter Rudd was baptised at about five, together with a brother and sister. He later had three of his own daughters done on one day.",
     "ids": [
      "62"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "A female child, since named Maria",
+    "text": "In March 1828 a workhouse clerk at Heckingham noted that Mary Brewer of Haddiscoe had been delivered of a girl. He added the name she had been given: Maria. She grew up, married a brickmaker and had at least seven children.",
+    "ids": [
+     "119",
+     "59"
+    ]
+   },
+   {
+    "kind": "Remarkable",
+    "title": "The gravestone that solved Cawton",
+    "text": "Isaac Page’s burial entry said he came from “Cawton”, a place nobody could find. The verse-covered stone he shares with Alice spells it properly: Cawston.",
+    "ids": [
+     "224",
+     "225"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "A visitor, aged seven",
+    "text": "In 1911 a London-born Sidney Bramble of seven was living with a road foreman’s family in Berkshire, with no parent in the house. He is probably Sydney, whose parents nobody has yet identified.",
+    "ids": [
+     "12"
     ]
    }
   ],
