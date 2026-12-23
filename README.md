@@ -21,6 +21,10 @@ The commit history is the research log.
 | `index.html` | The page shell: styling, layout, the tabs. Rarely needs changing. |
 | `app.js` | The renderer — fan chart, tree, map, timeline, profiles. Reads `data.json`. |
 
+The **Tree** tab lays itself out from `parents` and `links`, so new people appear without any drawing.
+Card colour shows certainty, shaded areas show the four grandparents' branches, and the thick line
+follows the Creasy and Bramble surnames.
+
 `index.html` fetches `data.json` at load, so **opening the file directly from
 disk will not work** (the browser blocks `fetch` on `file://`). Run a local
 server instead:
