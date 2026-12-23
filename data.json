@@ -610,10 +610,10 @@
    "id": "8",
    "name": "Frederick James Creasy",
    "dates": "10 Jun 1899 – 15 Jan 1962",
-   "status": "Likely",
+   "status": "Census",
    "facts": [
     "Corrected on 23 December 2026. This page used to name Lionel Creasy and Ada Theobald as his parents and Lionel William, killed in 1918, as his brother. The 1901 and 1911 censuses behind that belong to a different Frederick James, registered as Creasey in early 1899 with the mother’s maiden name Theobald.",
-    "Still to find: his household in the 1901, 1911 and 1921 censuses, which should show him with George or with relatives after his mother’s death.",
+    "The other Frederick James is in the same two censuses in different villages, so they are certainly two boys. The 1921 census has not been searched because it costs money.",
     "His marriage to Nelly F Cage was registered in Woodbridge in early 1925. The Norwich death of Frederick J aged 62 fits his birth year.",
     "The Creasy and Cage entries for Harold L and Donald R in Blything precede the Forehoe registrations. They suggest a move from Suffolk to Norfolk.",
     "The 2009 tree gives exact dates, born 10 June 1899 and died 15 January 1962, which removes the doubt this page carried over the 1962 death, and names the wedding: 22 January 1925 at All Saints Church, Sutton, Woodbridge, Suffolk. The tree spells his first name Fredrick. From the 2009 Creasy descendant tree supplied in December 2026. It is a family compilation with no sources attached, so its dates are recorded here as a second family account, not as documentary proof."
@@ -626,7 +626,8 @@
     "17",
     "G8XT-7FB",
     "59",
-    "129"
+    "129",
+    "241"
    ],
    "partner": "9",
    "parents": [
@@ -648,14 +649,15 @@
    },
    "job": "Unknown. His 1925 marriage certificate would give it.",
    "vitals": {
-    "Born": "10 June 1899, Bosmere district, Suffolk",
+    "Born": "10 June 1899, Winston, Suffolk",
     "Married": "22 January 1925, All Saints, Sutton",
     "Died": "15 January 1962, Norwich, aged 62"
    },
    "story": [
-    "Frederick was a son of George Creasy, a farm labourer, and his wife Jane. He was eight when his mother was found dead in the kitchen of their home at Winston, in June 1907.",
+    "Frederick was born at Winston, a small village near Debenham, where his father George was a farm labourer. In 1901 he was the baby of a family of six children. He was eight when his mother Jane was found dead in the kitchen of their home, in June 1907.",
+    "By 1911 his father was farming at Keethes Farm in Mickfield, a few miles away. Frederick was 11 and still at home, with his brother Harry and his little sister Alice. The census taker wrote him down as “Fread”.",
     "At 25 he married Nellie Cage in her village church at Sutton, near Woodbridge. Their sons Harold and Donald were registered at Blything, on the Suffolk coast, in 1926 and 1927. By 1932, when the twins Raymond and Joycelyn arrived, the family had crossed into Norfolk. Frederick died in Norwich a week before his 37th wedding anniversary.",
-    "This page used to name different parents. Two boys called Frederick James were born in the same district in the same year, one a Creasy and one a Creasey. The birth index now separates them. The boy whose mother was a Theobald was registered by the end of March, so he cannot be the Frederick born on 10 June. Ours was registered that summer, and his mother was a Thurlow, exactly as the 2009 family tree says."
+    "This page used to name different parents. Two boys called Frederick James were born in the district in 1899, and both appear in the 1901 and 1911 censuses. One is in Pettaugh and then Coddenham, with Lionel and Ada. Ours is in Winston and then Mickfield, with George. The birth index gives his mother’s maiden name as Thurlow, exactly as the 2009 family tree says."
    ],
    "life": [
     {
@@ -666,10 +668,24 @@
      ]
     },
     {
+     "when": "1901",
+     "what": "Aged 1, at Winston with his parents and five brothers and sisters.",
+     "src": [
+      237
+     ]
+    },
+    {
      "when": "1907",
      "what": "His mother Jane died, aged 41.",
      "src": [
       133
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "Aged 11, at Keethes Farm, Mickfield.",
+     "src": [
+      238
      ]
     },
     {
@@ -4781,14 +4797,16 @@
     "On the handwritten chart, married to Caroline Maria Mann at Romsey in 1821. The middle name Dacier is unusual and should make him easy to find in the records if the reading is right.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
     "Confirmed. He married Caroline Maria Mann at Romsey on 24 March 1821, exactly as the chart has it. One index entry styles him Esquire. His death was registered at Cheltenham in 1874.",
-    "His parents are not known. The chart makes him a son of the William Baxter who was a doctor in Nova Scotia. No record found supports that."
+    "His parents are not known. The chart makes him a son of the William Baxter who was a doctor in Nova Scotia. No record found supports that.",
+    "He had a son of the same name, born about 1839, who married Elizabeth Bell at New Malton, Yorkshire, in June 1860 and was buried in September 1870. No census naming the doctor’s birthplace has been found."
    ],
    "src": [
     "hchart",
     "126",
     "127",
     "124",
-    "fscen"
+    "fscen",
+    "264"
    ],
    "partner": "223",
    "parents": [
@@ -6880,12 +6898,13 @@
    "id": "16",
    "name": "George William Creasy",
    "dates": "21 Feb 1863 – 1953",
-   "status": "Likely",
+   "status": "Census",
    "facts": [
     "The 2009 tree names George William Creasy, born 21 February 1863, and Jane Thurlow as Frederick’s parents. The birth index supports it: the only Frederick James Creasy registered in the quarter that fits 10 June 1899 has the mother’s maiden name Thurlow.",
     "His own registration reads George Creacy, without a second forename and with the mother’s maiden name left blank. The district and quarter fit the 2009 date.",
-    "Leads, not facts: contributed trees list up to ten children, among them Alice Maud, born at Framsden in 1903.",
-    "His marriage to Jane Thurlow has not been found in the index yet."
+    "Contributed trees list up to ten children. The census confirms William, Sidney, Harry, Emily, George, Frederick and Alice. The 1891 census calls Harry Russell H.",
+    "His marriage to Jane Thurlow has not been found in the index yet. It may be under Durrant. The 1881 census gives his birthplace as Barham and later ones as Framsden.",
+    "His father is not known. George Reynolds of Swilland and Caleb Durrant are both possible. Caleb is called his father in 1881, but a stepfather would often be written that way."
    ],
    "src": [
     "59"
@@ -6906,20 +6925,22 @@
      "8"
     ]
    },
-   "job": "Farm labourer at Winston, recorded in 1907.",
+   "job": "Agricultural labourer at Winston, 1891 to 1907; farmer at Mickfield in 1911.",
    "vitals": {
-    "Born": "21 February 1863, Bosmere district, Suffolk",
-    "Married": "Jane Thurlow",
-    "Work": "Farm labourer",
-    "Home": "Ipswich Road, Winston, Suffolk, in 1907",
+    "Born": "21 February 1863; Barham or Framsden, Suffolk",
+    "Also known as": "George Durrant, George Creasey-Durrant",
+    "Married": "Jane Thurlow, by about 1885",
+    "Work": "Agricultural labourer, then farmer",
+    "Home": "Winston, then Keethes Farm, Mickfield",
     "Died": "Early 1953, Sudbury district, aged 89"
    },
    "story": [
-    "George was the son of Emily Creasy. His birth was registered with no mother’s maiden name, which usually means the parents were not married, and he kept his mother’s surname all his life. A court case that September hints at a possible father, told on Emily’s page.",
-    "He became a farm labourer and married Jane Thurlow. One day in June 1907 he walked home for his dinner to their house on the Ipswich Road at Winston and found Jane dead on the kitchen floor. She was 41. Their son Frederick was eight.",
-    "George lived on for another 45 years and died early in 1953, just short of his ninetieth birthday. He was born under Victoria and lived long enough to see Elizabeth II on the throne."
+    "George went by two surnames. He was born to Emily Creasy, who was not married, and his birth was registered with no mother’s maiden name. Later in 1863 Emily married Caleb Durrant, a farm labourer, and George grew up as Caleb’s son. He is George Durrant in 1881 and 1891, Creasey-Durrant in 1901, and Creasey in 1911. The family has been Creasy ever since.",
+    "He married Jane Thurlow, who also came from Framsden, and worked on farms at Winston. In 1901 they had William, 15, Sidney, 13, Harry, 11, Emily, 9, George, 4, and Frederick, 1. Alice came later that year or the next.",
+    "One day in June 1907 he walked home for his dinner to their house on the Ipswich Road and found Jane dead on the kitchen floor. She was 41.",
+    "Four years later the census calls him a farmer, at Keethes Farm in Mickfield, with three of the children still at home. It was a real step up for a labourer. He died early in 1953, just short of his ninetieth birthday."
    ],
-   "background": "Pettaugh, where the inquest was held, had just 201 people in 1901, down from 288 fifty years before.",
+   "background": "Pettaugh, where Jane’s inquest was held, had just 201 people in 1901, down from 288 fifty years before.",
    "life": [
     {
      "when": "1863",
@@ -6929,17 +6950,38 @@
      ]
     },
     {
-     "when": "1899",
-     "what": "Son Frederick James registered.",
+     "when": "1881",
+     "what": "George Durrant, 18, at Framsden with Caleb and Emily.",
      "src": [
-      128
+      240
+     ]
+    },
+    {
+     "when": "1891",
+     "what": "Agricultural labourer at Winston, with Jane and three sons.",
+     "src": [
+      239
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "At Winston as George Creasey-Durrant, with six children.",
+     "src": [
+      237
      ]
     },
     {
      "when": "1907",
-     "what": "Found his wife dead at home; inquest at Pettaugh.",
+     "what": "Found his wife dead at home.",
      "src": [
       133
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "A widower and farmer at Keethes Farm, Mickfield.",
+     "src": [
+      238
      ]
     },
     {
@@ -6956,18 +6998,25 @@
    "id": "17",
    "name": "Jane Thurlow",
    "dates": "14 Dec 1865 – Jun 1907",
-   "status": "Likely",
+   "status": "Census",
    "facts": [
-    "The 2009 tree gives her birth as 14 December 1865. A Jane Thurlow was registered at Bosmere and Claydon in the first quarter of 1866, with the mother’s maiden name Goodwin. Her father’s first name is not in the index.",
+    "The 2009 tree gives her birth as 14 December 1865. A Jane Thurlow was registered at Bosmere and Claydon early in 1866 with the mother’s maiden name Goodwin. In 1871 a Jane Thurlow of 5 was at Framsden with Immanuel and Sarah, and in 1901 George’s wife Jane gave her birthplace as Framsden.",
     "Three newspapers reported her inquest. The previews give her age, address, husband and how she was found. One mentions heart failure, but the verdict itself has not been read, so no cause of death is given here."
    ],
    "src": [
     "59"
    ],
    "partner": "16",
-   "parents": [],
+   "parents": [
+    "34",
+    "35"
+   ],
    "gen": 5,
    "links": {
+    "Parent links": [
+     "34",
+     "35"
+    ],
     "Partner link": [
      "16"
     ],
@@ -6977,14 +7026,15 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "14 December 1865, Bosmere district, Suffolk",
+    "Born": "14 December 1865, Framsden, Suffolk",
     "Married": "George William Creasy",
     "Home": "Ipswich Road, Winston",
-    "Died": "June 1907, Winston, aged 41"
+    "Died": "June 1907, Winston, aged 41",
+    "Children": "William, Sidney, Harry, Emily, George, Frederick and Alice"
    },
    "story": [
-    "Jane was a Thurlow by birth, and her mother’s maiden name was Goodwin. She was born eleven days before Christmas 1865 and registered in the new year.",
-    "She married George Creasy, a farm labourer, and they lived on the Ipswich Road at Winston, near Debenham. In June 1907 George came home for his midday meal and found her lying dead on the kitchen floor. The coroner, Walter Brooke, held an inquest at the Mission Room in Pettaugh. She was 41, and her son Frederick had just turned eight."
+    "Jane was born at Framsden, eleven days before Christmas 1865, the daughter of Emanuel Thurlow, a farm labourer, and Sarah Goodwin. All four of her grandparents lived in the same village, including one named Julius Caesar.",
+    "She married George Creasy before she was 20 or soon after, and had at least seven children. They lived at Winston, latterly on the Ipswich Road. In June 1907 George came home for his midday meal and found her lying dead on the kitchen floor. The coroner, Walter Brooke, held an inquest at the Mission Room in Pettaugh. She was 41. Her youngest known child was about five, and Frederick had just turned eight."
    ],
    "life": [
     {
@@ -6992,6 +7042,27 @@
      "what": "Birth registered early in the year, mother’s maiden name Goodwin.",
      "src": [
       132
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Aged 5, at Framsden with her parents.",
+     "src": [
+      250
+     ]
+    },
+    {
+     "when": "1891",
+     "what": "At Winston with George and three sons.",
+     "src": [
+      239
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "At Winston with six children.",
+     "src": [
+      237
      ]
     },
     {
@@ -7013,36 +7084,59 @@
   "33": {
    "id": "33",
    "name": "Emily Creasy",
-   "dates": "Born 19 Dec 1841",
-   "status": "Likely",
+   "dates": "1841 – after 1911",
+   "status": "Census",
    "facts": [
-    "Named in the 2009 tree as George William’s mother. No birth registration for her was found between 1841 and 1843.",
-    "Samuel Creasy, born 1790, and Maria Goddard, born 1792, stand at the head of the 2009 tree. Their children are given as Sophia, Harriet, Susan, George, Emma, Jeremiah, Arthur, Eliza, William and Mary Ann. The printed layout does not make clear which was Emily’s parent.",
-    "George William’s father is not named. The bastardy order reported in September 1863 gives a possible name, George Reynolds of Swilland, but he disputed it and the report preview does not name the child."
+    "The 1911 census says she and Caleb had married in 1863. The marriage entry itself has not been seen, so it is not known whether it came before or after the court case.",
+    "George Reynolds may have been George William’s father, but he disputed the order and the report preview does not name the child.",
+    "The 2009 tree places her under Samuel Creasy without saying how. The 1851 census shows it was through Mary Ann, whose brother Arthur was in the house."
    ],
    "src": [
     "59"
    ],
    "partner": "",
-   "parents": [],
+   "parents": [
+    "67"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "67"
+    ],
     "Child links": [
      "16"
     ]
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "19 December 1841, according to the 2009 family tree"
+    "Baptised": "19 December 1841, Suffolk",
+    "Married": "Caleb Durrant, 1863",
+    "Home": "Framsden and Pettaugh",
+    "Last seen": "1911, Framsden, aged 69"
    },
    "story": [
-    "Emily is the link between George Creasy and the older Creasys. The 2009 family tree gives her birthday as 19 December 1841 and shows her as a grandchild of Samuel Creasy, born 1790, and Maria Goddard. It does not say which of their ten children was her parent.",
-    "She was 21 when George was born in February 1863. That September the Suffolk Chronicle reported that an Emily Creasy of Witnesham had won a court order making George Reynolds of Swilland support her child. He was disputing it. The name and timing fit, so this is probably her, but the child is not named and it does not prove that Reynolds was George’s father."
+    "Emily was the daughter of Mary Ann Creasy, a single woman. The 2009 family tree has 19 December 1841 as her birthday, but that was the day she was baptised. At nine she was living at Framsden with her mother, her little sister Isabella and her uncle Arthur.",
+    "History then repeated itself. At 21 she had George without being married. That September the Suffolk Chronicle reported that an Emily Creasy of Witnesham, probably her, had won a court order making George Reynolds of Swilland support a child. He was disputing it.",
+    "In the same year she married Caleb Durrant, a farm labourer, and he brought George up as his own. They were still together at Framsden in 1911, after 48 years, when Caleb was 76 and drawing his old age pension. They had an eight-year-old boy boarding with them who had been born in a Surrey workhouse district."
    ],
    "life": [
     {
+     "when": "1841",
+     "what": "Baptised on 19 December, daughter of Mary Anne.",
+     "src": [
+      242
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Aged 9, at Framsden with her mother.",
+     "src": [
+      243
+     ]
+    },
+    {
      "when": "1863",
-     "what": "Son George registered with no mother’s maiden name.",
+     "what": "Son George registered.",
      "src": [
       130,
       59
@@ -7050,9 +7144,30 @@
     },
     {
      "when": "1863",
-     "what": "Probably the Emily Creasy of Witnesham in a maintenance case.",
+     "what": "Probably the Emily Creasy in a child support case.",
      "src": [
       236
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "At Framsden with Caleb Durrant and George.",
+     "src": [
+      240
+     ]
+    },
+    {
+     "when": "1891–1901",
+     "what": "At Pettaugh with Caleb.",
+     "src": [
+      244
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "At Framsden, aged 69.",
+     "src": [
+      245
      ]
     }
    ]
@@ -7101,6 +7216,647 @@
      "what": "Divorced him.",
      "src": [
       209
+     ]
+    }
+   ]
+  },
+  "67": {
+   "id": "67",
+   "name": "Mary Ann Creasy",
+   "dates": "c. 1821 – after 1851",
+   "status": "Census",
+   "facts": [
+    "The 2009 tree gives 6 January 1826 as her birthday. It was her baptism. The 1851 census puts her birth about 1821.",
+    "Her later life has not been traced."
+   ],
+   "src": [],
+   "partner": "",
+   "parents": [
+    "134",
+    "135"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "134",
+     "135"
+    ],
+    "Child links": [
+     "33"
+    ]
+   },
+   "job": "Huckster, recorded in 1851.",
+   "vitals": {
+    "Born": "About 1821, Framsden, Suffolk",
+    "Baptised": "6 January 1826, Framsden",
+    "Work": "Huckster",
+    "Children": "Emily and Isabella"
+   },
+   "story": [
+    "Mary Ann was a sawyer’s daughter who raised two girls on her own. She was baptised at about five, on the same day as a brother and a sister. Emily was born when she was about 20, and Isabella six years later.",
+    "In 1851 she was the head of her own household at Framsden. The census calls her a huckster, someone who bought and sold small goods. Her brother Arthur lived with her, and she took in a lodger."
+   ],
+   "life": [
+    {
+     "when": "1826",
+     "what": "Baptised at Framsden with Eliza and Samuel.",
+     "src": [
+      246
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "Daughter Emily baptised.",
+     "src": [
+      242
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "A huckster at Framsden, aged 30 and unmarried.",
+     "src": [
+      243
+     ]
+    }
+   ]
+  },
+  "134": {
+   "id": "134",
+   "name": "Samuel Creasy",
+   "dates": "c. 1793 – after 1851",
+   "status": "Likely",
+   "facts": [
+    "The 2009 tree gives his birth as 1790. The 1851 census suggests about 1793. His own baptism has not been found.",
+    "A Samuel Creasy born about 1792 died in the Bosmere district in 1869, which may be him.",
+    "A Samuel Creasy of Framsden was sentenced to 14 days’ hard labour in August 1828 for leaving his family to the parish. It may be this man, but nothing proves it."
+   ],
+   "src": [],
+   "partner": "135",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "135"
+    ],
+    "Child links": [
+     "67"
+    ]
+   },
+   "job": "Sawyer, recorded in 1851.",
+   "vitals": {
+    "Born": "About 1793, Framsden, Suffolk",
+    "Married": "13 December 1818, Framsden",
+    "Work": "Sawyer"
+   },
+   "story": [
+    "Samuel is the head of the family’s own 2009 tree, and the oldest Creasy found so far. He was a sawyer at Framsden, cutting timber into planks by hand.",
+    "He married Maria in December 1818. The 2009 tree names ten of their children, and the registers add a son called Samuel. In 1851 he was 58, with four of them still at home. The youngest was six."
+   ],
+   "life": [
+    {
+     "when": "1818",
+     "what": "Married Maria at Framsden.",
+     "src": [
+      247
+     ]
+    },
+    {
+     "when": "1819–37",
+     "what": "Children baptised at Framsden.",
+     "src": [
+      249,
+      246
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Sawyer at Framsden, aged 58.",
+     "src": [
+      248
+     ]
+    }
+   ],
+   "background": "Before steam sawmills, two men cut each log over a pit, one standing on top and one underneath in the falling dust."
+  },
+  "135": {
+   "id": "135",
+   "name": "Maria Garrod",
+   "dates": "c. 1798 – after 1851",
+   "status": "Likely",
+   "facts": [
+    "The 2009 tree gives her birth as 1792. The 1851 census suggests about 1798."
+   ],
+   "src": [],
+   "partner": "134",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "134"
+    ],
+    "Child links": [
+     "67"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1798, Witnesham, Suffolk",
+    "Married": "13 December 1818, Framsden"
+   },
+   "story": [
+    "Maria came from Witnesham, a few miles south of Framsden. Her maiden name is a small puzzle. Four baptisms call her Garrod, the marriage index says Garrett, and the 2009 family tree says Goddard. Garrod has the most support.",
+    "She had at least eleven children between 1819 and the 1840s."
+   ],
+   "life": [
+    {
+     "when": "1818",
+     "what": "Married Samuel Creasy.",
+     "src": [
+      247
+     ]
+    },
+    {
+     "when": "1829–35",
+     "what": "Called Garrod when her children were baptised.",
+     "src": [
+      249
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Framsden, aged 53.",
+     "src": [
+      248
+     ]
+    }
+   ]
+  },
+  "34": {
+   "id": "34",
+   "name": "Emanuel Thurlow",
+   "dates": "1842 – after 1911",
+   "status": "Census",
+   "facts": [
+    "The marriage year comes from the 1911 census. Contributed trees say he died in 1913, which has not been checked."
+   ],
+   "src": [],
+   "partner": "35",
+   "parents": [
+    "68",
+    "69"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "68",
+     "69"
+    ],
+    "Partner link": [
+     "35"
+    ],
+    "Child links": [
+     "17"
+    ]
+   },
+   "job": "Agricultural labourer at Framsden, 1871 to 1911.",
+   "vitals": {
+    "Born": "Framsden, Suffolk",
+    "Baptised": "27 March 1842",
+    "Married": "Sarah Goodwin, 1863",
+    "Work": "Agricultural labourer"
+   },
+   "story": [
+    "Emanuel lived his whole life at Framsden and worked on the land there for more than half a century. The clerks spelled his name Immanuel, Emmanuel and Emanuel.",
+    "He married Sarah Goodwin in 1863. In June 1907 they lost their daughter Jane, who was 41. Four years later, at 69, he was still a farm labourer, living near the church with Sarah, a son and a daughter-in-law."
+   ],
+   "life": [
+    {
+     "when": "1842",
+     "what": "Baptised, son of William and Eliza.",
+     "src": [
+      253
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Aged 10, at Framsden.",
+     "src": [
+      254
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "With Sarah, Jane and three more children.",
+     "src": [
+      250
+     ]
+    },
+    {
+     "when": "1881–1901",
+     "what": "At Framsden.",
+     "src": [
+      251
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "Farm labourer, aged 69.",
+     "src": [
+      252
+     ]
+    }
+   ]
+  },
+  "35": {
+   "id": "35",
+   "name": "Sarah Goodwin",
+   "dates": "1843? – after 1911",
+   "status": "Census",
+   "facts": [
+    "Goodwin is the maiden name on her daughter Jane’s birth registration. This is the only Sarah Goodwin of the right age found at Framsden."
+   ],
+   "src": [],
+   "partner": "34",
+   "parents": [
+    "70",
+    "71"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "70",
+     "71"
+    ],
+    "Partner link": [
+     "34"
+    ],
+    "Child links": [
+     "17"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "5 January 1843, Framsden, Suffolk",
+    "Married": "Emanuel Thurlow, 1863"
+   },
+   "story": [
+    "Sarah was the daughter of Julius Caesar Goodwin, a farm labourer with a remarkable name. She grew up among a houseful of brothers and sisters at Framsden and married Emanuel Thurlow, who lived in the same village, at about 20.",
+    "The couple had been married for 48 years when the 1911 census was taken."
+   ],
+   "life": [
+    {
+     "when": "1843",
+     "what": "Baptised at Framsden.",
+     "src": [
+      258
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Aged 8, with her parents.",
+     "src": [
+      260
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "With Emanuel and four children.",
+     "src": [
+      250
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "Aged 68, at Framsden.",
+     "src": [
+      252
+     ]
+    }
+   ]
+  },
+  "68": {
+   "id": "68",
+   "name": "William Thurlow",
+   "dates": "c. 1808 – 1874?",
+   "status": "Census",
+   "facts": [
+    "His parents are not known."
+   ],
+   "src": [],
+   "partner": "69",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "69"
+    ],
+    "Child links": [
+     "34"
+    ]
+   },
+   "job": "Agricultural labourer at Framsden, 1851 to 1871.",
+   "vitals": {
+    "Born": "About 1808 to 1811, Framsden, Suffolk",
+    "Work": "Agricultural labourer",
+    "Died": "Probably 1874, Bosmere district"
+   },
+   "story": [
+    "William was a farm labourer at Framsden. In 1851 he and Eliza had four children at home. Twenty years later his mother-in-law, Hannah Fulcher, was living with them at the age of 82."
+   ],
+   "life": [
+    {
+     "when": "1842",
+     "what": "Son Emanuel baptised.",
+     "src": [
+      253
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Agricultural labourer, aged 40.",
+     "src": [
+      254
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Aged 63, with his mother-in-law in the house.",
+     "src": [
+      255
+     ]
+    },
+    {
+     "when": "1874",
+     "what": "Probable death registration.",
+     "src": [
+      263
+     ]
+    }
+   ]
+  },
+  "69": {
+   "id": "69",
+   "name": "Eliza Fulcher",
+   "dates": "1819 – after 1881",
+   "status": "Census",
+   "facts": [
+    "Contributed trees say she died in 1896, which has not been checked."
+   ],
+   "src": [],
+   "partner": "68",
+   "parents": [
+    "138",
+    "139"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "138",
+     "139"
+    ],
+    "Partner link": [
+     "68"
+    ],
+    "Child links": [
+     "34"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "13 May 1819, born at Framsden, Suffolk"
+   },
+   "story": [
+    "Eliza was a Framsden girl who married a Framsden man, William Thurlow. When her mother Hannah grew old, Eliza took her in. By 1881 she was a widow, living with her daughter Fanny."
+   ],
+   "life": [
+    {
+     "when": "1819",
+     "what": "Baptised, daughter of Isaac and Hannah.",
+     "src": [
+      256
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Framsden with William.",
+     "src": [
+      254
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "With her mother Hannah, 82.",
+     "src": [
+      255
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "A widow, with Fanny.",
+     "src": [
+      257
+     ]
+    }
+   ]
+  },
+  "70": {
+   "id": "70",
+   "name": "Julius Caesar Goodwin",
+   "dates": "c. 1806 – 1874",
+   "status": "Census",
+   "facts": [
+    "His parents and his baptism have not been found."
+   ],
+   "src": [],
+   "partner": "71",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "71"
+    ],
+    "Child links": [
+     "35"
+    ]
+   },
+   "job": "Agricultural labourer at Framsden, 1851 to 1871.",
+   "vitals": {
+    "Born": "About 1806, Framsden, Suffolk",
+    "Married": "27 January 1835, Framsden",
+    "Work": "Agricultural labourer",
+    "Died": "1874, Bosmere district"
+   },
+   "story": [
+    "Julius Caesar Goodwin was not a Roman general but a farm labourer from Framsden. The name is really his. It is written out in full in his marriage entry, and the census taker of 1851 did his best with “Julas Ceasr”.",
+    "He married Mary Last in January 1835 and they had a large family. He was still working on the land at 65, and one daughter, Julia, seems to have been named after him."
+   ],
+   "life": [
+    {
+     "when": "1835",
+     "what": "Married Mary Last.",
+     "src": [
+      259
+     ]
+    },
+    {
+     "when": "1843",
+     "what": "Daughter Sarah baptised.",
+     "src": [
+      258
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Agricultural labourer, aged 45.",
+     "src": [
+      260
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Still labouring at 65.",
+     "src": [
+      261
+     ]
+    },
+    {
+     "when": "1874",
+     "what": "Death registered.",
+     "src": [
+      262
+     ]
+    }
+   ]
+  },
+  "71": {
+   "id": "71",
+   "name": "Mary Last",
+   "dates": "c. 1812 – after 1871",
+   "status": "Census",
+   "facts": [
+    "Her parents are not known."
+   ],
+   "src": [],
+   "partner": "70",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "70"
+    ],
+    "Child links": [
+     "35"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1812, Gosbeck, Suffolk",
+    "Married": "27 January 1835, Framsden"
+   },
+   "story": [
+    "Mary came from Gosbeck, a neighbouring village, and married Julius Caesar Goodwin at Framsden in January 1835. In 1851 she had seven children at home, from William at 13 downwards. The youngest known, Julia, was born when she was about 42."
+   ],
+   "life": [
+    {
+     "when": "1835",
+     "what": "Married Julius Caesar Goodwin.",
+     "src": [
+      259
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Aged 39, with seven children.",
+     "src": [
+      260
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Aged 59, at Framsden.",
+     "src": [
+      261
+     ]
+    }
+   ]
+  },
+  "138": {
+   "id": "138",
+   "name": "Isaac Fulcher",
+   "dates": "Named 1819",
+   "status": "Likely",
+   "facts": [
+    "Hannah had no husband with her in 1871, so he had probably died by then."
+   ],
+   "src": [],
+   "partner": "139",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "139"
+    ],
+    "Child links": [
+     "69"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Framsden, Suffolk"
+   },
+   "story": [
+    "Isaac is known from one record, the baptism of his daughter Eliza in May 1819. His wife Hannah outlived him by many years."
+   ],
+   "life": [
+    {
+     "when": "1819",
+     "what": "Daughter Eliza baptised.",
+     "src": [
+      256
+     ]
+    }
+   ]
+  },
+  "139": {
+   "id": "139",
+   "name": "Hannah Fulcher · maiden name unknown",
+   "dates": "c. 1789 – after 1871",
+   "status": "Census",
+   "facts": [
+    "Fulcher was her married name."
+   ],
+   "src": [],
+   "partner": "138",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "138"
+    ],
+    "Child links": [
+     "69"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1789, Framsden, Suffolk"
+   },
+   "story": [
+    "Hannah was born at Framsden in about 1789, the year the French Revolution began. In 1871, aged 82, she was living there with her daughter Eliza and son-in-law William Thurlow. Her great-granddaughter Jane, who would marry George Creasy, was five and lived in the same village."
+   ],
+   "life": [
+    {
+     "when": "1819",
+     "what": "Daughter Eliza baptised.",
+     "src": [
+      256
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Aged 82, with Eliza and William.",
+     "src": [
+      255
      ]
     }
    ]
@@ -7342,7 +8098,35 @@
   "Gressenhall workhouse · Mitford and Launditch Union · workhouses.org.uk",
   "1849 · Henry Mayhew on London needlewomen · Morning Chronicle, Letter XI, 23 November · victorianlondon.org",
   "1937 · 7 June · Woolwich Arsenal employees, 16,886 in April 1936 and 23,050 in April 1937 · Hansard",
-  "1863 · Emily Creasy of Witnesham · bastardy order against George Reynolds of Swilland, which he disputed · Suffolk Chronicle, 5 September, p. 8 · British Newspaper Archive, free search preview"
+  "1863 · Emily Creasy of Witnesham · bastardy order against George Reynolds of Swilland, which he disputed · Suffolk Chronicle, 5 September, p. 8 · British Newspaper Archive, free search preview",
+  "1901 · 31 March · George Creasey-Durrant, 38, agricultural labourer, with Jane and six children including Frederick, 1 · census, Winston, Suffolk · FamilySearch XSV6-21S",
+  "1911 · George W. Creasey, 48, widower, farmer, with Harry, 21, Fread, 11, and Alice, 9 · census, Keethes Farm, Mickfield, Suffolk · FamilySearch X7G2-N8M",
+  "1891 · George W. Durrant, 28, agricultural labourer, with Jane, 25, and three sons · census, Winston, Suffolk · FamilySearch 4N93-KMM",
+  "1881 · Caleb Durrant, 45, agricultural labourer, with Emily, 37, and George, 18, born at Barham · census, Framsden, Suffolk · FamilySearch Q27D-GBLD",
+  "1901 and 1911 · the other Frederick James Creasy, with Lionel and Ada · census, Pettaugh and Coddenham, Suffolk · FamilySearch XSV6-K65 and X7G2-DS9",
+  "1841 · 19 December · Emily, daughter of Mary Anne Creasy · baptism, Suffolk · FamilySearch, England Births and Christenings",
+  "1851 · Maryann Creasy, 30, unmarried, huckster, with Emily, 9, Isabella, 3, and her brother Arthur, 24 · census, Framsden, Suffolk · FamilySearch SGRD-XVD",
+  "1891 and 1901 · Caleb and Emily Durrant · census, Pettaugh, Suffolk · FamilySearch 4NMV-RZM and XSV6-K7Q",
+  "1911 · Caleb Durrant, 76, retired farm labourer, and Emily, 69, married in 1863 · census, Framsden, Suffolk · FamilySearch X7G2-8GM",
+  "1826 · 6 January · Mary Anne, Eliza and Samuel, children of Samuel and Maria Creasey · baptisms, Framsden, Suffolk · FamilySearch J7W3-VV3 and others",
+  "1818 · 13 December · Samuel Creasey and Maria Garrett · marriage, Framsden, Suffolk · FamilySearch, England Marriages",
+  "1851 · Samuel Creasy, 58, sawyer, with Maria, 53, born at Witnesham, and four children · census, Framsden, Suffolk · FamilySearch SGRD-F23",
+  "1819 to 1837 · children of Samuel and Maria Creasy, her maiden name given as Garrod · baptisms, Framsden, Suffolk · FamilySearch JSLD-D6T, N156-3QJ and others",
+  "1871 · Immanuel Thurlow, 29, agricultural labourer, with Sarah, 28, and Jane, 5, among four children · census, Framsden, Suffolk · FamilySearch VFNC-14J",
+  "1881 to 1901 · Emmanuel and Sarah Thurlow · census, Framsden, Suffolk · FamilySearch Q27D-GB5X, 4FDV-T3Z and XSV6-JQQ",
+  "1911 · Emanuel Thurlow, 69, farm labourer, with Sarah, 68, married in 1863 · census, near the church, Framsden, Suffolk · FamilySearch X7G2-8NY",
+  "1842 · 27 March · Emmanuel, son of William Thurlow and Eliza Fulcher · baptism, born at Framsden, Suffolk · FamilySearch NVRD-54N",
+  "1851 · William Thurlow, 40, agricultural labourer, with Eliza, 32, and four children · census, Framsden, Suffolk · FamilySearch SGRD-F2Y",
+  "1871 · William Thurlow, 63, and Eliza, 52, with her mother Hannah Fulcher, 82 · census, Framsden, Suffolk · FamilySearch VFNZ-827",
+  "1819 · 13 May · Eliza, daughter of Isaac and Hannah Fulcher · baptism, born at Framsden, Suffolk · FamilySearch NBWM-JLG",
+  "1881 · Eliza Thurlow, a widow of 61, with Fanny · census, Framsden, Suffolk · FamilySearch Q27D-GBP2",
+  "1843 · 5 January · Sarah, daughter of Julius and Mary Goodwin · baptism, Framsden, Suffolk · FamilySearch J71N-N9Q",
+  "1835 · 27 January · Julius Caesar Goodwin and Mary Last · marriage, Framsden, Suffolk · FamilySearch NL9X-BZN",
+  "1851 · Julas Ceasr Goodwin, 45, agricultural labourer, with Mary, 39, born at Gosbeck, and Sarah, 8, among their children · census, Framsden, Suffolk · FamilySearch SG13-395",
+  "1871 · Julias C. Goodwin, 65, agricultural labourer, with Mary, 59, and Julia, 17 · census, Framsden, Suffolk · FamilySearch VFNC-CQL",
+  "1874 · Julius Goodwin, born about 1806 · death registered at Bosmere, Suffolk · FamilySearch 2JXG-4N6",
+  "1874 · William Thurlow, born about 1807 · death registered at Bosmere, Suffolk · FamilySearch 2JX5-LBV",
+  "1860 · 12 June · William Dacier Baxter the younger, about 21, son of William Dacier Baxter, and Elizabeth Bell · marriage, New Malton, Yorkshire; he was buried on 15 September 1870 · FamilySearch"
  ],
  "S": {
   "F": [
@@ -7737,7 +8521,7 @@
   "8× great-grandparents",
   "9× great-grandparents"
  ],
- "intro": "Twelve generations under study and 107 people, each with a life story drawn from registers, censuses and newspapers. The oldest names, the Harrises of Swanton Morley, go back to the 1680s but depend on a link that is still unproved. In December 2026 the Creasy line was corrected: Frederick’s parents were George William Creasy and Jane Thurlow.",
+ "intro": "Twelve generations under study and 118 people, each with a life story drawn from registers, censuses and newspapers. The oldest names, the Harrises of Swanton Morley, go back to the 1680s but depend on a link that is still unproved. In December 2026 the Creasy line was corrected: Frederick’s parents were George William Creasy and Jane Thurlow. Censuses confirmed it and took the line back to Samuel Creasy, a sawyer born about 1793.",
  "guide": "Family indicates a family-confirmed relationship. Census means a household supports that link. Likely and Possible mark inferences. Open marks an unidentified person. Earlier branches depend on the proposed great-grandparent links. Dates marked c. are approximate. Index districts identify registrations, not necessarily the exact event location. Stories use careful words on purpose: probably means the evidence points one way, and according to the family chart means that no record has been seen.",
  "notes": "The family supplied the birth dates and immediate family relationships. FamilySearch profiles are contributed trees. Census and burial links lead to transcriptions and may require a free account. Birth certificates for Raymond, Sheila and Beryl and the 1953 Bramble marriage certificate would test the most important gaps. No occupation or newspaper story is assigned solely from a shared name. December 2026 · The civil index was searched again at FreeBMD for Bramble, Page and Chapman, and the National Archives catalogue for Bramble service records. Gordon’s identity is now secure. The Sydney and Mabel link is weaker than before, and the Page and Chapman grandparents were still unidentified at that point. December 2026 · second review. The family supplied a framed Page and Chapman chart, a handwritten Bramble, Smith and Baxter chart, and a three page descendant tree of Samuel Creasy printed in August 2009. None carries an author or a source. Each testable claim was checked against the free index before being recorded here: the 1924 Hampstead marriage, the four Bramble births, the 1900 Chelsea marriage and the 1959 Acle death were all confirmed, and the charts’ 1882 and 1896 Norfolk marriages matched references this research had already found on its own. One error was found, Mabel’s death year. The Victorian and Georgian steps on both charts are recorded as Possible and remain unchecked, and the Baxter line contains a gap that the dates cannot support. Living descendants listed on the 2009 Creasy tree have deliberately not been added. December 2026 · third review. Newspapers, parish registers and directories were searched for every person who has died. Newspaper items were read as free search previews, not full pages, so verdicts and endings are often missing. Living people have only the details the family already supplied. The parents of Frederick James Creasy were corrected and 21 people set aside in set-aside.json.",
  "reg": "Registration year and quarter, event, district, volume and page. Q1 begins in January, Q2 in April, Q3 in July and Q4 in October. The last surname on a birth entry is the mother’s maiden name when available. Some FreeBMD entries have only one transcription.",
@@ -7792,6 +8576,13 @@
    "78 79"
   ],
   [
+   "13 Dec 1818",
+   "Framsden, Suffolk",
+   "The sawyer’s wedding",
+   "Samuel Creasy married Maria Garrod. The family’s 2009 tree begins with them.",
+   "134 135"
+  ],
+  [
    "1821 · 24 Mar",
    "Romsey, Hampshire",
    "An unusual name, found",
@@ -7813,6 +8604,13 @@
    "190 191 95"
   ],
   [
+   "6 Jan 1826",
+   "Framsden, Suffolk",
+   "Three christened together",
+   "Mary Ann Creasy was baptised with a brother and sister, at about five years old.",
+   "67 134 135"
+  ],
+  [
    "1830",
    "Hempnall, Norfolk",
    "The innkeeper’s daughter",
@@ -7832,6 +8630,13 @@
    "The tailor’s children",
    "Henry Chapman, tailor, baptised his first child, Mary Anne. Robert followed in 1836. Mary Ann’s granddaughter would marry Robert’s son.",
    "120 121 125"
+  ],
+  [
+   "27 Jan 1835",
+   "Framsden, Suffolk",
+   "Julius Caesar gets married",
+   "Julius Caesar Goodwin, a farm labourer, married Mary Last.",
+   "70 71"
   ],
   [
    "1836 to 1845",
@@ -7876,6 +8681,13 @@
    "110 111"
   ],
   [
+   "1851",
+   "Framsden, Suffolk",
+   "Mary Ann keeps a household",
+   "Mary Ann Creasy, a single mother and small trader, had her two girls, her brother and a lodger under one roof.",
+   "67 33"
+  ],
+  [
    "1851 · 25 Dec",
    "Hackford, Norfolk",
    "A Christmas wedding",
@@ -7886,7 +8698,7 @@
    "21 Feb 1863",
    "Bosmere district, Suffolk",
    "George, son of Emily",
-   "George Creasy was registered with no father’s line to follow. He took his mother’s surname.",
+   "George was registered as a Creasy, with no mother’s maiden name. His mother married Caleb Durrant later that year.",
    "16 33"
   ],
   [
@@ -7895,6 +8707,13 @@
    "A surname decided by two names on a page",
    "Robert Chapman married Eliza Allen. The family’s framed chart calls her Allen and its handwritten draft calls her Parcey. The register page at Aylsham carries two names only, Robert Chapman and Eliza Allen, which settles it.",
    "60 61"
+  ],
+  [
+   "1871",
+   "Framsden, Suffolk",
+   "Four generations in one village",
+   "Hannah Fulcher, 82, her daughter Eliza, grandson Emanuel and great-granddaughter Jane were all living at Framsden.",
+   "139 69 34 17"
   ],
   [
    "28 Feb 1874",
@@ -8051,6 +8870,13 @@
    "26 27 13 55"
   ],
   [
+   "1911",
+   "Mickfield, Suffolk",
+   "From labourer to farmer",
+   "George Creasy, a widower, was farming at Keethes Farm. Frederick, 11, was at home.",
+   "16 8"
+  ],
+  [
    "6 Jul 1916",
    "Sutton, Suffolk",
    "Post Office Lane at auction",
@@ -8193,7 +9019,7 @@
   ],
   [
    "Two boys called Frederick James",
-   "In 1899 the Bosmere district registered two boys named Frederick James, one Creasey and one Creasy, about six months apart. This tree had been following the wrong one. The mother’s maiden name in the birth index separates them, and it agrees with the family’s own 2009 tree: Frederick was the son of George William Creasy and Jane Thurlow. The other family, including a soldier killed in 1918, has been set aside with its research kept.",
+   "In 1899 the Bosmere district registered two boys named Frederick James, one Creasey and one Creasy, about six months apart. This tree had been following the wrong one. The mother’s maiden name in the birth index separates them, and it agrees with the family’s own 2009 tree: Frederick was the son of George William Creasy and Jane Thurlow. The 1901 and 1911 censuses then showed both boys, in different villages. The other family, including a soldier killed in 1918, has been set aside with its research kept.",
    "8 16 17 33"
   ],
   [
@@ -8205,6 +9031,11 @@
    "A postmaster among the labourers",
    "George Mann was a farm labourer in 1871 and Sutton’s postmaster by 1875. When he died at the Post Office in 1916 he left a house and nearly six acres.",
    "38 39 19"
+  ],
+  [
+   "One village, five families",
+   "The Creasys, Thurlows, Goodwins, Fulchers and Durrants all lived at Framsden. George Creasy grew up as George Durrant because his mother married Caleb Durrant in the year he was born. By 1911 he had gone back to the name Creasy.",
+   "16 33 67 34 35 70"
   ]
  ],
  "W": {
@@ -8267,27 +9098,29 @@
   },
   "carole": {
    "id": "carole",
-   "name": "Carole",
+   "name": "Carole Durrant",
    "rel": "Karen’s sister",
    "of": "3"
   },
   "kay": {
    "id": "kay",
-   "name": "Kay",
+   "name": "Kay Robinson",
    "rel": "Karen’s sister",
    "of": "3"
   },
   "kevin": {
    "id": "kevin",
    "name": "Kevin",
-   "rel": "Karen’s brother",
-   "of": "3"
+   "rel": "Karen’s brother, now passed away",
+   "of": "3",
+   "late": true
   },
   "carl": {
    "id": "carl",
    "name": "Carl",
-   "rel": "Karen’s brother",
-   "of": "3"
+   "rel": "Karen’s brother, now passed away",
+   "of": "3",
+   "late": true
   }
  },
  "places": [
@@ -8307,6 +9140,24 @@
    "lon": 1.194,
    "match": [
     "Winston"
+   ]
+  },
+  {
+   "name": "Framsden",
+   "map": "s",
+   "lat": 52.183,
+   "lon": 1.217,
+   "match": [
+    "Framsden"
+   ]
+  },
+  {
+   "name": "Mickfield",
+   "map": "s",
+   "lat": 52.2129,
+   "lon": 1.1253,
+   "match": [
+    "Mickfield"
    ]
   },
   {
@@ -8611,5 +9462,474 @@
     "Hebron"
    ]
   }
- ]
+ ],
+ "fun": {
+  "stories": [
+   {
+    "kind": "Poignant",
+    "title": "Mother and son, a day apart",
+    "text": "Gordon Bramble died in Norwich on 27 July 1959, aged 33. His mother Mabel died the next day. They were buried in the same churchyard at Thorpe St Andrew. Nothing found so far explains either death.",
+    "ids": [
+     "6",
+     "13"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "He came home for his dinner",
+    "text": "One day in June 1907 George Creasy walked home for his midday meal and found his wife Jane dead on the kitchen floor. She was 41. Their son Frederick had just turned eight.",
+    "ids": [
+     "16",
+     "17",
+     "8"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "Twins, twelve days apart",
+    "text": "In April 1895 Isaac and Amelia Page buried their twins, Russel and Beatrice, twelve days apart. They were two months old.",
+    "ids": [
+     "28",
+     "29"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "A name used twice",
+    "text": "Joan Bramble died in 1929, a year after she was born. In 1932 her parents called their next daughter Shirley Joan. The family chart says she died the same year.",
+    "ids": [
+     "6J",
+     "6S",
+     "12",
+     "13"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "A pauper on Christmas Eve",
+    "text": "Solomon Harris was buried on 24 December 1793, aged 49. The register calls him a pauper. It had used the same word for his wife Elizabeth the year before.",
+    "ids": [
+     "766",
+     "767"
+    ],
+    "note": "This branch depends on a link that is not proved."
+   },
+   {
+    "kind": "Poignant",
+    "title": "Never quite made it to church",
+    "text": "The banns for Eliza Baxter and John Hudson were read on three Sundays in December. No wedding has been found. John is said to have died at about that time.",
+    "ids": [
+     "93"
+    ],
+    "note": "This branch depends on a link that is not proved."
+   },
+   {
+    "kind": "Remarkable",
+    "title": "A farm worker called Julius Caesar",
+    "text": "Julius Caesar Goodwin worked on the land at Framsden all his life. His full name is in his marriage entry of 1835. In 1851 the census taker wrote “Julas Ceasr”.",
+    "ids": [
+     "70",
+     "71"
+    ]
+   },
+   {
+    "kind": "Remarkable",
+    "title": "From field to post office",
+    "text": "George Mann was a farm labourer in 1871. By 1875 he was running Sutton’s post office and shop, and he kept it for at least 36 years. He died there owning a brick house and nearly six acres.",
+    "ids": [
+     "38",
+     "39"
+    ]
+   },
+   {
+    "kind": "Remarkable",
+    "title": "One village, four generations",
+    "text": "In 1871 Hannah Fulcher, 82, was living at Framsden. So were her daughter Eliza, her grandson Emanuel and her great-granddaughter Jane, who was five.",
+    "ids": [
+     "139",
+     "69",
+     "34",
+     "17"
+    ]
+   },
+   {
+    "kind": "Remarkable",
+    "title": "Too weak to wait for church",
+    "text": "Minnie Chapman was baptised privately in April 1897, which usually meant a baby was not expected to live. She lived to 60, and had her only known child at 37.",
+    "ids": [
+     "15"
+    ]
+   },
+   {
+    "kind": "Remarkable",
+    "title": "The soldier’s file nobody has read",
+    "text": "An army file for Sydney Bramble survives at the National Archives and is open to the public. It may answer the biggest question about him: who his parents were.",
+    "ids": [
+     "12"
+    ]
+   },
+   {
+    "kind": "Remarkable",
+    "title": "A rope round his neck",
+    "text": "Simon Baxter escaped from an American jail in 1777, joined the British army and was captured at Saratoga. In 1779 a Boston court made him stand on the gallows for an hour with a rope round his neck, for passing a forged bill.",
+    "ids": [
+     "888",
+     "889"
+    ],
+    "note": "He was a real man, but only the family chart links him to us."
+   },
+   {
+    "kind": "Remarkable",
+    "title": "She divorced him in 1740",
+    "text": "Abigail Mann took her husband Simon Baxter to court in colonial Connecticut for adultery, and won. Divorce was very rare for a woman then.",
+    "ids": [
+     "1777",
+     "1776"
+    ],
+    "note": "Only the family chart links this couple to us."
+   },
+   {
+    "kind": "Scandal",
+    "title": "Trouble at the pub",
+    "text": "On 1 May 1875 Edward Rudd found another brickmaker talking to his wife Maria in a Norwich pub, and hit him. The papers stressed that Maria had done nothing wrong.",
+    "ids": [
+     "58",
+     "59"
+    ]
+   },
+   {
+    "kind": "Scandal",
+    "title": "One bad day in Sutton",
+    "text": "On 30 April 1885 George Knappett slapped Lucy Cage twice in a quarrel. The same day he chased a bleeding man into George Mann’s post office. Nine years later Lucy’s son married George’s daughter.",
+    "ids": [
+     "37",
+     "38",
+     "18",
+     "19"
+    ]
+   },
+   {
+    "kind": "Scandal",
+    "title": "Neighbours at war",
+    "text": "In May 1892 Sarah Rudd and her neighbour Mary Scaman each took the other to court for assault. Neither could produce a witness.",
+    "ids": [
+     "63"
+    ]
+   },
+   {
+    "kind": "Scandal",
+    "title": "The rise and ruin of Isaac Page",
+    "text": "He once sold 25 horses and colts in a single sale. In 1874 he was bankrupt, with debts of about £332. He managed to become a farmer again before he died.",
+    "ids": [
+     "56",
+     "57"
+    ]
+   },
+   {
+    "kind": "Scandal",
+    "title": "A guinea for a name",
+    "text": "In the 1790s the landlord William Cockerill, father of Mary, offered a guinea in the paper to find out who had done something at his pub window. The preview cuts off before saying what it was.",
+    "ids": [
+     "113"
+    ]
+   },
+   {
+    "kind": "Scandal",
+    "title": "The family bankrupts",
+    "text": "Tailors named Schild went bankrupt in Greek Street, Soho, in 1836. It was either John Conrad or his father, who had the same name.",
+    "ids": [
+     "220"
+    ]
+   },
+   {
+    "kind": "Oddities",
+    "title": "Married to her father’s cousin",
+    "text": "Edith Rudd’s grandmother was William Chapman’s aunt. When they married in 1896 they were first cousins once removed, so Henry the tailor is Beryl’s ancestor twice over.",
+    "ids": [
+     "30",
+     "31",
+     "120"
+    ]
+   },
+   {
+    "kind": "Oddities",
+    "title": "Two boys called Frederick James",
+    "text": "Two Frederick James Creasys were born in the same district in 1899. This tree followed the wrong one until a mother’s maiden name separated them.",
+    "ids": [
+     "8"
+    ]
+   },
+   {
+    "kind": "Oddities",
+    "title": "Buried on his birthday",
+    "text": "If the burial at Swanton Morley on 28 April 1883 is James Alderton Barber’s, it was exactly 80 years after he was born.",
+    "ids": [
+     "190"
+    ],
+    "note": "This branch depends on a link that is not proved."
+   },
+   {
+    "kind": "Oddities",
+    "title": "The Christmas wedding",
+    "text": "Alfred Rudd and Mary Ann Chapman married on Christmas Day 1851. It was a popular choice, because farm workers had the day off. Neither could write their name.",
+    "ids": [
+     "124",
+     "125"
+    ]
+   },
+   {
+    "kind": "Oddities",
+    "title": "Sarah Hopus never existed",
+    "text": "The framed family chart calls Isaac Page’s wife Sarah Hopus. No such name appears in Norfolk’s registers. Her real name was Alice Sayer.",
+    "ids": [
+     "225",
+     "224"
+    ]
+   },
+   {
+    "kind": "Oddities",
+    "title": "A baptism in bulk",
+    "text": "Walter Rudd was baptised at about five, together with a brother and sister. He later had three of his own daughters done on one day.",
+    "ids": [
+     "62"
+    ]
+   }
+  ],
+  "jobs": [
+   [
+    "Farm labourers",
+    [
+     "16",
+     "18",
+     "22",
+     "30",
+     "34",
+     "36",
+     "38",
+     "46",
+     "60",
+     "62",
+     "68",
+     "70",
+     "78",
+     "124",
+     "126"
+    ]
+   ],
+   [
+    "Village trades and shops",
+    [
+     "38",
+     "53",
+     "67",
+     "114",
+     "120",
+     "134",
+     "186",
+     "248"
+    ]
+   ],
+   [
+    "Farmers",
+    [
+     "16",
+     "56",
+     "112",
+     "114",
+     "116"
+    ]
+   ],
+   [
+    "Brick makers",
+    [
+     "28",
+     "58",
+     "60"
+    ]
+   ],
+   [
+    "Servants and housekeepers",
+    [
+     "23",
+     "57",
+     "93"
+    ]
+   ],
+   [
+    "Soldiers",
+    [
+     "12",
+     "14"
+    ]
+   ],
+   [
+    "Warehouse and railway",
+    [
+     "26",
+     "110"
+    ]
+   ],
+   [
+    "Doctor",
+    [
+     "222"
+    ]
+   ]
+  ],
+  "wed": {
+   "889": 16,
+   "888": 18,
+   "125": 19,
+   "19": 19,
+   "47": 19,
+   "225": 19,
+   "30": 19,
+   "110": 19,
+   "28": 20,
+   "59": 20,
+   "57": 20,
+   "31": 20,
+   "135": 20,
+   "35": 20,
+   "4J": 21,
+   "56": 22,
+   "9": 22,
+   "190": 22,
+   "126": 22,
+   "58": 22,
+   "15": 22,
+   "223": 22,
+   "4": 23,
+   "62": 23,
+   "71": 23,
+   "61": 24,
+   "8": 25,
+   "191": 25,
+   "134": 25,
+   "222": 26,
+   "111": 28,
+   "70": 29,
+   "60": 30,
+   "14": 32,
+   "112": 38
+  },
+  "sign": {
+   "mark": [
+    "46",
+    "121",
+    "62",
+    "63",
+    "124",
+    "125",
+    "127",
+    "252",
+    "253"
+   ],
+   "signed": [
+    "57",
+    "47"
+   ]
+  },
+  "chain": [
+   [
+    "139",
+    1789,
+    1871,
+    "Aged 82 in 1871, in the same village as Jane"
+   ],
+   [
+    "17",
+    1865,
+    1907,
+    "Frederick was eight when she died"
+   ],
+   [
+    "8",
+    1899,
+    1962,
+    "Paul was three months old when he died"
+   ],
+   [
+    "2",
+    1961,
+    null,
+    "George’s father"
+   ],
+   [
+    "1",
+    1994,
+    null,
+    ""
+   ]
+  ],
+  "names": [
+   [
+    "1863",
+    "George Creacy",
+    "birth register"
+   ],
+   [
+    "1881",
+    "George Durrant",
+    "census"
+   ],
+   [
+    "1891",
+    "George W. Durrant",
+    "census"
+   ],
+   [
+    "1901",
+    "George Creasey-Durrant",
+    "census"
+   ],
+   [
+    "1911",
+    "George W. Creasey",
+    "census"
+   ]
+  ],
+  "broods": [
+   [
+    "134",
+    "Samuel Creasy and Maria Garrod",
+    11
+   ],
+   [
+    "116",
+    "Thomas Rudd and Ann Warnes",
+    10
+   ],
+   [
+    "60",
+    "Robert Chapman and Eliza Allen",
+    8
+   ],
+   [
+    "16",
+    "George Creasy and Jane Thurlow",
+    7
+   ],
+   [
+    "31",
+    "William Chapman and Edith Rudd",
+    7
+   ],
+   [
+    "59",
+    "Edward Rudd and Maria Brewer",
+    7
+   ],
+   [
+    "120",
+    "Henry Chapman and Ann Hudson",
+    6
+   ],
+   [
+    "56",
+    "Isaac Page and Sarah Rust",
+    6
+   ]
+  ]
+ }
 }

@@ -1,7 +1,7 @@
 # Creasy & Bramble · Family archive
 
 An interactive family history for the Creasy, Howard, Bramble, Page and Chapman
-lines of Norfolk and East Anglia. Twelve generations, 107 people with a life story
+lines of Norfolk and East Anglia. Twelve generations, 118 people with a life story
 each where the records allow, and a reference behind every claim that has one.
 
 **Live site:** see the repository's Pages URL.
@@ -145,16 +145,22 @@ in the research notes for the transcription.
 - **William Dacier Baxter's parents.** The chart makes him a grandson of the Loyalist Simon Baxter of New
   Brunswick. Simon and his son William, a doctor in Nova Scotia, are real and well documented. Nothing found
   connects them to the English doctor.
-- **Emily Creasy's parents, and the father of her son George William.** A bastardy order reported in September
-  1863 names George Reynolds of Swilland, who disputed it. That is a lead, not a finding.
-- **Jane Thurlow's father, and the verdict of her 1907 inquest.**
+- **The father of George William Creasy.** His mother Emily married Caleb Durrant in 1863, the year George was
+  born, and he used the surname Durrant until about 1901. A bastardy order that September names George Reynolds of
+  Swilland, who disputed it. Neither man is proved.
+- **The verdict of Jane Creasy's 1907 inquest.**
+- **Maria Creasy's maiden name.** Garrod in four baptisms, Garrett in the marriage index, Goddard in the 2009 tree.
+
+**Fun facts tab.** Its stories, job groups, marriage ages, signatures and family sizes are in `data.json` under `fun`.
+Add a story with `kind`, `title`, `text`, `ids` and, where a link is unproved, a `note`. Lifespans are worked out from
+each person's dates.
 
 **Corrected, 23 December 2026**
 
 - **Frederick James Creasy's parents are George William Creasy and Jane Thurlow**, not Lionel Creasy and Ada
   Theobald. Two boys of that name were registered at Bosmere in 1899. The GRO index gives the mother's maiden name:
   Theobald for the one registered in January to March, Thurlow for the one registered in July to September. Ours
-  was born on 10 June. The 2009 tree had it right. 21 people moved to `set-aside.json`.
+  was born on 10 June. The 2009 tree had it right, and the 1901 and 1911 censuses show both boys in different villages. 21 people moved to `set-aside.json`.
 - **The Loyalist Simon Baxter's father** was the Simon who married Abigail Mann at Hebron in 1721, not the chart's
   Simon of 1657. Francis Baxter (1628) is out of the tree.
 - **Solomon Harris's mother** was Martha, not Mary Aires, who died six years before his baptism.

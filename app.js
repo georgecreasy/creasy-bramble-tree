@@ -101,7 +101,7 @@ function widerCards(){
  if(w.of){let c=plan.at[w.of];lines+='<path d="M'+c[0]+' '+bus+'H'+x+'V'+y+'"/>'}
  else{let p=aunts[w.parent];lines+='<path d="M'+p[0]+' '+(p[1]+H)+'V'+bus+'H'+x+'V'+y+'"/>'}
  let bits=w.name.split(' '),size=Math.min(17,(W0-24)/(w.name.length*.53))
- cards+='<g class="arc node wider" data-key="'+k+'" tabindex="0" role="button" aria-label="'+esc(w.name+', '+w.rel)+'" transform="translate('+(x-W0/2)+' '+y+')"><rect width="'+W0+'" height="'+H+'" rx="9"/><g class=near><text x="12" y="28" style="font-size:'+size.toFixed(1)+'px" class=nm>'+esc(w.name)+'</text><text x="12" y="50" class=ft>'+esc(w.parent?'Cousin':w.rel)+'</text></g><g class=far><text x="'+W0/2+'" y="'+(bits[1]?33:46)+'">'+esc(bits[0])+'</text><text x="'+W0/2+'" y="60">'+esc(bits[1]||'')+'</text></g></g>'
+ cards+='<g class="arc node wider" data-key="'+k+'" tabindex="0" role="button" aria-label="'+esc(w.name+', '+w.rel)+'" transform="translate('+(x-W0/2)+' '+y+')"><rect width="'+W0+'" height="'+H+'" rx="9"/><g class=near><text x="12" y="28" style="font-size:'+size.toFixed(1)+'px" class=nm>'+esc(w.name)+'</text><text x="12" y="50" class=ft>'+esc(w.parent?'Cousin':w.rel.split(',')[0])+'</text></g><g class=far><text x="'+W0/2+'" y="'+(bits[1]?33:46)+'">'+esc(bits[0])+'</text><text x="'+W0/2+'" y="60">'+esc(bits[1]||'')+'</text></g></g>'
  }
  return '<g id=wider>'+lines+cards+'</g>'
 }
@@ -201,6 +201,62 @@ function work(){
 }
 
 
+// Fun facts. Stories and the hand-picked lists live in data.json under "fun"; lifespans are worked out from people's dates.
+let mood='All'
+const nice=k=>brief(P[k]).replace(/ · .*/,''),unproved=k=>P[k].status==='Possible'
+function lifespans(){
+ return people.map(x=>{
+ if(/^(Married|Named|Bapt|bapt)|after/.test(x.dates)||x.id==='63')return
+ let [b,d]=x.dates.split(' – ');b=b?.match(/\d{4}/)?.[0];d=d?.match(/\d{4}/)?.[0];if(!b||!d)return
+ let full=/^\d{1,2} \w{3} \d{4} – \d{1,2} \w{3} \d{4}$/.test(x.dates),age=d-b
+ if(full){let [p,q]=x.dates.split(' – ').map(t=>new Date(t+' UTC'));age=q.getUTCFullYear()-p.getUTCFullYear()-((q.getUTCMonth()*32+q.getUTCDate()<p.getUTCMonth()*32+p.getUTCDate())?1:0)}
+ let said=x.vitals?.Died?.match(/aged (\d+)/)?.[1];if(said){age=+said;full=true}
+ return{k:x.id,b:+b,d:+d,age,about:!full}
+ }).filter(Boolean).sort((a,b)=>a.b-b.b||a.d-b.d)
+}
+function fun(){
+ const F=data.fun,pc=(v,a,b)=>((v-a)/(b-a)*100).toFixed(2)+'%',tip=t=>' data-tip="'+esc(t).replaceAll('"','&quot;')+'"'
+ const table=(head,rows)=>'<details class=asTable><summary>Show as a table</summary><div><table><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r.map(c=>'<td>'+esc(c)+'</td>').join('')+'</tr>').join('')+'</table></div></details>'
+ const fig=(title,sub,body,wide)=>'<section class="glass fig'+(wide?' wide':'')+'"><h3>'+title+'</h3><p>'+sub+'</p>'+body+'</section>'
+ const axis=(a,b,step)=>{let t='';for(let y=a;y<=b;y+=step)t+='<i style="left:'+pc(y,a,b)+'"><b>'+y+'</b></i>';return t}
+ // One chain of overlapping lives
+ let now=new Date().getFullYear(),c0=1780,c1=2040
+ let chain='<div class="lanes tall"><div class=ruler>'+axis(c0,c1,40)+'</div>'+F.chain.map(([k,b,d,why])=>'<button class=lane data-person="'+k+'"'+tip((d?b+' to '+d+(P[k].dates.includes('after')?' or later':''):'Born '+b)+(why?'. '+why+'.':''))+' aria-label="'+esc(nice(k)+', '+b+' to '+(d||'now'))+'"><span>'+esc(nice(k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(b,c0,c1)+';width:'+pc((d||now)-b,0,c1-c0)+'"></u></em></button>').join('')+'</div>'+table(['Person','From','To','Overlap'],F.chain.map(([k,b,d,w])=>[nice(k),b,d||'living',w]))
+ // Ages at marriage: one dot per person
+ let by={};Object.entries(F.wed).forEach(([k,a])=>(by[a]??=[]).push(k));let ages=[];for(let a=16;a<=38;a++)ages.push(a)
+ let dots='<div class=dots>'+ages.map(a=>'<div>'+(by[a]||[]).map(k=>'<button data-person="'+k+'"'+tip(nice(k)+' married at about '+a)+' aria-label="'+esc(nice(k))+', about '+a+'"></button>').join('')+'<b>'+(a%2?'':a)+'</b></div>').join('')+'</div><p class=axisname>Age at first known marriage</p>'+table(['Person','Age, about'],Object.entries(F.wed).sort((a,b)=>a[1]-b[1]).map(([k,a])=>[nice(k),a]))
+ // Work
+ let most=Math.max(...F.jobs.map(j=>j[1].length)),jobs='<div class=bars>'+F.jobs.map(([n,ids])=>'<details><summary'+tip(ids.map(nice).join(', '))+'><span>'+n+'</span><em><u style="width:'+ids.length/most*88+'%"></u><b>'+ids.length+'</b></em></summary><div>'+ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(nice(k))+'</button>').join('')+'</div></details>').join('')+'</div>'
+ // Signatures
+ let mark=F.sign.mark,signed=F.sign.signed,cell=(k,s)=>'<button class="'+(s?'signed':'cross')+'" data-person="'+k+'"'+tip(nice(k)+(s?' signed':' made a mark'))+' aria-label="'+esc(nice(k))+(s?' signed':' made a mark')+'">'+(s?'✎':'✕')+'</button>'
+ let sign='<div class=marks>'+mark.map(k=>cell(k)).join('')+signed.map(k=>cell(k,1)).join('')+'</div><p class=legend><i class=cross>✕</i> Made a mark, '+mark.length+' &nbsp; <i class=signed>✎</i> Signed a name, '+signed.length+'</p>'+table(['Person','Wedding register'],[...mark.map(k=>[nice(k),'Mark']),...signed.map(k=>[nice(k),'Signature'])])
+ // Surnames
+ let names='<ol class=names>'+F.names.map(([y,n,w])=>'<li><time>'+y+'</time><strong>'+esc(n)+'</strong><small>'+w+'</small></li>').join('')+'</ol>'
+ // Big families
+ let big=F.broods[0][2],broods='<div class=bars>'+F.broods.map(([k,n,c])=>'<button data-person="'+k+'"'+tip('At least '+c+' children')+'><span>'+esc(n)+'</span><em><u style="width:'+c/big*86+'%"></u><b>'+c+'</b></em></button>').join('')+'</div>'
+ // The double descent
+ let box=(k,x,y)=>'<button data-person="'+k+'" style="left:'+x+'%;top:'+y+'px">'+esc(nice(k))+'</button>'
+ let loop='<div class=loop><svg viewBox="0 0 100 330" preserveAspectRatio="none" aria-hidden=true><path d="M50 22V60M25 60H75M25 60V166M75 60V230M25 166V230M25 230V258H75V230M50 258V310"/></svg>'+box('120',50,0)+box('60',25,72)+box('125',75,72)+box('62',75,136)+box('30',25,200)+box('31',75,200)+box('15',50,274)+'</div>'
+ // Lifespans
+ let L=lifespans(),lo=1700,hi=2020,span='<div class="lanes spans"><div class=ruler><s style="left:'+pc(1837,lo,hi)+';width:'+pc(64,0,hi-lo)+'"></s>'+axis(lo,hi,40)+'</div>'+L.map(l=>'<button class="lane'+(unproved(l.k)?' faint':'')+'" data-person="'+l.k+'"'+tip(P[l.k].dates+(l.age>1?'. Lived '+(l.about?'about ':'')+l.age+' years':'. Died in infancy'))+' aria-label="'+esc(nice(l.k)+', '+P[l.k].dates)+'"><span>'+esc(nice(l.k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(l.b,lo,hi)+';width:'+pc(l.d-l.b,0,hi-lo)+'"></u></em></button>').join('')+'</div><p class=legend><i class=solid></i> Likely or proved link &nbsp; <i class=solid style="opacity:.38"></i> Link to us not proved &nbsp; <i class=solid style="background:#d4985640"></i> Queen Victoria’s reign</p>'+table(['Person','Dates','Age'],L.map(l=>[nice(l.k),P[l.k].dates,(l.about?'about ':'')+l.age]))
+ let old=[...L].filter(l=>!unproved(l.k)).sort((a,b)=>b.age-a.age)[0]
+ let kinds=['All',...new Set(F.stories.map(s=>s.kind))]
+ let stories=F.stories.filter(s=>mood==='All'||s.kind===mood).map(s=>'<article class="glass tale1"><small>'+s.kind+'</small><h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p>'+(s.note?'<p class=caution>'+esc(s.note)+'</p>':'')+'<div>'+s.ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(nice(k))+'</button>').join('')+'</div></article>').join('')
+ view.innerHTML='<h2>Fun facts</h2><p class=lead>The strangest, saddest and best things found so far. Tap anyone to read their full story.</p><div class=figs>'
+ +fig('Five lives reach back to the French Revolution','Each of these people was alive at the same time as the next. Hannah was born in about 1789, and George is her five times great-grandson.',chain,1)
+ +fig('Most of them worked the land','People counted by the jobs named in records. Someone with two jobs counts twice. Tap a bar for names.',jobs)
+ +fig('Most were married by 23','Each dot is one person. Prudence Fox was about 16. William Page waited until he was 38.',dots)
+ +fig('Nine out of eleven made a mark','Where research notes how someone signed the wedding register, most made a cross or other mark instead of writing a name.',sign)
+ +fig('One man, four surnames','Clerks and a stepfather kept changing what George William Creasy was called.',names)
+ +fig('Beryl’s double ancestor','Henry Chapman, the Whitwell tailor, is on both sides of Minnie Chapman’s family.',loop)
+ +fig('The biggest families','Children found so far for each couple. There may have been more.',broods)
+ +fig('Every life we can measure',L.length+' people whose birth and death years are both known or likely. '+esc(nice(old.k))+' lived longest, to about '+old.age+'.',span,1)
+ +'</div><h2 id=stories>Stories</h2><div class="filters moods" role=group aria-label="Choose a kind of story">'+kinds.map(k=>'<button data-mood="'+k+'" aria-pressed="'+(k===mood)+'">'+k+'</button>').join('')+'</div><div class=stories>'+stories+'</div><div id=tip hidden></div>'
+ let t=$('tip'),show=e=>{let n=e.target.closest?.('[data-tip]');if(!n){t.hidden=true;return}t.textContent=n.dataset.tip;t.hidden=false;let r=(n.querySelector('u')||n).getBoundingClientRect(),w=t.offsetWidth;t.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+'px';t.style.top=(r.top-t.offsetHeight-8<4?r.bottom+8:r.top-t.offsetHeight-8)+'px'}
+ view.querySelector('.figs').onpointerover=e=>e.pointerType==='mouse'&&show(e);view.querySelector('.figs').onpointerleave=()=>t.hidden=true
+ view.querySelector('.figs').addEventListener('focusin',e=>e.target.matches(':focus-visible')&&show(e));view.querySelector('.figs').addEventListener('focusout',()=>t.hidden=true)
+}
+
 function render(){
  let term=q.value.toLowerCase().trim()
  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.tab===(term?'people':tab)))
@@ -209,13 +265,14 @@ function render(){
  else if(!term&&tab==='tree')tree()
  else if(!term&&tab==='map')view.innerHTML=$('map').innerHTML
  else if(!term&&tab==='events')timeline()
+ else if(!term&&tab==='fun')fun()
  else if(!term&&tab==='records')view.innerHTML='<h2>Civil register</h2><p>'+reg+' <a target="_blank" rel="noopener" href="https://www.freebmd2.org.uk/">FreeBMD ↗</a></p>'+R.map((_,i)=>record(String(i+1))).join('')
  else{
  let groups=gens.map((g,i)=>{if(!i||(!term&&generation&&generation!==i))return ''
  let found=people.filter(x=>x.gen===i&&shown(x.id)&&(!term||(/^\d+[a-z]?$/.test(term)&&term.length<4?x.id.toLowerCase()===term:[x.name,x.dates,x.job||'',...(x.story||[]),...Object.values(x.vitals||{}),...x.facts].join(' ').toLowerCase().includes(term))))
- return found.length?'<div class="label flag">Generation 0'+i+'</div><h3>'+g+'</h3><div class=grid>'+found.map(x=>card(x.id)).join('')+'</div>':''}).join('')
+ return found.length?'<div class="label flag">Generation 0'+i+'</div><h3>'+g+'</h3><div class=ruler>'+found.map(x=>card(x.id)).join('')+'</div>':''}).join('')
  let extra=Object.values(W).filter(w=>!term||w.name.toLowerCase().includes(term))
- if(extra.length&&(term||!generation))groups+='<details class=widerlist '+(term?'open':'')+'><summary>Wider family: aunts, uncles and cousins ('+extra.length+')</summary><div class=grid>'+extra.map(w=>'<button class=card data-person="'+w.id+'"><small>'+esc(w.parent?'Cousin':'Aunt or uncle')+'</small><b>'+esc(w.name)+'</b><span>'+esc(w.rel)+'</span></button>').join('')+'</div></details>'
+ if(extra.length&&(term||!generation))groups+='<details class=widerlist '+(term?'open':'')+'><summary>Wider family: aunts, uncles and cousins ('+extra.length+')</summary><div class=ruler>'+extra.map(w=>'<button class=card data-person="'+w.id+'"><small>'+esc(w.parent?'Cousin':'Aunt or uncle')+'</small><b>'+esc(w.name)+'</b><span>'+esc(w.rel)+'</span></button>').join('')+'</div></details>'
  view.innerHTML=(term?'<button class=pill id=clear>Clear search</button>':'<div class=quick>'+gens.map((g,i)=>'<button class=pill aria-pressed="'+(generation===i)+'" data-gen="'+i+'">'+(i?'G'+i:'All')+'</button>').join('')+'</div>')+certainty()+(groups||'<div class=no>'+(off.size?'No one to show. Some certainty levels are switched off above.':'No match. Try a surname or a different spelling.')+'</div>')
  }
  motion(view,[{opacity:.3,transform:'translateY(7px)'},{opacity:1,transform:'none'}])
@@ -224,7 +281,7 @@ function fly(){let v=panel.getBoundingClientRect(),o=origin?.getBoundingClientRe
 // Living relatives: name and relationship only.
 function relative(w){
  let pill=k=>'<button class=pill data-person="'+k+'">'+esc((P[k]||W[k]).name)+'</button>',kids=Object.values(W).filter(c=>c.parent===w.id)
- return '<div class=panelhead><div class=row><small>Wider family</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(w.name)+'</h2><div>'+esc(w.rel)+'</div></div><div class=content>'+(w.partner?'<p>Partner: '+esc(w.partner)+'.</p>':'')+'<div class=links><small>'+(w.of?'Brother or sister of':'Parent')+'</small><br>'+pill(w.of||w.parent)+'</div>'+(kids.length?'<div class=links><small>Children</small><br>'+kids.map(c=>pill(c.id)).join('')+'</div>':'')+'<p class=sub>Only names and relationships are shown for living relatives.</p></div>'
+ return '<div class=panelhead><div class=row><small>Wider family</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(w.name)+'</h2><div>'+esc(w.rel)+'</div></div><div class=content>'+(w.partner?'<p>Partner: '+esc(w.partner)+'.</p>':'')+'<div class=links><small>'+(w.of?'Brother or sister of':'Parent')+'</small><br>'+pill(w.of||w.parent)+'</div>'+(kids.length?'<div class=links><small>Children</small><br>'+kids.map(c=>pill(c.id)).join('')+'</div>':'')+'<p class=sub>'+(w.late?'More can be added here when the family is ready to share it.':'Only names and relationships are shown for living relatives.')+'</p></div>'
 }
 function openProfile(k,button,back=false){
  if(!P[k]&&!W[k])return
@@ -257,6 +314,7 @@ document.addEventListener('click',e=>{
  let a=b.dataset
  if(a.person)return openProfile(a.person,b)
  if(a.cert)return toggle(a.cert)
+ if(a.mood){mood=a.mood;let y=scrollY;fun();scrollTo(0,y);view.querySelector('[data-mood="'+mood+'"]').focus({preventScroll:true});return}
  if('close' in a)return minimise()
  if(b.id==='previous'){profile.pop();return openProfile(profile.at(-1),null,true)}
  if(a.center){if(panel.open)panel.close();focusId=a.center;tab='tree';q.value='';render();view.scrollIntoView({block:'nearest'});return}
