@@ -122,7 +122,10 @@ maiden names for living relatives are exactly the details used to verify
 identity over the telephone, and they are not the contributors' information to
 publish. The photographs remain with the family.
 
-Only the direct line is recorded: Paul Raymond Creasy and Karen Sandra Marilyn
+The names alone of Paul's sister, brothers, their partners and children are in the
+site's collapsible wider family, at George's request in December 2026.
+
+With dates, only the direct line is recorded: Paul Raymond Creasy and Karen Sandra Marilyn
 Bramble, married 5 April 1991 at St Giles Registry Office, Norwich, and their
 sons Thomas and George — all four already in the tree before these documents
 arrived.

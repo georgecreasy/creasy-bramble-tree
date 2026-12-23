@@ -141,10 +141,10 @@ in the research notes for the transcription.
 
 ## A note on living people
 
-The 2009 Creasy descendant tree lists roughly a hundred living people with
-exact dates of birth. **They have deliberately not been loaded into
-`data.json`**, which is published. Only the direct line already present —
-George, Thomas, Paul and Karen — appears. Anyone adding to this repository
-should keep that line: a published tree with full birth dates and mothers'
-maiden names for living relatives is a standing identity-verification risk,
-and it is not the contributors' information to publish.
+Living relatives outside the direct line are held in `W` in `data.json`, the
+Tree tab's collapsible "Wider family". **They have a name and a relationship,
+and nothing else**: no birth dates, places, jobs or marriages. The 2009 Creasy
+descendant tree has those details for roughly a hundred living people, and they
+have deliberately not been loaded. Please keep that line: a published tree with
+full birth dates and mothers' maiden names for living people is an identity
+verification risk, and it is not the contributors' information to publish.

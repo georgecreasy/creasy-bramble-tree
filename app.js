@@ -1,5 +1,5 @@
 (()=>{
-const $=id=>document.getElementById(id),{P,R,S,gens,reg}=JSON.parse($('data').textContent), people=Object.values(P).sort((a,b)=>a.gen-b.gen||parseInt(a.id)-parseInt(b.id)), panel=$('panel'),view=$('view'),q=$('q')
+const $=id=>document.getElementById(id),{P,R,S,W={},gens,reg}=JSON.parse($('data').textContent), people=Object.values(P).sort((a,b)=>a.gen-b.gen||parseInt(a.id)-parseInt(b.id)), panel=$('panel'),view=$('view'),q=$('q')
 let tab='fan',focusId='',profile=[],generation=0,origin=null
 const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'), brief=x=>x.name.replace('Given name unknown · ','Unknown '),el=(tag,html,attrs='')=>'<'+tag+' '+attrs+'>'+html+'</'+tag+'>'
 const motion=(node,frames,duration=280)=>{if(node.animate&&!matchMedia('(prefers-reduced-motion: reduce)').matches)return node.animate(frames,{duration,easing:'cubic-bezier(.2,.8,.2,1)'})}
@@ -9,7 +9,7 @@ function card(k){
 const rels=x=>Object.entries(x.links).map(([label,ids])=>'<div class=links><small>'+label+'</small><br>'+ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(brief(P[k]))+' · '+k+'</button>').join('')+'</div>').join('')
 function record(s){return '<div class=record><strong>'+s.padStart(2,'0')+'</strong><span>'+esc(R[Number(s)-1])+'</span></div>'}
 // Certainty filter, shared by Fan, Tree, People and Jobs. Only statuses present in the data get a button.
-const levels=['Family','Census','Likely','Possible','Open'].filter(s=>people.some(x=>x.status===s)),off=new Set(),shown=k=>!off.has(P[k].status)
+const levels=['Family','Census','Likely','Possible','Open'].filter(s=>people.some(x=>x.status===s)),off=new Set(),shown=k=>!P[k]||!off.has(P[k].status)
 const certainty=()=>'<div class="filters cert" role=group aria-label="Filter by certainty">'+levels.map(s=>'<button data-cert="'+s+'" aria-pressed="'+!off.has(s)+'">'+s+' <small>'+people.filter(x=>x.status===s).length+'</small></button>').join('')+'</div>'
 // The fan keeps its shape: filtered people fade to blank segments, so everyone else stays in place.
 function fade(){view.querySelectorAll('#art .arc:not(.hub)').forEach(n=>{let hide=!shown(n.dataset.key);n.classList.toggle('off',hide);n.setAttribute('tabindex',hide?-1:0);n.setAttribute('aria-hidden',hide)})}
@@ -59,7 +59,7 @@ function fan(){
  box.onkeydown=e=>{if(['Enter',' '].includes(e.key)&&e.target.dataset.key){e.preventDefault();openProfile(e.target.dataset.key,e.target)}}
 }
 // The tree: every generation as cards, oldest at the top and George at the bottom.
-const W=164,H=72,ROW=164,GAP=14,digits=k=>+k.match(/^\d+/)[0],side=k=>{let n=digits(k);while(n>7)n>>=1;return n>3?n-4:-1}
+const W0=164,H=72,ROW=164,GAP=14,digits=k=>+k.match(/^\d+/)[0],side=k=>{let n=digits(k);while(n>7)n>>=1;return n>3?n-4:-1}
 const documented=x=>x.job&&!/^(Unknown|Possible)/i.test(x.job)&&!/family history describes|reported in the family|unverified/i.test(x.job)
 const plan=(()=>{
  let sibs={},at={};people.forEach(x=>{if(!/^\d+$/.test(x.id))(sibs[digits(x.id)]??=[]).push(x.id)})
@@ -69,8 +69,8 @@ const plan=(()=>{
  const add=(t,d)=>{for(let n in t.xs)out.xs[n]=t.xs[n]+d;for(let r in t.L){out.L[r]=Math.min(out.L[r]??1e9,t.L[r]+d);out.R[r]=Math.max(out.R[r]??-1e9,t.R[r]+d)}}
  if(f)add(f,0)
  if(m){let d=Math.max(...Object.keys(m.L).filter(r=>r in f.R).map(r=>f.R[r]-m.L[r]+(+r===g+1?GAP*2:GAP*2.5)));add(m,d);mid=d/2}
- let shift={xs:{[k]:mid},L:{[g]:mid-W/2},R:{[g]:mid+W/2}}
- own.forEach((n,i)=>{let p=mid+(left?-1:1)*(i+1)*(W+GAP);shift.xs[n]=p;shift.L[g]=Math.min(shift.L[g],p-W/2);shift.R[g]=Math.max(shift.R[g],p+W/2)})
+ let shift={xs:{[k]:mid},L:{[g]:mid-W0/2},R:{[g]:mid+W0/2}}
+ own.forEach((n,i)=>{let p=mid+(left?-1:1)*(i+1)*(W0+GAP);shift.xs[n]=p;shift.L[g]=Math.min(shift.L[g],p-W0/2);shift.R[g]=Math.max(shift.R[g],p+W0/2)})
  add(shift,0)
  for(let n in out.xs)out.xs[n]-=mid
  for(let r in out.L){out.L[r]-=mid;out.R[r]-=mid}
@@ -79,14 +79,36 @@ const plan=(()=>{
  let t=place('1'),top=Math.max(...people.map(x=>x.gen))
  for(let n in t.xs)at[n]=[t.xs[n],(top-P[n].gen)*ROW]
  // Close family sits together in the middle; longer connectors reach out to the outer branches.
- const move=(k,x)=>{let d=x-at[k][0];[k,...(sibs[k]||[])].forEach(n=>at[n][0]+=d)},near=W+GAP*2
+ const move=(k,x)=>{let d=x-at[k][0];[k,...(sibs[k]||[])].forEach(n=>at[n][0]+=d)},near=W0+GAP*2
  move('4',at[5][0]-near);move('7',at[6][0]+near);[['2','4','5'],['3','6','7'],['1','2','3']].forEach(([k,f,m])=>move(k,(at[f][0]+at[m][0])/2))
  return{at,sibs,top,x0:Math.min(...Object.values(t.L))-30,x1:Math.max(...Object.values(t.R))+30,y0:-110,y1:(top-1)*ROW+H+30}
 })()
+// Aunts, uncles and cousins sit in the empty space beside the parents. Hidden until asked for.
+const aunts=(()=>{
+ let out={};for(let k of['2','3']){
+ let dir=k==='2'?-1:1,[x,y]=plan.at[k],edge=x+dir*(W0/2+GAP*2)
+ Object.values(W).filter(w=>w.of===k).forEach(w=>{
+ let kids=Object.values(W).filter(c=>c.parent===w.id),span=Math.max(1,kids.length)*(W0+GAP)-GAP,mid=edge+dir*span/2
+ out[w.id]=[mid,y];kids.forEach((c,i)=>out[c.id]=[mid-span/2+W0/2+i*(W0+GAP),y+ROW]);edge+=dir*(span+GAP*2)
+ })}
+ return out
+})()
+let wide=false
+function widerCards(){
+ let lines='',cards=''
+ for(let k in aunts){
+ let w=W[k],[x,y]=aunts[k],bus=y-(ROW-H)/2
+ if(w.of){let c=plan.at[w.of];lines+='<path d="M'+c[0]+' '+bus+'H'+x+'V'+y+'"/>'}
+ else{let p=aunts[w.parent];lines+='<path d="M'+p[0]+' '+(p[1]+H)+'V'+bus+'H'+x+'V'+y+'"/>'}
+ let bits=w.name.split(' '),size=Math.min(17,(W0-24)/(w.name.length*.53))
+ cards+='<g class="arc node wider" data-key="'+k+'" tabindex="0" role="button" aria-label="'+esc(w.name+', '+w.rel)+'" transform="translate('+(x-W0/2)+' '+y+')"><rect width="'+W0+'" height="'+H+'" rx="9"/><g class=near><text x="12" y="28" style="font-size:'+size.toFixed(1)+'px" class=nm>'+esc(w.name)+'</text><text x="12" y="50" class=ft>'+esc(w.parent?'Cousin':w.rel)+'</text></g><g class=far><text x="'+W0/2+'" y="'+(bits[1]?33:46)+'">'+esc(bits[0])+'</text><text x="'+W0/2+'" y="60">'+esc(bits[1]||'')+'</text></g></g>'
+ }
+ return '<g id=wider>'+lines+cards+'</g>'
+}
 function drawing(){
  const {at,sibs,top}=plan,clip=(s,n)=>s.length>n?s.slice(0,n-1).trimEnd()+'…':s,soft=k=>['Possible','Open'].includes(P[k].status)
  let zones=families.map((f,i)=>{
- let rows=[];for(let g=3;g<=top;g++){let xs=Object.keys(at).filter(k=>P[k].gen===g&&side(k)===i).map(k=>at[k][0]);if(xs.length)rows.push('<rect x="'+(Math.min(...xs)-W/2-GAP)+'" y="'+((top-g)*ROW-(ROW-H)/2)+'" width="'+(Math.max(...xs)-Math.min(...xs)+W+GAP*2)+'" height="'+(ROW+.6)+'"/>')}
+ let rows=[];for(let g=3;g<=top;g++){let xs=Object.keys(at).filter(k=>P[k].gen===g&&side(k)===i).map(k=>at[k][0]);if(xs.length)rows.push('<rect x="'+(Math.min(...xs)-W0/2-GAP)+'" y="'+((top-g)*ROW-(ROW-H)/2)+'" width="'+(Math.max(...xs)-Math.min(...xs)+W0+GAP*2)+'" height="'+(ROW+.6)+'"/>')}
  let a=at[4+i],hi=Object.keys(at).filter(k=>side(k)===i).sort((p,q)=>at[p][1]-at[q][1]),peak=hi.filter(k=>at[k][1]===at[hi[0]][1]).map(k=>at[k][0]);return '<g fill="'+tones[i]+'" opacity=".3">'+rows.join('')+'</g><text class=zone x="'+a[0]+'" y="'+(a[1]+H+27)+'">'+f+'</text><text class="zone zonetop" x="'+(Math.min(...peak)+Math.max(...peak))/2+'" y="'+(at[hi[0]][1]-36)+'">'+f+'</text>'}).join('')
  let lines=[],named=[],line=(d,weak,main)=>(main?named:lines).push('<path d="'+d+'" class="'+(weak?'weakline ':'')+(main?'nameline':'')+'"/>')
  Object.keys(at).filter(k=>/^\d+$/.test(k)).forEach(k=>{
@@ -95,8 +117,8 @@ function drawing(){
  let pa=at[ps[0]],my=pa[1]+H/2
  if(ps[1]){
  let pb=at[ps[1]],weak=ps.some(soft),mid=(pa[0]+pb[0])/2,drop=Math.abs(mid-x)<1?'V'+y:'V'+bus+'H'+x+'V'+y
- line('M'+(pa[0]+W/2)+' '+my+'H'+(pb[0]-W/2),weak);line('M'+mid+' '+my+drop,weak)
- if(surname&&+ps[0]===2*k)line('M'+(pa[0]+W/2)+' '+my+'H'+mid+drop,soft(ps[0]),true)
+ line('M'+(pa[0]+W0/2)+' '+my+'H'+(pb[0]-W0/2),weak);line('M'+mid+' '+my+drop,weak)
+ if(surname&&+ps[0]===2*k)line('M'+(pa[0]+W0/2)+' '+my+'H'+mid+drop,soft(ps[0]),true)
  }else line('M'+x+' '+(pa[1]+H)+'V'+y,soft(ps[0]),surname&&+ps[0]===2*k)
  }
  ;(sibs[k]||[]).forEach(n=>line('M'+x+' '+bus+'H'+at[n][0]+'V'+y,soft(n)))
@@ -107,15 +129,15 @@ function drawing(){
  let cards=Object.keys(at).map(k=>{
  let x=P[k],[cx,cy]=at[k],name=brief(x).replace(' · surname unknown','').replace(' · surname uncertain','').replace(' · maiden name unconfirmed',''),words=name.split(' ')
  while(name.length>21&&words.length>2){words.splice(-2,1);name=words.join(' ')}
- let size=Math.min(17,(W-24)/(name.length*.53)),bits=name.split(' '),last=bits.length>1?bits.pop():'',n=x.src.length
+ let size=Math.min(17,(W0-24)/(name.length*.53)),bits=name.split(' '),last=bits.length>1?bits.pop():'',n=x.src.length
  let role=documented(x)?x.job.split(/[,.;]| at | in | on | recorded/)[0]:''
  let foot=(role?clip(role,14)+' · ':'')+n+' source'+(n===1?'':'s')
- return '<g class="arc node s'+x.status+'" data-key="'+k+'" tabindex="0" role="button" aria-label="'+esc(x.name+', '+x.dates+', '+x.status)+'" transform="translate('+(cx-W/2)+' '+cy+')"><rect width="'+W+'" height="'+H+'" rx="9"/><g class=near><text x="12" y="25" style="font-size:'+size.toFixed(1)+'px" class=nm>'+esc(name)+'</text><text x="12" y="43">'+esc(clip(x.dates,22))+'</text><text x="12" y="60" class=ft>'+esc(foot)+'</text></g><g class=far><text x="'+W/2+'" y="'+(last?33:46)+'">'+esc(clip(bits[0],12))+'</text><text x="'+W/2+'" y="60">'+esc(clip(last,12))+'</text></g></g>'}).join('')
- return zones+lines.join('')+named.join('')+cards
+ return '<g class="arc node s'+x.status+'" data-key="'+k+'" tabindex="0" role="button" aria-label="'+esc(x.name+', '+x.dates+', '+x.status)+'" transform="translate('+(cx-W0/2)+' '+cy+')"><rect width="'+W0+'" height="'+H+'" rx="9"/><g class=near><text x="12" y="25" style="font-size:'+size.toFixed(1)+'px" class=nm>'+esc(name)+'</text><text x="12" y="43">'+esc(clip(x.dates,22))+'</text><text x="12" y="60" class=ft>'+esc(foot)+'</text></g><g class=far><text x="'+W0/2+'" y="'+(last?33:46)+'">'+esc(clip(bits[0],12))+'</text><text x="'+W0/2+'" y="60">'+esc(clip(last,12))+'</text></g></g>'}).join('')
+ return zones+widerCards()+lines.join('')+named.join('')+cards
 }
 let look=null
 function tree(){
- view.innerHTML='<section class="glass stage">'+certainty()+'<div class="viewport chartbox"><svg id=art class=pedigree role=group aria-label="Family tree, oldest generation at the top"><g id=world>'+drawing()+'</g><g id=gutter aria-hidden=true></g></svg><div id=peek hidden></div></div><div class=controls><label><select id=goto aria-label="Go to person"><option value="">Go to person…</option>'+people.slice().sort((a,b)=>brief(a).localeCompare(brief(b))).map(x=>'<option value="'+x.id+'">'+esc(brief(x)+' · '+x.dates)+'</option>').join('')+'</select></label><button data-z="0.7" aria-label="Zoom out">−</button><button data-z=fit>Show all</button><button data-z="1.4" aria-label="Zoom in">+</button></div></section><p class=hint>Drag to move. Scroll or pinch to zoom. Tap a card for its story and sources.</p><p class="hint key"><i class=k1></i>Creasy and Bramble surname lines <i class=k2></i>Possible link <i class=k3></i>Same parents, shown once</p>'
+ view.innerHTML='<section class="glass stage">'+certainty()+'<div class="viewport chartbox"><svg id=art class=pedigree role=group aria-label="Family tree, oldest generation at the top"><g id=world>'+drawing()+'</g><g id=gutter aria-hidden=true></g></svg><div id=peek hidden></div></div><div class=controls><label><select id=goto aria-label="Go to person"><option value="">Go to person…</option>'+people.slice().sort((a,b)=>brief(a).localeCompare(brief(b))).map(x=>'<option value="'+x.id+'">'+esc(brief(x)+' · '+x.dates)+'</option>').join('')+'</select></label><button id=widen aria-pressed="'+wide+'">Wider family</button><button data-z="0.7" aria-label="Zoom out">−</button><button data-z=fit>Show all</button><button data-z="1.4" aria-label="Zoom in">+</button></div></section><p class=hint>Drag to move. Scroll or pinch to zoom. Tap a card for its story and sources.</p><p class="hint key"><i class=k1></i>Creasy and Bramble surname lines <i class=k2></i>Possible link <i class=k3></i>Same parents, shown once</p>'
  let box=view.querySelector('.viewport'),art=$('art'),world=$('world'),gutter=$('gutter'),peek=$('peek'),{at,top,x0,x1,y0,y1}=plan,anim=0
  const bound=()=>{let w=box.clientWidth,h=box.clientHeight,s=look.s,m=70;look.x=Math.min(w-m-x0*s,Math.max(m-x1*s,look.x));look.y=Math.min(h-m-y0*s,Math.max(m-y1*s,look.y))}
  function apply(){
@@ -135,6 +157,8 @@ function tree(){
  fade()
  if(focusId){look??=on('1',.6,.8);apply();mark(focusId);fly(on(focusId,Math.max(.85,look.s)));$('goto').value=focusId;focusId=''}
  else{look??=on('1',box.clientWidth<600?.3:.8,box.clientWidth<600?.8:.84);apply()}
+ const widen=()=>{art.classList.toggle('wide',wide);$('widen').setAttribute('aria-pressed',wide);$('widen').textContent=wide?'Hide wider family':'Wider family'};widen()
+ $('widen').onclick=e=>{e.stopPropagation();wide=!wide;widen();if(wide){let xs=[...Object.values(aunts).map(p=>p[0]),at[4][0],at[7][0]],lo=Math.min(...xs)-W0,hi=Math.max(...xs)+W0,s=Math.max(box.clientWidth<600?.2:.3,Math.min(.9,box.clientWidth/(hi-lo)));fly({s,x:box.clientWidth/2-(lo+hi)/2*s,y:box.clientHeight*.62-(at[2][1]+H/2)*s})}}
  $('goto').onchange=e=>{let k=e.target.value;if(k){mark(k);fly(on(k,Math.max(.85,look.s)))}}
  view.querySelectorAll('[data-z]').forEach(b=>b.onclick=e=>{e.stopPropagation();b.dataset.z==='fit'?(mark(),$('goto').value='',fly(fit())):scale(+b.dataset.z)})
  let pts=new Map(),moved=false,dist=()=>{let [a,b]=pts.values();return Math.hypot(a[0]-b[0],a[1]-b[1])}
@@ -155,7 +179,7 @@ function tree(){
  // With a mouse, resting on a card previews it.
  box.onpointerover=e=>{
  let a=e.target.closest('[data-key]');if(e.pointerType!=='mouse'||pts.size||!a){peek.hidden=true;return}
- let k=a.dataset.key,x=P[k],fact=x.facts.find(f=>!/^(Work ·|Taken from|From the handwritten|On the framed)/.test(f))||'',n=x.src.length
+ let k=a.dataset.key,x=P[k];if(!x){peek.hidden=true;return}let fact=x.story?.[0]||x.facts.find(f=>!/^(Work ·|Taken from|From the handwritten|On the framed)/.test(f))||'',n=x.src.length
  peek.innerHTML='<b>'+esc(x.name)+'</b><small>'+x.status+' · '+(gens[x.gen]||'')+'</small><span>'+esc(x.dates)+'</span>'+(documented(x)?'<span>'+esc(x.job)+'</span>':'')+'<p>'+esc(fact.length>210?fact.slice(0,fact.lastIndexOf(' ',205))+'…':fact)+'</p><em>'+n+' source'+(n===1?'':'s')+' · click to read more</em>'
  peek.hidden=false;let r=a.getBoundingClientRect(),b=box.getBoundingClientRect(),w=peek.offsetWidth,h=peek.offsetHeight,l=r.right-b.left+10;if(l+w>b.width-8)l=r.left-b.left-w-10
  peek.style.left=Math.max(8,Math.min(b.width-w-8,l))+'px';peek.style.top=Math.max(8,Math.min(b.height-h-8,r.top-b.top))+'px'
@@ -190,18 +214,33 @@ function render(){
  let groups=gens.map((g,i)=>{if(!i||(!term&&generation&&generation!==i))return ''
  let found=people.filter(x=>x.gen===i&&shown(x.id)&&(!term||(/^\d+[a-z]?$/.test(term)&&term.length<4?x.id.toLowerCase()===term:[x.name,x.dates,...x.facts].join(' ').toLowerCase().includes(term))))
  return found.length?'<div class="label flag">Generation 0'+i+'</div><h3>'+g+'</h3><div class=grid>'+found.map(x=>card(x.id)).join('')+'</div>':''}).join('')
+ let extra=Object.values(W).filter(w=>!term||w.name.toLowerCase().includes(term))
+ if(extra.length&&(term||!generation))groups+='<details class=widerlist '+(term?'open':'')+'><summary>Wider family: aunts, uncles and cousins ('+extra.length+')</summary><div class=grid>'+extra.map(w=>'<button class=card data-person=+w.id+><small>'+esc(w.parent?'Cousin':'Aunt or uncle')+'</small><b>'+esc(w.name)+'</b><span>'+esc(w.rel)+'</span></button>').join('')+'</div></details>'
  view.innerHTML=(term?'<button class=pill id=clear>Clear search</button>':'<div class=quick>'+gens.map((g,i)=>'<button class=pill aria-pressed="'+(generation===i)+'" data-gen="'+i+'">'+(i?'G'+i:'All')+'</button>').join('')+'</div>')+certainty()+(groups||'<div class=no>'+(off.size?'No one to show. Some certainty levels are switched off above.':'No match. Try a surname or a different spelling.')+'</div>')
  }
  motion(view,[{opacity:.3,transform:'translateY(7px)'},{opacity:1,transform:'none'}])
 }
 function fly(){let v=panel.getBoundingClientRect(),o=origin?.getBoundingClientRect();return o?'translate('+(o.x+o.width/2-v.x-v.width/2)+'px,'+(o.y+o.height/2-v.y-v.height/2)+'px) scale(.35)':'scale(.8)'}
+// Living relatives: name and relationship only.
+function relative(w){
+ let pill=k=>'<button class=pill data-person="'+k+'">'+esc((P[k]||W[k]).name)+'</button>',kids=Object.values(W).filter(c=>c.parent===w.id)
+ return '<div class=panelhead><div class=row><small>Wider family</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(w.name)+'</h2><div>'+esc(w.rel)+'</div></div><div class=content>'+(w.partner?'<p>Partner: '+esc(w.partner)+'.</p>':'')+'<div class=links><small>'+(w.of?'Brother or sister of':'Parent')+'</small><br>'+pill(w.of||w.parent)+'</div>'+(kids.length?'<div class=links><small>Children</small><br>'+kids.map(c=>pill(c.id)).join('')+'</div>':'')+'<p class=sub>Only names and relationships are shown for living relatives.</p></div>'
+}
 function openProfile(k,button,back=false){
- if(!P[k])return
+ if(!P[k]&&!W[k])return
  let first=!panel.open
  if(first){origin=button;profile=[]}else if(button?.dataset.card){profile=[]}
  if(!back)profile.push(k)
- let x=P[k],links=x.src.filter(s=>S[s]).map(s=>{let [name,url]=S[s];return url?'<a class=source target="_blank" rel="noopener" href="'+url+'">'+name+' ↗</a>':'<span class=source>'+name+'</span>'}).join('')
- panel.innerHTML='<div class=panelhead><div class=row><small>G'+x.gen+' &nbsp; / &nbsp; '+x.status+' &nbsp; / &nbsp; '+x.id+'</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(x.name)+'</h2><div>'+esc(x.dates)+'</div></div><div class=content>'+x.facts.map(t=>el('p',esc(t))).join('')+rels(x)+'<div class=links><small>Evidence</small><br>'+links+x.src.filter(s=>!S[s]).map(record).join('')+'</div></div><div class=panelnav><button class=pill '+(profile.length>1?'id=previous>← Previous':'data-close>Minimise')+'</button><button class=jump data-center="'+k+'">Centre in tree ↗</button></div>'
+ let x=P[k],links=(x?.src||[]).filter(s=>S[s]).map(s=>{let [name,url]=S[s];return url?'<a class=source target="_blank" rel="noopener" href="'+url+'">'+name+' ↗</a>':'<span class=source>'+name+'</span>'}).join('')
+ let nav='<div class=panelnav><button class=pill '+(profile.length>1?'id=previous>← Previous':'data-close>Minimise')+'</button>'+(x?'<button class=jump data-center="'+k+'">Centre in tree ↗</button>':'')+'</div>'
+ if(!x)panel.innerHTML=relative(W[k])+nav
+ else{
+ let vit=Object.entries(x.vitals||{}).map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')
+ let life=(x.life||[]).map(e=>'<li><time>'+esc(e.when)+'</time><div>'+esc(e.what)+(e.src?.length?'<small class=cite>'+e.src.map(n=>'<span title="'+esc(R[n-1])+'">'+n+'</span>').join(' ')+'</small>':'')+'</div></li>').join('')
+ let notes=x.facts.map(t=>el('p',esc(t))).join('')
+ let evidence='<div class=links><small>Evidence</small><br>'+links+[...new Set([...x.src.filter(s=>!S[s]),...(x.life||[]).flatMap(e=>(e.src||[]).map(String))])].sort((a,b)=>a-b).map(record).join('')+'</div>'
+ panel.innerHTML='<div class=panelhead><div class=row><small>G'+x.gen+' &nbsp; / &nbsp; '+x.status+' &nbsp; / &nbsp; '+x.id+'</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(x.name)+'</h2><div>'+esc(x.dates)+'</div></div><div class=content>'+(vit?'<dl class=vitals>'+vit+'</dl>':'')+(x.story?'<div class=tale>'+x.story.map(t=>el('p',esc(t))).join('')+'</div>':'')+(x.background?'<p class=setting><small>The world around them</small>'+esc(x.background)+'</p>':'')+(life?'<h3>Life in records</h3><ol class=life>'+life+'</ol>':'')+(x.story?rels(x)+'<details class=notes><summary>Research notes and evidence</summary>'+notes+evidence+'</details>':notes+rels(x)+evidence)+'</div>'+nav
+ }
  if(first)panel.showModal()
  panel.scrollTop=0;panel.querySelector('.close').focus({preventScroll:true})
  motion(panel,[{opacity:.1,transform:first?fly():'translateX(12px)'},{opacity:1,transform:'none'}],first?340:180)

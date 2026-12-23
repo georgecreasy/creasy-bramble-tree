@@ -5191,5 +5191,88 @@
    "Two family charts reached this research in December 2026, one framed and printed, one in pencil. Between them they named the two people this tree had been unable to find: Isaac George Page and Minnie Sarah Chapman, Beryl’s parents. Neither chart was taken on trust. Every date in them that an index could test was tested, and the Bramble marriage and all four Bramble births came back exactly as written. One date did not: Mabel’s death, given as 1957, is recorded in 1959.",
    "14 15 12 13"
   ]
- ]
+ ],
+ "W": {
+  "lorraine": {
+   "id": "lorraine",
+   "name": "Lorraine Creasy",
+   "rel": "Paul’s sister",
+   "of": "2",
+   "partner": "Michael Quinton"
+  },
+  "mark": {
+   "id": "mark",
+   "name": "Mark Quinton",
+   "rel": "George and Thomas’s cousin",
+   "parent": "lorraine"
+  },
+  "sarah": {
+   "id": "sarah",
+   "name": "Sarah Quinton",
+   "rel": "George and Thomas’s cousin",
+   "parent": "lorraine"
+  },
+  "stephen": {
+   "id": "stephen",
+   "name": "Stephen Creasy",
+   "rel": "Paul’s brother",
+   "of": "2",
+   "partner": "Linda McLaughlin"
+  },
+  "gemma": {
+   "id": "gemma",
+   "name": "Gemma Creasy",
+   "rel": "George and Thomas’s cousin",
+   "parent": "stephen"
+  },
+  "daniel": {
+   "id": "daniel",
+   "name": "Daniel Creasy",
+   "rel": "George and Thomas’s cousin",
+   "parent": "stephen"
+  },
+  "philip": {
+   "id": "philip",
+   "name": "Philip Creasy",
+   "rel": "Paul’s brother",
+   "of": "2",
+   "partner": "Carolyn Woodcock"
+  },
+  "adam": {
+   "id": "adam",
+   "name": "Adam Creasy",
+   "rel": "George and Thomas’s cousin",
+   "parent": "philip"
+  },
+  "emma": {
+   "id": "emma",
+   "name": "Emma Creasy",
+   "rel": "George and Thomas’s cousin",
+   "parent": "philip"
+  },
+  "carole": {
+   "id": "carole",
+   "name": "Carole",
+   "rel": "Karen’s sister",
+   "of": "3"
+  },
+  "kay": {
+   "id": "kay",
+   "name": "Kay",
+   "rel": "Karen’s sister",
+   "of": "3"
+  },
+  "kevin": {
+   "id": "kevin",
+   "name": "Kevin",
+   "rel": "Karen’s brother",
+   "of": "3"
+  },
+  "carl": {
+   "id": "carl",
+   "name": "Carl",
+   "rel": "Karen’s brother",
+   "of": "3"
+  }
+ }
 }
