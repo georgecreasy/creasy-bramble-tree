@@ -1,8 +1,8 @@
 # Creasy & Bramble · Family archive
 
 An interactive family history for the Creasy, Howard, Bramble, Page and Chapman
-lines of Norfolk and East Anglia. Twelve generations, 166 people with a life story
-each where the records allow, and a reference behind every claim that has one.
+lines of Norfolk and East Anglia. Ten generations and 118 people. Every sentence in a
+profile cites a record. Another 48 unproven names are kept apart, on the Leads tab.
 
 **Live site:** see the repository's Pages URL.
 
@@ -46,16 +46,18 @@ python3 -m http.server 8731
 - `S` — sources, `key → [label, url]`.
 - `events` — `[date, place, title, text, "space separated person ids"]`,
   kept in chronological order.
-- `chapters` — the family stories, same trailing id format.
+- `kinds` — one label per entry in `R`: original page, index or transcript, newspaper preview and so on. Add one for
+  every new reference, and only say "Original page" if someone has read the page itself.
+- `leads` — groups of people who are not proven, with why, what would settle it, and the records found.
 - `places` — map places. An event appears under a place when its place text contains one of the `match` words.
 
 Each person can also carry a profile:
 
 - `vitals` — label and value pairs shown at the top (Born, Married, Work, Died).
-- `story` — a list of paragraphs. Words like *probably* are deliberate. A lead is either called a lead or left out.
-- `background` — one short note about the place or trade. It is context, not a claim about the person.
+- `story` — a list of paragraphs. **Every sentence ends with its source, like `[237]`.** No guesses, motives, feelings,
+  scene-setting or opinions. If a sentence needs *probably*, it does not belong here.
+- `leads` — what is not proven or not known about this person, including conflicts between sources.
 - `life` — `{when, what, src}` entries, where `src` holds numbers from `R`.
-- `facts` stays the research notebook and is folded away under "Research notes and evidence".
 
 ## Rules for contributors, human or otherwise
 
@@ -64,9 +66,9 @@ Each person can also carry a profile:
 2. **Cite the record.** A new claim adds an entry to `R` or `S` and references
    it. A claim with no citation is an opinion.
 3. **Use the status vocabulary honestly.** `Family` — confirmed by the family.
-   `Census` — a household supports it. `Likely` and `Possible` — inferences,
-   in descending confidence. `Open` — the person is unidentified.
-   Inferences do not quietly become facts.
+   `Census` — a household supports it. `Likely` — the records fit but no single
+   document proves it. Anyone weaker than that goes in the top-level `leads`
+   list and not in the tree. Inferences do not quietly become facts.
 4. **Challenge what is already here.** Several links in this tree rest on
    nothing stronger than a shared address or a shared surname, and the
    profiles say so. Evidence against a claim is as welcome as evidence for it,
@@ -77,105 +79,11 @@ Each person can also carry a profile:
 6. **Keep the page and any external copies in step**, and keep the timeline
    sorted.
 
-## Open questions
+## Strict clean-up, 23 December 2026
 
-Three of the four questions that stood here were answered in December 2026,
-when the family supplied a framed Page and Chapman chart, a handwritten
-Bramble and Smith chart, and a 2009 descendant tree of Samuel Creasy. None of
-the three carries an author or a source, so every testable claim in them was
-checked against the free index before being recorded. See `family-docs.md`
-in the research notes for the transcription.
-
-**Answered**
-
-- **Beryl Jean Page's parents** are Isaac George Page (1888–1952) and Minnie
-  Sarah Chapman (1897–1958). The framed chart names them; the index confirms
-  the 1888 Loddon birth, the 1919 Yarmouth marriage, the 1897 Aylsham birth
-  and both deaths. Only two Page marriages in all Norfolk between 1912 and
-  1935 have a Chapman spouse, and the other belongs to a Watton family. No
-  Page birth with the maternal surname Chapman is registered anywhere in
-  Norfolk between 1919 and 1933, so Beryl was an only child. Her birth
-  certificate would still settle it outright; everything here is inference
-  from two independent sources agreeing, not a single document.
-- **Minnie Sarah Chapman belongs to the 1896 Aylsham couple**, William
-  Chapman and Edith Rudd, married at Hackford. The chart names them, which
-  decides what the index alone could not.
-- **Sydney Augustine Bramble is Gordon's father.** The 1924 Hampstead
-  marriage to Mabel Mary Smith is the only Bramble and Smith marriage in
-  England and Wales between 1922 and 1927, and all four of their children —
-  Gordon 1926 at Andover, Joan 1928, Shirley Joan 1932 and Diana 1935, the
-  last three at Woolwich — carry Smith as the maternal surname. The earlier
-  doubt here was too cautious.
-
-**Answered by parish registers and censuses, December 2026**
-
-- **The Schild and Baxter chart holds up.** The 1821 Romsey, 1825 Farnborough
-  and 1850 Kennington marriages are all in the registers. Edwin Schild really
-  did marry at about 19 a wife some eight years older; an earlier note here
-  called that a misreading, and it was wrong. Mabel Smith's 1911 household
-  includes her grandmother Emma Crozier, born Clapham, who is Emma Jane Schild.
-- **Walter Rudd's father was Alfred Rudd**, named at Walter's 1875 marriage and
-  living with him in 1901.
-- **William Chapman and Edith Rudd were first cousins once removed.** Edith's
-  grandmother Mary Ann Chapman was the sister of William's father Robert. An
-  older theory had Walter Rudd as Edward Rudd's son; that part was wrong.
-- **Edward Rudd's wife was Maria Brewer**, not Reeve, baptised at Heckingham.
-- **Isaac John Rust Page was born about 1863**, not 1853, by four censuses.
-- **Sarah Coe was baptised in 1853**, not born in 1858.
-- **Alfred Rudd's mother was not Elizabeth Lincoln**, as contributed trees say.
-  She was born about 1813, too late for his 1830 baptism.
-
-- **The Schilds came from Frankfurt am Main** (very probably). The chart's Johann Schild and Sarah Fisher, married
-  1763, are Johann Conrad Schild and Sara Fischer, who had Johann Christoph baptised there in July 1768. A John
-  Christopf Schild married Charlotte Brooks in Westminster in 1796, and they named children John Conrad and Sarah
-  Fisher. No record seen states outright that the Frankfurt boy is the London man.
-- **William Hawkes** was a baker, baptised at Southampton in 1853. He was alive in 1891, so the chart's 1890 is wrong.
-- **Anne Hudson** was Anne Dewing Hudson, born 6 May 1812 at Reepham to William Hudson and Mary Rudd.
-- **James Baxter and Hannah Howard married at Whinburgh**, not Norwich as an index says and as this site briefly did.
-
-**Checked and not used**
-
-- Mary Dewing's 1760 baptism (parents John and Anne): one index field says Reepham, another says Norwich.
-- Benjamin Coe and Virtue Silcock as parents of Benjamin Coe; William and Sophia Gibbard as parents of James; Robert
-  Garrod and Elizabeth Rowe as parents of Maria. Leads only.
-
-**Still open**
-
-- **Sydney Augustine Bramble's own parents.** The handwritten chart traces
-  his wife's ancestry, not his. His 1903 registration carries no maternal
-  surname, so the index cannot reach them.
-- **His 1959 remarriage at Battle**, in the same quarter Mabel died at Acle,
-  is unexplained. It no longer undermines the parentage, but it is odd.
-- **Who married Sophia Gibbard?** The chart says James Smith, born 1820. The
-  1861 and 1871 censuses give her husband as Samuel Smith, born about 1833.
-  Their marriage entry would decide it.
-- **Edward Rudd's father.** His baptism says Thomas; his 1848 marriage entry
-  says Charles. Thomas is used, and the conflict is on the profile.
-- **Two fathers with the wrong surname.** Eliza Allen's father is entered as
-  John S[M_]ithen and Mary Ann Vout's as Charles Utting. Neither is explained.
-- **The Mann ancestors** above the 1821 Romsey marriage still rest on the chart alone.
-- **William Dacier Baxter's parents.** The chart makes him a grandson of the Loyalist Simon Baxter of New
-  Brunswick. Simon and his son William, a doctor in Nova Scotia, are real and well documented. Nothing found
-  connects them to the English doctor.
-- **The father of George William Creasy.** His mother Emily married Caleb Durrant in 1863, the year George was
-  born, and he used the surname Durrant until about 1901. A bastardy order that September names George Reynolds of
-  Swilland, who disputed it. Neither man is proved.
-- **The verdict of Jane Creasy's 1907 inquest.**
-- **Maria Creasy's maiden name.** Garrod in four baptisms, Garrett in the marriage index, Goddard in the 2009 tree.
-
-**Fun facts tab.** Its stories, job groups, marriage ages, signatures and family sizes are in `data.json` under `fun`.
-Add a story with `kind`, `title`, `text`, `ids` and, where a link is unproved, a `note`. Lifespans are worked out from
-each person's dates.
-
-**Corrected, 23 December 2026**
-
-- **Frederick James Creasy's parents are George William Creasy and Jane Thurlow**, not Lionel Creasy and Ada
-  Theobald. Two boys of that name were registered at Bosmere in 1899. The GRO index gives the mother's maiden name:
-  Theobald for the one registered in January to March, Thurlow for the one registered in July to September. Ours
-  was born on 10 June. The 2009 tree had it right, and the 1901 and 1911 censuses show both boys in different villages. 21 people moved to `set-aside.json`.
-- **The Loyalist Simon Baxter's father** was the Simon who married Abigail Mann at Hebron in 1721, not the chart's
-  Simon of 1657. Francis Baxter (1628) is out of the tree.
-- **Solomon Harris's mother** was Martha, not Mary Aires, who died six years before his baptism.
+The stories used to include guesses and commentary. They were cut back to cited sentences, and everyone marked Possible,
+plus the Frankfurt couple, moved out of the tree into `leads`. The earlier text, notes and open questions are in the
+history: `git show 150e6e5:data.json` and `git show 150e6e5:README.md`. Do not copy that text back without a source.
 
 ## A note on living people
 
@@ -198,7 +106,6 @@ person for their story. Sound is off until someone turns it on. Arrow keys, mous
   before three. **Imagined:** face, hair, build and clothes colour. The card says so. Keep it that way.
 - **Where they stand:** their recorded home, then where they married, then where most of their dated records are, then
   birth or burial. Signposts run west to east. People with no usable record stand under "Place not known".
-- **Possible ancestors** are drawn faint, with a dashed ring and the word "possible".
 - **Moments** replays the timeline entries for a generation, with people at the age they were. `moods` in `data.json` sets
   the weather for an entry by its exact title (`wedding`, `birth`, `snow`, `loss`, `ruin`, `fire`, `fight`). An entry
   with no mood still plays. If you rename an event, rename it there too.

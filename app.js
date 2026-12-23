@@ -7,7 +7,9 @@ function card(k){
  let x=P[k];return '<button class="card '+(['Open','Possible'].includes(x.status)?'weak':'')+'" data-person="'+k+'"><small>'+x.status+' · '+k+'</small><b>'+esc(brief(x))+'</b><span>'+esc(x.dates)+'</span></button>'
 }
 const rels=x=>Object.entries(x.links).map(([label,ids])=>'<div class=links><small>'+label+'</small><br>'+ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(brief(P[k]))+' · '+k+'</button>').join('')+'</div>').join('')
-function record(s){return '<div class=record><strong>'+s.padStart(2,'0')+'</strong><span>'+esc(R[Number(s)-1])+'</span></div>'}
+function record(s){return '<div class=record><strong>'+s.padStart(2,'0')+'</strong><span>'+esc(R[Number(s)-1])+'<small class=kind>'+esc(data.kinds[Number(s)-1])+'</small></span></div>'}
+// Turns the [12, 34] at the end of a sentence into small source numbers. Hovering names the source and says what kind it is.
+const source=n=>'<span title="'+esc(data.kinds[n-1]+': '+R[n-1]).replaceAll('"','&quot;')+'">'+n+'</span>',cited=t=>esc(t).replace(/ ?\[([\d, ]+)\]/g,(_,g)=>' <small class=cite>'+g.split(',').map(n=>source(+n)).join(' ')+'</small>'),uncited=t=>t.replace(/ ?\[[\d, ]+\]/g,'')
 // Certainty filter, shared by Fan, Tree, People and Jobs. Only statuses present in the data get a button.
 const levels=['Family','Census','Likely','Possible','Open'].filter(s=>people.some(x=>x.status===s)),off=new Set(),shown=k=>!P[k]||!off.has(P[k].status)
 const certainty=()=>'<div class="filters cert" role=group aria-label="Filter by certainty">'+levels.map(s=>'<button data-cert="'+s+'" aria-pressed="'+!off.has(s)+'">'+s+' <small>'+people.filter(x=>x.status===s).length+'</small></button>').join('')+'</div>'
@@ -19,7 +21,7 @@ function toggle(s){
  else render()
  view.querySelector('[data-cert="'+s+'"]')?.focus({preventScroll:true})
 }
-let depth=12,zoom=1,shift=[0,0],branch=1
+let depth=10,zoom=1,shift=[0,0],branch=1
 const data=JSON.parse($('data').textContent)
 const families=['Creasy','Howard','Bramble','Page'],tones=['#ebc08a','#92d4ad','#92c6ee','#efa999']
 function diagram(depth,branch){
@@ -41,7 +43,7 @@ function diagram(depth,branch){
  return '<svg viewBox="-680 -680 1360 870" width="100%" aria-label="Ancestor fan" class="fanSvg">'+parts.join('')+'<g class="arc hub" data-key="'+branch+'" tabindex="0" role="button" aria-label="'+esc(P[branch].name)+'"><circle r="78" fill="#25463f"/><text fill="white" font-size="24" y="-2">'+nm[0]+'</text><text fill="white" font-size="21" y="24">'+nm.at(-1)+'</text></g></svg>'
 }
 function fan(){
- view.innerHTML='<section class="glass stage"><div class=filters><button data-branch="1" aria-pressed="'+(branch===1)+'">All</button>'+families.map((n,i)=>'<button data-branch="'+(4+i)+'" aria-pressed="'+(branch===4+i)+'"><i style="background:'+tones[i]+'"></i>'+n+'</button>').join('')+'</div>'+certainty()+'<div class=viewport><div id=art>'+diagram(depth,branch)+'</div></div><div class=controls><label><select id=depth aria-label="Generations">'+Array.from({length:10},(_,i)=>'<option value="'+(12-i)+'" '+(depth===12-i?'selected':'')+'>'+(12-i)+' generations</option>').join('')+'</select></label><button data-z="0.75" aria-label="Zoom out">−</button><button data-z="1" id=reset>Fit</button><button data-z="1.4" aria-label="Zoom in">+</button></div></section><p class=hint>Tap a name for its story. Drag or pinch to explore. The Howard branch beyond Sheila is provisional. Widths reflect available records.</p><div class=quick>'+['1T','4J','6J','6S'].map(k=>'<button class=pill data-person="'+k+'">'+P[k].name+' ↗</button>').join('')+'</div>'
+ view.innerHTML='<section class="glass stage"><div class=filters><button data-branch="1" aria-pressed="'+(branch===1)+'">All</button>'+families.map((n,i)=>'<button data-branch="'+(4+i)+'" aria-pressed="'+(branch===4+i)+'"><i style="background:'+tones[i]+'"></i>'+n+'</button>').join('')+'</div>'+certainty()+'<div class=viewport><div id=art>'+diagram(depth,branch)+'</div></div><div class=controls><label><select id=depth aria-label="Generations">'+Array.from({length:8},(_,i)=>'<option value="'+(10-i)+'" '+(depth===10-i?'selected':'')+'>'+(10-i)+' generations</option>').join('')+'</select></label><button data-z="0.75" aria-label="Zoom out">−</button><button data-z="1" id=reset>Fit</button><button data-z="1.4" aria-label="Zoom in">+</button></div></section><p class=hint>Tap a name for its story. Drag or pinch to explore. The Howard branch stops at Sheila’s parents, because nothing earlier is proven. Widths reflect available records.</p><div class=quick>'+['1T','4J','6J','6S'].map(k=>'<button class=pill data-person="'+k+'">'+P[k].name+' ↗</button>').join('')+'</div>'
  let art=$('art'),box=art.parentElement
  fade()
  let svg=art.querySelector("svg"),bounds=svg.getBBox();if(bounds.width>0)svg.setAttribute("viewBox",[bounds.x-24,bounds.y-28,bounds.width+48,bounds.height+56].join(" "))
@@ -49,7 +51,7 @@ function fan(){
  function scale(f,x=0,y=0){let old=zoom;zoom=Math.max(1,Math.min(9,zoom*f));shift=shift.map((v,i)=>v*zoom/old+(i?y:x)*(1-zoom/old));if(zoom===1)shift=[0,0];apply()}
  apply()
  $('depth').onchange=e=>{depth=+e.target.value;if(depth===3)branch=1;zoom=1;shift=[0,0];fan()}
- view.querySelectorAll('[data-z],[data-branch]').forEach(btn=>btn.onclick=e=>{e.stopPropagation();let a=btn.dataset;if(a.branch){branch=+a.branch;depth=12;zoom=1;shift=[0,0];fan()}else scale(+a.z===1?1/zoom:+a.z)})
+ view.querySelectorAll('[data-z],[data-branch]').forEach(btn=>btn.onclick=e=>{e.stopPropagation();let a=btn.dataset;if(a.branch){branch=+a.branch;depth=10;zoom=1;shift=[0,0];fan()}else scale(+a.z===1?1/zoom:+a.z)})
  let pts=new Map(),moved=false,dist=()=>{let [a,b]=pts.values();return Math.hypot(a[0]-b[0],a[1]-b[1])}
  box.onpointerdown=e=>{if(!pts.size)moved=false;pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size>1)moved=true}
  box.onpointermove=e=>{let old=pts.get(e.pointerId);if(!old)return;let dx=e.clientX-old[0],dy=e.clientY-old[1];if(!moved&&Math.hypot(dx,dy)<4)return;moved=true;box.setPointerCapture(e.pointerId);let d=pts.size===2?dist():0;pts.set(e.pointerId,[e.clientX,e.clientY]);if(d)scale(dist()/d);else{shift[0]+=dx;shift[1]+=dy;apply()}}
@@ -179,7 +181,7 @@ function tree(){
  // With a mouse, resting on a card previews it.
  box.onpointerover=e=>{
  let a=e.target.closest('[data-key]');if(e.pointerType!=='mouse'||pts.size||!a){peek.hidden=true;return}
- let k=a.dataset.key,x=P[k];if(!x){peek.hidden=true;return}let fact=x.story?.[0]||x.facts.find(f=>!/^(Work ·|Taken from|From the handwritten|On the framed)/.test(f))||'',n=x.src.length
+ let k=a.dataset.key,x=P[k];if(!x){peek.hidden=true;return}let fact=uncited(x.story?.[0]||''),n=x.src.length
  peek.innerHTML='<b>'+esc(x.name)+'</b><small>'+x.status+' · '+(gens[x.gen]||'')+'</small><span>'+esc(x.dates)+'</span>'+(documented(x)?'<span>'+esc(x.job)+'</span>':'')+'<p>'+esc(fact.length>210?fact.slice(0,fact.lastIndexOf(' ',205))+'…':fact)+'</p><em>'+n+' source'+(n===1?'':'s')+' · click to read more</em>'
  peek.hidden=false;let r=a.getBoundingClientRect(),b=box.getBoundingClientRect(),w=peek.offsetWidth,h=peek.offsetHeight,l=r.right-b.left+10;if(l+w>b.width-8)l=r.left-b.left-w-10
  peek.style.left=Math.max(8,Math.min(b.width-w-8,l))+'px';peek.style.top=Math.max(8,Math.min(b.height-h-8,r.top-b.top))+'px'
@@ -197,7 +199,7 @@ function work(){
  let found=ids.filter(k=>!hearsay(k)),leads=ids.filter(hearsay)
  const n=found.length,words='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen twenty'.split(' ')
  const count=(n<words.length?words[n]:n)+' documented role'+(n==1?'':'s')
- view.innerHTML='<h2>Working lives</h2>'+certainty()+'<p>'+count.charAt(0).toUpperCase()+count.slice(1)+'. Some family connections are still provisional.</p>'+[found,leads].map((list,i)=>(i?'<h3>Unconfirmed leads</h3>':'')+list.map(k=>'<button class="glass job" data-person="'+k+'"><small>Generation '+P[k].gen+' · '+P[k].status+'</small><h3>'+P[k].name+' ↗</h3>'+P[k].job+'</button>').join('')).join('')+'<h3>Still to identify</h3><div class=quick>'+people.filter(x=>shown(x.id)&&!found.includes(x.id)&&!leads.includes(x.id)).map(x=>'<button class=pill data-person="'+x.id+'">'+esc(x.name)+'</button>').join('')+'</div>'
+ view.innerHTML='<h2>Working lives</h2>'+certainty()+'<p>'+count.charAt(0).toUpperCase()+count.slice(1)+'. Each is named in a record.</p>'+[found,leads].map((list,i)=>(i?'<h3>Unconfirmed leads</h3>':'')+list.map(k=>'<button class="glass job" data-person="'+k+'"><small>Generation '+P[k].gen+' · '+P[k].status+'</small><h3>'+P[k].name+' ↗</h3>'+P[k].job+'</button>').join('')).join('')+'<h3>Still to identify</h3><div class=quick>'+people.filter(x=>shown(x.id)&&!found.includes(x.id)&&!leads.includes(x.id)).map(x=>'<button class=pill data-person="'+x.id+'">'+esc(x.name)+'</button>').join('')+'</div>'
 }
 
 
@@ -223,7 +225,7 @@ function fun(){
  let now=new Date().getFullYear(),c0=1780,c1=2040
  let chain='<div class="lanes tall"><div class=ruler>'+axis(c0,c1,40)+'</div>'+F.chain.map(([k,b,d,why])=>'<button class=lane data-person="'+k+'"'+tip((d?b+' to '+d+(P[k].dates.includes('after')?' or later':''):'Born '+b)+(why?'. '+why+'.':''))+' aria-label="'+esc(nice(k)+', '+b+' to '+(d||'now'))+'"><span>'+esc(nice(k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(b,c0,c1)+';width:'+pc((d||now)-b,0,c1-c0)+'"></u></em></button>').join('')+'</div>'+table(['Person','From','To','Overlap'],F.chain.map(([k,b,d,w])=>[nice(k),b,d||'living',w]))
  // Four generations of women alive at two births
- let w0=1840,w1=2040,at2=[[1934.93,'1'],[1955,'2']],women='<div class="lanes tall women"><div class=ruler>'+axis(w0,w1,40)+at2.map(([y,n])=>'<q style="left:'+pc(y,w0,w1)+'"><b>'+n+'</b></q>').join('')+'</div>'+F.women.map(([k,b,e,why])=>'<button class=lane data-person="'+k+'"'+tip((e?'About '+b+' to '+e:'Born '+b)+(why?'. '+why+'.':''))+' aria-label="'+esc(nice(k)+', '+b+' to '+(e||'now'))+'"><span>'+esc(nice(k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(b,w0,w1)+';width:'+pc((e||now)-b,0,w1-w0)+'"></u></em></button>').join('')+'</div><ol class=births><li><b>Beryl is born, December 1934.</b> Her mother Minnie is 37, her grandmother Edith is 58 and her great-grandmother Sarah is 81.</li><li><b>Karen is born, January 1955.</b> Her mother Beryl is 20, her grandmother Minnie is 57 and her great-grandmother Edith is 78.</li></ol><p class=caution>Edith’s death in 1958 comes from the family chart. Sarah’s in 1937 is a very probable match in the death index. The chart’s date for Sarah, 1957, would have made it five generations in 1955, but she would have been about 101.</p>'+table(['Person','From, about','To','Age'],F.women.map(([k,b,e,w])=>[nice(k),b,e||'living',w]))
+ let w0=1840,w1=2040,at2=[[1955,'1']],women='<div class="lanes tall women"><div class=ruler>'+axis(w0,w1,40)+at2.map(([y,n])=>'<q style="left:'+pc(y,w0,w1)+'"><b>'+n+'</b></q>').join('')+'</div>'+F.women.map(([k,b,e,why])=>'<button class=lane data-person="'+k+'"'+tip((e?'About '+b+' to '+e:'Born '+b)+(why?'. '+why+'.':''))+' aria-label="'+esc(nice(k)+', '+b+' to '+(e||'now'))+'"><span>'+esc(nice(k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(b,w0,w1)+';width:'+pc((e||now)-b,0,w1-w0)+'"></u></em></button>').join('')+'</div><ol class=births><li><b>Karen is born, January 1955.</b> Her mother Beryl is 20, her grandmother Minnie is 57 and her great-grandmother Edith is 78.</li></ol>'+table(['Person','From, about','To','Age'],F.women.map(([k,b,e,w])=>[nice(k),b,e||'living',w]))
  // Ages at marriage: one dot per person
  let by={};Object.entries(F.wed).forEach(([k,a])=>(by[a]??=[]).push(k));let ages=[];for(let a=16;a<=38;a++)ages.push(a)
  let dots='<div class=dots>'+ages.map(a=>'<div>'+(by[a]||[]).map(k=>'<button data-person="'+k+'"'+tip(nice(k)+' married at about '+a)+' aria-label="'+esc(nice(k))+', about '+a+'"></button>').join('')+'<b>'+(a%2?'':a)+'</b></div>').join('')+'</div><p class=axisname>Age at first known marriage</p>'+table(['Person','Age, about'],Object.entries(F.wed).sort((a,b)=>a[1]-b[1]).map(([k,a])=>[nice(k),a]))
@@ -240,36 +242,36 @@ function fun(){
  let box=(k,x,y)=>'<button data-person="'+k+'" style="left:'+x+'%;top:'+y+'px">'+esc(nice(k))+'</button>'
  let loop='<div class=loop><svg viewBox="0 0 100 330" preserveAspectRatio="none" aria-hidden=true><path d="M50 22V60M25 60H75M25 60V166M75 60V230M25 166V230M25 230V258H75V230M50 258V310"/></svg>'+box('120',50,0)+box('60',25,72)+box('125',75,72)+box('62',75,136)+box('30',25,200)+box('31',75,200)+box('15',50,274)+'</div>'
  // Lifespans
- let L=lifespans(),lo=1700,hi=2020,span='<div class="lanes spans"><div class=ruler><s style="left:'+pc(1837,lo,hi)+';width:'+pc(64,0,hi-lo)+'"></s>'+axis(lo,hi,40)+'</div>'+L.map(l=>'<button class="lane'+(unproved(l.k)?' faint':'')+'" data-person="'+l.k+'"'+tip(P[l.k].dates+(l.age>1?'. Lived '+(l.about?'about ':'')+l.age+' years':'. Died in infancy'))+' aria-label="'+esc(nice(l.k)+', '+P[l.k].dates)+'"><span>'+esc(nice(l.k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(l.b,lo,hi)+';width:'+pc(l.d-l.b,0,hi-lo)+'"></u></em></button>').join('')+'</div><p class=legend><i class=solid></i> Likely or proved link &nbsp; <i class=solid style="opacity:.38"></i> Link to us not proved &nbsp; <i class=solid style="background:#d4985640"></i> Queen Victoria’s reign</p>'+table(['Person','Dates','Age'],L.map(l=>[nice(l.k),P[l.k].dates,(l.about?'about ':'')+l.age]))
+ let L=lifespans(),lo=1700,hi=2020,span='<div class="lanes spans"><div class=ruler><s style="left:'+pc(1837,lo,hi)+';width:'+pc(64,0,hi-lo)+'"></s>'+axis(lo,hi,40)+'</div>'+L.map(l=>'<button class="lane'+(unproved(l.k)?' faint':'')+'" data-person="'+l.k+'"'+tip(P[l.k].dates+(l.age>1?'. Lived '+(l.about?'about ':'')+l.age+' years':'. Died in infancy'))+' aria-label="'+esc(nice(l.k)+', '+P[l.k].dates)+'"><span>'+esc(nice(l.k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(l.b,lo,hi)+';width:'+pc(l.d-l.b,0,hi-lo)+'"></u></em></button>').join('')+'</div><p class=legend><i class=solid style="background:#d4985640"></i> Queen Victoria’s reign</p>'+table(['Person','Dates','Age'],L.map(l=>[nice(l.k),P[l.k].dates,(l.about?'about ':'')+l.age]))
  // Ideas from Tom's analysis, worked out afresh from the current tree
  let grown=L.filter(l=>l.age>=18),sorted=grown.map(l=>l.age).sort((a,b)=>a-b),half=sorted[sorted.length>>1],over=sorted.filter(a=>a>=80).length
  let heap=(cols,label)=>'<div class="dots heaps">'+cols.map(([n,xs])=>'<div>'+xs.map(([k,t])=>'<button class="'+(unproved(k)?'faintdot':'')+'" data-person="'+k+'"'+tip(t)+' aria-label="'+esc(t)+'"></button>').join('')+'<b>'+n+'</b></div>').join('')+'</div><p class=axisname>'+label+'</p>'
  let deaths=heap([20,30,40,50,60,70,80,90].map(a=>[a+'s',grown.filter(l=>l.age>=a&&l.age<a+10).map(l=>[l.k,nice(l.k)+', '+(l.about?'about ':'')+l.age])]),'Age at death')+table(['Person','Age'],[...grown].sort((a,b)=>a.age-b.age).map(l=>[nice(l.k),(l.about?'about ':'')+l.age]))
  let lived=Object.fromEntries(L.map(l=>[l.k,l])),alone=L.filter(l=>+l.k%2===0&&/^\d+$/.test(l.k)&&lived[+l.k+1]&&!unproved(l.k)&&!unproved(String(+l.k+1))).map(h=>{let w=lived[+h.k+1],g=w.d-h.d;return{k:g>0?w.k:h.k,o:g>0?h.k:w.k,g:Math.abs(g),wife:g>0}}).filter(x=>x.g).sort((a,b)=>b.g-a.g)
  let wives=alone.filter(x=>x.wife),men=alone.filter(x=>!x.wife),top=alone[0].g,left=xs=>'<div class=bars>'+xs.map(x=>'<button data-person="'+x.k+'"'+tip('About '+x.g+' years after '+nice(x.o)+' died')+'><span>'+esc(nice(x.k))+'</span><em><u style="width:'+x.g/top*86+'%"></u><b>'+x.g+'</b></em></button>').join('')+'</div>'
- let widows='<h4>Wives</h4>'+left(wives)+'<h4>Husbands</h4>'+left(men)+'<p class=caution>Years are approximate. Sydney Bramble may have remarried in 1959.</p>'
+ let widows='<h4>Wives</h4>'+left(wives)+'<h4>Husbands</h4>'+left(men)+'<p class=caution>Years are approximate.</p>'
  let born=k=>{let t=P[k].dates.split(' – ')[0];return /^(b\. |c\. )?(\d{1,2} \w{3} )?\d{4}\??( ·.*)?$/.test(t)?+t.match(/\d{4}/)[0]:0},folk=Object.keys(P).filter(k=>/^\d+$/.test(k)&&+k>7&&P[k>>1]&&!unproved(k)&&!unproved(String(k>>1))&&born(k)&&born(String(k>>1))).map(k=>({k,c:String(k>>1),a:born(String(k>>1))-born(k)})).filter(x=>x.a>12)
  let dads=folk.filter(x=>x.k%2===0),mums=folk.filter(x=>x.k%2),mean=xs=>Math.round(xs.reduce((t,x)=>t+x.a,0)/xs.length),bands=xs=>[[20,'20–24'],[25,'25–29'],[30,'30–34'],[35,'35–39'],[40,'40–44'],[45,'45+']].map(([a,n])=>[n,xs.filter(x=>x.a>=a&&(a===45||x.a<a+5)).map(x=>[x.k,nice(x.k)+', about '+x.a+' when '+nice(x.c)+' was born'])])
  let parents='<h4>Fathers</h4>'+heap(bands(dads),'Age, about')+'<h4>Mothers</h4>'+heap(bands(mums),'Age, about')
  let steps=['Parents','Grandparents','Great-grandparents',...[2,3,4,5,6,7,8,9,10].map(n=>n+'× great')],known=steps.map((n,i)=>{let xs=people.filter(x=>/^\d+$/.test(x.id)&&Math.floor(Math.log2(+x.id))===i+1);return[n,xs.length,2**(i+1),xs.filter(x=>!unproved(x.id)).length]}).filter(r=>r[1])
- let found='<div class="bars found">'+known.map(([n,c,t,p])=>'<div'+tip(p+' on good evidence, '+(c-p)+' only possible, '+(t-c).toLocaleString('en-GB')+' still to find')+'><span>'+n+'</span><em><i><u style="width:'+p/t*100+'%"></u><u class=maybe style="width:'+(c-p)/t*100+'%"></u></i><b>'+c+' of '+t.toLocaleString('en-GB')+'</b></em></div>').join('')+'</div><p class=legend><i class=k1></i> Good evidence &nbsp; <i class=k2></i> Only possible</p>'
+ let found='<div class="bars found">'+known.map(([n,c,t,p])=>'<div'+tip(p+' found, '+(t-c).toLocaleString('en-GB')+' still to find')+'><span>'+n+'</span><em><i><u style="width:'+p/t*100+'%"></u><u class=maybe style="width:'+(c-p)/t*100+'%"></u></i><b>'+c+' of '+t.toLocaleString('en-GB')+'</b></em></div>').join('')+'</div>'
  let old=[...L].filter(l=>!unproved(l.k)).sort((a,b)=>b.age-a.age)[0]
  let kinds=['All',...new Set(F.stories.map(s=>s.kind))]
  let stories=F.stories.filter(s=>mood==='All'||s.kind===mood).map(s=>'<article class="glass tale1"><small>'+s.kind+'</small><h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p>'+(s.note?'<p class=caution>'+esc(s.note)+'</p>':'')+'<div>'+s.ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(nice(k))+'</button>').join('')+'</div></article>').join('')
- view.innerHTML='<h2>Fun facts</h2><p class=lead>The strangest, saddest and best things found so far. Tap anyone to read their full story.</p><div class=figs>'
- +fig('Five lives reach back to the French Revolution','Each of these people was alive at the same time as the next. Hannah was born in about 1789, and George is her five times great-grandson.',chain,1)
- +fig('Four generations of women, twice','Where the two lines cross the bars, everyone they touch was alive on the day a daughter was born.',women,1)
- +fig('Most of them worked the land','People counted by the jobs named in records. Someone with two jobs counts twice. Tap a bar for names.',jobs)
- +fig('Most were married by 23','Each dot is one person. Prudence Fox was about 16. William Page waited until he was 38.',dots)
- +fig('Nine out of eleven made a mark','Where research notes how someone signed the wedding register, most made a cross or other mark instead of writing a name.',sign)
- +fig('One man, four surnames','Clerks and a stepfather kept changing what George William Creasy was called.',names)
+ view.innerHTML='<h2>Fun facts</h2><p class=lead>Facts and figures from the records. Tap anyone to see their sources.</p><div class=figs>'
+ +fig('Five overlapping lives','Each of these people was alive at the same time as the next. Hannah’s age in the 1871 census puts her birth in about 1789.',chain,1)
+ +fig('Four generations of women','Everyone the line touches was alive on the day Karen was born. Edith’s death in 1958 comes from the family chart.',women,1)
+ +fig('What the records say they did','People counted by the jobs named in records. Someone with two jobs counts twice. Tap a bar for names.',jobs)
+ +fig('Most were married by 23','Each dot is one person. Ages are worked out from birth and marriage dates, so some are a year out.',dots)
+ +fig('Marks and signatures','How people signed the wedding register, where that was noted.',sign)
+ +fig('One man, several surnames','How George William Creasy was entered in each record.',names)
  +fig('Beryl’s double ancestor','Henry Chapman, the Whitwell tailor, is on both sides of Minnie Chapman’s family.',loop)
  +fig('The biggest families','Children found so far for each couple. There may have been more.',broods)
- +fig('Half lived to '+half+' or older','Each dot is one of '+grown.length+' adults whose ages we can work out. '+over+' reached 80. Children who died young are mostly missing, and faint dots are unproved links.',deaths)
- +fig('How much is still missing','Everyone has twice as many ancestors with each step back. Most links beyond the 5× greats are unproved.',found)
+ +fig('Half lived to '+half+' or older','Each dot is one of '+grown.length+' adults whose ages we can work out. '+over+' reached 80. Children who died young are mostly missing.',deaths)
+ +fig('How much is still missing','Everyone has twice as many ancestors with each step back. People on the Leads page are not counted.',found)
  +fig('The ones left behind','How many years someone lived on after their husband or wife. '+wives.length+' wives and '+men.length+' husbands outlived the other.',widows)
- +fig('Children came at around '+mean([...dads,...mums]),'How old people were when the child in our direct line was born. Fathers averaged '+mean(dads)+' and mothers '+mean(mums)+'. Many had older children too.',parents)
- +fig('Every life we can measure',L.length+' people whose birth and death years are both known or likely. '+esc(nice(old.k))+' lived longest, to about '+old.age+'.',span,1)
+ +fig('Children came at around '+mean([...dads,...mums]),'How old people were when the child in our direct line was born. Fathers averaged '+mean(dads)+' and mothers '+mean(mums)+'.',parents)
+ +fig('Every life we can measure',L.length+' people whose birth and death years are both recorded or worked out from ages. '+esc(nice(old.k))+' lived longest, to about '+old.age+'.',span,1)
  +'</div><h2 id=stories>Stories</h2><div class="filters moods" role=group aria-label="Choose a kind of story">'+kinds.map(k=>'<button data-mood="'+k+'" aria-pressed="'+(k===mood)+'">'+k+'</button>').join('')+'</div><div class=stories>'+stories+'</div><div id=tip hidden></div>'
  let t=$('tip'),show=e=>{let n=e.target.closest?.('[data-tip]');if(!n){t.hidden=true;return}t.textContent=n.dataset.tip;t.hidden=false;let r=(n.querySelector('u')||n).getBoundingClientRect(),w=t.offsetWidth;t.style.left=Math.max(8,Math.min(innerWidth-w-8,r.left+r.width/2-w/2))+'px';t.style.top=(r.top-t.offsetHeight-8<4?r.bottom+8:r.top-t.offsetHeight-8)+'px'}
  view.querySelector('.figs').onpointerover=e=>e.pointerType==='mouse'&&show(e);view.querySelector('.figs').onpointerleave=()=>t.hidden=true
@@ -361,9 +363,14 @@ function familyMap(){
 
 // The full-screen walk through the generations lives in meet.js and meet.css, fetched when first opened.
 function meet(){
- return (meet.p||=new Promise((ok,no)=>{let c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='meet.css?v=1';j.src='meet.js?v=1';c.onload=()=>document.body.append(j);j.onload=()=>ok(window.meetFamily({P,people,gens,places:data.places,events:data.events,moods:data.moods,sightings,side,esc,brief,openProfile}));c.onerror=j.onerror=()=>{meet.p=null;no(Error('The family walk did not load'))};document.head.append(c)})).then(open=>open()).catch(e=>alert(e.message+'. Please try again.'))
+ return (meet.p||=new Promise((ok,no)=>{let c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='meet.css?v=1';j.src='meet.js?v=2';c.onload=()=>document.body.append(j);j.onload=()=>ok(window.meetFamily({P,people,gens,places:data.places,events:data.events,moods:data.moods,sightings,side,esc,brief,openProfile}));c.onerror=j.onerror=()=>{meet.p=null;no(Error('The family walk did not load'))};document.head.append(c)})).then(open=>open()).catch(e=>alert(e.message+'. Please try again.'))
 }
 
+// Names that are not proven. They are not in the tree, and each group says why and what would settle it.
+function leads(){
+ let n=data.leads.reduce((t,g)=>t+g.people.length,0)
+ view.innerHTML='<h2>Leads, not ancestors</h2><p>'+n+' names came up in the research but have not been proven to belong to this family. They are not in the tree. The records listed are real, but nothing shows that these people are ours.</p>'+data.leads.map(g=>'<section class="glass leadgroup"><h3>'+esc(g.title)+'</h3><p>'+esc(g.why)+'</p><p><b>What would settle it:</b> '+esc(g.proof)+'</p><details><summary>'+g.people.length+(g.people.length===1?' name':' names')+' and the records found</summary>'+g.people.map(p=>'<article><h4>'+esc(p.name)+' <small>'+esc(p.dates)+'</small></h4><p>'+esc('Would be the '+p.would.replace(/^./,c=>c.toLowerCase())+'.')+'</p><ul>'+p.life.map(l=>'<li>'+esc(l.when)+' · '+esc(l.what)+(l.src.length?' <small class=cite>'+l.src.map(source).join(' ')+'</small>':'')+'</li>').join('')+'</ul></article>').join('')+'</details></section>').join('')
+}
 function render(){
  closeMap()
  let term=q.value.toLowerCase().trim()
@@ -374,6 +381,7 @@ function render(){
  else if(!term&&tab==='map')familyMap()
  else if(!term&&tab==='events')timeline()
  else if(!term&&tab==='fun')fun()
+ else if(!term&&tab==='leads')leads()
  else if(!term&&tab==='records')view.innerHTML='<h2>Civil register</h2><p>'+reg+' <a target="_blank" rel="noopener" href="https://www.freebmd2.org.uk/">FreeBMD ↗</a></p>'+R.map((_,i)=>record(String(i+1))).join('')
  else{
  let groups=gens.map((g,i)=>{if(!i||(!term&&generation&&generation!==i))return ''
@@ -401,10 +409,10 @@ function openProfile(k,button,back=false){
  if(!x)panel.innerHTML=relative(W[k])+nav
  else{
  let vit=Object.entries(x.vitals||{}).map(([a,b])=>'<div><dt>'+esc(a)+'</dt><dd>'+esc(b)+'</dd></div>').join('')
- let life=(x.life||[]).map(e=>'<li><time>'+esc(e.when)+'</time><div>'+esc(e.what)+(e.src?.length?'<small class=cite>'+e.src.map(n=>'<span title="'+esc(R[n-1])+'">'+n+'</span>').join(' ')+'</small>':'')+'</div></li>').join('')
+ let life=(x.life||[]).map(e=>'<li><time>'+esc(e.when)+'</time><div>'+esc(e.what)+(e.src?.length?'<small class=cite>'+e.src.map(source).join(' ')+'</small>':'')+'</div></li>').join('')
  let notes=x.facts.map(t=>el('p',esc(t))).join('')
  let evidence='<div class=links><small>Evidence</small><br>'+links+[...new Set([...x.src.filter(s=>!S[s]),...(x.life||[]).flatMap(e=>(e.src||[]).map(String))])].sort((a,b)=>a-b).map(record).join('')+'</div>'
- panel.innerHTML='<div class=panelhead><div class=row><small>G'+x.gen+' &nbsp; / &nbsp; '+x.status+' &nbsp; / &nbsp; '+x.id+'</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(x.name)+'</h2><div>'+esc(x.dates)+'</div></div><div class=content>'+(vit?'<dl class=vitals>'+vit+'</dl>':'')+(x.story?'<div class=tale>'+x.story.map(t=>el('p',esc(t))).join('')+'</div>':'')+(x.background?'<p class=setting><small>The world around them</small>'+esc(x.background)+'</p>':'')+(life?'<h3>Life in records</h3><ol class=life>'+life+'</ol>':'')+(x.story?rels(x)+'<details class=notes><summary>Research notes and evidence</summary>'+notes+evidence+'</details>':notes+rels(x)+evidence)+'</div>'+nav
+ panel.innerHTML='<div class=panelhead><div class=row><small>G'+x.gen+' &nbsp; / &nbsp; '+x.status+' &nbsp; / &nbsp; '+x.id+'</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(x.name)+'</h2><div>'+esc(x.dates)+'</div></div><div class=content>'+(vit?'<dl class=vitals>'+vit+'</dl>':'')+(x.story?'<div class=tale>'+x.story.map(t=>el('p',cited(t))).join('')+'</div>':'')+(x.status==='Likely'?'<p class=sure>Likely: the records fit each other, but no single document proves the family link.</p>':'')+(x.leads?.length?'<div class=leadbox><h3>Not proven or not known</h3><ul>'+x.leads.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>':'')+(life?'<h3>Life in records</h3><ol class=life>'+life+'</ol>':'')+(x.story?rels(x)+'<details class=notes><summary>Sources</summary>'+notes+evidence+'</details>':notes+rels(x)+evidence)+'</div>'+nav
  }
  if(first)panel.showModal()
  panel.scrollTop=0;panel.querySelector('.close').focus({preventScroll:true})
