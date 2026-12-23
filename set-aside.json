@@ -1,0 +1,878 @@
+{
+ "why": "These 21 people were shown as the family of Frederick James Creasy (8) until 23 December 2026. The birth index then showed that they belong to a different boy of the same name, registered at Bosmere in the first quarter of 1899 with the mother’s maiden name Theobald. The Frederick in this tree was born on 10 June 1899 and registered in the third quarter with the mother’s maiden name Thurlow. The people are real and the research is kept, but they are not known ancestors. Numbers in src refer to R in data.json.",
+ "people": {
+  "8L": {
+   "id": "8L",
+   "name": "Lionel William Creasy",
+   "dates": "c. 1897 – 19 Apr 1918",
+   "status": "Likely",
+   "facts": [
+    "Work · Private, 2nd Battalion, Suffolk Regiment. Service is documented. The link to Frederick’s brother is likely. Civilian occupation unknown.",
+    "Frederick’s older brother appears as Lionel William Creasey in Coddenham in 1911. He was born in Pettaugh. The identification with the soldier below is likely.",
+    "The Suffolk roll lists a private in the 2nd Battalion, Suffolk Regiment. The war graves record names Lionel and Ada of Pettaugh as his parents. He died aged 21 and lies in Chocques Military Cemetery, France, grave III. C. 31."
+   ],
+   "src": [
+    "c1",
+    "c2",
+    "H",
+    "W"
+   ],
+   "partner": "",
+   "parents": [
+    "16",
+    "17"
+   ],
+   "gen": 4,
+   "links": {
+    "Brother": [
+     "8"
+    ],
+    "Parent links": [
+     "16",
+     "17"
+    ]
+   },
+   "job": "Private, 2nd Battalion, Suffolk Regiment. Service is documented. The link to Frederick’s brother is likely. Civilian occupation unknown."
+  },
+  "16": {
+   "id": "16",
+   "name": "Lionel Creasy",
+   "dates": "c. 1861 · Framsden",
+   "status": "Census",
+   "facts": [
+    "The 1871 and 1881 censuses place Lionel with John and Sophia in Framsden. The surname appears as Creacey, Creasey and Creasy over four censuses.",
+    "The 1894 Bosmere marriage page includes Ada Amelia Theobald. Their 1911 census suggests 1895, a close fit. The 1885 Hoxne marriage page contains no Ada. That earlier page is excluded as evidence of this marriage.",
+    "The couple lived in Pettaugh in 1901 and Coddenham in 1911. The war graves record for their son also names them.",
+    "He was an agricultural labourer at 20, in his father’s house at Framsden, and still one at Pettaugh in 1901.",
+    "By 1911 he was at Coddenham, still a labourer. The rest of the occupation is garbled in the index."
+   ],
+   "src": [
+    "l1",
+    "l2",
+    "l3",
+    "l4",
+    "25",
+    "W",
+    "G8XT-8ZQ",
+    "100",
+    "fscen"
+   ],
+   "partner": "17",
+   "parents": [
+    "32",
+    "33"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "32",
+     "33"
+    ],
+    "Partner link": [
+     "17"
+    ],
+    "Child links": [
+     "8",
+     "8L"
+    ]
+   },
+   "job": "Agricultural labourer, recorded in 1881 and 1901."
+  },
+  "17": {
+   "id": "17",
+   "name": "Ada Amelia Theobald",
+   "dates": "c. 1870 · Pettaugh",
+   "status": "Census",
+   "facts": [
+    "Her family profile gives 10 July 1870. The 1881 census estimates 1871 and places her in Helmingham with Richard and Mary.",
+    "She shared the 1894 marriage page with Lionel. May Theobald was also in their 1911 household, a useful clue to Ada’s family name.",
+    "An Ada Theobold, 22, born at Pettaugh, was a cook in domestic service at Witnesham in 1891. The name and birthplace fit; the age is about a year out."
+   ],
+   "src": [
+    "P986-N55",
+    "25",
+    "c1",
+    "c2",
+    "l4",
+    "104",
+    "fscen"
+   ],
+   "partner": "16",
+   "parents": [
+    "34",
+    "35"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "34",
+     "35"
+    ],
+    "Partner link": [
+     "16"
+    ],
+    "Child links": [
+     "8",
+     "8L"
+    ]
+   },
+   "job": "Possible cook in domestic service at Witnesham, 1891. The entry fits her but is not proved."
+  },
+  "32": {
+   "id": "32",
+   "name": "John Creasy",
+   "dates": "c. 1821 – 1893",
+   "status": "Census",
+   "facts": [
+    "The 1851 census gives Pettaugh as John’s birthplace. A likely 1841 entry at Hill House includes Lionel, Charlotte, Susan and William. John lived with Sophia and Susan in Pettaugh in 1851.",
+    "His profile records a Bosmere marriage in 1843 and a death in the same district in 1893. Lionel’s Framsden census entries name both parents. The connection to Samuel is less secure.",
+    "He was an agricultural labourer in the censuses of 1851, 1871 and 1881. In 1851 Susan Creasy, 74, born at Debenham, was lodging with him."
+   ],
+   "src": [
+    "G8XT-F2X",
+    "l1",
+    "l2",
+    "99",
+    "fscen"
+   ],
+   "partner": "33",
+   "parents": [
+    "64",
+    "65"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "64",
+     "65"
+    ],
+    "Partner link": [
+     "33"
+    ],
+    "Child links": [
+     "16"
+    ]
+   },
+   "job": "Agricultural labourer, recorded in 1851, 1871 and 1881."
+  },
+  "33": {
+   "id": "33",
+   "name": "Sophia Taylor",
+   "dates": "c. 1823",
+   "status": "Census",
+   "facts": [
+    "John’s profile gives her birth surname as Taylor. The couple appear together in Pettaugh in 1851 and in Framsden in 1871 and 1881. Eliza Taylor also appears in the 1871 household.",
+    "A Sophia Taylor was baptised at Otley on 18 May 1823, daughter of John and Frances. That matches the birthplace and age in her censuses, and an Eliza Taylor born at Otley was living with her in 1871."
+   ],
+   "src": [
+    "G8XT-47N",
+    "G8XT-F2X",
+    "l1",
+    "l2",
+    "109",
+    "fscen"
+   ],
+   "partner": "32",
+   "parents": [
+    "66",
+    "67"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "66",
+     "67"
+    ],
+    "Partner link": [
+     "32"
+    ],
+    "Child links": [
+     "16"
+    ]
+   },
+   "job": "Unknown. Look for the couple with Lionel in the 1871 Framsden census."
+  },
+  "34": {
+   "id": "34",
+   "name": "Richard Theobald",
+   "dates": "1825 – c. 1908",
+   "status": "Census",
+   "facts": [
+    "The 1881 and 1901 censuses place Richard and Mary together at Helmingham. Both give Coddenham as his birthplace. His tree reports a baptism on 20 February 1825 and a death in Helmingham in late 1908.",
+    "The Bosmere index pairs him with Mary Lee in late 1869. Their daughter Ada appears with them in 1881. The family also appears under Theobala and Theabould. The names of Richard’s parents still need a baptism check.",
+    "In 1861 he was a farm servant at Framsden, working for Elizabeth Eade on 90 acres, and already a widower at 36. Mary was therefore his second wife. The name of the first is not yet known."
+   ],
+   "src": [
+    "MZNK-6KV",
+    "P986-N55",
+    "rt81",
+    "rt01",
+    "27",
+    "103",
+    "fscen"
+   ],
+   "partner": "35",
+   "parents": [
+    "68",
+    "69"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "68",
+     "69"
+    ],
+    "Partner link": [
+     "35"
+    ],
+    "Child links": [
+     "17"
+    ]
+   },
+   "job": "Farm servant in 1861; labourer at Helmingham in 1881."
+  },
+  "35": {
+   "id": "35",
+   "name": "Mary Lee / Lea",
+   "dates": "c. 1841–43 to c. 1913",
+   "status": "Census",
+   "facts": [
+    "Work · Unknown. Check the Helmingham household with Ada in the 1881 census.",
+    "The marriage index uses Mary Lee. The 1881 and 1901 censuses name her husband Richard and give Barham as her birthplace, around 1841. A 1911 Helmingham entry gives Barham and 1843. The family profile reports a late 1913 death.",
+    "Mary Lea was baptised at Mickfield in 1844 to Samuel Kemp and Eliza Lea. Mary Kemp, born around 1843 at Barham, appears in their Pettaugh household in 1851 and with Samuel in 1861. The matching Barham entries support the connection. The 1869 marriage certificate is needed to verify that this is Richard’s wife."
+   ],
+   "src": [
+    "9JN4-WS2",
+    "P986-N55",
+    "27",
+    "mt81",
+    "mt01",
+    "mt11",
+    "m44",
+    "mk51",
+    "mk61"
+   ],
+   "partner": "34",
+   "parents": [
+    "70",
+    "71"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "70",
+     "71"
+    ],
+    "Partner link": [
+     "34"
+    ],
+    "Child links": [
+     "17"
+    ]
+   },
+   "job": "Unknown. Check the Helmingham household with Ada in the 1881 census."
+  },
+  "64": {
+   "id": "64",
+   "name": "Samuel Creasey",
+   "dates": "c. 1783 – 1839",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Seek a Pettaugh baptism for John around 1821 that names his father and trade.",
+    "His profile places his birth in Pettaugh and his death and burial in Henley, Suffolk, in February 1839. Baptism indexes name a Samuel as father of Lionel, Jonathan and James.",
+    "The linked tree also assigns John to this family. A baptism naming John and his parents is still missing from this evidence."
+   ],
+   "src": [
+    "KC9X-6ZK",
+    "G8XT-F2X"
+   ],
+   "partner": "65",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "65"
+    ],
+    "Child links": [
+     "32"
+    ]
+   },
+   "job": "Unknown. Seek a Pettaugh baptism for John around 1821 that names his father and trade."
+  },
+  "65": {
+   "id": "65",
+   "name": "Susan · surname unknown",
+   "dates": "c. 1777 – 1853",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Check the 1851 Pettaugh census with John and Sophia.",
+    "The contributed tree lists Susan as John’s mother. A Susan appears in his 1841 and 1851 census households. Her maiden surname and relationship need independent confirmation."
+   ],
+   "src": [
+    "G8XT-F2X",
+    "K41Q-4LH"
+   ],
+   "partner": "64",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "64"
+    ],
+    "Child links": [
+     "32"
+    ]
+   },
+   "job": "Unknown. Check the 1851 Pettaugh census with John and Sophia."
+  },
+  "66": {
+   "id": "66",
+   "name": "John Taylor",
+   "dates": "Named in 1823 · Otley",
+   "status": "Likely",
+   "facts": [
+    "Named as Sophia’s father at her baptism at Otley, Suffolk, in 1823."
+   ],
+   "src": [
+    "109"
+   ],
+   "partner": "67",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "67"
+    ],
+    "Child links": [
+     "33"
+    ]
+   },
+   "job": "Unknown. The baptism index gives none."
+  },
+  "67": {
+   "id": "67",
+   "name": "Frances · surname unknown",
+   "dates": "Named in 1823 · Otley",
+   "status": "Likely",
+   "facts": [
+    "Named as Sophia’s mother at her baptism at Otley, Suffolk, in 1823."
+   ],
+   "src": [
+    "109"
+   ],
+   "partner": "66",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "66"
+    ],
+    "Child links": [
+     "33"
+    ]
+   },
+   "job": "Unknown. The baptism index gives none."
+  },
+  "68": {
+   "id": "68",
+   "name": "Henry Theobald",
+   "dates": "c. 1797",
+   "status": "Possible",
+   "facts": [
+    "His profile places his birth in Needham, Norfolk, and later households in Pettaugh and Debenham, Suffolk. It names Thomas Theobald and Ann Brook as parents. The Suffolk and Norfolk place names need checking.",
+    "The profile associates a 6 November 1821 Coddenham marriage with Mildred True, while the family group names Amelia. The two women have not been merged.",
+    "He was an agricultural labourer at Pettaugh in 1851. In 1881, a widower of 84 lodging at Debenham, he is entered as a pauper.",
+    "The birthplace is settled. Four censuses give Needham or Needham Market, Suffolk, so his profile is wrong to put it in Norfolk."
+   ],
+   "src": [
+    "9JN8-XXH",
+    "MZNK-6KV",
+    "102",
+    "fscen"
+   ],
+   "partner": "69",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "69"
+    ],
+    "Child links": [
+     "34"
+    ]
+   },
+   "job": "Agricultural labourer at Pettaugh, recorded in 1851."
+  },
+  "69": {
+   "id": "69",
+   "name": "Amelia Maria True",
+   "dates": "c. 1800 · Crowfield",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Check the 1841 census for the Theobald couple and compare Richard’s Coddenham baptism.",
+    "The tree gives Crowfield, Suffolk, as her birthplace. An Amelia appears with Henry in Pettaugh in 1851. The profile reports a death before 1872.",
+    "Her identification with the Mildred in the 1821 marriage record is unresolved."
+   ],
+   "src": [
+    "LZX9-3P5",
+    "9JN8-XXH"
+   ],
+   "partner": "68",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "68"
+    ],
+    "Child links": [
+     "34"
+    ]
+   },
+   "job": "Unknown. Check the 1841 census for the Theobald couple and compare Richard’s Coddenham baptism."
+  },
+  "70": {
+   "id": "70",
+   "name": "Samuel Kemp",
+   "dates": "c. 1813 – 1898",
+   "status": "Likely",
+   "facts": [
+    "Samuel’s Pettaugh baptism on 19 January 1813 names William and Deborah. In 1841 he was listed at Red House with Deborah and Lionel Kemp.",
+    "Mary Lea’s baptism names Samuel as father in 1844. Contributed profiles date the marriage to Eliza to 23 August 1846 in Kenton. The 1851 Pettaugh census lists them together. His profile gives a death around March 1898 in Bosmere.",
+    "An agricultural labourer at Pettaugh in 1851, and a farm labourer and widower there in 1871."
+   ],
+   "src": [
+    "9JN4-WS2",
+    "k13",
+    "k41",
+    "k51",
+    "m44",
+    "9JN4-W35",
+    "108",
+    "fscen"
+   ],
+   "partner": "71",
+   "parents": [
+    "140",
+    "141"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "140",
+     "141"
+    ],
+    "Partner link": [
+     "71"
+    ],
+    "Child links": [
+     "35"
+    ]
+   },
+   "job": "Agricultural labourer at Pettaugh, recorded in 1851 and 1871."
+  },
+  "71": {
+   "id": "71",
+   "name": "Eliza Lea",
+   "dates": "c. 1823 – 1852",
+   "status": "Likely",
+   "facts": [
+    "Work · Possible servant in grocer John Mulliner’s household in 1841. The age discrepancy leaves the identification uncertain.",
+    "Eliza’s baptism names Edward Lea and Hannah. It records a birth on 25 September 1823 and baptism on 19 October at Stonham Aspal. A possible 1841 match worked as a servant in John Mulliner’s grocery household. The age is slightly different.",
+    "Mary’s baptism names Eliza as mother. Eliza’s profile reports an August 1846 marriage to Samuel Kemp at Kenton and burial in Pettaugh. The marriage transcription uses Lee."
+   ],
+   "src": [
+    "9JN4-WS2",
+    "e23",
+    "e41",
+    "trade",
+    "m44",
+    "k51",
+    "MZN3-7MJ"
+   ],
+   "partner": "70",
+   "parents": [
+    "142",
+    "143"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "142",
+     "143"
+    ],
+    "Partner link": [
+     "70"
+    ],
+    "Child links": [
+     "35"
+    ]
+   },
+   "job": "Possible servant in grocer John Mulliner’s household in 1841. The age discrepancy leaves the identification uncertain."
+  },
+  "140": {
+   "id": "140",
+   "name": "William Kemp",
+   "dates": "c. 1785 · Coddenham?",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Check the original Pettaugh baptism of Samuel in January 1813 for a stated trade.",
+    "Samuel’s baptism names William. A family profile places William’s birth in Coddenham, his marriage to Deborah List in Pettaugh on 22 May 1809 and his death before 1841. The dates need parish confirmation."
+   ],
+   "src": [
+    "k13",
+    "MZF3-G3C"
+   ],
+   "partner": "141",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "141"
+    ],
+    "Child links": [
+     "70"
+    ]
+   },
+   "job": "Unknown. Check the original Pettaugh baptism of Samuel in January 1813 for a stated trade."
+  },
+  "141": {
+   "id": "141",
+   "name": "Deborah List",
+   "dates": "c. 1788 – 1858",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. Check Deborah’s own entry at Red House, Pettaugh, in 1841.",
+    "Deborah is named in Samuel’s baptism. A Deborah Kemp lived at Red House, Pettaugh, with Samuel in 1841. Her profile places her in Winston in 1851 and reports a July 1858 death and burial at Pettaugh. List is from the contributed tree."
+   ],
+   "src": [
+    "k13",
+    "k41",
+    "LV71-FYJ"
+   ],
+   "partner": "140",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "140"
+    ],
+    "Child links": [
+     "70"
+    ]
+   },
+   "job": "Unknown. Check Deborah’s own entry at Red House, Pettaugh, in 1841."
+  },
+  "142": {
+   "id": "142",
+   "name": "Edward Lea",
+   "dates": "Baptised 1787? · buried 1860?",
+   "status": "Likely",
+   "facts": [
+    "Work · Labourer. Caroline Lea’s baptism at St Andrew’s, Mickfield, on 7 December 1834 names Edward and Hannah. The couple and village match the 1841 household. The register gives no industry.",
+    "The 1818 marriage and the baptism of Eliza identify Edward and Hannah. They appear on Mickfield Street in 1841 with Martha, Harriet and William.",
+    "A 1787 baptism names John and Martha but leaves the mother’s surname partly illegible. A possible burial on 11 November 1860 at St Andrew’s, Mickfield, gives age 78, suggesting birth around 1782. A late baptism or a different Edward could explain the gap."
+   ],
+   "src": [
+    "l18",
+    "wed",
+    "e23",
+    "le41",
+    "1787e",
+    "bur",
+    "MDMT-RS1",
+    "caro"
+   ],
+   "partner": "143",
+   "parents": [
+    "284",
+    "285"
+   ],
+   "gen": 8,
+   "links": {
+    "Parent links": [
+     "284",
+     "285"
+    ],
+    "Partner link": [
+     "143"
+    ],
+    "Child links": [
+     "71"
+    ]
+   },
+   "job": "Labourer. Caroline Lea’s baptism at St Andrew’s, Mickfield, on 7 December 1834 names Edward and Hannah. The couple and village match the 1841 household. The register gives no industry."
+  },
+  "143": {
+   "id": "143",
+   "name": "Hannah Bridwell",
+   "dates": "Baptised 1795? · buried 1863?",
+   "status": "Likely",
+   "facts": [
+    "Work · Unknown. The 1834 baptism lists only the father’s work. Check Hannah’s own 1851 census entry.",
+    "Hannah married Edward on 2 February 1818 at Stonham Aspal. Her profile gives a baptism there on 23 August 1795. The 1841 census places the couple in Mickfield.",
+    "A Mickfield burial on 23 February 1863 names Hannah Lea of Pettaugh, aged 73. That implies a birth near 1790, so the baptism and burial dates remain provisional."
+   ],
+   "src": [
+    "l18",
+    "wed",
+    "le41",
+    "bur",
+    "MDMT-R3D"
+   ],
+   "partner": "142",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "142"
+    ],
+    "Child links": [
+     "71"
+    ]
+   },
+   "job": "Unknown. The 1834 baptism lists only the father’s work. Check Hannah’s own 1851 census entry."
+  },
+  "284": {
+   "id": "284",
+   "name": "John Lea",
+   "dates": "Married 1774 · Mickfield",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Look for a Mickfield will or estate inventory. A mark in the marriage register does not establish a trade.",
+    "John married Martha at St Andrew’s, Mickfield, on 9 November 1774. George Webber and Jonathan Godbolt witnessed the wedding. The transcription says Webber signed and the others made marks.",
+    "The same parental names appear in William’s 1785 and Edward’s 1787 baptisms. The link to the adult Edward who married in 1818 is plausible but unproved. John’s public profile lists no sources, so its estimated birth year is omitted."
+   ],
+   "src": [
+    "1774a",
+    "1774b",
+    "1785w",
+    "1787e",
+    "MDM1-53M"
+   ],
+   "partner": "285",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "285"
+    ],
+    "Child links": [
+     "142"
+    ]
+   },
+   "job": "Unknown. Look for a Mickfield will or estate inventory. A mark in the marriage register does not establish a trade."
+  },
+  "285": {
+   "id": "285",
+   "name": "Martha Sage",
+   "dates": "c. 1753? · buried 1803?",
+   "status": "Possible",
+   "facts": [
+    "Work · Unknown. Look for a Mickfield will or estate inventory. A mark in the marriage register does not establish a trade.",
+    "One marriage transcript reads Sage and another Saye. The 1785 baptism of William gives the parents as John Lea and Martha Sage, supporting Sage. Edward’s 1787 entry gives only a partial reading of her surname.",
+    "Martha Lea, aged 50, was buried in Stonham Aspal on 11 May 1803. William Lea, 19, was buried there the same day. Neither their relationship nor the cause is specified. The estimated birth year comes from the burial age."
+   ],
+   "src": [
+    "1774a",
+    "1774b",
+    "1785w",
+    "1787e",
+    "bur",
+    "MDM1-53X"
+   ],
+   "partner": "284",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "284"
+    ],
+    "Child links": [
+     "142"
+    ]
+   },
+   "job": "Unknown. Look for a Mickfield will or estate inventory. A mark in the marriage register does not establish a trade."
+  },
+  "3552": {
+   "id": "3552",
+   "name": "Francis Baxter",
+   "dates": "1628 – 1723",
+   "status": "Possible",
+   "facts": [
+    "The oldest person on either chart, and the furthest back this tree now reaches on the maternal side. Entirely unverified, and reached through the questionable step below him.",
+    "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
+   ],
+   "src": [
+    "hchart"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 12,
+   "links": {
+    "Child links": [
+     "1776"
+    ]
+   },
+   "job": "Unknown. The family charts record no occupations."
+  },
+  "1533-old": {
+   "id": "1533",
+   "name": "Mary · surname uncertain",
+   "dates": "Married 1725 · Swanton Morley",
+   "status": "Possible",
+   "gen": 11,
+   "partner": "1532",
+   "parents": [],
+   "links": {
+    "Partner link": [
+     "1532"
+    ],
+    "Child links": [
+     "766"
+    ]
+   },
+   "facts": [
+    "Work · Unknown.",
+    "Paul Brooker suggests Aimes but reports that the handwriting is difficult to read. Her surname remains unresolved.",
+    "This proposed branch depends on identifying the Winifred who married Thomas Howard in 1933 as Winifred Hayes Brooker."
+   ],
+   "job": "Unknown.",
+   "src": [
+    "hist"
+   ]
+  }
+ },
+ "events": [
+  [
+   "9 Nov 1774",
+   "Mickfield",
+   "A marriage by mark",
+   "John and Martha’s parish entry says one witness signed. The couple and the other witness made marks.",
+   "284 285"
+  ],
+  [
+   "20 May 1785",
+   "Mickfield",
+   "A sibling helps resolve a surname",
+   "William’s baptism gives Martha’s surname as Sage, supporting one of two readings of the marriage.",
+   "284 285"
+  ],
+  [
+   "28 May 1787",
+   "Mickfield",
+   "An uncertain link",
+   "Edward’s baptism names John and Martha. The mother’s surname is incomplete and Edward’s later age is uncertain.",
+   "142 284 285"
+  ],
+  [
+   "11 May 1803",
+   "Stonham Aspal",
+   "Two burials on one day",
+   "The register lists Martha and William Lea. Their kinship and the identification of Martha remain open.",
+   "285"
+  ],
+  [
+   "19 Jan 1813",
+   "Pettaugh",
+   "Samuel’s baptism",
+   "William and Deborah appear as Samuel Kemp’s parents.",
+   "70 140 141"
+  ],
+  [
+   "2 Feb 1818",
+   "Stonham Aspal",
+   "The Lea and Bridwell wedding",
+   "A local transcript agrees with the marriage index on the names and date.",
+   "142 143"
+  ],
+  [
+   "19 Oct 1823",
+   "Stonham Aspal",
+   "Eliza’s baptism",
+   "Eliza’s entry records both her September birth and October baptism.",
+   "71"
+  ],
+  [
+   "7 Dec 1834",
+   "Mickfield",
+   "A father’s occupation",
+   "At Caroline’s baptism, the parish clerk recorded Edward Lea as a labourer. The names Edward and Hannah and the village match the household found seven years later.",
+   "142 143"
+  ],
+  [
+   "1841",
+   "Pettaugh",
+   "Red House and Hill House",
+   "The Kemp and Creasy households appear separately in the parish long before their descendants’ proposed connection.",
+   "70 32"
+  ],
+  [
+   "13 Oct 1844",
+   "Mickfield",
+   "Mary’s baptism",
+   "The entry names both parents. Linking Mary to the later Theobald household remains a separate question.",
+   "35 70 71"
+  ],
+  [
+   "23 Aug 1846",
+   "Kenton",
+   "A later wedding",
+   "The family profiles date Samuel and Eliza’s marriage nearly two years after Mary’s baptism.",
+   "70 71"
+  ],
+  [
+   "1851",
+   "Barham",
+   "A birthplace clue",
+   "The Pettaugh census lists Barham as Mary Kemp’s birthplace. It recurs in Mary Theobald’s later entries.",
+   "35"
+  ],
+  [
+   "1871",
+   "Framsden",
+   "Creacey in the census",
+   "Lionel’s parents appear as John and Sophia. A decade later their surname is indexed as Creasey.",
+   "16 32 33"
+  ],
+  [
+   "1881",
+   "Helmingham",
+   "Ada at home",
+   "Ada Theobald appears with Richard and Mary before her own marriage.",
+   "17 34 35"
+  ],
+  [
+   "1901",
+   "Pettaugh",
+   "Two young brothers",
+   "The household includes Frederick and the older boy recorded as Leonel.",
+   "8 8L 16 17"
+  ],
+  [
+   "1911",
+   "Coddenham",
+   "A second census",
+   "Frederick James and Lionel William appear together again. Their surname is now written Creasey.",
+   "8 8L"
+  ],
+  [
+   "19 Apr 1918",
+   "Chocques",
+   "A private aged 21",
+   "The soldier’s parents and home village match the Coddenham family. The cemetery reference is III. C. 31. This is his burial site.",
+   "8L"
+  ]
+ ],
+ "chapters": [
+  [
+   "A mark in the register",
+   "In Mickfield in 1774, John Lea and Martha signed their marriage entry with marks. Eleven years later, a baptism gives us something the wedding entry leaves unclear, Martha’s surname, Sage. Whether their son Edward was the labourer in Caroline’s baptism is still an open question.",
+   "284 285 142"
+  ],
+  [
+   "Two brothers in Coddenham",
+   "In 1911, Lionel William and Frederick James appear together under the spelling Creasey. Seven years later a private with Lionel’s name and matching parents died in France. Frederick’s likely marriage entry turns up in Woodbridge in 1925, alongside Nelly F Cage.",
+   "8L 8 9"
+  ]
+ ]
+}

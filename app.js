@@ -41,7 +41,7 @@ function diagram(depth,branch){
  return '<svg viewBox="-680 -680 1360 870" width="100%" aria-label="Ancestor fan" class="fanSvg">'+parts.join('')+'<g class="arc hub" data-key="'+branch+'" tabindex="0" role="button" aria-label="'+esc(P[branch].name)+'"><circle r="78" fill="#25463f"/><text fill="white" font-size="24" y="-2">'+nm[0]+'</text><text fill="white" font-size="21" y="24">'+nm.at(-1)+'</text></g></svg>'
 }
 function fan(){
- view.innerHTML='<section class="glass stage"><div class=filters><button data-branch="1" aria-pressed="'+(branch===1)+'">All</button>'+families.map((n,i)=>'<button data-branch="'+(4+i)+'" aria-pressed="'+(branch===4+i)+'"><i style="background:'+tones[i]+'"></i>'+n+'</button>').join('')+'</div>'+certainty()+'<div class=viewport><div id=art>'+diagram(depth,branch)+'</div></div><div class=controls><label><select id=depth aria-label="Generations">'+Array.from({length:10},(_,i)=>'<option value="'+(12-i)+'" '+(depth===12-i?'selected':'')+'>'+(12-i)+' generations</option>').join('')+'</select></label><button data-z="0.75" aria-label="Zoom out">−</button><button data-z="1" id=reset>Fit</button><button data-z="1.4" aria-label="Zoom in">+</button></div></section><p class=hint>Tap a name for its story. Drag or pinch to explore. The Howard branch beyond Sheila is provisional. Widths reflect available records.</p><div class=quick>'+['1T','4J','8L'].map(k=>'<button class=pill data-person="'+k+'">'+P[k].name+' ↗</button>').join('')+'</div>'
+ view.innerHTML='<section class="glass stage"><div class=filters><button data-branch="1" aria-pressed="'+(branch===1)+'">All</button>'+families.map((n,i)=>'<button data-branch="'+(4+i)+'" aria-pressed="'+(branch===4+i)+'"><i style="background:'+tones[i]+'"></i>'+n+'</button>').join('')+'</div>'+certainty()+'<div class=viewport><div id=art>'+diagram(depth,branch)+'</div></div><div class=controls><label><select id=depth aria-label="Generations">'+Array.from({length:10},(_,i)=>'<option value="'+(12-i)+'" '+(depth===12-i?'selected':'')+'>'+(12-i)+' generations</option>').join('')+'</select></label><button data-z="0.75" aria-label="Zoom out">−</button><button data-z="1" id=reset>Fit</button><button data-z="1.4" aria-label="Zoom in">+</button></div></section><p class=hint>Tap a name for its story. Drag or pinch to explore. The Howard branch beyond Sheila is provisional. Widths reflect available records.</p><div class=quick>'+['1T','4J','6J','6S'].map(k=>'<button class=pill data-person="'+k+'">'+P[k].name+' ↗</button>').join('')+'</div>'
  let art=$('art'),box=art.parentElement
  fade()
  let svg=art.querySelector("svg"),bounds=svg.getBBox();if(bounds.width>0)svg.setAttribute("viewBox",[bounds.x-24,bounds.y-28,bounds.width+48,bounds.height+56].join(" "))
@@ -127,7 +127,7 @@ function drawing(){
  if(shared&&at[shared[0]]&&at[shared[1]]){let a=at[shared[0]],b=at[shared[1]],m=(a[0]+b[0])/2,up=y-20;lines.push('<path class=kin d="M'+x+' '+y+'V'+up+'H'+m+'V'+(a[1]+H/2)+'"/><text class=kinlabel x="'+(x+8)+'" y="'+(up-5)+'">Same parents as '+esc(P[(P[k].links.Brother||P[k].links.Sister)[0]].name.split(' ')[0])+'</text>')}
  })
  let cards=Object.keys(at).map(k=>{
- let x=P[k],[cx,cy]=at[k],name=brief(x).replace(' · surname unknown','').replace(' · surname uncertain','').replace(' · maiden name unconfirmed',''),words=name.split(' ')
+ let x=P[k],[cx,cy]=at[k],name=brief(x).replace(' · surname unknown','').replace(' · surname uncertain','').replace(' · maiden name unconfirmed','').replace(' · maiden name unknown',''),words=name.split(' ')
  while(name.length>21&&words.length>2){words.splice(-2,1);name=words.join(' ')}
  let size=Math.min(17,(W0-24)/(name.length*.53)),bits=name.split(' '),last=bits.length>1?bits.pop():'',n=x.src.length
  let role=documented(x)?x.job.split(/[,.;]| at | in | on | recorded/)[0]:''
@@ -212,10 +212,10 @@ function render(){
  else if(!term&&tab==='records')view.innerHTML='<h2>Civil register</h2><p>'+reg+' <a target="_blank" rel="noopener" href="https://www.freebmd2.org.uk/">FreeBMD ↗</a></p>'+R.map((_,i)=>record(String(i+1))).join('')
  else{
  let groups=gens.map((g,i)=>{if(!i||(!term&&generation&&generation!==i))return ''
- let found=people.filter(x=>x.gen===i&&shown(x.id)&&(!term||(/^\d+[a-z]?$/.test(term)&&term.length<4?x.id.toLowerCase()===term:[x.name,x.dates,...x.facts].join(' ').toLowerCase().includes(term))))
+ let found=people.filter(x=>x.gen===i&&shown(x.id)&&(!term||(/^\d+[a-z]?$/.test(term)&&term.length<4?x.id.toLowerCase()===term:[x.name,x.dates,x.job||'',...(x.story||[]),...Object.values(x.vitals||{}),...x.facts].join(' ').toLowerCase().includes(term))))
  return found.length?'<div class="label flag">Generation 0'+i+'</div><h3>'+g+'</h3><div class=grid>'+found.map(x=>card(x.id)).join('')+'</div>':''}).join('')
  let extra=Object.values(W).filter(w=>!term||w.name.toLowerCase().includes(term))
- if(extra.length&&(term||!generation))groups+='<details class=widerlist '+(term?'open':'')+'><summary>Wider family: aunts, uncles and cousins ('+extra.length+')</summary><div class=grid>'+extra.map(w=>'<button class=card data-person=+w.id+><small>'+esc(w.parent?'Cousin':'Aunt or uncle')+'</small><b>'+esc(w.name)+'</b><span>'+esc(w.rel)+'</span></button>').join('')+'</div></details>'
+ if(extra.length&&(term||!generation))groups+='<details class=widerlist '+(term?'open':'')+'><summary>Wider family: aunts, uncles and cousins ('+extra.length+')</summary><div class=grid>'+extra.map(w=>'<button class=card data-person="'+w.id+'"><small>'+esc(w.parent?'Cousin':'Aunt or uncle')+'</small><b>'+esc(w.name)+'</b><span>'+esc(w.rel)+'</span></button>').join('')+'</div></details>'
  view.innerHTML=(term?'<button class=pill id=clear>Clear search</button>':'<div class=quick>'+gens.map((g,i)=>'<button class=pill aria-pressed="'+(generation===i)+'" data-gen="'+i+'">'+(i?'G'+i:'All')+'</button>').join('')+'</div>')+certainty()+(groups||'<div class=no>'+(off.size?'No one to show. Some certainty levels are switched off above.':'No match. Try a surname or a different spelling.')+'</div>')
  }
  motion(view,[{opacity:.3,transform:'translateY(7px)'},{opacity:1,transform:'none'}])
