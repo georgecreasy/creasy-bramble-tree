@@ -179,7 +179,7 @@ verification risk, and it is not the contributors' information to publish.
 ## Meet them
 
 A full-screen scene for each generation. Swipe up for parents, down for children, sideways along the lane, and tap a
-person for their story. Arrow keys, mouse wheel and buttons do the same. Adding `#meet` to the address opens it directly.
+person for their story. Sound is off until someone turns it on. Arrow keys, mouse wheel and buttons do the same. Adding `#meet` to the address opens it directly.
 `docs/meet-scope.md` has the plan and what is left to decide.
 
 - **New people appear by themselves.** Nothing is drawn by hand for one person.
@@ -188,6 +188,13 @@ person for their story. Arrow keys, mouse wheel and buttons do the same. Adding 
 - **Where they stand:** their recorded home, then where they married, then where most of their dated records are, then
   birth or burial. Signposts run west to east. People with no usable record stand under "Place not known".
 - **Possible ancestors** are drawn faint, with a dashed ring and the word "possible".
+- **Moments** replays the timeline entries for a generation, with people at the age they were. `moods` in `data.json` sets
+  the weather for an entry by its exact title (`wedding`, `birth`, `snow`, `loss`, `ruin`, `fire`, `fight`). An entry
+  with no mood still plays. If you rename an event, rename it there too.
+- **Photographs:** put the picture in `photos/` and add `"photo": {"file": "photos/name.jpg", "credit": "Whose it is"}` to
+  the person. It becomes the figure's face and appears on their card. Crop it so the face is at the top. This is a public
+  site: add a living person's photograph only with their permission.
+- Buildings suggest the kind of place, such as an inn, a workhouse or a mill. They are not portraits of the real ones.
 - `sex` (`m` or `f`) is needed only for people whose id does not follow ahnentafel numbering, such as `4J`, and for `1`.
 
 ## The map

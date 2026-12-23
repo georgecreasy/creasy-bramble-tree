@@ -6,21 +6,21 @@ forward. The people of that generation walk in, dressed for their time.
 ## Built on this branch
 
 - Twelve scenes, from George and Thomas in a modern city to a hamlet at dusk around 1700.
-- All 143 people as moving figures. 132 stand at a signpost for a place in their own records; 11 have none yet.
+- All 143 people as moving figures. 138 stand at a signpost for a place in their own records; five have none.
 - Tap for a short story, then follow that person's line to their parents or child. The choice is kept while swiping.
 - Works by touch, mouse, wheel and keyboard. There is a pause button, and it respects a device's reduced-motion setting.
 - No new dependencies or services. The figures are drawn by code, so there is nothing to pay for per person.
 
-## Next, in the order I would do them
+- A landmark for each place, such as Framsden's post mill, the Sutton post office and the Gressenhall workhouse.
+- Moments: every timeline entry can be played as a scene, with people at the age they were.
+- Optional sound, made in the browser: wind, birds, wedding bells, rain and fire.
+- Support for family photographs. None has been added yet.
+
+## Next
 
 1. **Try it on real phones.** So far it has only been tested in a simulated phone browser.
-2. **Family photographs.** Show a real photo on the card, and perhaps as the figure's face, where the family has one.
-   Needs the pictures, a credit for each, and consent for anyone living.
-3. **Place the last 11.** Add Ashby St Mary, Haddiscoe, Cornwallis (Nova Scotia) and similar to `places`. Some people
-   have no recorded place and will stay unplaced.
-4. **Scenes from real places.** Swanton Morley church, the Sutton post office, the King's Head at Hempnall.
-5. **Moments.** Short scenes from the timeline: the fight on Timberhill, the Reepham fire, the Page farm sale.
-6. **Sound.** Quiet, off by default.
+2. **Add photographs**, with a credit for each and permission from anyone living.
+3. **Place the last five.** Thomas, Charles Utting, Anne Farrer, and William and Mary Vout have no place in their records.
 
 ## Decisions for the family
 

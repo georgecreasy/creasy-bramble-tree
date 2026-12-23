@@ -361,7 +361,7 @@ function familyMap(){
 
 // The full-screen walk through the generations lives in meet.js and meet.css, fetched when first opened.
 function meet(){
- return (meet.p||=new Promise((ok,no)=>{let c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='meet.css?v=1';j.src='meet.js?v=1';c.onload=()=>document.body.append(j);j.onload=()=>ok(window.meetFamily({P,people,gens,places:data.places,sightings,side,esc,brief,openProfile}));c.onerror=j.onerror=()=>{meet.p=null;no(Error('The family walk did not load'))};document.head.append(c)})).then(open=>open()).catch(e=>alert(e.message+'. Please try again.'))
+ return (meet.p||=new Promise((ok,no)=>{let c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='meet.css?v=1';j.src='meet.js?v=1';c.onload=()=>document.body.append(j);j.onload=()=>ok(window.meetFamily({P,people,gens,places:data.places,events:data.events,moods:data.moods,sightings,side,esc,brief,openProfile}));c.onerror=j.onerror=()=>{meet.p=null;no(Error('The family walk did not load'))};document.head.append(c)})).then(open=>open()).catch(e=>alert(e.message+'. Please try again.'))
 }
 
 function render(){
