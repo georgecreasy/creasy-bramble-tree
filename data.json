@@ -9533,6 +9533,39 @@
    },
    {
     "kind": "Poignant",
+    "title": "Both grandfathers died young",
+    "text": "Raymond Creasy died in 1966 at 34, when Paul was five. Gordon Bramble had died in 1959 at 33, when Karen was four. Raymond’s twin sister Joycelyn lived for another 40 years, to 2006.",
+    "ids": [
+     "4",
+     "6",
+     "4J"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "Six deaths in nine years",
+    "text": "Between 1958 and 1966 the family lost Minnie Chapman, her mother Edith, Gordon Bramble and his mother Mabel, then Frederick Creasy and his son Raymond.",
+    "ids": [
+     "15",
+     "31",
+     "6",
+     "13",
+     "8",
+     "4"
+    ],
+    "note": "Edith’s year, 1958, comes from the family chart and hasn’t been found in the index."
+   },
+   {
+    "kind": "Remarkable",
+    "title": "Forty-six years alone",
+    "text": "Jane Thurlow died in 1907. Her husband George Creasy lived until 1953, the longest anyone in the tree is known to have outlived a husband or wife. No second marriage has been found.",
+    "ids": [
+     "16",
+     "17"
+    ]
+   },
+   {
+    "kind": "Poignant",
     "title": "He came home for his dinner",
     "text": "One day in June 1907 George Creasy walked home for his midday meal and found his wife Jane dead on the kitchen floor. She was 41. Their son Frederick had just turned eight.",
     "ids": [
