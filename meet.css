@@ -1,0 +1,44 @@
+#meet{position:fixed;inset:0;width:100vw;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;border-radius:0;overflow:hidden;background:#20383a;color:#163e37}
+#meet[open]{display:block}#meet::backdrop{background:#20383a}
+#meet .world{position:absolute;inset:0;overflow:hidden;touch-action:pan-x;user-select:none;-webkit-user-select:none;cursor:grab}
+#meet .scene{position:absolute;inset:0;overflow:hidden;will-change:transform}#meet .scene.glide{transition:transform .55s cubic-bezier(.3,.8,.25,1)}
+#meet .far{position:absolute;left:0;bottom:0;height:100%;width:max(125vw,190dvh);pointer-events:none}
+#meet .walkway{position:absolute;inset:0;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;touch-action:pan-x;overscroll-behavior:contain}#meet .walkway::-webkit-scrollbar{display:none}
+#meet .walkers{--h:clamp(170px,35dvh,330px);display:flex;align-items:flex-end;gap:calc(var(--h)*.22);width:max-content;min-width:100%;justify-content:center;height:100%;padding:0 max(24px,8vw) max(74px,11dvh);box-sizing:border-box}
+#meet .spotgroup{display:flex;align-items:flex-start}
+#meet .post{flex:none;width:calc(var(--h)*.42);height:var(--h);display:flex;flex-direction:column;justify-content:flex-end;align-items:center;margin-right:4px}
+#meet .post b{position:relative;background:#fffdf7;border:2px solid #4b3a2b;border-radius:5px;padding:4px 8px;font:600 13px/1.2 Georgia,serif;text-align:center;max-width:100%;box-sizing:border-box;overflow-wrap:anywhere}#meet .post i{width:7px;height:calc(var(--h)*.46);background:#5d4937;border-radius:0 0 3px 3px}
+#meet .person{flex:none;width:calc(var(--h)*.54);display:block;text-align:center;position:relative;color:inherit}
+#meet .person svg{display:block;height:var(--h);width:100%;overflow:visible}
+#meet .tag{display:block;margin:2px auto 0;background:#fffdf7e8;border-radius:10px;padding:4px 5px;font:600 13px/1.2 system-ui;width:94%;box-sizing:border-box;height:66px;overflow:hidden}#meet .tag small{display:block;font:500 11.5px/1.25 system-ui;letter-spacing:0;text-transform:none;margin-top:2px;color:#41574f}
+#meet .person.on .tag{background:#163e37;color:#fff}#meet .person.on .tag small{color:#dfe8df}#meet .person:focus-visible{outline:3px solid #ca5a2e;outline-offset:2px;border-radius:14px}
+#meet .hud{position:absolute;inset:0 0 auto;padding:max(14px,env(safe-area-inset-top)) 16px 0;display:flex;justify-content:space-between;align-items:flex-start;gap:10px;pointer-events:none}#meet .hud>*{pointer-events:auto}
+#meet .title{background:#fffdf7e8;border-radius:18px;padding:10px 16px;max-width:min(430px,68vw)}#meet .title h2{font:clamp(20px,3.2vw,30px)/1.1 Georgia,serif;margin:0}#meet .title p{margin:4px 0 0;font-size:14px;line-height:1.35}
+#meet .round{min-width:44px;height:44px;border-radius:22px;background:#fffdf7e8;font-size:17px;padding:0 13px;margin-left:6px}
+#meet .steps{position:absolute;right:12px;top:46%;transform:translateY(-50%);display:grid;justify-items:center;gap:5px}#meet .steps .round{margin:0}#meet .steps .round:disabled{opacity:.35}
+#meet .steps i{width:7px;height:7px;border-radius:50%;background:#fffdf7;border:1px solid #163e37}#meet .steps i.now{height:20px;border-radius:5px;background:#944425}
+#meet .hint{position:absolute;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);margin:0;background:#163e37d9;color:#fff;border-radius:18px;padding:7px 14px;font-size:13px;white-space:nowrap;pointer-events:none}
+#meet .bio{position:absolute;left:50%;bottom:max(12px,env(safe-area-inset-bottom));transform:translateX(-50%);width:min(560px,calc(100vw - 24px));box-sizing:border-box;background:#fffdf7;border-radius:20px;padding:15px 18px;box-shadow:0 10px 34px #0005}#meet .bio[hidden]{display:none}
+#meet .bio h3{font:22px/1.15 Georgia,serif;margin:0 44px 2px 0}#meet .bio small{letter-spacing:0;text-transform:none;font-weight:500;font-size:13px;color:#944425}#meet .bio p{margin:7px 0;font-size:15px;line-height:1.42;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+#meet .bio .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}#meet .bio .acts button{background:#163e37;color:#fff;border-radius:20px;padding:10px 14px;font-size:14px}#meet .bio .acts button+button{background:#e6ebdf;color:#163e37}#meet .bio .shut{position:absolute;right:8px;top:8px;width:40px;height:40px;font-size:22px}
+/* Movement. Every figure keeps its own rhythm through --d. */
+#meet .arm,#meet .leg,#meet .skirt,#meet .head,#meet .bodyup,#meet .lids,#meet .rock{transform-box:view-box}
+#meet .armL{transform-origin:43px 76px}#meet .armR{transform-origin:77px 76px}#meet .legL{transform-origin:52px 134px}#meet .legR{transform-origin:68px 134px}#meet .skirt{transform-origin:60px 110px}#meet .head{transform-origin:60px 62px}#meet .bodyup{transform-origin:60px 200px}#meet .lids{transform-origin:60px 40px}#meet .rock{transform-origin:60px 236px}
+@media(prefers-reduced-motion:no-preference){
+#meet .bodyup{animation:breathe 3.4s var(--d) ease-in-out infinite alternate}#meet .head{animation:look 6s var(--d) ease-in-out infinite}#meet .lids{animation:blink 4.7s var(--d) infinite}
+#meet .armL{animation:sway 3.4s var(--d) ease-in-out infinite alternate}#meet .armR{animation:sway 3.8s var(--d) ease-in-out infinite alternate-reverse}
+#meet .work .armR{animation:work 2.2s var(--d) ease-in-out infinite alternate}#meet .rock{animation:rock 1.9s ease-in-out infinite alternate}
+#meet .enter .person{animation:arrive 1.8s var(--w) cubic-bezier(.3,.3,.4,1) backwards}#meet .enter .leg{animation:stride .3s var(--w) ease-in-out 6 alternate}#meet .enter .legR{animation-direction:alternate-reverse}#meet .enter .skirt{animation:swish .3s var(--w) ease-in-out 6 alternate}
+#meet .person.on .armL{animation:wave .38s ease-in-out 7 alternate}
+#meet .sails{animation:spin 16s linear infinite}#meet .cloud{animation:drift 70s linear infinite alternate}#meet .train{animation:train 26s linear infinite}#meet .puff{animation:puff 3s ease-out infinite}#meet .birds{animation:fly 34s linear infinite}
+}
+#meet.still *,#meet .out *{animation-play-state:paused!important}
+@keyframes breathe{to{transform:scaleY(1.012)}}@keyframes look{0%,30%,100%{transform:none}45%,60%{transform:rotate(5deg)}78%{transform:rotate(-4deg)}}@keyframes blink{0%,94%,100%{transform:scaleY(1)}97%{transform:scaleY(.08)}}
+@keyframes sway{from{transform:rotate(-2deg)}to{transform:rotate(5deg)}}@keyframes work{from{transform:rotate(-12deg)}to{transform:rotate(-46deg)}}@keyframes wave{from{transform:rotate(128deg)}to{transform:rotate(158deg)}}@keyframes rock{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+@keyframes arrive{from{transform:translateX(var(--from));opacity:0}25%{opacity:1}to{transform:none}}@keyframes stride{from{transform:rotate(-17deg)}to{transform:rotate(17deg)}}@keyframes swish{from{transform:skewX(-4deg)}to{transform:skewX(4deg)}}
+@keyframes spin{to{transform:rotate(360deg)}}@keyframes drift{to{transform:translateX(160px)}}@keyframes train{from{transform:translateX(-500px)}to{transform:translateX(1700px)}}@keyframes puff{from{transform:none;opacity:.8}to{transform:translate(-50px,-45px) scale(2.2);opacity:0}}@keyframes fly{from{transform:translate(-200px,40px)}to{transform:translate(1700px,-50px)}}
+@media(max-width:600px){#meet .post b{font-size:12px;padding:3px 5px}#meet .title p{font-size:13px}#meet .walkers{--h:clamp(150px,26dvh,240px)}#meet .tag{font-size:12px;height:74px}#meet .tag small{font-size:11px}#meet:has(.lift) .steps{display:none}}
+@media(max-height:480px){#meet .walkers{--h:46dvh}#meet .steps i{display:none}}
+#meet .walkers{transition:transform .35s ease}#meet .scene.lift .walkers{transform:translateY(calc(var(--lift)*-1))}#meet .hud>div:last-child{white-space:nowrap}
+#meet,#meet::backdrop{backdrop-filter:none;-webkit-backdrop-filter:none;box-shadow:none}body.meeting{overflow:hidden}body.meeting>header,body.meeting>main,body.meeting>footer{visibility:hidden}
+#meet .bio .made{display:block;color:#5a6c65}

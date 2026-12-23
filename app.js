@@ -359,6 +359,11 @@ function familyMap(){
  }).catch(()=>{let a=$('atlas');if(a){a.classList.add('off');a.innerHTML='<p>The background map couldn’t load. The journeys and places below still work.</p>'}})
 }
 
+// The full-screen walk through the generations lives in meet.js and meet.css, fetched when first opened.
+function meet(){
+ return (meet.p||=new Promise((ok,no)=>{let c=document.createElement('link'),j=document.createElement('script');c.rel='stylesheet';c.href='meet.css?v=1';j.src='meet.js?v=1';c.onload=()=>document.body.append(j);j.onload=()=>ok(window.meetFamily({P,people,gens,places:data.places,sightings,side,esc,brief,openProfile}));c.onerror=j.onerror=()=>{meet.p=null;no(Error('The family walk did not load'))};document.head.append(c)})).then(open=>open()).catch(e=>alert(e.message+'. Please try again.'))
+}
+
 function render(){
  closeMap()
  let term=q.value.toLowerCase().trim()
@@ -416,12 +421,13 @@ document.addEventListener('click',e=>{
  let b=e.target.closest('button');if(!b||closing)return
  let a=b.dataset
  if(a.person)return openProfile(a.person,b)
+ if('meet' in a)return meet()
  if(a.cert)return toggle(a.cert)
  if(a.mood){mood=a.mood;let y=scrollY;fun();scrollTo(0,y);view.querySelector('[data-mood="'+mood+'"]').focus({preventScroll:true});return}
  if('close' in a)return minimise()
  if(b.id==='play'||['route','jump','town','shut'].some(k=>k in a))return // the map looks after its own buttons
  if(b.id==='previous'){profile.pop();return openProfile(profile.at(-1),null,true)}
- if(a.center){if(panel.open)panel.close();focusId=a.center;tab='tree';q.value='';render();view.scrollIntoView({block:'nearest'});return}
+ if(a.center){$('meet')?.close();if(panel.open)panel.close();focusId=a.center;tab='tree';q.value='';render();view.scrollIntoView({block:'nearest'});return}
  if(a.tab){if(a.tab==='fan'){zoom=1;shift=[0,0];branch=1;depth=12}if(a.tab==='tree')look=null;tab=a.tab;generation=0;q.value=''}
  if(a.gen)generation=Number(a.gen)
  if(b.id==='clear')q.value=''
@@ -442,5 +448,5 @@ document.addEventListener('click',ev=>{
  }else view.scrollIntoView()
 })
 q.oninput=render
-if(typeof panel.showModal==='function'){render();document.body.classList.add('ready')}
+if(typeof panel.showModal==='function'){render();document.body.classList.add('ready');if(location.hash==='#meet')meet()}
 })()

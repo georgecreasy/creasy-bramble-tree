@@ -22,6 +22,7 @@ The commit history is the research log.
 | `build.py` | Run `python3 build.py` after changing `data.json`, so the maps and fallback text keep up. |
 | `set-aside.json` | People and events removed from the tree as wrong, with the reason and the research kept. |
 | `app.js` | The renderer — fan chart, tree, map, timeline, profiles. Reads `data.json`. |
+| `meet.js`, `meet.css` | "Meet them", the full-screen walk through the generations. Loaded when first opened. |
 
 The **Tree** tab lays itself out from `parents` and `links`, so new people appear without any drawing.
 Card colour shows certainty, shaded areas show the four grandparents' branches, and the thick line
@@ -174,6 +175,20 @@ descendant tree has those details for roughly a hundred living people, and they
 have deliberately not been loaded. Please keep that line: a published tree with
 full birth dates and mothers' maiden names for living people is an identity
 verification risk, and it is not the contributors' information to publish.
+
+## Meet them
+
+A full-screen scene for each generation. Swipe up for parents, down for children, sideways along the lane, and tap a
+person for their story. Arrow keys, mouse wheel and buttons do the same. Adding `#meet` to the address opens it directly.
+`docs/meet-scope.md` has the plan and what is left to decide.
+
+- **New people appear by themselves.** Nothing is drawn by hand for one person.
+- **From the record:** period dress (the year they were about 30), sex, a recorded trade, and a cradle for a child who died
+  before three. **Imagined:** face, hair, build and clothes colour. The card says so. Keep it that way.
+- **Where they stand:** their recorded home, then where they married, then where most of their dated records are, then
+  birth or burial. Signposts run west to east. People with no usable record stand under "Place not known".
+- **Possible ancestors** are drawn faint, with a dashed ring and the word "possible".
+- `sex` (`m` or `f`) is needed only for people whose id does not follow ahnentafel numbering, such as `4J`, and for `1`.
 
 ## The map
 
