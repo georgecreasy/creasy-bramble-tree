@@ -174,3 +174,7 @@ descendant tree has those details for roughly a hundred living people, and they
 have deliberately not been loaded. Please keep that line: a published tree with
 full birth dates and mothers' maiden names for living people is an identity
 verification risk, and it is not the contributors' information to publish.
+
+## The map
+
+The Map tab draws `places` (name, lat, lon and the words that match it) on OpenStreetMap, with the National Library of Scotland’s one-inch Ordnance Survey map as a layer you can fade in. Both must stay credited on the map. People appear at a place when a dated entry in their `life` list, or a timeline event, names it. `journeys` lists the routes: each stop is `[place, year, person id, text]` and must rest on a dated record. The map needs an internet connection; the lists below it do not.

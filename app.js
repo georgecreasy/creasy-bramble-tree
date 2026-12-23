@@ -260,13 +260,97 @@ function fun(){
  view.querySelector('.figs').addEventListener('focusin',e=>e.target.matches(':focus-visible')&&show(e));view.querySelector('.figs').addEventListener('focusout',()=>t.hidden=true)
 }
 
+// Family map. Real streets from OpenStreetMap, with the Victorian Ordnance Survey laid over them. Journeys live in data.json.
+let atlas=null,atlasTimer=0
+function closeMap(){clearInterval(atlasTimer);atlasTimer=0;if(atlas){atlas.remove();atlas=null}}
+function leaflet(){
+ if(window.L)return Promise.resolve()
+ return leaflet.p||(leaflet.p=new Promise((ok,no)=>{
+  let c=document.createElement('link');c.rel='stylesheet';c.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';c.integrity='sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=';c.crossOrigin='';document.head.append(c)
+  let j=document.createElement('script');j.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';j.integrity='sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=';j.crossOrigin='';j.onload=()=>ok();j.onerror=()=>{leaflet.p=null;no(Error('Leaflet did not load'))};document.head.append(j)
+ }))
+}
+// Every dated entry that names a place, from people's life stories and the timeline.
+function sightings(){
+ let yr=w=>w==='Today'?new Date().getFullYear():+(String(w).match(/1[5-9]\d\d|20\d\d/)||[])[0]
+ return data.places.map(p=>{
+  let hit=t=>p.match.some(m=>t.includes(m)),rows=[]
+  data.events.forEach(e=>{if(hit(e[1]+', '))rows.push({y:yr(e[0]),when:e[0],what:e[2]+'. '+e[3],ids:[].concat(e[4]).join(' ').split(' ').filter(k=>P[k]),big:1})})
+  people.forEach(x=>(x.life||[]).forEach(l=>{let y=yr(l.when),old=rows.find(r=>r.big&&r.y===y&&r.ids.includes(x.id));if(hit(l.what+', ')&&!old)rows.push({y,when:l.when,what:l.what,ids:[x.id]})}))
+  rows=rows.filter(r=>r.y).sort((a,b)=>a.y-b.y)
+  return {...p,rows,ids:[...new Set(rows.flatMap(r=>r.ids))]}
+ }).filter(p=>p.rows.length)
+}
+const miles=(a,b)=>{let r=Math.PI/180,h=Math.sin((b.lat-a.lat)*r/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin((b.lon-a.lon)*r/2)**2;return 7917.6*Math.asin(Math.sqrt(h))}
+function familyMap(){
+ let all=sightings(),pins=all.filter(p=>p.lat),find=n=>pins.find(p=>p.name===n),J=data.journeys,now=new Date().getFullYear(),still=matchMedia('(prefers-reduced-motion: reduce)').matches
+ let nor=find('Norwich'),uk=pins.filter(p=>p.lon>-10),near=uk.filter(p=>miles(p,nor)<=25).length,start=Math.floor(Math.min(...pins.map(p=>p.rows[0].y))/10)*10
+ view.innerHTML='<h2>Where they lived</h2><p class=sub>'+near+' of the '+uk.length+' British places in the tree are within 25 miles of Norwich. Pick a journey, press play, or fade in the Victorian map.</p>'+
+ '<div class="filters routes" role=group aria-label="Choose a journey"><button data-route="" aria-pressed=true>Everywhere</button>'+J.map((j,i)=>'<button data-route="'+i+'" aria-pressed=false>'+esc(j.name)+'</button>').join('')+'</div>'+
+ '<div class="glass mapcard"><div id=atlas role=region aria-label="Map of family places"></div><div class=mapbar><div class=years><button id=play class=playbtn aria-label="Play through the years">▶</button><label for=year>Up to <b id=yearOut>'+now+'</b></label><input id=year type=range min='+start+' max='+now+' value='+now+'></div><label class=fade>Today <input id=fade type=range min=0 max=100 value=0 aria-label="Fade in the map of about 1900"> About 1900</label><div class="jumps" role=group aria-label="Move the map">'+['Norfolk & Suffolk','London','England','World'].map((n,i)=>'<button data-jump='+i+'>'+esc(n)+'</button>').join('')+'</div></div><p id=mapnote role=status></p></div>'+
+ '<div id=mapside></div><details class="glass allplaces"><summary>All '+all.length+' places</summary><div>'+all.slice().sort((a,b)=>a.name.localeCompare(b.name)).map(p=>'<button class=pill data-town="'+esc(p.name)+'">'+esc(p.name)+' · '+p.ids.length+'</button>').join('')+'</div></details><p class=sub>Pins mark the village, town or district, never a house. The larger the pin, the more people are recorded there.</p>'
+ let side=$('mapside'),note=$('mapnote'),year=$('year'),marks=new Map(),path=null,stops=[],route='',run=0
+ const names=ids=>ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(brief(P[k]))+'</button>').join('')
+ const town=p=>{side.innerHTML='<section class="glass townbox"><button class=close data-shut aria-label="Close">×</button><h3>'+esc(p.name)+'</h3><p>'+p.ids.length+(p.ids.length===1?' person':' people')+' on record here'+(p.rows[0].y===p.rows.at(-1).y?', in '+p.rows[0].y:', from '+p.rows[0].y+' to '+p.rows.at(-1).y)+'.</p><ol class=stops>'+p.rows.map(r=>'<li><b>'+esc(r.when)+'</b><div>'+esc(r.what)+'<br>'+names(r.ids)+'</div></li>').join('')+'</ol></section>'}
+ const size=n=>Math.round(10+5*Math.sqrt(n))
+ function paint(){
+  let y=+year.value,seen=0,last=null;$('yearOut').textContent=y
+  pins.forEach(p=>{let rows=p.rows.filter(r=>r.y<=y),n=new Set(rows.flatMap(r=>r.ids)).size,m=marks.get(p),hot=y<now&&rows.some(r=>r.y>y-8);seen+=!!n
+   rows.forEach(r=>{if(!last||r.y>last.y||(r.y===last.y&&r.big&&!last.big))last={...r,p}})
+   if(!m)return
+   let e=m.getElement();if(!e)return;e.hidden=!n||route!=='';e.style.setProperty('--s',size(n)+'px');e.classList.toggle('hot',hot)})
+  if(route==='')note.innerHTML=y>=now?seen+' places on the map. Tap a pin for the people and records behind it.':last?'<b>'+esc(last.when)+' · '+esc(last.p.name)+'.</b> '+esc(last.big?last.what.split('. ')[0]+'.':brief(P[last.ids[0]])+': '+last.what):'No records yet.'
+ }
+ function clear(){run++;if(path)path.remove();path=null;stops.forEach(s=>s.remove());stops=[]}
+ function follow(i){
+  halt();clear();route=i;view.querySelectorAll('[data-route]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.route===i))
+  view.querySelector('.years').classList.toggle('dim',i!=='');year.disabled=$('play').disabled=i!=='';side.innerHTML='';paint()
+  if(i===''){jump(0);return}
+  let j=J[i],at=j.stops.map(s=>find(s[0])),dist=at.slice(1).reduce((t,p,n)=>t+miles(at[n],p),0)
+  note.innerHTML='<b>'+esc(j.title)+'.</b> '+j.stops[0][1]+' to '+j.stops.at(-1)[1]+', about '+Math.round(dist)+' miles in straight lines.'+(j.note?' '+esc(j.note):'')
+  side.innerHTML='<section class="glass townbox"><h3>'+esc(j.title)+'</h3><ol class="stops numbered">'+j.stops.map(([pl,y,k,t],n)=>'<li><b>'+y+'</b><div><strong>'+(n+1)+'. '+esc(pl)+'</strong><br>'+esc(t)+'<br>'+names([k])+'</div></li>').join('')+'</ol><p class=sub>Each stop is a dated record. The lines join them in order and don’t show the roads taken.</p></section>'
+  if(!atlas)return
+  let ll=at.map(p=>[p.lat,p.lon]);atlas.fitBounds(ll,{paddingTopLeft:[64,40],paddingBottomRight:[40,40],maxZoom:12,animate:false})
+  path=L.polyline([],{color:'#944425',weight:4,opacity:.9,interactive:false}).addTo(atlas)
+  let mine=run,pin=n=>{let m=L.marker(ll[n],{icon:L.divIcon({className:'stop',html:'<span>'+(n+1)+'</span>',iconSize:[30,30]}),title:j.stops[n][0]+', '+j.stops[n][1],alt:'Stop '+(n+1)+', '+j.stops[n][0],zIndexOffset:n*10}).addTo(atlas).bindTooltip(esc(j.stops[n][0])+', '+j.stops[n][1],{direction:'top',offset:[0,-14]}).on('click',()=>town(at[n]));stops.push(m)}
+  if(still){path.setLatLngs(ll);ll.forEach((_,n)=>pin(n));return}
+  pin(0);let leg=0,t0=performance.now()+500
+  ;(function step(t){if(run!==mine||!atlas)return;let f=Math.max(0,(t-t0)/650);while(leg<ll.length-1&&f>=1){leg++;pin(leg);t0+=650;f--}
+   if(leg>=ll.length-1){path.setLatLngs(ll);return}
+   let a=ll[leg],b=ll[leg+1];path.setLatLngs([...ll.slice(0,leg+1),[a[0]+(b[0]-a[0])*Math.min(f,1),a[1]+(b[1]-a[1])*Math.min(f,1)]]);requestAnimationFrame(step)})(performance.now())
+ }
+ function jump(i){if(atlas)atlas.fitBounds([[[52.04,.88],[52.82,1.75]],[[51.34,-.24],[51.6,.12]],[[50.8,-2.3],[52.85,1.8]],[[30,-95],[58,8]]][i],{padding:[14,14],animate:false})}
+ function halt(){clearInterval(atlasTimer);atlasTimer=0;let b=$('play');b.textContent='▶';b.setAttribute('aria-label','Play through the years')}
+ year.oninput=()=>{halt();side.innerHTML='';paint()}
+ $('play').onclick=()=>{if(atlasTimer){halt();return}
+  side.innerHTML='';if(+year.value>=now)year.value=start;$('play').textContent='❚❚';$('play').setAttribute('aria-label','Pause');paint()
+  atlasTimer=setInterval(()=>{if(!year.isConnected){clearInterval(atlasTimer);return}year.value=+year.value+2;paint();if(+year.value>=now)halt()},180)}
+ view.querySelector('.routes').onclick=e=>{let b=e.target.closest('[data-route]');if(b)follow(b.dataset.route)}
+ view.querySelector('.jumps').onclick=e=>{let b=e.target.closest('[data-jump]');if(b)jump(+b.dataset.jump)}
+ side.onclick=e=>{if(e.target.closest('[data-shut]'))side.innerHTML=''}
+ view.querySelector('.allplaces').onclick=e=>{let b=e.target.closest('[data-town]');if(!b)return;let p=all.find(p=>p.name===b.dataset.town);if(route!=='')follow('');halt();year.value=now;paint();town(p);if(p.lat&&atlas)atlas.setView([p.lat,p.lon],12,{animate:false});view.querySelector('.mapcard').scrollIntoView({behavior:still?'auto':'smooth'})}
+ paint()
+ leaflet().then(()=>{
+  if(!$('atlas')||atlas)return
+  atlas=L.map('atlas',{scrollWheelZoom:false,maxZoom:16,minZoom:2,zoomSnap:.5});atlas.attributionControl.setPrefix(false)
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,className:'soft',attribution:'© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>'}).addTo(atlas)
+  let old=L.tileLayer('https://mapseries-tilesets.s3.amazonaws.com/1inch_2nd_ed/{z}/{x}/{y}.png',{minZoom:6,maxNativeZoom:15,maxZoom:16,opacity:0,bounds:[[49.8,-6.5],[55.9,1.9]],attribution:'Historic map courtesy of the <a href="https://maps.nls.uk/">National Library of Scotland</a>'})
+  $('fade').oninput=e=>{let v=e.target.value/100;if(v&&!atlas.hasLayer(old))old.addTo(atlas);if(!v&&atlas.hasLayer(old))old.remove();old.setOpacity(v)}
+  jump(0)
+  pins.forEach(p=>marks.set(p,L.marker([p.lat,p.lon],{icon:L.divIcon({className:'spot',html:'<span></span>',iconSize:[32,32]}),alt:p.name+', '+p.ids.length+' people',zIndexOffset:-p.ids.length}).addTo(atlas).bindTooltip(esc(p.name),{direction:'top',offset:[0,-12]}).on('click',()=>{halt();town(p)})))
+  atlas.on('focus click',()=>atlas.scrollWheelZoom.enable());atlas.on('mouseout',()=>atlas.scrollWheelZoom.disable())
+  paint();if(route!=='')follow(route)
+ }).catch(()=>{let a=$('atlas');if(a){a.classList.add('off');a.innerHTML='<p>The background map couldn’t load. The journeys and places below still work.</p>'}})
+}
+
 function render(){
+ closeMap()
  let term=q.value.toLowerCase().trim()
  document.querySelectorAll('nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.tab===(term?'people':tab)))
  if(!term&&tab==='fan')fan()
  else if(!term&&tab==='jobs')work()
  else if(!term&&tab==='tree')tree()
- else if(!term&&tab==='map')view.innerHTML=$('map').innerHTML
+ else if(!term&&tab==='map')familyMap()
  else if(!term&&tab==='events')timeline()
  else if(!term&&tab==='fun')fun()
  else if(!term&&tab==='records')view.innerHTML='<h2>Civil register</h2><p>'+reg+' <a target="_blank" rel="noopener" href="https://www.freebmd2.org.uk/">FreeBMD ↗</a></p>'+R.map((_,i)=>record(String(i+1))).join('')
@@ -319,6 +403,7 @@ document.addEventListener('click',e=>{
  if(a.cert)return toggle(a.cert)
  if(a.mood){mood=a.mood;let y=scrollY;fun();scrollTo(0,y);view.querySelector('[data-mood="'+mood+'"]').focus({preventScroll:true});return}
  if('close' in a)return minimise()
+ if(b.id==='play'||['route','jump','town','shut'].some(k=>k in a))return // the map looks after its own buttons
  if(b.id==='previous'){profile.pop();return openProfile(profile.at(-1),null,true)}
  if(a.center){if(panel.open)panel.close();focusId=a.center;tab='tree';q.value='';render();view.scrollIntoView({block:'nearest'});return}
  if(a.tab){if(a.tab==='fan'){zoom=1;shift=[0,0];branch=1;depth=12}if(a.tab==='tree')look=null;tab=a.tab;generation=0;q.value=''}
@@ -332,11 +417,11 @@ document.addEventListener('click',ev=>{
  ev.preventDefault()
  if(link.dataset.card){openProfile(link.dataset.card,link);return}
  if(panel.open)panel.close()
- tab='map';q.value='';render()
+ if(tab!=='map'||q.value){tab='map';q.value='';render()}
  if(link.dataset.spot){
  let block=$('place'+link.dataset.spot)
  panel.innerHTML='<div class=panelhead><div class=row><small>Family places</small><button class=close data-close aria-label="Minimise">×</button></div></div>'+block.outerHTML.replace(/id="place[0-9]+"/,'').replace('<h2>','<h2 id=who>')
- origin=document.querySelector('#view [data-spot="'+link.dataset.spot+'"]')
+ origin=document.querySelector('nav [data-tab=map]')
  panel.showModal();panel.scrollTop=0;motion(panel,[{opacity:.3,transform:'translateY(20px)'},{opacity:1,transform:'none'}])
  }else view.scrollIntoView()
 })

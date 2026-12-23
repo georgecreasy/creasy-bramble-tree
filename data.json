@@ -9470,6 +9470,53 @@
    "map": "",
    "match": [
     "Hebron"
+   ],
+   "lat": 41.6582,
+   "lon": -72.3646
+  },
+  {
+   "name": "Brandiston",
+   "map": "n",
+   "lat": 52.7465,
+   "lon": 1.1626,
+   "match": [
+    "Brandiston"
+   ]
+  },
+  {
+   "name": "Belaugh",
+   "map": "n",
+   "lat": 52.7169,
+   "lon": 1.3881,
+   "match": [
+    "Belaugh"
+   ]
+  },
+  {
+   "name": "East Tuddenham",
+   "map": "n",
+   "lat": 52.6592,
+   "lon": 1.0741,
+   "match": [
+    "East Tuddenham"
+   ]
+  },
+  {
+   "name": "Rockland St Mary",
+   "map": "n",
+   "lat": 52.5869,
+   "lon": 1.4142,
+   "match": [
+    "Rockland St Mary"
+   ]
+  },
+  {
+   "name": "Great Yarmouth",
+   "map": "n",
+   "lat": 52.6072,
+   "lon": 1.7315,
+   "match": [
+    "Yarmouth"
    ]
   }
  ],
@@ -9973,5 +10020,224 @@
     ""
    ]
   ]
- }
+ },
+ "journeys": [
+  {
+   "name": "Creasy",
+   "title": "From the sawpit to Norwich",
+   "stops": [
+    [
+     "Framsden",
+     1818,
+     "134",
+     "Samuel, a sawyer, marries Maria Garrod."
+    ],
+    [
+     "Winston",
+     1891,
+     "16",
+     "Their great-grandson George is a farm labourer here."
+    ],
+    [
+     "Mickfield",
+     1911,
+     "16",
+     "George is now a farmer, at Keethes Farm."
+    ],
+    [
+     "Sutton",
+     1925,
+     "8",
+     "His son Frederick marries Nellie Cage."
+    ],
+    [
+     "Norwich",
+     1962,
+     "8",
+     "Frederick dies in the city."
+    ]
+   ]
+  },
+  {
+   "name": "Schild and Bramble",
+   "title": "Around London, then north",
+   "stops": [
+    [
+     "Farnborough",
+     1825,
+     "220",
+     "John Conrad Schild marries Mary Paddy."
+    ],
+    [
+     "Soho",
+     1836,
+     "220",
+     "John is working in the tailoring trade."
+    ],
+    [
+     "Kennington",
+     1851,
+     "220",
+     "John and Mary are living here."
+    ],
+    [
+     "Chelsea",
+     1881,
+     "110",
+     "Their son Edwin is a warehouseman."
+    ],
+    [
+     "Kentish Town",
+     1911,
+     "55",
+     "Edwin’s daughter Emma shares three rooms with her daughter’s family."
+    ],
+    [
+     "Hampstead",
+     1924,
+     "13",
+     "Emma’s granddaughter Mabel marries Sydney Bramble."
+    ],
+    [
+     "Andover",
+     1926,
+     "6",
+     "Their son Gordon’s birth is registered."
+    ],
+    [
+     "Woolwich",
+     1928,
+     "6J",
+     "Gordon’s sister Joan is born."
+    ],
+    [
+     "Norwich",
+     1953,
+     "6",
+     "Gordon marries Beryl Page."
+    ]
+   ]
+  },
+  {
+   "name": "Page",
+   "title": "The farmer who lost it all",
+   "stops": [
+    [
+     "Saxlingham Nethergate",
+     1826,
+     "56",
+     "Isaac Page is baptised."
+    ],
+    [
+     "Haveringland",
+     1848,
+     "56",
+     "He marries Sarah Rust."
+    ],
+    [
+     "Brandiston",
+     1853,
+     "56",
+     "He is surveyor of the parish."
+    ],
+    [
+     "Belaugh",
+     1866,
+     "56",
+     "He is at Belaugh Hall."
+    ],
+    [
+     "East Tuddenham",
+     1871,
+     "56",
+     "He is farming here."
+    ],
+    [
+     "Costessey",
+     1874,
+     "56",
+     "He is declared bankrupt."
+    ],
+    [
+     "Rockland St Mary",
+     1881,
+     "56",
+     "He is farming again."
+    ],
+    [
+     "Claxton",
+     1898,
+     "56",
+     "He is probably buried here, with Sarah."
+    ]
+   ]
+  },
+  {
+   "name": "Rudd and Chapman",
+   "title": "Staying close to Reepham",
+   "stops": [
+    [
+     "Wymondham",
+     1780,
+     "116",
+     "Thomas Rogers Rudd’s probable baptism."
+    ],
+    [
+     "Reepham and Hackford",
+     1830,
+     "124",
+     "Alfred Rudd is baptised."
+    ],
+    [
+     "Booton",
+     1875,
+     "62",
+     "Alfred’s son Walter marries Sarah Coe."
+    ],
+    [
+     "Whitwell",
+     1901,
+     "63",
+     "Sarah is living here at 47."
+    ],
+    [
+     "Norwich",
+     1934,
+     "7",
+     "Walter and Sarah’s great-granddaughter Beryl is born."
+    ]
+   ]
+  },
+  {
+   "name": "Brooker",
+   "title": "A short road to Norwich",
+   "note": "The Howard branch beyond Sheila is provisional, so read this one as a likely route.",
+   "stops": [
+    [
+     "Swanton Morley",
+     1825,
+     "190",
+     "James Alderton Barber marries Jemima Harris."
+    ],
+    [
+     "Gressenhall",
+     1846,
+     "46",
+     "William Baxter is born in the workhouse."
+    ],
+    [
+     "East Dereham",
+     1911,
+     "11",
+     "Winifred Brooker is eight months old, at Northall Green."
+    ],
+    [
+     "Norwich",
+     1933,
+     "11",
+     "Winifred marries Thomas Howard."
+    ]
+   ]
+  }
+ ]
 }
