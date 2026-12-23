@@ -3438,7 +3438,8 @@
     "Her daughter Minnie’s birth entry carries Rudd as the maternal surname, which matches.",
     "The draft names her parents, Walter Rudd, born 1855 and died 1921, and Sarah Coe. From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
     "Her baptism at Hackford All Saints on 23 July 1876 names her father as Walter Rudd, labourer, and her mother as Sarah, confirming the draft. It also gives her full name as Edith Elizabeth. She married William Chapman in that same parish twenty years later.",
-    "She was with William at Hindolveston in 1911, aged 35. The six children listed all match the family chart."
+    "She was with William at Hindolveston in 1911, aged 35. The six children listed all match the family chart.",
+    "Her death in 1958 rests on the family chart. The official index is not online for 1958. No Edith Chapman who fits was found in Norfolk from 1950 to 1957."
    ],
    "src": [
     "chart",
@@ -5985,12 +5986,12 @@
   "63": {
    "id": "63",
    "name": "Sarah Coe",
-   "dates": "bapt. 1853 – 1957?",
+   "dates": "c. 1853 – 1937?",
    "status": "Likely",
    "facts": [
     "From the handwritten working draft of the Page and Chapman chart, supplied in December 2026. It is the rougher version behind the framed chart and carries names the framed one leaves out.",
     "Confirmed. She married Walter Rudd at Booton on 12 October 1875 and is named as the mother at Edith’s baptism the following year.",
-    "Her father was Benjamin Coe, labourer. She was baptised at Booton on 7 August 1853, five years before the draft’s birth year. If the draft’s death in 1957 is right she would have been about 103, so that date needs checking.",
+    "Her father was Benjamin Coe, labourer. She was baptised at Booton on 7 August 1853, five years before the draft’s birth year. The draft’s death in 1957 would have made her about 103. The official index has no Sarah Rudd of that age in 1955 to 1957, but it has one of 84 at Aylsham in early 1937. The death certificate has not been seen.",
     "She was 47 in 1901 and born at Booton, which agrees with the 1853 baptism."
    ],
    "src": [
@@ -6024,12 +6025,13 @@
    "job": "Unknown. Neither chart records occupations.",
    "vitals": {
     "Baptised": "7 August 1853, Booton, Norfolk",
-    "Married": "12 October 1875, Booton"
+    "Married": "12 October 1875, Booton",
+    "Died": "Probably early 1937, Aylsham district, aged 84"
    },
    "story": [
     "Sarah was a labourer’s daughter from Booton. She married Walter Rudd there in 1875, signing with a mark, and brought up her family at Bilham’s Hill in Whitwell.",
     "She could stand up for herself. In May 1892 she and a neighbour, Mary Scaman, took each other to court for assault. Neither could produce a witness, and the preview stops before the magistrates’ decision.",
-    "The family chart says she died in 1957. That would have made her about 103, so the date is almost certainly a slip."
+    "A Sarah Rudd of 84 died in her home district early in 1937, which is very probably her. If so, she lived to see her great-granddaughter Beryl, who was born in December 1934. The family chart says 1957, which looks like a slip for 1937."
    ],
    "background": "While Sarah was growing up, Booton’s rector Whitwell Elwin was editing a famous London review. He later redesigned the village church himself, with no training as an architect.",
    "life": [
@@ -6059,6 +6061,13 @@
      "what": "At Whitwell, aged 47.",
      "src": [
       115
+     ]
+    },
+    {
+     "when": "1937",
+     "what": "Probable death, aged 84.",
+     "src": [
+      265
      ]
     }
    ]
@@ -8126,7 +8135,8 @@
   "1871 · Julias C. Goodwin, 65, agricultural labourer, with Mary, 59, and Julia, 17 · census, Framsden, Suffolk · FamilySearch VFNC-CQL",
   "1874 · Julius Goodwin, born about 1806 · death registered at Bosmere, Suffolk · FamilySearch 2JXG-4N6",
   "1874 · William Thurlow, born about 1807 · death registered at Bosmere, Suffolk · FamilySearch 2JX5-LBV",
-  "1860 · 12 June · William Dacier Baxter the younger, about 21, son of William Dacier Baxter, and Elizabeth Bell · marriage, New Malton, Yorkshire; he was buried on 15 September 1870 · FamilySearch"
+  "1860 · 12 June · William Dacier Baxter the younger, about 21, son of William Dacier Baxter, and Elizabeth Bell · marriage, New Malton, Yorkshire; he was buried on 15 September 1870 · FamilySearch",
+  "1937 · January to March · Sarah Rudd, 84 · death, Aylsham district, Norfolk, volume 4b, page 116 · GRO index"
  ],
  "S": {
   "F": [
@@ -9929,6 +9939,38 @@
     "56",
     "Isaac Page and Sarah Rust",
     6
+   ]
+  ],
+  "women": [
+   [
+    "63",
+    1853,
+    1937,
+    "81 when Beryl was born"
+   ],
+   [
+    "31",
+    1876,
+    1958,
+    "58 when Beryl was born, 78 when Karen was born"
+   ],
+   [
+    "15",
+    1897,
+    1958,
+    "37 when Beryl was born, 57 when Karen was born"
+   ],
+   [
+    "7",
+    1934,
+    null,
+    "20 when Karen was born"
+   ],
+   [
+    "3",
+    1955,
+    null,
+    ""
    ]
   ]
  }

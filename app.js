@@ -206,7 +206,7 @@ let mood='All'
 const nice=k=>brief(P[k]).replace(/ · .*/,''),unproved=k=>P[k].status==='Possible'
 function lifespans(){
  return people.map(x=>{
- if(/^(Married|Named|Bapt|bapt)|after/.test(x.dates)||x.id==='63')return
+ if(/^(Married|Named|Bapt|bapt)|after/.test(x.dates))return
  let [b,d]=x.dates.split(' – ');b=b?.match(/\d{4}/)?.[0];d=d?.match(/\d{4}/)?.[0];if(!b||!d)return
  let full=/^\d{1,2} \w{3} \d{4} – \d{1,2} \w{3} \d{4}$/.test(x.dates),age=d-b
  if(full){let [p,q]=x.dates.split(' – ').map(t=>new Date(t+' UTC'));age=q.getUTCFullYear()-p.getUTCFullYear()-((q.getUTCMonth()*32+q.getUTCDate()<p.getUTCMonth()*32+p.getUTCDate())?1:0)}
@@ -222,6 +222,8 @@ function fun(){
  // One chain of overlapping lives
  let now=new Date().getFullYear(),c0=1780,c1=2040
  let chain='<div class="lanes tall"><div class=ruler>'+axis(c0,c1,40)+'</div>'+F.chain.map(([k,b,d,why])=>'<button class=lane data-person="'+k+'"'+tip((d?b+' to '+d+(P[k].dates.includes('after')?' or later':''):'Born '+b)+(why?'. '+why+'.':''))+' aria-label="'+esc(nice(k)+', '+b+' to '+(d||'now'))+'"><span>'+esc(nice(k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(b,c0,c1)+';width:'+pc((d||now)-b,0,c1-c0)+'"></u></em></button>').join('')+'</div>'+table(['Person','From','To','Overlap'],F.chain.map(([k,b,d,w])=>[nice(k),b,d||'living',w]))
+ // Four generations of women alive at two births
+ let w0=1840,w1=2040,at2=[[1934.93,'1'],[1955,'2']],women='<div class="lanes tall women"><div class=ruler>'+axis(w0,w1,40)+at2.map(([y,n])=>'<q style="left:'+pc(y,w0,w1)+'"><b>'+n+'</b></q>').join('')+'</div>'+F.women.map(([k,b,e,why])=>'<button class=lane data-person="'+k+'"'+tip((e?'About '+b+' to '+e:'Born '+b)+(why?'. '+why+'.':''))+' aria-label="'+esc(nice(k)+', '+b+' to '+(e||'now'))+'"><span>'+esc(nice(k).split(' ').filter((_,i,a)=>!i||i===a.length-1).join(' '))+'</span><em><u style="left:'+pc(b,w0,w1)+';width:'+pc((e||now)-b,0,w1-w0)+'"></u></em></button>').join('')+'</div><ol class=births><li><b>Beryl is born, December 1934.</b> Her mother Minnie is 37, her grandmother Edith is 58 and her great-grandmother Sarah is 81.</li><li><b>Karen is born, January 1955.</b> Her mother Beryl is 20, her grandmother Minnie is 57 and her great-grandmother Edith is 78.</li></ol><p class=caution>Edith’s death in 1958 comes from the family chart. Sarah’s in 1937 is a very probable match in the death index. The chart’s date for Sarah, 1957, would have made it five generations in 1955, but she would have been about 101.</p>'+table(['Person','From, about','To','Age'],F.women.map(([k,b,e,w])=>[nice(k),b,e||'living',w]))
  // Ages at marriage: one dot per person
  let by={};Object.entries(F.wed).forEach(([k,a])=>(by[a]??=[]).push(k));let ages=[];for(let a=16;a<=38;a++)ages.push(a)
  let dots='<div class=dots>'+ages.map(a=>'<div>'+(by[a]||[]).map(k=>'<button data-person="'+k+'"'+tip(nice(k)+' married at about '+a)+' aria-label="'+esc(nice(k))+', about '+a+'"></button>').join('')+'<b>'+(a%2?'':a)+'</b></div>').join('')+'</div><p class=axisname>Age at first known marriage</p>'+table(['Person','Age, about'],Object.entries(F.wed).sort((a,b)=>a[1]-b[1]).map(([k,a])=>[nice(k),a]))
@@ -244,6 +246,7 @@ function fun(){
  let stories=F.stories.filter(s=>mood==='All'||s.kind===mood).map(s=>'<article class="glass tale1"><small>'+s.kind+'</small><h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p>'+(s.note?'<p class=caution>'+esc(s.note)+'</p>':'')+'<div>'+s.ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(nice(k))+'</button>').join('')+'</div></article>').join('')
  view.innerHTML='<h2>Fun facts</h2><p class=lead>The strangest, saddest and best things found so far. Tap anyone to read their full story.</p><div class=figs>'
  +fig('Five lives reach back to the French Revolution','Each of these people was alive at the same time as the next. Hannah was born in about 1789, and George is her five times great-grandson.',chain,1)
+ +fig('Four generations of women, twice','Where the two lines cross the bars, everyone they touch was alive on the day a daughter was born.',women,1)
  +fig('Most of them worked the land','People counted by the jobs named in records. Someone with two jobs counts twice. Tap a bar for names.',jobs)
  +fig('Most were married by 23','Each dot is one person. Prudence Fox was about 16. William Page waited until he was 38.',dots)
  +fig('Nine out of eleven made a mark','Where research notes how someone signed the wedding register, most made a cross or other mark instead of writing a name.',sign)
