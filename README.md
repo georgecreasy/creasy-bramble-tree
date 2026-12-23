@@ -1,7 +1,7 @@
 # Creasy & Bramble · Family archive
 
 An interactive family history for the Creasy, Howard, Bramble, Page and Chapman
-lines of Norfolk and East Anglia. Twelve generations, 143 people with a life story
+lines of Norfolk and East Anglia. Twelve generations, 166 people with a life story
 each where the records allow, and a reference behind every claim that has one.
 
 **Live site:** see the repository's Pages URL.
@@ -125,6 +125,20 @@ in the research notes for the transcription.
 - **Alfred Rudd's mother was not Elizabeth Lincoln**, as contributed trees say.
   She was born about 1813, too late for his 1830 baptism.
 
+- **The Schilds came from Frankfurt am Main** (very probably). The chart's Johann Schild and Sarah Fisher, married
+  1763, are Johann Conrad Schild and Sara Fischer, who had Johann Christoph baptised there in July 1768. A John
+  Christopf Schild married Charlotte Brooks in Westminster in 1796, and they named children John Conrad and Sarah
+  Fisher. No record seen states outright that the Frankfurt boy is the London man.
+- **William Hawkes** was a baker, baptised at Southampton in 1853. He was alive in 1891, so the chart's 1890 is wrong.
+- **Anne Hudson** was Anne Dewing Hudson, born 6 May 1812 at Reepham to William Hudson and Mary Rudd.
+- **James Baxter and Hannah Howard married at Whinburgh**, not Norwich as an index says and as this site briefly did.
+
+**Checked and not used**
+
+- Mary Dewing's 1760 baptism (parents John and Anne): one index field says Reepham, another says Norwich.
+- Benjamin Coe and Virtue Silcock as parents of Benjamin Coe; William and Sophia Gibbard as parents of James; Robert
+  Garrod and Elizabeth Rowe as parents of Maria. Leads only.
+
 **Still open**
 
 - **Sydney Augustine Bramble's own parents.** The handwritten chart traces
@@ -137,12 +151,9 @@ in the research notes for the transcription.
   Their marriage entry would decide it.
 - **Edward Rudd's father.** His baptism says Thomas; his 1848 marriage entry
   says Charles. Thomas is used, and the conflict is on the profile.
-- **Anne Hudson's age and parents.** The chart says born 1801; the 1841 census
-  says about 1813. Edmund Hudson and Hannah Constable are only a lead.
 - **Two fathers with the wrong surname.** Eliza Allen's father is entered as
   John S[M_]ithen and Mary Ann Vout's as Charles Utting. Neither is explained.
-- **William Hawkes** has not been found in any census, and the Hawkes and
-  Mann ancestors above the 1821 Romsey marriage still rest on the chart alone.
+- **The Mann ancestors** above the 1821 Romsey marriage still rest on the chart alone.
 - **William Dacier Baxter's parents.** The chart makes him a grandson of the Loyalist Simon Baxter of New
   Brunswick. Simon and his son William, a doctor in Nova Scotia, are real and well documented. Nothing found
   connects them to the English doctor.

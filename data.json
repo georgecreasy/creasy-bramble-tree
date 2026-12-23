@@ -1791,7 +1791,8 @@
     "G8X5-F1Y",
     "G8X5-2WQ",
     "106",
-    "fscen"
+    "fscen",
+    "332"
    ],
    "partner": "39",
    "parents": [
@@ -1856,6 +1857,13 @@
      ]
     },
     {
+     "when": "1881",
+     "what": "Grocer and gardener at Sutton, aged 41.",
+     "src": [
+      332
+     ]
+    },
+    {
      "when": "1885",
      "what": "Witness in the Knappett assault case.",
      "src": [
@@ -1898,7 +1906,9 @@
    ],
    "src": [
     "G8X5-J6Y",
-    "M8YL-CWS"
+    "M8YL-CWS",
+    "331",
+    "332"
    ],
    "partner": "38",
    "parents": [
@@ -1918,7 +1928,7 @@
      "19"
     ]
    },
-   "job": "Unknown. Check the 1881 Sutton census alongside daughter Eliza Ann.",
+   "job": "Dairy maid at Sutton, recorded in 1861.",
    "vitals": {
     "Born": "About 1841, Sutton, Suffolk",
     "Married": "1861, Woodbridge district",
@@ -1926,7 +1936,7 @@
     "Died": "29 August 1909, at the Post Office, aged 69"
    },
    "story": [
-    "Mary Ann was a farm labourer’s daughter who became the postmaster’s wife. She married George Mann in 1861, when he too was a labourer. In 1871 her widowed mother Dinah was living with them.",
+    "Mary Ann was a farm labourer’s daughter who became the postmaster’s wife. In the spring of 1861 she was a dairy maid living in at Sutton. She married George Mann later that year, when he too was a labourer. In 1871 her widowed mother Dinah was living with them.",
     "She died at the Post Office in August 1909, and the newspaper notice calls her George’s “beloved wife”. They had been married for 48 years."
    ],
    "life": [
@@ -1938,10 +1948,24 @@
      ]
     },
     {
+     "when": "1861",
+     "what": "Dairy maid at Sutton, aged 21.",
+     "src": [
+      331
+     ]
+    },
+    {
      "when": "1871",
      "what": "At Sutton with George and her mother.",
      "src": [
       106
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "At Sutton with George and five children.",
+     "src": [
+      332
      ]
     },
     {
@@ -1956,7 +1980,7 @@
   "75": {
    "id": "75",
    "name": "Charlotte Clow",
-   "dates": "c. 1804 – after 1871",
+   "dates": "c. 1804 – 1872?",
    "status": "Likely",
    "facts": [
     "Work · Unknown. Check the Sutton census for Charlotte with Lucy in 1841.",
@@ -1964,7 +1988,8 @@
    ],
    "src": [
     "G8X5-DXG",
-    "G8X5-F2Z"
+    "G8X5-F2Z",
+    "334"
    ],
    "partner": "74",
    "parents": [],
@@ -1980,7 +2005,8 @@
    "job": "Unknown. Check the Sutton census for Charlotte with Lucy in 1841.",
    "vitals": {
     "Born": "About 1804, Melton, Suffolk",
-    "Married": "Joseph Foster, 16 July 1822, Sutton"
+    "Married": "Joseph Foster, 16 July 1822, Sutton",
+    "Died": "Probably 1872, Woodbridge district"
    },
    "story": [
     "Charlotte was born at Melton and married Joseph Foster at Sutton in 1822. In 1841 they had five children at home, Lucy the youngest at one.",
@@ -2021,16 +2047,23 @@
      "src": [
       105
      ]
+    },
+    {
+     "when": "1872",
+     "what": "Probably died.",
+     "src": [
+      334
+     ]
     }
    ]
   },
   "78": {
    "id": "78",
    "name": "William Gooch",
-   "dates": "c. 1790 – 1866",
+   "dates": "29 June 1791 – 1866",
    "status": "Likely",
    "facts": [
-    "His profile records a birthplace of Wickham Market and a death in Woodbridge in March 1866. A marriage index cited by the couple’s profiles dates their wedding to 24 May 1818 in Sutton.",
+    "The 1861 census and his baptism give Pettistree as his birthplace. His online profile records the neighbouring Wickham Market and a death in Woodbridge in March 1866. A marriage index cited by the couple’s profiles dates their wedding to 24 May 1818 in Sutton.",
     "His name was transcribed as Goach in the 1851 census.",
     "The 1851 census makes him an agricultural labourer of 61, born at Wickham, with Dinah, 53, and three children."
    ],
@@ -2038,12 +2071,21 @@
     "M8YL-C7L",
     "M8YL-CWS",
     "107",
-    "fscen"
+    "fscen",
+    "327",
+    "329"
    ],
    "partner": "79",
-   "parents": [],
+   "parents": [
+    "156",
+    "157"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "156",
+     "157"
+    ],
     "Partner link": [
      "79"
     ],
@@ -2053,22 +2095,36 @@
    },
    "job": "Agricultural labourer at Sutton, recorded in 1851.",
    "vitals": {
-    "Born": "About 1790, Wickham Market, Suffolk",
+    "Born": "29 June 1791, Pettistree, Suffolk",
     "Married": "24 May 1818, Sutton",
     "Work": "Agricultural labourer",
     "Died": "March 1866, Woodbridge district"
    },
    "story": [
-    "William came from Wickham Market and married Dinah Hines at Sutton in 1818. He was still working on the land at 61, with Dinah and three children at home. The census clerk wrote his name as Goach, which probably tells us how he said it.",
+    "William was the son of Warner Gooch and Bridget Crisp of Pettistree, next to Wickham Market. He married Dinah Hines at Sutton in 1818. He was still working on the land at 61, with Dinah and three children at home. The census clerk wrote his name as Goach, which probably tells us how he said it.",
     "Forty-three years after his own wedding, his daughter Mary Ann married the man who would become the village postmaster."
    ],
    "background": "Sutton was at its fullest in William’s day, with 732 people in 1851.",
    "life": [
     {
+     "when": "1791",
+     "what": "Baptised at Pettistree.",
+     "src": [
+      327
+     ]
+    },
+    {
      "when": "1851",
      "what": "Agricultural labourer at Sutton, aged 61.",
      "src": [
       107
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "At Sutton with Dinah, aged 70.",
+     "src": [
+      329
      ]
     }
    ]
@@ -2085,7 +2141,8 @@
    ],
    "src": [
     "M8YL-CWS",
-    "G8X5-J6Y"
+    "G8X5-J6Y",
+    "329"
    ],
    "partner": "78",
    "parents": [],
@@ -2113,6 +2170,13 @@
      "what": "At Sutton with William, aged 53.",
      "src": [
       107
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "At Sutton with William, aged 63.",
+     "src": [
+      329
      ]
     },
     {
@@ -2222,7 +2286,8 @@
    "src": [
     "faithbirth",
     "hist",
-    "bax"
+    "bax",
+    "359"
    ],
    "vitals": {
     "Born": "About March 1847, Gressenhall, Norfolk",
@@ -2234,6 +2299,13 @@
     "The couple were together for at least 55 years. In 1921 they were raising, or at least housing, their grandson Reginald, then 12."
    ],
    "life": [
+    {
+     "when": "1851",
+     "what": "Aged 4, with her grandparents at Swanton Morley.",
+     "src": [
+      359
+     ]
+    },
     {
      "when": "1866",
      "what": "Married William Baxter.",
@@ -2287,7 +2359,7 @@
    "story": [
     "Eliza had William at Gressenhall in January 1846 and never married his father. In 1861 she was housekeeper to Robert Hudson, 83, at Swanton Morley. The census calls her unmarried and her children, William and a girl of 12 whose name is read as Faith or Martha, his grandchildren.",
     "The banns book shows her about to marry Robert’s son John, a labourer. They were read on three Sundays in December, but no wedding has been found. The year is missing from the image. The dates fit 1861, and John Hudson is said to have died around the end of that year, which may be the sad explanation.",
-    "She gave her birthplace as Runhall in 1861 and her age as 36. That fits Eliza, daughter of James and Hannah Baxter, baptised at the next village, Yaxham, in 1824."
+    "She gave her birthplace as Runhall in 1861 and her age as 36. That fits Eliza, daughter of James and Hannah Baxter, born in February 1824 and baptised at the next village, Yaxham. If that is right, she named her own son William, like the brother her mother had before marrying."
    ],
    "life": [
     {
@@ -2396,7 +2468,8 @@
    "src": [
     "barwed",
     "barbap",
-    "hist"
+    "hist",
+    "359"
    ],
    "vitals": {
     "Born": "28 April 1803, Swanton Morley, Norfolk",
@@ -2422,6 +2495,13 @@
      "what": "Married Jemima Harris.",
      "src": [
       212
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Swanton Morley with their granddaughter Harriett, 4.",
+     "src": [
+      359
      ]
     },
     {
@@ -2463,7 +2543,8 @@
    "src": [
     "barwed",
     "barbap",
-    "hist"
+    "hist",
+    "359"
    ],
    "vitals": {
     "Born": "20 November 1800, Swanton Morley, Norfolk",
@@ -2486,6 +2567,13 @@
      "what": "Married James Barber.",
      "src": [
       212
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Swanton Morley with their granddaughter Harriett, 4.",
+     "src": [
+      359
      ]
     },
     {
@@ -3164,7 +3252,9 @@
     "hchart",
     "56",
     "120",
-    "fscen"
+    "fscen",
+    "320",
+    "321"
    ],
    "partner": "26",
    "parents": [
@@ -3190,10 +3280,24 @@
     "Married": "Late 1900, Chelsea"
    },
    "story": [
-    "Emma was born in the East End, granddaughter of a warehouseman and great-granddaughter of both a Soho Schild and a doctor. She married James Smith at Chelsea at about 23.",
+    "Emma was born in the East End, granddaughter of a warehouseman and great-granddaughter of both a Soho Schild and a doctor. Her father was a baker. She married James Smith at Chelsea at about 23.",
     "In 1911 three generations of women shared the Kentish Town home: Emma, her two daughters, and her mother, also Emma, who had by then remarried and was called Crozier."
    ],
    "life": [
+    {
+     "when": "1881",
+     "what": "Aged 3, in her grandfather’s house at Hammersmith.",
+     "src": [
+      320
+     ]
+    },
+    {
+     "when": "1891",
+     "what": "Aged 12, in Islington.",
+     "src": [
+      321
+     ]
+    },
     {
      "when": "1900",
      "what": "Married, Chelsea.",
@@ -3723,22 +3827,33 @@
   "54": {
    "id": "54",
    "name": "William Hawkes",
-   "dates": "1853 – 1890?",
-   "status": "Possible",
+   "dates": "1853 – after 1891",
+   "status": "Likely",
    "facts": [
     "On the handwritten chart, married to Emma Jane Schild at Kensington in 1877. The death year is hard to read on the original.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
-    "Emma’s later surname, Crozier, implies that he had died before 1911. He has not been found in a census."
+    "Emma’s later surname, Crozier, implies that he had died before 1911. The censuses of 1871, 1881 and 1891 have since been found. He was alive in 1891, so the chart’s death year of 1890 is wrong."
    ],
    "src": [
     "hchart",
     "120",
-    "fscen"
+    "fscen",
+    "318",
+    "319",
+    "320",
+    "321"
    ],
    "partner": "55",
-   "parents": [],
+   "parents": [
+    "108",
+    "109"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "108",
+     "109"
+    ],
     "Partner link": [
      "55"
     ],
@@ -3746,16 +3861,47 @@
      "27"
     ]
    },
-   "job": "Unknown. The family charts record no occupations.",
+   "job": "Baker, recorded in 1871 and 1891.",
    "vitals": {
-    "Born": "1853, according to the family chart",
+    "Born": "1853, Southampton; baptised 20 November, St Mary’s",
     "Married": "1877, Kensington, according to the family chart",
-    "Died": "Perhaps 1890"
+    "Work": "Baker",
+    "Last seen": "1891, Islington, aged 37"
    },
    "story": [
-    "William is known almost entirely from the family chart, which says he married Emma Schild at Kensington in 1877. Their daughter Emma was born in Bethnal Green at about that time. His widow later took the name Crozier, so he had died by 1911. No census has yet been found with him in it."
+    "For a long time William was only a name on the family chart. He was a carpenter’s son, baptised in Southampton in 1853, and at 18 he was a baker living with his father and stepmother in Hammersmith.",
+    "He and Emma were back in his father’s house in 1881 with their daughter Emma, aged three. Ten years later they were in Islington and he was still a baker.",
+    "The chart seems to say he died in 1890, but the 1891 census has him alive at 37. His widow later took the name Crozier, so he had probably died by 1911."
    ],
    "life": [
+    {
+     "when": "1853",
+     "what": "Baptised at St Mary’s, Southampton.",
+     "src": [
+      318
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "A baker of 18 at Hammersmith.",
+     "src": [
+      319
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "At Hammersmith in his father’s house.",
+     "src": [
+      320
+     ]
+    },
+    {
+     "when": "1891",
+     "what": "A baker in Islington.",
+     "src": [
+      321
+     ]
+    },
     {
      "when": "1911",
      "what": "His wife recorded as Emma Crozier.",
@@ -3780,7 +3926,9 @@
     "hchart",
     "120",
     "123",
-    "fscen"
+    "fscen",
+    "320",
+    "321"
    ],
    "partner": "54",
    "parents": [
@@ -3816,6 +3964,20 @@
      "what": "Aged 16, in Kensington.",
      "src": [
       123
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "At Hammersmith with her father-in-law and daughter.",
+     "src": [
+      320
+     ]
+    },
+    {
+     "when": "1891",
+     "what": "In Islington with William and their daughter.",
+     "src": [
+      321
      ]
     },
     {
@@ -4294,16 +4456,23 @@
    "dates": "c. 1804 – Mar 1841",
    "status": "Likely",
    "facts": [
-    "On the handwritten chart, partner of James Gibbard. Not yet checked.",
+    "On the handwritten chart, partner of James Gibbard. Their marriage in 1827 has since been confirmed.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
    ],
    "src": [
     "hchart"
    ],
    "partner": "106",
-   "parents": [],
+   "parents": [
+    "214",
+    "215"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "214",
+     "215"
+    ],
     "Partner link": [
      "106"
     ],
@@ -4318,7 +4487,7 @@
     "Buried": "11 March 1841, Chalfont St Giles, aged 37"
    },
    "story": [
-    "Ann married James Gibbard at Chalfont St Giles in 1827. She was buried there on 11 March 1841, aged 37, leaving a houseful of young children. Sophia was about eight."
+    "Ann married James Gibbard at Chalfont St Giles in 1827. She was buried there on 11 March 1841, aged 37, leaving a houseful of young children. Sophia was about eight. A baby, Ann, was with an elderly Holliman couple that summer, probably her own parents."
    ],
    "life": [
     {
@@ -4387,7 +4556,7 @@
     "Died": "1890, according to the family chart"
    },
    "story": [
-    "Edwin was born in Soho, into a family of tailors with a German-sounding name. At about 19 he married Anne Baxter, a doctor’s daughter seven or eight years older than himself. The next spring’s census gives him no occupation at all.",
+    "Edwin was born in Soho, into a family of tailors whose name came from Frankfurt. At about 19 he married Anne Baxter, a doctor’s daughter seven or eight years older than himself. The next spring’s census gives him no occupation at all.",
     "He became a warehouseman, first in Kensington and then in Chelsea. In 1881 his mother-in-law Caroline, 82, was living with them."
    ],
    "background": "Kensington was changing fast around him. It had 44,053 people in 1851 and 120,299 twenty years later.",
@@ -4760,13 +4929,13 @@
   "121": {
    "id": "121",
    "name": "Ann Hudson",
-   "dates": "c. 1812 – by 1861",
+   "dates": "6 May 1812 – by 1861",
    "status": "Likely",
    "facts": [
     "On the framed chart, married to Henry Chapman at Whitwell in 1831.",
     "Taken from the framed family chart supplied in December 2026. The chart carries no author, date or sources, so each step is recorded at the strength of the record that confirms it, not at the strength of the chart.",
     "Her marriage to Henry Chapman at Whitwell on 24 November 1831 is in the parish register. She was a spinster of Whitwell and signed with a mark, so she could not write. A John Hudson witnessed the marriage.",
-    "A baptism that fits has now been found: Anne, daughter of William Hudson and Mary Rudd, at Reepham in May 1812. The 1851 census says she was born at Reepham about 1813. An earlier suggestion, Edmund Hudson and Hannah Constable of Hackford, is set aside.",
+    "Her baptism has been read in the Reepham register: Anne Dewing, daughter of William Hudson and Mary, late Rudd, May 1812. The 1851 census says she was born at Reepham about 1813. An earlier suggestion, Edmund Hudson and Hannah Constable of Hackford, is set aside.",
     "Her second child was baptised John Hudson Chapman in 1833, carrying her maiden name.",
     "The 1841 census gives her age as 28, so she was born about 1813 and not in 1801 as the chart has it. A William Hudson, 47, was living with the family. He may be a relative, and he makes Edmund and Hannah less certain as her parents."
    ],
@@ -4778,7 +4947,8 @@
     "74",
     "98",
     "117",
-    "fscen"
+    "fscen",
+    "351"
    ],
    "partner": "120",
    "parents": [
@@ -4801,15 +4971,22 @@
    },
    "job": "Unknown. The family charts record no occupations.",
    "vitals": {
-    "Born": "About 1812, Reepham, Norfolk",
+    "Born": "6 May 1812, Reepham, Norfolk",
     "Married": "24 November 1831, Whitwell, Norfolk",
     "Children": "Mary Ann, John Hudson, Robert, Sarah Ann, Henry and Harriet"
    },
    "story": [
-    "Ann married Henry Chapman, the Whitwell tailor, when she was about 18. She could not write and signed with a mark, and a John Hudson stood as witness. Her second child was christened John Hudson Chapman, keeping her family name going.",
-    "She had six children in eleven years. Her parents were probably William Hudson and Mary Rudd, who had a daughter Anne baptised at Reepham in 1812."
+    "Ann married Henry Chapman, the Whitwell tailor, when she was 19. She could not write and signed with a mark, and a John Hudson stood as witness. Her second child was christened John Hudson Chapman, keeping her family name going.",
+    "She had six children in eleven years. Her parents were William Hudson and Mary Rudd. Her full name was Anne Dewing Hudson, after her grandmother Mary Dewing."
    ],
    "life": [
+    {
+     "when": "1812",
+     "what": "Baptised at Reepham on 10 May.",
+     "src": [
+      351
+     ]
+    },
     {
      "when": "1831",
      "what": "Married Henry Chapman.",
@@ -4843,10 +5020,10 @@
   "220": {
    "id": "220",
    "name": "John Conrad Schild",
-   "dates": "1803 – 1858",
+   "dates": "10 June 1803 – 19 Mar 1858",
    "status": "Likely",
    "facts": [
-    "On the handwritten chart, married in 1832. His wife’s surname is written indistinctly and reads as Paddy. A Johann Schild born 1735 and a Charlotte Brooks born 1770 also appear on the chart in this area, but the lines joining them cannot be read with confidence, so they are left unplaced rather than guessed at.",
+    "On the handwritten chart, married in 1832. His wife’s surname is written indistinctly and reads as Paddy. The chart also has a Johann Schild born 1735 and a Charlotte Brooks born 1770. They were left unplaced until 1796 and 1803 church records showed that Charlotte was his mother.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked.",
     "His full name was John Conrad Schild. He married Mary Paddy at Farnborough, Kent, on 3 November 1825, not in 1832 as the chart appears to say. The 1851 census has him at Kennington with Mary."
    ],
@@ -4854,12 +5031,22 @@
     "hchart",
     "125",
     "124",
-    "fscen"
+    "fscen",
+    "311",
+    "313",
+    "314"
    ],
    "partner": "221",
-   "parents": [],
+   "parents": [
+    "440",
+    "441"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "440",
+     "441"
+    ],
     "Partner link": [
      "221"
     ],
@@ -4869,18 +5056,25 @@
    },
    "job": "Possible tailor in Greek Street, Soho. The 1836 bankruptcy may be his or his father’s.",
    "vitals": {
-    "Born": "1803, according to the family chart",
+    "Born": "10 June 1803; baptised 14 August, St Martin in the Fields",
     "Married": "3 November 1825, Farnborough, Kent",
-    "Home": "Soho, then Kennington",
-    "Died": "1858, according to the family chart"
+    "Home": "Soho, Kennington, then Wandsworth Road",
+    "Died": "19 March 1858, Wandsworth Road, aged 54"
    },
    "story": [
-    "John Conrad Schild came from St Anne’s, Soho, and very probably grew up in Greek Street, where a tailor named J. C. Schild had his home and business. If so, 1824 and 1825 were eventful years: his sister Sarah Fisher died at 24 in December, his sister Maria married the following August, and he married Mary Paddy that November.",
-    "In September 1836 John Conrad Schild and his partner Blatchford, tailors of Greek Street, were declared bankrupt. The papers do not say whether this was the son or the father of the same name. The elder man’s wife Charlotte died the following March, aged 67. She may be the Charlotte Brooks written on the family chart.",
-    "In 1851 he and Mary were living at Kennington."
+    "John Conrad was the son of John Christopher Schild and Charlotte Brooks. He very probably grew up in Greek Street, Soho, where a J. C. Schild had his home and tailoring business. If so, 1824 and 1825 were eventful years: his sister Sarah Fisher died at 24 in December, his sister Maria married the following August, and he married Mary Paddy that November.",
+    "In September 1836 J. C. Schild and his partner Blatchford, tailors of Greek Street, were declared bankrupt. Father and son had the same initials, so the papers leave it open which of them it was. His mother Charlotte died the following March, aged 67.",
+    "In 1851 he and Mary were living at Kennington. He died at home in Wandsworth Road in March 1858 and left under £300. His executor was John Paddy, a baker, so his wife’s family were still close."
    ],
    "background": "Greek Street was a street of craftsmen and small workshops, in a parish long known for its foreign families.",
    "life": [
+    {
+     "when": "1803",
+     "what": "Baptised at St Martin in the Fields.",
+     "src": [
+      311
+     ]
+    },
     {
      "when": "1824",
      "what": "Probable sister Sarah Fisher Schild died in Greek Street.",
@@ -4904,7 +5098,7 @@
     },
     {
      "when": "1837",
-     "what": "Probable mother Charlotte died.",
+     "what": "His mother Charlotte died.",
      "src": [
       207
      ]
@@ -4915,13 +5109,21 @@
      "src": [
       123
      ]
+    },
+    {
+     "when": "1858",
+     "what": "Died on 19 March; buried on the 24th.",
+     "src": [
+      313,
+      314
+     ]
     }
    ]
   },
   "221": {
    "id": "221",
    "name": "Mary Paddy",
-   "dates": "b. 1802",
+   "dates": "b. 1801",
    "status": "Likely",
    "facts": [
     "On the handwritten chart, married to John Schild in 1832. The surname is hard to read and may not be Paddy.",
@@ -4931,12 +5133,20 @@
    "src": [
     "hchart",
     "125",
-    "fscen"
+    "fscen",
+    "315"
    ],
    "partner": "220",
-   "parents": [],
+   "parents": [
+    "442",
+    "443"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "442",
+     "443"
+    ],
     "Partner link": [
      "220"
     ],
@@ -4946,13 +5156,20 @@
    },
    "job": "Unknown. The family charts record no occupations.",
    "vitals": {
-    "Born": "About 1802, Kent",
+    "Born": "Baptised 1 March 1801, Farnborough, Kent",
     "Married": "3 November 1825, Farnborough, Kent"
    },
    "story": [
-    "Mary was from Farnborough in Kent, then a country village. She married John Conrad Schild of Soho there in 1825, with a John Paddy as witness, and went to live in London. She was with him at Kennington in 1851."
+    "Mary was the daughter of John and Mary Paddy of Farnborough in Kent, then a country village. She married John Conrad Schild of Soho there in 1825, with a John Paddy as witness, and went to live in London. She was with him at Kennington in 1851."
    ],
    "life": [
+    {
+     "when": "1801",
+     "what": "Baptised at Farnborough.",
+     "src": [
+      315
+     ]
+    },
     {
      "when": "1825",
      "what": "Married John Conrad Schild.",
@@ -4987,7 +5204,8 @@
     "127",
     "124",
     "fscen",
-    "264"
+    "264",
+    "322"
    ],
    "partner": "223",
    "parents": [
@@ -5015,7 +5233,7 @@
    },
    "story": [
     "William Dacier Baxter was a doctor. The newspaper notice of his wedding at Romsey in 1821 calls him an M.D. and a member of the Royal College of Physicians. At his death he was described as a member of the Royal College of Surgeons.",
-    "He ended his career in the spa town of Cheltenham. In 1866, at about 71, he applied to be medical officer to the poor. The preview shows a rival with 23 votes, so he seems to have lost. He died there on 5 December 1874.",
+    "In 1863 he was living at Eastbourne Terrace, by Hyde Park, when he was granted the estate of his daughter Caroline Juliana. She had died seven years earlier, unmarried. He ended his career in the spa town of Cheltenham. In 1866, at about 71, he applied to be medical officer to the poor. The preview shows a rival with 23 votes, so he seems to have lost. He died there on 5 December 1874.",
     "Where he came from is a mystery. The family chart makes him the grandson of Simon Baxter, a Loyalist in the American Revolution. Simon’s son William was a doctor too, but he lived and died in Nova Scotia, and nothing found connects him to a physician in England. The chart may have joined two different families."
    ],
    "background": "Early nineteenth-century Romsey was a market town of about 5,000 people. The railway did not arrive until 1847.",
@@ -5026,6 +5244,13 @@
      "src": [
       126,
       200
+     ]
+    },
+    {
+     "when": "1863",
+     "what": "At Eastbourne Terrace, Hyde Park; granted his late daughter’s estate.",
+     "src": [
+      322
      ]
     },
     {
@@ -5319,14 +5544,15 @@
   "446": {
    "id": "446",
    "name": "John Mann",
-   "dates": "1757 – 1838",
+   "dates": "1750s – 1838",
    "status": "Possible",
    "facts": [
     "On the handwritten chart, married to Anne Farrer in 1793. An Abigail Mann is also written on the chart with dates that cannot both be right, so she is left out rather than recorded wrongly.",
     "Taken from the handwritten family chart supplied in December 2026. It is unsigned and undated, and parts of the handwriting are hard to read. Unverified steps are marked."
    ],
    "src": [
-    "hchart"
+    "hchart",
+    "323"
    ],
    "partner": "447",
    "parents": [],
@@ -5344,11 +5570,11 @@
     "Born": "1757, according to the family chart",
     "Married": "1793, according to the family chart",
     "Home": "Harleyford Place, Kennington",
-    "Died": "Probably December 1838, Camberwell"
+    "Died": "Probably December 1838, Denmark Hill, Camberwell, aged 87"
    },
    "story": [
     "John Mann was styled Esquire and lived at Harleyford Place in Kennington, on what was then the edge of London. Caroline was his youngest daughter. His only son, also John, died there in June 1823 aged 21.",
-    "A John Mann Esq. died at Denmark Hill, Camberwell, in December 1838, the year the chart gives. What he did for a living is not known, nor why Caroline was born in Pembroke."
+    "A John Mann Esq. died at Denmark Hill, Camberwell, in December 1838, the year the chart gives. A magazine says he was 87, which would put his birth about 1751, not 1757. What he did for a living is not known, nor why Caroline was born in Pembroke."
    ],
    "life": [
     {
@@ -5369,7 +5595,8 @@
      "when": "1838",
      "what": "Probably died at Denmark Hill.",
      "src": [
-      204
+      204,
+      323
      ]
     }
    ]
@@ -6051,7 +6278,7 @@
   "117": {
    "id": "117",
    "name": "Ann Warnes",
-   "dates": "1782 – 1841",
+   "dates": "by 1783 – 1841",
    "status": "Likely",
    "facts": [
     "Edward Rudd’s mother on the working draft. The birth year is faint and could be 1782 or 1787.",
@@ -6061,7 +6288,8 @@
    "src": [
     "draft",
     "65",
-    "reg"
+    "reg",
+    "339"
    ],
    "partner": "116",
    "parents": [],
@@ -6076,13 +6304,13 @@
    },
    "job": "Unknown. Neither chart records occupations.",
    "vitals": {
-    "Born": "About 1782",
+    "Born": "By October 1783",
     "Married": "5 November 1804, Surlingham",
     "Children": "Ten baptised, 1805 to 1825",
     "Died": "1841, according to the family chart"
    },
    "story": [
-    "Ann married Thomas Rogers Rudd at Surlingham in 1804. Between 1805 and 1825 she had ten children: Henry, Joseph, William, Thomas, Elizabeth, Rebecca, John, Mary Anne, Barbara and Edward. She was in her forties when Edward, the ancestor in this tree, was born."
+    "Ann married Thomas Rogers Rudd at Surlingham in 1804. The licence says she was living at Kirby Bedon, the next parish. Between 1805 and 1825 she had ten children: Henry, Joseph, William, Thomas, Elizabeth, Rebecca, John, Mary Anne, Barbara and Edward. She was in her forties when Edward, the ancestor in this tree, was born."
    ],
    "life": [
     {
@@ -6090,6 +6318,13 @@
      "what": "Married Thomas Rogers Rudd.",
      "src": [
       65
+     ]
+    },
+    {
+     "when": "1804",
+     "what": "Licence to marry, 20 October; of Kirby Bedon.",
+     "src": [
+      339
      ]
     },
     {
@@ -6407,7 +6642,8 @@
    ],
    "src": [
     "87",
-    "86"
+    "86",
+    "340"
    ],
    "partner": "233",
    "parents": [],
@@ -6425,7 +6661,7 @@
     "Married": "29 August 1779, Wymondham, Norfolk"
    },
    "story": [
-    "Joseph Rudd married Elizabeth Rogers by licence at Wymondham in August 1779. A licence cost more than banns but was quicker. Their son Thomas Rogers Rudd was baptised eight months later."
+    "Joseph Rudd married Elizabeth Rogers by licence at Wymondham in August 1779. A licence cost more than banns but was quicker. Their son Thomas Rogers Rudd was baptised eight months later. When he applied for the licence he swore that they were both single, both of Wymondham and both at least 21, and he signed his own name."
    ],
    "life": [
     {
@@ -6433,6 +6669,13 @@
      "what": "Married Elizabeth Rogers.",
      "src": [
       87
+     ]
+    },
+    {
+     "when": "1779",
+     "what": "Marriage licence, 7 August.",
+     "src": [
+      340
      ]
     },
     {
@@ -6454,7 +6697,8 @@
    ],
    "src": [
     "87",
-    "86"
+    "86",
+    "340"
    ],
    "partner": "232",
    "parents": [],
@@ -6480,6 +6724,13 @@
      "what": "Married Joseph Rudd.",
      "src": [
       87
+     ]
+    },
+    {
+     "when": "1779",
+     "what": "Marriage licence, 7 August.",
+     "src": [
+      340
      ]
     },
     {
@@ -7495,7 +7746,10 @@
     "The 2009 tree gives 6 January 1826 as her birthday. It was her baptism. The 1851 census puts her birth about 1821.",
     "Her later life has not been traced."
    ],
-   "src": [],
+   "src": [
+    "361",
+    "362"
+   ],
    "partner": "",
    "parents": [
     "134",
@@ -7520,7 +7774,8 @@
    },
    "story": [
     "Mary Ann was a sawyer’s daughter who raised two girls on her own. She was baptised at about five, on the same day as a brother and a sister. Emily was born when she was about 20, and Isabella six years later.",
-    "In 1851 she was the head of her own household at Framsden. The census calls her a huckster, someone who bought and sold small goods. Her brother Arthur lived with her, and she took in a lodger."
+    "In 1851 she was the head of her own household at Framsden. The census calls her a huckster, someone who bought and sold small goods. Her brother Arthur lived with her, and she took in a lodger.",
+    "Isabella had a harder time than her sister. In November 1869 she was assaulted at Framsden by James Eade, the father of her child, and she took him to court. He was given two months’ hard labour. A year later she married Robert Howe at Cretingham, and they were still together at Framsden in 1911."
    ],
    "life": [
     {
@@ -7543,20 +7798,37 @@
      "src": [
       243
      ]
+    },
+    {
+     "when": "1870",
+     "what": "The man who assaulted her daughter Isabella was jailed.",
+     "src": [
+      361
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Isabella married at Cretingham.",
+     "src": [
+      362
+     ]
     }
    ]
   },
   "134": {
    "id": "134",
    "name": "Samuel Creasy",
-   "dates": "c. 1793 – after 1851",
+   "dates": "c. 1793 – 1869?",
    "status": "Likely",
    "facts": [
     "The 2009 tree gives his birth as 1790. The 1851 census suggests about 1793. His own baptism has not been found.",
     "A Samuel Creasy born about 1792 died in the Bosmere district in 1869, which may be him.",
     "A Samuel Creasy of Framsden was sentenced to 14 days’ hard labour in August 1828 for leaving his family to the parish. It may be this man, but nothing proves it."
    ],
-   "src": [],
+   "src": [
+    "363",
+    "360"
+   ],
    "partner": "135",
    "parents": [],
    "gen": 8,
@@ -7572,7 +7844,8 @@
    "vitals": {
     "Born": "About 1793, Framsden, Suffolk",
     "Married": "13 December 1818, Framsden",
-    "Work": "Sawyer"
+    "Work": "Sawyer",
+    "Died": "Probably 1869, Bosmere district"
    },
    "story": [
     "Samuel is the head of the family’s own 2009 tree, and the oldest Creasy found so far. He was a sawyer at Framsden, cutting timber into planks by hand.",
@@ -7603,6 +7876,14 @@
      ]
     },
     {
+     "when": "1869",
+     "what": "Probably died; Maria is called a widow that December.",
+     "src": [
+      363,
+      360
+     ]
+    },
+    {
      "when": "1870",
      "what": "His son Jeremiah cleared of armed night poaching.",
      "src": [
@@ -7615,12 +7896,14 @@
   "135": {
    "id": "135",
    "name": "Maria Garrod",
-   "dates": "c. 1798 – after 1851",
+   "dates": "c. 1798 – after 1881",
    "status": "Likely",
    "facts": [
     "The 2009 tree gives her birth as 1792. The 1851 census suggests about 1798."
    ],
-   "src": [],
+   "src": [
+    "360"
+   ],
    "partner": "134",
    "parents": [],
    "gen": 8,
@@ -7640,6 +7923,7 @@
    "story": [
     "Maria came from Witnesham, a few miles south of Framsden. Her maiden name is a small puzzle. Four baptisms call her Garrod, the marriage index says Garrett, and the 2009 family tree says Goddard. Garrod has the most support.",
     "She had at least eleven children between 1819 and the 1840s.",
+    "In December 1869, by then a widow, she gave evidence for her granddaughter Isabella, who had come to her house late one night after being assaulted.",
     "In 1881, aged 81, she still headed her own household at Framsden, on an allowance from the parish."
    ],
    "life": [
@@ -7662,6 +7946,13 @@
      "what": "At Framsden, aged 53.",
      "src": [
       248
+     ]
+    },
+    {
+     "when": "1869",
+     "what": "Gave evidence in her granddaughter Isabella’s case.",
+     "src": [
+      360
      ]
     },
     {
@@ -8178,19 +8469,27 @@
   "226": {
    "id": "226",
    "name": "William Cockerill",
-   "dates": "c. 1751 – 15 Nov 1825",
+   "dates": "Dec 1751 – 15 Nov 1825",
    "status": "Likely",
    "facts": [],
    "src": [
     "266",
     "267",
     "268",
-    "269"
+    "269",
+    "335"
    ],
    "partner": "227",
-   "parents": [],
+   "parents": [
+    "452",
+    "453"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "452",
+     "453"
+    ],
     "Partner link": [
      "227"
     ],
@@ -8200,16 +8499,23 @@
    },
    "job": "Innkeeper of the King’s Head, Hempnall.",
    "vitals": {
-    "Born": "About 1751",
+    "Born": "Baptised 26 December 1751, Saxlingham, Norfolk",
     "Married": "13 August 1777, Newton Flotman, Norfolk",
     "Work": "Innkeeper, the King’s Head, Hempnall",
-    "Died": "15 November 1825, aged 74"
+    "Died": "15 November 1825; his gravestone says 74"
    },
    "story": [
-    "William kept the King’s Head at Hempnall. He was living at Saxlingham when he married Phillis Halfnight in 1777, and by 1782 they were having children baptised at Hempnall.",
+    "William was baptised at Saxlingham on 26 December 1751, the third son of Robert Cockerill and Sarah Wasp. He was still living there when he married Phillis Halfnight in 1777. By 1782 they were at Hempnall, where he kept the King’s Head and their children were baptised.",
     "Phillis died in 1798. A William Cockerill married Sarah Long at Hempnall only weeks later, and it may well be him: his gravestone at Saxlingham speaks to a wife he left behind and asks her to love his children."
    ],
    "life": [
+    {
+     "when": "1751",
+     "what": "Baptised at Saxlingham on 26 December.",
+     "src": [
+      335
+     ]
+    },
     {
      "when": "1777",
      "what": "Married Phillis Halfnight at Newton Flotman.",
@@ -8269,7 +8575,8 @@
    },
    "story": [
     "Phillis came from Newton Flotman. She named her first son Philemon Halfnight Cockerill, so her own surname lived on in him, and had at least six more children at Hempnall while William ran the inn.",
-    "She was buried at Saxlingham in May 1798, when her daughter Mary was ten."
+    "She was buried at Saxlingham in May 1798, when her daughter Mary was ten.",
+    "Her own baptism may be lost. Newton Flotman had no register from 1759 to 1763, and a curate later filled the gap by asking people what they remembered."
    ],
    "life": [
     {
@@ -8298,11 +8605,12 @@
   "118": {
    "id": "118",
    "name": "Nelson Bultitude",
-   "dates": "1803 – 1831?",
+   "dates": "1803 – Feb 1831",
    "status": "Possible",
    "facts": [],
    "src": [
-    "272"
+    "272",
+    "338"
    ],
    "partner": "119",
    "parents": [
@@ -8325,11 +8633,12 @@
    "job": "Labourer, according to his daughter’s marriage entry.",
    "vitals": {
     "Baptised": "10 July 1803, Ashby St Mary, Norfolk",
-    "Work": "Labourer, according to his daughter"
+    "Work": "Labourer, according to his daughter",
+    "Buried": "27 February 1831, East Dereham, aged 27"
    },
    "story": [
     "Maria Brewer named her father as Nelson Bullitude when she married in 1848. It is a very unusual name, and only one has been found in the Norfolk registers: Nelson Baltitude, baptised at Ashby St Mary in 1803, a few miles from the workhouse where Maria was born.",
-    "He would have been 24 at the time. A man of the name was buried at East Dereham in February 1831, but that is not proved to be him."
+    "He would have been 24 at the time. He was buried at East Dereham in February 1831, a labourer aged 27. His age and trade both fit, so this is almost certainly the same man. Only Maria’s word makes him her father."
    ],
    "life": [
     {
@@ -8337,6 +8646,13 @@
      "what": "Baptised at Ashby St Mary.",
      "src": [
       272
+     ]
+    },
+    {
+     "when": "1831",
+     "what": "Buried at East Dereham, aged 27.",
+     "src": [
+      338
      ]
     }
    ]
@@ -8562,7 +8878,8 @@
    "src": [
     "284",
     "285",
-    "307"
+    "307",
+    "333"
    ],
    "partner": "76",
    "parents": [],
@@ -8581,9 +8898,16 @@
     "Home": "Sutton, Suffolk"
    },
    "story": [
-    "Sarah seems to have been married before, to a man called Turner. In 1841 three Turner boys were living with her, John Man and the baby George. Ten years later George, 11, was with the eldest, Edgar Turner, who called him his brother."
+    "Sarah seems to have been married before, to a man called Turner. She was probably born Sarah Saunders: a Sarah Saunders married Zechariah Turner at Sutton in 1822. In 1841 three Turner boys were living with her, John Man and the baby George. Ten years later George, 11, was with the eldest, Edgar Turner, who called him his brother."
    ],
    "life": [
+    {
+     "when": "1822",
+     "what": "Probably married Zechariah Turner at Sutton.",
+     "src": [
+      333
+     ]
+    },
     {
      "when": "1838",
      "what": "Probably the couple in court, after Sarah charged John with a breach of the peace.",
@@ -8614,7 +8938,8 @@
    "status": "Possible",
    "facts": [],
    "src": [
-    "288"
+    "288",
+    "324"
    ],
    "partner": "105",
    "parents": [],
@@ -8630,10 +8955,10 @@
    "job": "Brewer at Rickmansworth, 1851.",
    "vitals": {
     "Born": "About 1802, Rickmansworth, Hertfordshire",
-    "Work": "Brewer"
+    "Work": "Brewery worker"
    },
    "story": [
-    "Thomas was a brewer at Rickmansworth. In 1851 he was 49 and had a son, Samuel, 17, at home. That Samuel’s age and birthplace match the man who married Sophia Gibbard, though no record yet joins the two directly."
+    "Thomas worked in the brewing trade at Rickmansworth. The 1851 census says brewer; ten years later he is a brewer’s labourer in the High Street. In 1851 he was 49 and had a son, Samuel, 17, at home. That Samuel’s age and birthplace match the man who married Sophia Gibbard, though no record yet joins the two directly."
    ],
    "life": [
     {
@@ -8642,17 +8967,26 @@
      "src": [
       288
      ]
+    },
+    {
+     "when": "1861",
+     "what": "Brewer’s labourer, High Street, Rickmansworth, aged 57.",
+     "src": [
+      324
+     ]
     }
    ]
   },
   "105": {
    "id": "105",
    "name": "Sarah Smith",
-   "dates": "Named in 1851",
+   "dates": "c. 1805 – after 1861",
    "status": "Possible",
    "facts": [],
    "src": [
-    "288"
+    "288",
+    "324",
+    "325"
    ],
    "partner": "104",
    "parents": [],
@@ -8667,17 +9001,32 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Rickmansworth, Hertfordshire"
+    "Home": "Rickmansworth, Hertfordshire",
+    "Born": "About 1805, Kings Langley, Hertfordshire"
    },
    "story": [
-    "Sarah was the wife of Thomas Smith the brewer in 1851. Her maiden name has not been found."
+    "Sarah was the wife of Thomas Smith of Rickmansworth and came from Kings Langley, a few miles away. She may have been Sarah Bean: a Thomas Smith and Sarah Bean had banns read at Bushey in September 1823. Nothing yet ties that couple to Rickmansworth."
    ],
    "life": [
+    {
+     "when": "1823",
+     "what": "Possibly the bride in banns read at Bushey.",
+     "src": [
+      325
+     ]
+    },
     {
      "when": "1851",
      "what": "At Rickmansworth with Thomas and Samuel.",
      "src": [
       288
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "At Rickmansworth, aged 56.",
+     "src": [
+      324
      ]
     }
    ]
@@ -8777,7 +9126,8 @@
    "facts": [],
    "src": [
     "294",
-    "295"
+    "295",
+    "341"
    ],
    "partner": "511",
    "parents": [
@@ -8799,7 +9149,7 @@
    },
    "job": "Agricultural labourer at Booton, 1851.",
    "vitals": {
-    "Born": "About 1783, Salle, Norfolk",
+    "Born": "Baptised 25 May 1783, Salle, Norfolk",
     "Married": "21 February 1809, Salle",
     "Work": "Agricultural labourer"
    },
@@ -8807,6 +9157,13 @@
     "Edward was a farm labourer from Salle who settled at Booton. By 1851 he was 67 and listed as a pauper, meaning the parish was helping to keep him, with his wife Barbara and their unmarried daughter Elizabeth."
    ],
    "life": [
+    {
+     "when": "1783",
+     "what": "Baptised at Salle on 25 May.",
+     "src": [
+      341
+     ]
+    },
     {
      "when": "1809",
      "what": "Married Barbara Fuller at Salle.",
@@ -8826,17 +9183,25 @@
   "511": {
    "id": "511",
    "name": "Barbara Fuller",
-   "dates": "c. 1785 – after 1851",
+   "dates": "June 1784 – after 1851",
    "status": "Likely",
    "facts": [],
    "src": [
     "294",
-    "295"
+    "295",
+    "342"
    ],
    "partner": "510",
-   "parents": [],
+   "parents": [
+    "1022",
+    "1023"
+   ],
    "gen": 9,
    "links": {
+    "Parent links": [
+     "1022",
+     "1023"
+    ],
     "Partner link": [
      "510"
     ],
@@ -8846,13 +9211,20 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1785, Sharrington, Norfolk",
+    "Born": "Baptised 27 June 1784, Sharrington, Norfolk",
     "Married": "21 February 1809, Salle"
    },
    "story": [
-    "Barbara came from Sharrington, near Holt, and married Edward Vout at Salle in 1809. In 1851 they had been married for 42 years."
+    "Barbara was the daughter of Thomas and Elizabeth Fuller of Sharrington, near Holt. She married Edward Vout at Salle in 1809. In 1851 they had been married for 42 years."
    ],
    "life": [
+    {
+     "when": "1784",
+     "what": "Baptised at Sharrington.",
+     "src": [
+      342
+     ]
+    },
     {
      "when": "1809",
      "what": "Married Edward Vout at Salle.",
@@ -8873,10 +9245,11 @@
    "id": "1020",
    "name": "William Vout",
    "dates": "Named in 1783",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [],
    "src": [
-    "296"
+    "296",
+    "341"
    ],
    "partner": "1021",
    "parents": [],
@@ -8891,17 +9264,17 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Norfolk"
+    "Home": "Salle, Norfolk"
    },
    "story": [
-    "William is named as the father at an Edward Vout’s baptism in 1783. The year fits our Edward, but the index does not show the parish."
+    "William had his son Edward baptised at Salle on 25 May 1783. It is the village Edward later gave as his birthplace, and the entry has been read in the parish’s own copy of the register."
    ],
    "life": [
     {
      "when": "1783",
-     "what": "Son Edward baptised.",
+     "what": "Son Edward baptised at Salle on 25 May.",
      "src": [
-      296
+      341
      ]
     }
    ]
@@ -8910,10 +9283,11 @@
    "id": "1021",
    "name": "Mary Vout",
    "dates": "Named in 1783",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [],
    "src": [
-    "296"
+    "296",
+    "341"
    ],
    "partner": "1020",
    "parents": [],
@@ -8928,17 +9302,17 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Norfolk"
+    "Home": "Salle, Norfolk"
    },
    "story": [
-    "Mary is named as Edward Vout’s mother at a Norfolk baptism in 1783. Her maiden name is not known."
+    "Mary is named as Edward’s mother at his baptism at Salle in May 1783. Her maiden name is not known."
    ],
    "life": [
     {
      "when": "1783",
-     "what": "Son Edward baptised.",
+     "what": "Son Edward baptised at Salle on 25 May.",
      "src": [
-      296
+      341
      ]
     }
    ]
@@ -8968,7 +9342,7 @@
     "Home": "Reepham, Norfolk"
    },
    "story": [
-    "Henry’s daughter Mary was baptised at Reepham in February 1805. When she married under age in 1823 he had to give his consent, and he made his mark in the register as a witness.",
+    "Henry’s daughter Mary was baptised at Reepham in February 1805. When she married under age in 1823 he had to give his consent, and he made his mark in the register as a witness. Her mother had named a son Henry Rudd two years before that, when she was still single.",
     "The Rudds of Reepham were numerous, and no link has been found between Henry and William Rudd, the Hackford hairdresser who is also in this tree."
    ],
    "life": [
@@ -8984,16 +9358,23 @@
   "507": {
    "id": "507",
    "name": "Mary Frost",
-   "dates": "Named in 1805",
+   "dates": "Named 1803 to 1811",
    "status": "Likely",
    "facts": [],
    "src": [
-    "297"
+    "297",
+    "344",
+    "351"
    ],
    "partner": "506",
-   "parents": [],
+   "parents": [
+    "1015"
+   ],
    "gen": 9,
    "links": {
+    "Parent links": [
+     "1015"
+    ],
     "Partner link": [
      "506"
     ],
@@ -9006,14 +9387,29 @@
     "Home": "Reepham, Norfolk"
    },
    "story": [
-    "The Reepham clergyman had the useful habit of writing down mothers’ maiden names. His entry for Henry Rudd’s baby in February 1805 calls the mother Mary, “late Frost”."
+    "The Reepham clergyman had the useful habit of writing down mothers’ maiden names. His entry for Henry Rudd’s baby in February 1805 calls the mother Mary, “late Frost”.",
+    "Mary already had a son. In April 1803 she was unmarried when he was baptised, and she called him Henry Rudd."
    ],
    "life": [
+    {
+     "when": "1803",
+     "what": "Son Henry Rudd Frost baptised at Reepham.",
+     "src": [
+      344
+     ]
+    },
     {
      "when": "1805",
      "what": "Daughter Mary baptised at Reepham.",
      "src": [
       297
+     ]
+    },
+    {
+     "when": "1811",
+     "what": "Daughter Susan baptised at Reepham.",
+     "src": [
+      351
      ]
     }
    ]
@@ -9022,7 +9418,7 @@
    "id": "240",
    "name": "John Chapman",
    "dates": "Named in 1806",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [],
    "src": [
     "300"
@@ -9059,7 +9455,7 @@
    "id": "241",
    "name": "Maria Gipson",
    "dates": "Named in 1806",
-   "status": "Possible",
+   "status": "Likely",
    "facts": [],
    "src": [
     "300"
@@ -9080,7 +9476,7 @@
     "Home": "West Acre, Norfolk"
    },
    "story": [
-    "Maria’s maiden name is given at Henry’s baptism in 1806. The link to the tailor rests on his age and his birthplace in the census."
+    "The clergyman at West Acre wrote down Maria’s maiden name when Henry was baptised in 1806. Henry’s age and birthplace in the censuses fit that baby, and no burial of him as a child has been found."
    ],
    "life": [
     {
@@ -9095,11 +9491,12 @@
   "242": {
    "id": "242",
    "name": "William Hudson",
-   "dates": "Named in 1812",
-   "status": "Possible",
+   "dates": "m. 1810",
+   "status": "Likely",
    "facts": [],
    "src": [
-    "301"
+    "301",
+    "352"
    ],
    "partner": "243",
    "parents": [],
@@ -9114,12 +9511,20 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Reepham, Norfolk"
+    "Home": "Reepham, Norfolk",
+    "Married": "7 January 1810, Reepham"
    },
    "story": [
     "William is named as the father of Anne, baptised at Reepham in May 1812. She is the only Ann Hudson of the right age found there. A William Hudson was living with Ann and Henry Chapman in 1841."
    ],
    "life": [
+    {
+     "when": "1810",
+     "what": "Married at Reepham.",
+     "src": [
+      352
+     ]
+    },
     {
      "when": "1812",
      "what": "Anne baptised at Reepham.",
@@ -9132,16 +9537,25 @@
   "243": {
    "id": "243",
    "name": "Mary Rudd",
-   "dates": "Named in 1812",
-   "status": "Possible",
+   "dates": "1791 – after 1812",
+   "status": "Likely",
    "facts": [],
    "src": [
-    "301"
+    "301",
+    "347",
+    "352"
    ],
    "partner": "242",
-   "parents": [],
+   "parents": [
+    "486",
+    "487"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "486",
+     "487"
+    ],
     "Partner link": [
      "242"
     ],
@@ -9151,12 +9565,28 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Reepham, Norfolk"
+    "Home": "Reepham, Norfolk",
+    "Born": "Baptised 1 September 1791, Reepham",
+    "Married": "7 January 1810, Reepham"
    },
    "story": [
-    "This Mary Rudd is named at Anne Hudson’s baptism in 1812. She cannot be the Mary Rudd who married Benjamin Coe, who was then seven. The surname was common around Reepham."
+    "Mary was the daughter of James Rudd and Mary Dewing. She married William Hudson at 18 and gave their daughter Anne her own mother’s surname, Dewing, as a middle name. She is not the Mary Rudd who married Benjamin Coe, who was only seven when Anne was born."
    ],
    "life": [
+    {
+     "when": "1791",
+     "what": "Baptised at Reepham.",
+     "src": [
+      347
+     ]
+    },
+    {
+     "when": "1810",
+     "what": "Married at Reepham.",
+     "src": [
+      352
+     ]
+    },
     {
      "when": "1812",
      "what": "Anne baptised at Reepham.",
@@ -9169,12 +9599,14 @@
   "186": {
    "id": "186",
    "name": "James Baxter",
-   "dates": "m. 1822",
+   "dates": "c. 1800 – Jan 1874",
    "status": "Possible",
    "facts": [],
    "src": [
     "302",
-    "303"
+    "303",
+    "354",
+    "355"
    ],
    "partner": "187",
    "parents": [],
@@ -9187,19 +9619,21 @@
      "93"
     ]
    },
-   "job": "Unknown.",
+   "job": "Labourer, recorded in 1824.",
    "vitals": {
-    "Married": "Probably 1822, Norwich St Augustine",
-    "Home": "Yaxham, then Runhall, Norfolk"
+    "Married": "11 June 1822, Whinburgh, Norfolk",
+    "Home": "Whinburgh, Yaxham and Runhall, Norfolk",
+    "Buried": "15 January 1874, Whinburgh, aged 74",
+    "Work": "Labourer"
    },
    "story": [
-    "James and his wife Hannah had a daughter Eliza baptised at Yaxham in 1824. Eliza the housekeeper was 36 in 1861 and said she was born at Runhall, the next village, so this family fits her much better than the Dereham bricklayer previously shown here.",
-    "It is a good match on age and place, not yet a proof."
+    "James was a labourer. He married Hannah Howard at Whinburgh in June 1822, and their daughter Eliza was baptised at Yaxham, the next village, in 1824. Eliza the housekeeper was 36 in 1861 and said she was born at Runhall, close by, so this family fits her well.",
+    "It is a good match on age and place, not yet a proof. He could not write and made his mark at the wedding."
    ],
    "life": [
     {
      "when": "1822",
-     "what": "Probably married Hannah Howard in Norwich.",
+     "what": "Married at Whinburgh on 11 June.",
      "src": [
       303
      ]
@@ -9208,7 +9642,14 @@
      "when": "1824",
      "what": "Daughter Eliza baptised at Yaxham.",
      "src": [
-      302
+      354
+     ]
+    },
+    {
+     "when": "1874",
+     "what": "Buried at Whinburgh, aged 74.",
+     "src": [
+      355
      ]
     }
    ]
@@ -9216,12 +9657,15 @@
   "187": {
    "id": "187",
    "name": "Hannah Howard",
-   "dates": "m. 1822",
+   "dates": "c. 1800 – Oct 1866",
    "status": "Possible",
    "facts": [],
    "src": [
     "302",
-    "303"
+    "303",
+    "354",
+    "353",
+    "356"
    ],
    "partner": "186",
    "parents": [],
@@ -9236,24 +9680,40 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Married": "Probably 1822, Norwich St Augustine"
+    "Married": "11 June 1822, Whinburgh, Norfolk",
+    "Buried": "21 October 1866, Whinburgh",
+    "Home": "Whinburgh, Yaxham and Runhall, Norfolk"
    },
    "story": [
-    "A Hannah Howard married James Baxter in Norwich in 1822, two years before James and Hannah Baxter had Eliza baptised at Yaxham. Nothing links her to the Thomas Howard on this same side of the tree."
+    "Hannah had a son, William Baxter, baptised at Whinburgh in March 1822, eleven weeks before she married James Baxter in the same church. She signed her name in the register; he made a mark. Nothing links her to the Thomas Howard on this same side of the tree."
    ],
    "life": [
     {
      "when": "1822",
-     "what": "Probably married James Baxter in Norwich.",
+     "what": "Married at Whinburgh on 11 June.",
      "src": [
       303
+     ]
+    },
+    {
+     "when": "1822",
+     "what": "Son William baptised at Whinburgh on 24 March.",
+     "src": [
+      353
      ]
     },
     {
      "when": "1824",
      "what": "Daughter Eliza baptised at Yaxham.",
      "src": [
-      302
+      354
+     ]
+    },
+    {
+     "when": "1866",
+     "what": "Buried at Whinburgh.",
+     "src": [
+      356
      ]
     }
    ]
@@ -9267,7 +9727,8 @@
    "src": [
     "304",
     "305",
-    "306"
+    "306",
+    "357"
    ],
    "partner": "45",
    "parents": [],
@@ -9280,13 +9741,13 @@
      "22"
     ]
    },
-   "job": "Unknown.",
+   "job": "Farm labourer at Dilham, 1881.",
    "vitals": {
     "Born": "About 1860, Bramerton, Norfolk",
     "Married": "13 April 1879, Surlingham, Norfolk"
    },
    "story": [
-    "Richard was brought up in his grandfather Samuel Hayes’s house; he was there aged one in 1861. He married Pamela Bullmore at Surlingham in 1879, and they went north for a while, because their son Robert was born at Wigan. By 1901 they were at East Dereham.",
+    "Richard was brought up in his grandfather Samuel Hayes’s house; he was there aged one in 1861. He married Pamela Bullmore at Surlingham in 1879 and was a farm labourer in her village, Dilham, in 1881. Then they went north for a while, because their son Robert was born at Wigan. By 1901 they were at East Dereham.",
     "He was certainly Robert’s father. His place in the tree still depends on whether Robert was Winifred’s father."
    ],
    "life": [
@@ -9305,6 +9766,13 @@
      ]
     },
     {
+     "when": "1881",
+     "what": "Farm labourer at Dilham, aged 21.",
+     "src": [
+      357
+     ]
+    },
+    {
      "when": "1901",
      "what": "At East Dereham with Robert, 16.",
      "src": [
@@ -9316,16 +9784,25 @@
   "45": {
    "id": "45",
    "name": "Pamela Elizabeth Bullmore",
-   "dates": "m. 1879",
+   "dates": "c. 1860 · Dilham",
    "status": "Possible",
    "facts": [],
    "src": [
-    "305"
+    "305",
+    "358",
+    "357"
    ],
    "partner": "44",
-   "parents": [],
+   "parents": [
+    "90",
+    "91"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "90",
+     "91"
+    ],
     "Partner link": [
      "44"
     ],
@@ -9335,17 +9812,1106 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Married": "13 April 1879, Surlingham, Norfolk"
+    "Married": "13 April 1879, Surlingham, Norfolk",
+    "Born": "About 1860, Dilham, Norfolk"
    },
    "story": [
-    "Pamela married Richard Hayes at Surlingham in April 1879. Clerks struggled with her name: the marriage index has Pamlea."
+    "Pamela was probably the daughter of William Bullimore, a gardener at Dilham. She married Richard Hayes at Surlingham in April 1879, and two years later they were living in her home village with a baby son. Clerks struggled with her name: she is Pamlea, Pamlay and Pamley in different records."
    ],
    "life": [
+    {
+     "when": "1871",
+     "what": "Aged 11, at Dilham.",
+     "src": [
+      358
+     ]
+    },
     {
      "when": "1879",
      "what": "Married Richard Hayes at Surlingham.",
      "src": [
       305
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "At Dilham with Richard and Samuel, 1.",
+     "src": [
+      357
+     ]
+    }
+   ]
+  },
+  "440": {
+   "id": "440",
+   "name": "John Christopher Schild",
+   "dates": "1768 – 1847?",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "309",
+    "310",
+    "311",
+    "312"
+   ],
+   "partner": "441",
+   "parents": [
+    "880",
+    "881"
+   ],
+   "gen": 9,
+   "links": {
+    "Parent links": [
+     "880",
+     "881"
+    ],
+    "Partner link": [
+     "441"
+    ],
+    "Child links": [
+     "220"
+    ]
+   },
+   "job": "Probably a tailor in Greek Street, Soho.",
+   "vitals": {
+    "Born": "19 July 1768, Frankfurt am Main",
+    "Married": "17 April 1796, St Martin in the Fields, Westminster",
+    "Home": "Greek Street, Soho",
+    "Died": "Probably 1847, Southwark"
+   },
+   "story": [
+    "John Christopher was very probably born Johann Christoph, in Frankfurt am Main. The city’s Evangelical registers have a boy of that name in July 1768, son of Johann Conrad Schild and Sara Fischer. By 1796 a John Christopf Schild was in London, marrying Charlotte Brooks.",
+    "No record seen says outright that they are the same man. The case rests on the family. He called one son John Conrad and one daughter Sarah Fisher, which are the names of the Frankfurt parents, and the handwritten family chart has the same couple.",
+    "He or his son was the J. C. Schild, tailor of Greek Street, who was declared bankrupt in 1836. Charlotte died the next spring."
+   ],
+   "life": [
+    {
+     "when": "1768",
+     "what": "Baptised in Frankfurt am Main, very probably him.",
+     "src": [
+      309
+     ]
+    },
+    {
+     "when": "1796",
+     "what": "Married Charlotte Brooks at St Martin in the Fields.",
+     "src": [
+      310
+     ]
+    },
+    {
+     "when": "1803",
+     "what": "Son John Conrad baptised.",
+     "src": [
+      311
+     ]
+    },
+    {
+     "when": "1847",
+     "what": "A John Christopher Schild’s death was registered in Southwark.",
+     "src": [
+      312
+     ]
+    }
+   ]
+  },
+  "441": {
+   "id": "441",
+   "name": "Charlotte Brooks",
+   "dates": "c. 1770 – Mar 1837",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "310",
+    "311",
+    "207"
+   ],
+   "partner": "440",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "440"
+    ],
+    "Child links": [
+     "220"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1770",
+    "Married": "17 April 1796, St Martin in the Fields, Westminster",
+    "Home": "Greek Street, Soho",
+    "Died": "March 1837, aged 67"
+   },
+   "story": [
+    "Charlotte Brooks is written on the family chart with the birth year 1770, but nobody could tell where she belonged. Her marriage to John Christopf Schild in 1796 settles it: she was John Conrad’s mother.",
+    "She lost a daughter, Sarah Fisher Schild, at 24. She died in March 1837, six months after the family tailoring business failed."
+   ],
+   "life": [
+    {
+     "when": "1796",
+     "what": "Married John Christopf Schild.",
+     "src": [
+      310
+     ]
+    },
+    {
+     "when": "1803",
+     "what": "Son John Conrad baptised.",
+     "src": [
+      311
+     ]
+    },
+    {
+     "when": "1837",
+     "what": "Died, aged 67.",
+     "src": [
+      207
+     ]
+    }
+   ]
+  },
+  "880": {
+   "id": "880",
+   "name": "Johann Conrad Schild",
+   "dates": "b. 1735, according to the family chart",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "309"
+   ],
+   "partner": "881",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "881"
+    ],
+    "Child links": [
+     "440"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "1735, according to the family chart",
+    "Married": "1763, according to the family chart",
+    "Home": "Frankfurt am Main, Germany",
+    "Died": "1785, according to the family chart"
+   },
+   "story": [
+    "The family chart has a Johann Schild, born 1735, who married a Sarah Fisher in 1763. For a long time he could not be placed. Frankfurt’s church registers have the couple: Johann Conrad Schild and Sara Fischer, who were having children baptised from 1765 onwards.",
+    "Whoever wrote the chart knew names that were sitting in a German register. The birth, marriage and death years come only from the chart."
+   ],
+   "life": [
+    {
+     "when": "1768",
+     "what": "Son Johann Christoph baptised in Frankfurt am Main.",
+     "src": [
+      309
+     ]
+    }
+   ]
+  },
+  "881": {
+   "id": "881",
+   "name": "Sara Fischer",
+   "dates": "b. 1739, according to the family chart",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "309"
+   ],
+   "partner": "880",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "880"
+    ],
+    "Child links": [
+     "440"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "1739, according to the family chart",
+    "Married": "1763, according to the family chart",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "The chart calls her Sarah Fisher, the English form of her name. In the Frankfurt registers she is Sara, and Fischerin. A granddaughter born in London was christened Sarah Fisher Schild after her."
+   ],
+   "life": [
+    {
+     "when": "1768",
+     "what": "Son Johann Christoph baptised in Frankfurt am Main.",
+     "src": [
+      309
+     ]
+    }
+   ]
+  },
+  "442": {
+   "id": "442",
+   "name": "John Paddy",
+   "dates": "c. 1775 – Mar 1843",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "315",
+    "316"
+   ],
+   "partner": "443",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "443"
+    ],
+    "Child links": [
+     "221"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1775",
+    "Home": "Farnborough, Kent",
+    "Buried": "12 March 1843, Farnborough, aged 68"
+   },
+   "story": [
+    "John lived at Farnborough in Kent and had Mary baptised there in 1801. A John Paddy, either he or his son, was a witness when she married John Conrad Schild in 1825."
+   ],
+   "life": [
+    {
+     "when": "1801",
+     "what": "Daughter Mary baptised at Farnborough.",
+     "src": [
+      315
+     ]
+    },
+    {
+     "when": "1843",
+     "what": "Buried at Farnborough, aged 68.",
+     "src": [
+      316
+     ]
+    }
+   ]
+  },
+  "443": {
+   "id": "443",
+   "name": "Mary Paddy",
+   "dates": "c. 1777 – Aug 1841",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "315",
+    "317"
+   ],
+   "partner": "442",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "442"
+    ],
+    "Child links": [
+     "221"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1777",
+    "Home": "Farnborough, Kent",
+    "Buried": "15 August 1841, Farnborough, aged 64"
+   },
+   "story": [
+    "Mary was the wife of John Paddy of Farnborough and the mother of the Mary who married into the Schild family. Her maiden name has not been found."
+   ],
+   "life": [
+    {
+     "when": "1801",
+     "what": "Daughter Mary baptised at Farnborough.",
+     "src": [
+      315
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "Buried at Farnborough, aged 64.",
+     "src": [
+      317
+     ]
+    }
+   ]
+  },
+  "108": {
+   "id": "108",
+   "name": "William Hawkes",
+   "dates": "c. 1815–21 – after 1881",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "318",
+    "319",
+    "320"
+   ],
+   "partner": "109",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "109"
+    ],
+    "Child links": [
+     "54"
+    ]
+   },
+   "job": "Carpenter, recorded in 1871 and 1881.",
+   "vitals": {
+    "Born": "Between about 1815 and 1821, Witham, Essex",
+    "Work": "Carpenter",
+    "Home": "Southampton, then Hammersmith"
+   },
+   "story": [
+    "William was a carpenter from Witham in Essex who moved about: a daughter was born at Shepherd’s Bush, William at Southampton and a younger son at Forest Gate. By 1871 he was in Hammersmith with a second wife, Catherine.",
+    "In 1881 he was a widower of 66, and his son’s family shared his house. He gave his age as 50 in 1871, so one of the two figures is well out."
+   ],
+   "life": [
+    {
+     "when": "1853",
+     "what": "Son William baptised at Southampton.",
+     "src": [
+      318
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Carpenter at Hammersmith.",
+     "src": [
+      319
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "A widower at Hammersmith, with his son’s family.",
+     "src": [
+      320
+     ]
+    }
+   ]
+  },
+  "109": {
+   "id": "109",
+   "name": "Charlotte Hawkes",
+   "dates": "Named in 1853",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "318"
+   ],
+   "partner": "108",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "108"
+    ],
+    "Child links": [
+     "54"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Southampton in 1853"
+   },
+   "story": [
+    "Charlotte is named as William’s mother at his baptism in Southampton. By 1871 his father had another wife, so she had probably died while her children were young. Her maiden name is not known."
+   ],
+   "life": [
+    {
+     "when": "1853",
+     "what": "Son William baptised at St Mary’s, Southampton.",
+     "src": [
+      318
+     ]
+    }
+   ]
+  },
+  "214": {
+   "id": "214",
+   "name": "Aaron Holliman",
+   "dates": "c. 1780 – after 1841",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "326"
+   ],
+   "partner": "215",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "215"
+    ],
+    "Child links": [
+     "107"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1780, Buckinghamshire",
+    "Home": "Chalfont St Giles"
+   },
+   "story": [
+    "In the summer of 1841 Aaron and his wife Jane, both about 60, had a baby in the house called Ann Gibbert. Ann Gibbard, born Holliman, had been buried that March, and her widower’s household does not include a baby Ann.",
+    "Grandparents taking in a motherless child is the likeliest explanation. No record says so, and another Ann Holliman, of Berkhamsted, was the right age."
+   ],
+   "life": [
+    {
+     "when": "1841",
+     "what": "At Chalfont St Giles with Jane and the baby Ann Gibbert.",
+     "src": [
+      326
+     ]
+    }
+   ]
+  },
+  "215": {
+   "id": "215",
+   "name": "Jane Holliman",
+   "dates": "c. 1780 – after 1841",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "326"
+   ],
+   "partner": "214",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "214"
+    ],
+    "Child links": [
+     "107"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1780",
+    "Home": "Chalfont St Giles"
+   },
+   "story": [
+    "Jane was Aaron Holliman’s wife. At about 60 she had a newborn in her care, probably her granddaughter. Her maiden name is not known."
+   ],
+   "life": [
+    {
+     "when": "1841",
+     "what": "At Chalfont St Giles with Aaron and the baby.",
+     "src": [
+      326
+     ]
+    }
+   ]
+  },
+  "156": {
+   "id": "156",
+   "name": "Warner Gooch",
+   "dates": "m. 1780",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "327",
+    "328"
+   ],
+   "partner": "157",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "157"
+    ],
+    "Child links": [
+     "78"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "12 October 1780, Woodbridge, Suffolk",
+    "Home": "Pettistree, Suffolk"
+   },
+   "story": [
+    "Warner Gooch married Bridget Crisp at Woodbridge in 1780. They settled at Pettistree, beside Wickham Market, and had children baptised there into the 1790s."
+   ],
+   "life": [
+    {
+     "when": "1780",
+     "what": "Married Bridget Crisp at Woodbridge.",
+     "src": [
+      328
+     ]
+    },
+    {
+     "when": "1791",
+     "what": "Son William baptised at Pettistree.",
+     "src": [
+      327
+     ]
+    }
+   ]
+  },
+  "157": {
+   "id": "157",
+   "name": "Bridget Crisp",
+   "dates": "c. 1754 – after 1791",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "327",
+    "328",
+    "330"
+   ],
+   "partner": "156",
+   "parents": [
+    "314",
+    "315"
+   ],
+   "gen": 8,
+   "links": {
+    "Parent links": [
+     "314",
+     "315"
+    ],
+    "Partner link": [
+     "156"
+    ],
+    "Child links": [
+     "78"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "Probably 1754, Woodbridge, Suffolk",
+    "Married": "12 October 1780, Woodbridge"
+   },
+   "story": [
+    "Bridget was married at Woodbridge, and is probably the Bridget Crispe baptised there in July 1754. The vicar of Pettistree recorded her maiden name when William was baptised."
+   ],
+   "life": [
+    {
+     "when": "1754",
+     "what": "Probably baptised at Woodbridge.",
+     "src": [
+      330
+     ]
+    },
+    {
+     "when": "1780",
+     "what": "Married Warner Gooch.",
+     "src": [
+      328
+     ]
+    },
+    {
+     "when": "1791",
+     "what": "Son William baptised at Pettistree.",
+     "src": [
+      327
+     ]
+    }
+   ]
+  },
+  "314": {
+   "id": "314",
+   "name": "John Crisp",
+   "dates": "Named in 1754",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "330"
+   ],
+   "partner": "315",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "315"
+    ],
+    "Child links": [
+     "157"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Woodbridge, Suffolk"
+   },
+   "story": [
+    "John is named as the father of Bridget Crispe, baptised at Woodbridge in 1754. She is the only girl of that name found in Suffolk at the right time, but no record ties her to the bride of 1780."
+   ],
+   "life": [
+    {
+     "when": "1754",
+     "what": "Daughter Bridget baptised at Woodbridge.",
+     "src": [
+      330
+     ]
+    }
+   ]
+  },
+  "315": {
+   "id": "315",
+   "name": "Bridget Crisp",
+   "dates": "Named in 1754",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "330"
+   ],
+   "partner": "314",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "314"
+    ],
+    "Child links": [
+     "157"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Woodbridge, Suffolk"
+   },
+   "story": [
+    "Bridget, wife of John, shared her first name with the daughter baptised at Woodbridge in 1754. Her maiden name is not given."
+   ],
+   "life": [
+    {
+     "when": "1754",
+     "what": "Daughter Bridget baptised at Woodbridge.",
+     "src": [
+      330
+     ]
+    }
+   ]
+  },
+  "452": {
+   "id": "452",
+   "name": "Robert Cockerill",
+   "dates": "m. Jan 1747",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "335",
+    "336"
+   ],
+   "partner": "453",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "453"
+    ],
+    "Child links": [
+     "226"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "14 January 1747, Saxlingham, Norfolk",
+    "Children": "Robert, Roger, William and John"
+   },
+   "story": [
+    "Robert Cockerill and Sarah Wasp were both single and both of Saxlingham when they married there in January 1747. They had four sons baptised in six years, and William, the third, became the innkeeper at Hempnall.",
+    "Two Robert Cockerills were buried at Saxlingham, in 1759 and 1760. The register gives no ages, so it is not clear whether either was him."
+   ],
+   "life": [
+    {
+     "when": "1747",
+     "what": "Married Sarah Wasp at Saxlingham.",
+     "src": [
+      336
+     ]
+    },
+    {
+     "when": "1751",
+     "what": "Son William baptised at Saxlingham.",
+     "src": [
+      335
+     ]
+    }
+   ]
+  },
+  "453": {
+   "id": "453",
+   "name": "Sarah Wasp",
+   "dates": "m. Jan 1747",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "335",
+    "336"
+   ],
+   "partner": "452",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "452"
+    ],
+    "Child links": [
+     "226"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "14 January 1747, Saxlingham, Norfolk"
+   },
+   "story": [
+    "Sarah Wasp married Robert Cockerill in January 1747. A Samuel Wasp had married at Saxlingham the summer before, so she probably had family in the village."
+   ],
+   "life": [
+    {
+     "when": "1747",
+     "what": "Married Robert Cockerill at Saxlingham.",
+     "src": [
+      336
+     ]
+    },
+    {
+     "when": "1751",
+     "what": "Son William baptised at Saxlingham.",
+     "src": [
+      335
+     ]
+    }
+   ]
+  },
+  "1022": {
+   "id": "1022",
+   "name": "Thomas Fuller",
+   "dates": "m. 1783 · Sharrington",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "342",
+    "343"
+   ],
+   "partner": "1023",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "1023"
+    ],
+    "Child links": [
+     "511"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "16 December 1783, Langham, Norfolk",
+    "Home": "Sharrington, Norfolk"
+   },
+   "story": [
+    "Thomas was a widower from Sharrington when he married Elizabeth Hudson, a widow, at Langham in December 1783. His first wife was probably the Alice Fuller buried at Sharrington that August. Barbara was baptised the following June."
+   ],
+   "life": [
+    {
+     "when": "1783",
+     "what": "Married Elizabeth Hudson at Langham.",
+     "src": [
+      343
+     ]
+    },
+    {
+     "when": "1784",
+     "what": "Daughter Barbara baptised at Sharrington.",
+     "src": [
+      342
+     ]
+    }
+   ]
+  },
+  "1023": {
+   "id": "1023",
+   "name": "Elizabeth Hudson",
+   "dates": "m. 1783 · Langham",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "342",
+    "343"
+   ],
+   "partner": "1022",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "1022"
+    ],
+    "Child links": [
+     "511"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "16 December 1783, Langham, Norfolk"
+   },
+   "story": [
+    "Elizabeth was a widow of Langham, so Hudson was the name of her earlier husband and her own surname is unknown. She married Thomas Fuller six months before Barbara was baptised, so she was already expecting."
+   ],
+   "life": [
+    {
+     "when": "1783",
+     "what": "Married Thomas Fuller at Langham.",
+     "src": [
+      343
+     ]
+    },
+    {
+     "when": "1784",
+     "what": "Daughter Barbara baptised at Sharrington.",
+     "src": [
+      342
+     ]
+    }
+   ]
+  },
+  "1015": {
+   "id": "1015",
+   "name": "Susanna Frost",
+   "dates": "Named in 1785",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "345"
+   ],
+   "partner": "",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Child links": [
+     "507"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Reepham, Norfolk"
+   },
+   "story": [
+    "Susanna had a daughter Mary baptised at Reepham in June 1785, and no father was named. It is the only Mary Frost baptism found in the town. That Mary would have been about 17 when Henry Rudd Frost was born, which is possible but not proved."
+   ],
+   "life": [
+    {
+     "when": "1785",
+     "what": "Daughter Mary baptised at Reepham.",
+     "src": [
+      345
+     ]
+    }
+   ]
+  },
+  "486": {
+   "id": "486",
+   "name": "James Rudd",
+   "dates": "c. 1758 – Feb 1853?",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "346",
+    "347",
+    "348",
+    "349"
+   ],
+   "partner": "487",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "487"
+    ],
+    "Child links": [
+     "243"
+    ]
+   },
+   "job": "Farm labourer, by then retired, 1851.",
+   "vitals": {
+    "Born": "About 1758, Whitwell, Norfolk",
+    "Married": "27 April 1778, Reepham",
+    "Work": "Farm labourer",
+    "Buried": "Probably 28 February 1853, Reepham"
+   },
+   "story": [
+    "James was born at Whitwell when George II was king, and he was still alive in the 1851 census, aged 93. By then he was a widower and a pauper, in a lodging house at Reepham, and the clerk noted that he had once been a farm labourer.",
+    "He married Mary Dewing in 1778. A James Rudd was buried at Reepham in February 1853, probably him, at about 95. No link has been found to the other Rudd families in this tree."
+   ],
+   "life": [
+    {
+     "when": "1778",
+     "what": "Married Mary Dewing at Reepham.",
+     "src": [
+      346
+     ]
+    },
+    {
+     "when": "1791",
+     "what": "Daughter Mary baptised at Reepham.",
+     "src": [
+      347
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "A pauper lodger at Reepham, aged 93.",
+     "src": [
+      348
+     ]
+    },
+    {
+     "when": "1853",
+     "what": "Probably buried at Reepham.",
+     "src": [
+      349
+     ]
+    }
+   ]
+  },
+  "487": {
+   "id": "487",
+   "name": "Mary Dewing",
+   "dates": "m. 1778 – Dec 1838?",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "346",
+    "347",
+    "350",
+    "351"
+   ],
+   "partner": "486",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "486"
+    ],
+    "Child links": [
+     "243"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "27 April 1778, Reepham, Norfolk",
+    "Buried": "Probably 2 December 1838, Reepham"
+   },
+   "story": [
+    "Mary married James Rudd in 1778, and a Mary, wife of James Rudd, was buried at Reepham 60 years later. Her surname is what identifies the family: her granddaughter was christened Anne Dewing Hudson."
+   ],
+   "life": [
+    {
+     "when": "1778",
+     "what": "Married James Rudd at Reepham.",
+     "src": [
+      346
+     ]
+    },
+    {
+     "when": "1791",
+     "what": "Daughter Mary baptised at Reepham.",
+     "src": [
+      347
+     ]
+    },
+    {
+     "when": "1812",
+     "what": "Granddaughter Anne Dewing Hudson baptised.",
+     "src": [
+      351
+     ]
+    },
+    {
+     "when": "1838",
+     "what": "Probably buried at Reepham.",
+     "src": [
+      350
+     ]
+    }
+   ]
+  },
+  "90": {
+   "id": "90",
+   "name": "William Bullimore",
+   "dates": "c. 1835 · Dilham",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "358"
+   ],
+   "partner": "91",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "91"
+    ],
+    "Child links": [
+     "45"
+    ]
+   },
+   "job": "Gardener at Dilham, 1871.",
+   "vitals": {
+    "Born": "About 1835, Dilham, Norfolk",
+    "Work": "Gardener"
+   },
+   "story": [
+    "William was a gardener at Dilham, near North Walsham. In 1871 he had seven children at home, among them Pamela, 11. She is the only girl of that name and age found in the county."
+   ],
+   "life": [
+    {
+     "when": "1871",
+     "what": "Gardener at Dilham, aged 36.",
+     "src": [
+      358
+     ]
+    }
+   ]
+  },
+  "91": {
+   "id": "91",
+   "name": "Mary Bullimore",
+   "dates": "c. 1837 · Honing",
+   "status": "Possible",
+   "facts": [],
+   "src": [
+    "358"
+   ],
+   "partner": "90",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "90"
+    ],
+    "Child links": [
+     "45"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1837, Honing, Norfolk"
+   },
+   "story": [
+    "Mary came from Honing, the village next to Dilham. In 1871 she had seven children between one and 13. She may be the Marianne Wiseman whom a William Bullimore married at Dilham in 1855."
+   ],
+   "life": [
+    {
+     "when": "1871",
+     "what": "At Dilham, aged 34.",
+     "src": [
+      358
      ]
     }
    ]
@@ -9654,12 +11220,67 @@
   "28 September 1806 · Henry, son of John Chapman and Maria Gipson · baptism, West Acre, Norfolk · FamilySearch N58W-LFS",
   "10 May 1812 · Anne Dewing, daughter of William Hudson and Mary Rudd · baptism, Reepham, Norfolk · FamilySearch N2TY-LXX",
   "1824 · Eliza Baxter, daughter of James and Hannah · baptism, Yaxham, Norfolk · FamilySearch J7XK-YP1",
-  "1822 · James Baxter and Hannah Howard · marriage, Norwich St Augustine · FamilySearch NXX8-ZYH",
+  "11 June 1822 · James Baxter and Hannah Howard, both of Whinburgh, by banns · marriage, Whinburgh, Norfolk, register copy read · FamilySearch 939F-RXS7-83",
   "1901 · Robert Hayes, 16, carter for builders, son of Richard · census, East Dereham · FamilySearch XSFR-SFC",
   "13 April 1879 · Richard Edward Tilney Hayes and Pamela Elizabeth Bullmore · marriage, Surlingham, Norfolk · FamilySearch N2P5-V35",
   "1861 · Richard Edward Hayes, 1, born Bramerton, grandson of Samuel Hayes · census, Henstead district, piece 1225 folio 93 · FamilySearch M7XT-ZHK",
   "17 March 1838 · John Mann of Sutton, labourer, charged by his wife Sarah · Suffolk Chronicle, page 3 · British Newspaper Archive preview",
-  "23 October 1869, 2 April 1870 and 14 April 1883 · Jeremiah Creasy of Framsden · Norwich Mercury, Framlingham Weekly News and Thetford & Watton Times · British Newspaper Archive previews"
+  "23 October 1869, 2 April 1870 and 14 April 1883 · Jeremiah Creasy of Framsden · Norwich Mercury, Framlingham Weekly News and Thetford & Watton Times · British Newspaper Archive previews",
+  "21 July 1768 · Johann Christoph, son of Johann Conrad Schild and Sara · baptism, Evangelical church, Frankfurt am Main; mother’s maiden name Fischer(in) in the companion entry · FamilySearch QP23-PRQZ",
+  "17 April 1796 · John Christopf Schild and Charlotte Brooks · marriage, St Martin in the Fields, Westminster · FamilySearch NJYJ-GVH",
+  "14 August 1803 · John Conrad, born 10 June, son of John Christopher Schild and Charlotte · baptism, St Martin in the Fields · FamilySearch NP9P-28R",
+  "1847 · John Christopher Schild · death registration, St George Southwark · FamilySearch 2JM1-79Z",
+  "19 March 1858 · John Conrad Schild, Milton Terrace, Wandsworth Road, effects under £300, executor John Paddy, baker · National Probate Calendar, 1858",
+  "24 March 1858 · John Conrad Schild, 54 · burial, Surrey · FamilySearch QGZR-8YXF",
+  "1 March 1801 · Mary, daughter of John and Mary Paddy · baptism, Farnborough, Kent · FamilySearch J97T-58W",
+  "12 March 1843 · John Paddy, 68 · burial, Farnborough, Kent · FamilySearch QJD2-M481",
+  "15 August 1841 · Mary Paddy, 64 · burial, Farnborough, Kent · FamilySearch QJD2-M4Z1",
+  "20 November 1853 · William, son of William and Charlotte Hawkes · baptism, St Mary’s, Southampton · FamilySearch QGQ2-54SK",
+  "1871 · William Hawkes, 18, baker, with his father William, 50, carpenter · census, Hammersmith · FamilySearch VBDS-KZB",
+  "1881 · W Hawkes, 66, carpenter, widower, with Emma, 25, and her daughter Emma, 3 · census, Hammersmith · FamilySearch Q273-78XL",
+  "1891 · William Hawkes, 37, baker, with Emma, 36, and Emma, 12 · census, Islington · FamilySearch Q7YK-PN2",
+  "16 May 1863 · Caroline Juliana Baxter, died 1856; granted to her father William Dacier Baxter, M.D., of Eastbourne Terrace, Hyde Park · National Probate Calendar, 1863",
+  "December 1838 · John Mann, Esq., aged 87, at Denmark Hill, Camberwell · Gentleman’s Magazine, 1839 · FamilySearch 3QHV-532B-59XC-H",
+  "1861 · Thomas Smith, 57, brewer’s labourer, and Sarah, 56, born Kings Langley · census, High Street, Rickmansworth · FamilySearch M7NB-Q8F",
+  "21 September 1823 · Thomas Smith and Sarah Bean · banns, Bushey, Hertfordshire · FamilySearch QL9P-1T4S",
+  "1841 · Aaron and Jane Holliman, both 60, with the baby Ann Gibbert · census, Chalfont St Giles, piece 46 folio 12 · FamilySearch M7QV-Y6M",
+  "1 July 1791 · William, born 29 June, son of Warner Gooch and Bridget Crisp · baptism, Pettistree, Suffolk · FamilySearch NB48-XLQ",
+  "12 October 1780 · Warner Gooch and Bridget Crisp · marriage, Woodbridge, Suffolk · FamilySearch NLML-F8Z",
+  "1861 · William Gouch, 70, born Pettistree, and Dinah, 63, born Tuddenham · census, Sutton, piece 1169 folio 85 · FamilySearch M78Y-Y7V",
+  "12 July 1754 · Bridget, daughter of John and Bridget Crispe · baptism, St Mary, Woodbridge · FamilySearch J7Q4-FBF",
+  "1861 · Mary Ann Gooch, 21, dairy maid · census, Sutton, piece 1169 folio 83 · FamilySearch M78Y-YHY",
+  "1881 · George Mann, 41, grocer and gardener, with Mary Ann and five children · census, Sutton, piece 1882 folio 78 · FamilySearch Q27D-T8M9",
+  "11 August 1822 · Zechariah Turner and Sarah Saunders · marriage, Sutton, Suffolk · FamilySearch N28J-DJ9",
+  "1872 · Charlotte Foster, born about 1805 · death registration, Woodbridge district · FamilySearch 2JL5-PKC",
+  "26 December 1751 · William, son of Robert and Sarah Cockerill · baptism, Saxlingham, register page read · FamilySearch S3HT-65C9-JWG",
+  "14 January 1746/7 · Robert Cockerill and Sarah Wasp, both of this parish · marriage, Saxlingham, register page read · FamilySearch S3HT-65C9-VWN",
+  "1759 to 1763 · note by the curate Samuel Cooper on the missing register · Newton Flotman, Norfolk · FamilySearch S3HY-DRPQ-XFD",
+  "27 February 1831 · Nelson Bultitude, labourer, 27 · burial, East Dereham, register page read · FamilySearch S3HY-XXF6-RH",
+  "20 October 1804 · Thomas Rogers Rudd of Surlingham and Ann Warnes of Kirby Bedon, both 21 or over · marriage licence, Norwich · FamilySearch S3HT-D1LQ-ZDC",
+  "7 August 1779 · Joseph Rudd and Elizabeth Rogers, both of Wymondham, both 21 or over · marriage licence, Norwich, page seen · FamilySearch S3HT-D4Z3-N45",
+  "25 May 1783 · Edward, son of William and Mary Vout · baptism, Salle, register copy read · FamilySearch 939F-RX3L-W",
+  "27 June 1784 · Barbara, daughter of Thomas and Elizabeth Fuller · baptism, Sharrington, Norfolk · FamilySearch N19Z-2BN",
+  "16 December 1783 · Thomas Fuller of Sharrington, widower, and Elizabeth Hudson, widow · marriage, Langham, Norfolk, register copy read · FamilySearch 939F-RXQF-M",
+  "13 April 1803 · Henry Rudd, son of Mary Frost · baptism, Reepham, register page read · FamilySearch S3HT-DR8X-8",
+  "24 June 1785 · Mary, daughter of Susanna Frost · baptism, Reepham, Norfolk · FamilySearch NT9N-2HM",
+  "27 April 1778 · James Rudd and Mary Dewing · marriage, Reepham, Norfolk · FamilySearch NF5B-4QN",
+  "1 September 1791 · Mary, daughter of James Rudd and Mary Dewing · baptism, Reepham, Norfolk · FamilySearch N2TY-G9F",
+  "1851 · James Rudd, 93, widower, pauper, once a farm labourer, born Whitwell · census, Reepham, piece 1810 folio 150 · FamilySearch SGXC-MDG",
+  "28 February 1853 · James Rudd · burial, Reepham · FamilySearch JDCX-6YC",
+  "2 December 1838 · Mary, wife of James Rudd · burial, Reepham · FamilySearch JDCX-661",
+  "10 May 1812 · Anne Dewing, born 6 May, daughter of William Hudson and Mary, late Rudd · baptism, Reepham, register page read; the facing page has Susan, daughter of Henry Rudd and Mary, late Frost, August 1811 · FamilySearch S3HT-DR81-W",
+  "7 January 1810 · William Hudson and Mary Rudd · marriage, Reepham · FamilySearch NF5B-CPP",
+  "24 March 1822 · William Baxter, son of Hannah Howard, single · baptism, Whinburgh, register copy read · FamilySearch 939F-RXS7-83",
+  "2 May 1824 · Eliza, daughter of James Baxter, labourer, and Hannah · baptism, Yaxham, register copy read · FamilySearch 939F-RDNK-C",
+  "15 January 1874 · James Baxter, 74 · burial, Whinburgh, register copy read · FamilySearch 939F-R6FW-L",
+  "21 October 1866 · Hannah Baxter · burial, Whinburgh, register copy read · FamilySearch 939F-RDJD-N",
+  "1881 · Richard Hayes, 21, farm labourer, Pamlay, 21, born Dilham, and Samuel, 1 · census, Dilham, Norfolk · FamilySearch Q278-SHKP",
+  "1871 · Pamela Bullimore, 11, daughter of William, gardener, and Mary · census, Dilham, Norfolk · FamilySearch VFVD-RP4",
+  "1851 · James and Jemima Barber with their granddaughter Harriett, 4, born Gressenhall · census, Swanton Morley, piece 1824 folio 383 · FamilySearch SGDK-2K2",
+  "18 to 25 December 1869 · Isabella Creasy of Framsden, assault case · Suffolk Chronicle, Woodbridge Reporter and Norwich Argus · British Newspaper Archive previews",
+  "8 and 15 January 1870 · James Eade, two months’ hard labour · Suffolk Mercury, page 5; Norwich Argus, page 3 · British Newspaper Archive previews",
+  "24 January 1871 · R. Howe and Isabella Creasy of Framsden · marriage, Cretingham · Suffolk Mercury, 11 February 1871, page 5 · British Newspaper Archive preview",
+  "1869 · Samuel Creasy, born about 1792 · death registration, Bosmere district · FamilySearch 2JRN-54Y"
  ],
  "S": {
   "F": [
@@ -10054,7 +11675,7 @@
   "8× great-grandparents",
   "9× great-grandparents"
  ],
- "intro": "Twelve generations under study and 118 people, each with a life story drawn from registers, censuses and newspapers. The oldest names, the Harrises of Swanton Morley, go back to the 1680s but depend on a link that is still unproved. In December 2026 the Creasy line was corrected: Frederick’s parents were George William Creasy and Jane Thurlow. Censuses confirmed it and took the line back to Samuel Creasy, a sawyer born about 1793.",
+ "intro": "Twelve generations under study and 166 people, each with a life story drawn from registers, censuses and newspapers. The oldest names, the Harrises of Swanton Morley, go back to the 1680s but depend on a link that is still unproved. The Schild line now reaches Frankfurt am Main, where church registers match a couple named on the family chart. In December 2026 the Creasy line was corrected: Frederick’s parents were George William Creasy and Jane Thurlow. Censuses confirmed it and took the line back to Samuel Creasy, a sawyer born about 1793.",
  "guide": "Family indicates a family-confirmed relationship. Census means a household supports that link. Likely and Possible mark inferences. Open marks an unidentified person. Earlier branches depend on the proposed great-grandparent links. Dates marked c. are approximate. Index districts identify registrations, not necessarily the exact event location. Stories use careful words on purpose: probably means the evidence points one way, and according to the family chart means that no record has been seen.",
  "notes": "The family supplied the birth dates and immediate family relationships. FamilySearch profiles are contributed trees. Census and burial links lead to transcriptions and may require a free account. Birth certificates for Raymond, Sheila and Beryl and the 1953 Bramble marriage certificate would test the most important gaps. No occupation or newspaper story is assigned solely from a shared name. December 2026 · The civil index was searched again at FreeBMD for Bramble, Page and Chapman, and the National Archives catalogue for Bramble service records. Gordon’s identity is now secure. The Sydney and Mabel link is weaker than before, and the Page and Chapman grandparents were still unidentified at that point. December 2026 · second review. The family supplied a framed Page and Chapman chart, a handwritten Bramble, Smith and Baxter chart, and a three page descendant tree of Samuel Creasy printed in August 2009. None carries an author or a source. Each testable claim was checked against the free index before being recorded here: the 1924 Hampstead marriage, the four Bramble births, the 1900 Chelsea marriage and the 1959 Acle death were all confirmed, and the charts’ 1882 and 1896 Norfolk marriages matched references this research had already found on its own. One error was found, Mabel’s death year. The Victorian and Georgian steps on both charts are recorded as Possible and remain unchecked, and the Baxter line contains a gap that the dates cannot support. Living descendants listed on the 2009 Creasy tree have deliberately not been added. December 2026 · third review. Newspapers, parish registers and directories were searched for every person who has died. Newspaper items were read as free search previews, not full pages, so verdicts and endings are often missing. Living people have only the details the family already supplied. The parents of Frederick James Creasy were corrected and 21 people set aside in set-aside.json.",
  "reg": "Registration year and quarter, event, district, volume and page. Q1 begins in January, Q2 in April, Q3 in July and Q4 in October. The last surname on a birth entry is the mother’s maiden name when available. Some FreeBMD entries have only one transcription.",
@@ -10074,11 +11695,32 @@
    "1776 1777"
   ],
   [
+   "14 Jan 1747",
+   "Saxlingham, Norfolk",
+   "Cockerill and Wasp",
+   "Robert Cockerill married Sarah Wasp. Their son William would keep the inn at Hempnall.",
+   "452 453 226"
+  ],
+  [
+   "21 July 1768",
+   "Frankfurt am Main, Germany",
+   "A tailor’s German beginnings",
+   "Johann Christoph Schild was baptised, very probably the John Christopher who later lived in Soho.",
+   "440 880 881"
+  ],
+  [
    "1775",
    "Newton Flotman, Norfolk",
    "A name the family lost",
    "Isaac Page married Alice Sayer. The family chart calls his wife Sarah Hopus, a surname that appears nowhere in Norfolk. Their son William’s baptism names his mother as Alice, and this is the only Isaac Page marriage in the county in those years.",
    "224 225"
+  ],
+  [
+   "27 Apr 1778",
+   "Reepham, Norfolk",
+   "Rudd and Dewing",
+   "James Rudd married Mary Dewing. He lived to be at least 93.",
+   "486 487"
   ],
   [
    "1779 · 29 Aug",
@@ -10088,11 +11730,25 @@
    "232 233 116"
   ],
   [
+   "12 Oct 1780",
+   "Woodbridge, Suffolk",
+   "Gooch and Crisp",
+   "Warner Gooch married Bridget Crisp, and they settled at Pettistree.",
+   "156 157"
+  ],
+  [
    "24 Dec 1793",
    "Swanton Morley",
    "Buried on Christmas Eve",
    "Solomon Harris, a labourer of 49, was buried as a pauper, nineteen months after his wife Elizabeth.",
    "766 767"
+  ],
+  [
+   "17 Apr 1796",
+   "Westminster, London",
+   "A German groom in London",
+   "John Christopf Schild married Charlotte Brooks at St Martin in the Fields.",
+   "440 441"
   ],
   [
    "1816 · 17 Apr",
@@ -10183,7 +11839,7 @@
    "Soho, London",
    "Tailors in trouble",
    "J. C. Schild and his partner, tailors of Greek Street, were declared bankrupt. It was either John Conrad or his father.",
-   "220"
+   "220 440"
   ],
   [
    "Mar 1841",
@@ -10240,6 +11896,13 @@
    "A surname decided by two names on a page",
    "Robert Chapman married Eliza Allen. The family’s framed chart calls her Allen and its handwritten draft calls her Parcey. The register page at Aylsham carries two names only, Robert Chapman and Eliza Allen, which settles it.",
    "60 61"
+  ],
+  [
+   "Jan 1870",
+   "Ipswich, Suffolk",
+   "Justice for Isabella",
+   "James Eade was jailed for assaulting Isabella Creasy, Mary Ann’s daughter.",
+   "67 135"
   ],
   [
    "1871",
@@ -11124,6 +12787,115 @@
    ]
   },
   {
+   "name": "Whinburgh",
+   "map": "n",
+   "lat": 52.6425,
+   "lon": 0.9661,
+   "match": [
+    "Whinburgh"
+   ]
+  },
+  {
+   "name": "Pettistree",
+   "map": "s",
+   "lat": 52.1455,
+   "lon": 1.3551,
+   "match": [
+    "Pettistree"
+   ]
+  },
+  {
+   "name": "Langham",
+   "map": "n",
+   "lat": 52.9278,
+   "lon": 0.9793,
+   "match": [
+    "Langham"
+   ]
+  },
+  {
+   "name": "Sharrington",
+   "map": "n",
+   "lat": 52.8897,
+   "lon": 1.0204,
+   "match": [
+    "Sharrington"
+   ]
+  },
+  {
+   "name": "Dilham",
+   "map": "n",
+   "lat": 52.7813,
+   "lon": 1.4555,
+   "match": [
+    "Dilham"
+   ]
+  },
+  {
+   "name": "Southampton",
+   "map": "w",
+   "lat": 50.9025,
+   "lon": -1.4041,
+   "match": [
+    "Southampton"
+   ]
+  },
+  {
+   "name": "Hammersmith",
+   "map": "e",
+   "lat": 51.492,
+   "lon": -0.2236,
+   "match": [
+    "Hammersmith"
+   ]
+  },
+  {
+   "name": "Islington",
+   "map": "e",
+   "lat": 51.5384,
+   "lon": -0.0999,
+   "match": [
+    "Islington"
+   ]
+  },
+  {
+   "name": "Cretingham",
+   "map": "s",
+   "lat": 52.1959,
+   "lon": 1.2586,
+   "match": [
+    "Cretingham"
+   ]
+  },
+  {
+   "name": "Frankfurt am Main",
+   "map": "",
+   "lat": 50.1106,
+   "lon": 8.6821,
+   "match": [
+    "Frankfurt am Main"
+   ]
+  },
+  {
+   "name": "Westminster",
+   "map": "e",
+   "lat": 51.5089,
+   "lon": -0.1267,
+   "match": [
+    "Westminster",
+    "St Martin in the Fields"
+   ]
+  },
+  {
+   "name": "Ipswich",
+   "map": "s",
+   "lat": 52.0567,
+   "lon": 1.1482,
+   "match": [
+    "Ipswich, "
+   ]
+  },
+  {
    "name": "Ashby St Mary",
    "map": "n",
    "lat": 52.567,
@@ -11366,7 +13138,7 @@
    {
     "kind": "Scandal",
     "title": "The family bankrupts",
-    "text": "Tailors named Schild went bankrupt in Greek Street, Soho, in 1836. It was either John Conrad or his father, who had the same name.",
+    "text": "Tailors named Schild went bankrupt in Greek Street, Soho, in 1836. It was either John Conrad or his father, who had the same initials.",
     "ids": [
      "220"
     ]
@@ -11448,6 +13220,51 @@
     "text": "In 1911 a London-born Sidney Bramble of seven was living with a road foreman’s family in Berkshire, with no parent in the house. He is probably Sydney, whose parents nobody has yet identified.",
     "ids": [
      "12"
+    ]
+   },
+   {
+    "kind": "Remarkable",
+    "title": "The name that came from Frankfurt",
+    "text": "The family chart had a Johann Schild who married a Sarah Fisher in 1763, and nobody could place them. They are in the church registers of Frankfurt am Main as Johann Conrad Schild and Sara Fischer. Their son became a Londoner and named a daughter Sarah Fisher.",
+    "ids": [
+     "880",
+     "881",
+     "440"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "Ninety-three, in a lodging house",
+    "text": "James Rudd had been a farm labourer and was married for some sixty years. The 1851 census finds him a widower and a pauper at Reepham, in a lodging house at 93.",
+    "ids": [
+     "486"
+    ]
+   },
+   {
+    "kind": "Remarkable",
+    "title": "Isabella went to court",
+    "text": "In 1869 Isabella Creasy of Framsden was assaulted by the father of her child. She prosecuted him, her widowed grandmother Maria gave evidence, and he got two months’ hard labour. A year later she married someone else, and that marriage lasted at least 40 years.",
+    "ids": [
+     "67",
+     "135"
+    ]
+   },
+   {
+    "kind": "Poignant",
+    "title": "The baby at the grandparents’ house",
+    "text": "Ann Gibbard was buried in March 1841. That summer her husband had the older children, and a newborn called Ann was with Aaron and Jane Holliman, both about 60. They were probably Ann’s parents.",
+    "ids": [
+     "107",
+     "214",
+     "215"
+    ]
+   },
+   {
+    "kind": "Oddities",
+    "title": "A register written from memory",
+    "text": "Newton Flotman had no parish register from 1759 to 1763. A curate later filled the gap by asking the villagers what they remembered, which may be why Phillis Halfnight’s baptism cannot be found.",
+    "ids": [
+     "227"
     ]
    }
   ],
@@ -11759,8 +13576,14 @@
   },
   {
    "name": "Schild and Bramble",
-   "title": "Around London, then north",
+   "title": "Frankfurt, London, then north",
    "stops": [
+    [
+     "Frankfurt am Main",
+     1768,
+     "440",
+     "Johann Christoph Schild is baptised, very probably John Conrad’s father."
+    ],
     [
      "Farnborough",
      1825,
@@ -11963,7 +13786,11 @@
    "Bramble and Smith",
    "A Suffolk wedding named",
    "Two Suffolk branches meet",
-   "Two marriages"
+   "Two marriages",
+   "Cockerill and Wasp",
+   "Rudd and Dewing",
+   "Gooch and Crisp",
+   "A German groom in London"
   ],
   "snow": [
    "A Christmas wedding"
@@ -11995,7 +13822,8 @@
    "The family moves east",
    "Twins, now confirmed",
    "Two grandmothers",
-   "Beryl Jean"
+   "Beryl Jean",
+   "A tailor’s German beginnings"
   ],
   "fire": [
    "Fire next door"
