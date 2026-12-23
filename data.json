@@ -49,7 +49,8 @@
       59
      ]
     }
-   ]
+   ],
+   "sex": "m"
   },
   "1T": {
    "id": "1T",
@@ -89,7 +90,8 @@
       59
      ]
     }
-   ]
+   ],
+   "sex": "m"
   },
   "2": {
    "id": "2",
@@ -371,7 +373,8 @@
       59
      ]
     }
-   ]
+   ],
+   "sex": "f"
   },
   "5": {
    "id": "5",
@@ -5647,7 +5650,8 @@
       52
      ]
     }
-   ]
+   ],
+   "sex": "f"
   },
   "6S": {
    "id": "6S",
@@ -5692,7 +5696,8 @@
       53
      ]
     }
-   ]
+   ],
+   "sex": "f"
   },
   "6D": {
    "id": "6D",
@@ -5721,7 +5726,8 @@
      "13"
     ]
    },
-   "job": "Unknown. The family charts record no occupations."
+   "job": "Unknown. The family charts record no occupations.",
+   "sex": "f"
   },
   "14R": {
    "id": "14R",
@@ -5766,7 +5772,8 @@
       46
      ]
     }
-   ]
+   ],
+   "sex": "f"
   },
   "58": {
    "id": "58",
@@ -11115,6 +11122,42 @@
    "match": [
     "Yaxham"
    ]
+  },
+  {
+   "name": "Ashby St Mary",
+   "map": "n",
+   "lat": 52.567,
+   "lon": 1.423,
+   "match": [
+    "Ashby St Mary"
+   ]
+  },
+  {
+   "name": "Haddiscoe",
+   "map": "n",
+   "lat": 52.514,
+   "lon": 1.5954,
+   "match": [
+    "Haddiscoe"
+   ]
+  },
+  {
+   "name": "Kensington",
+   "map": "e",
+   "lat": 51.501,
+   "lon": -0.193,
+   "match": [
+    "Kensington"
+   ]
+  },
+  {
+   "name": "Cornwallis, Nova Scotia",
+   "map": "",
+   "lat": 45.101,
+   "lon": -64.382,
+   "match": [
+    "Cornwallis"
+   ]
   }
  ],
  "fun": {
@@ -11895,5 +11938,72 @@
     ]
    ]
   }
- ]
+ ],
+ "moods": {
+  "wedding": [
+   "The oldest proposed marriage",
+   "A name the family lost",
+   "Where the name Rogers came from",
+   "Page and Cockerill",
+   "William and Dianna",
+   "The sawyer’s wedding",
+   "An unusual name, found",
+   "Schild and Paddy",
+   "A widower remarries",
+   "Married by banns, signed with a mark",
+   "Julius Caesar gets married",
+   "Page and Rust",
+   "A young groom",
+   "A surname decided by two names on a page",
+   "Rudd and Coe",
+   "Isaac Page marries Amelia Rudd",
+   "The postmaster’s only daughter",
+   "William Chapman marries Edith Rudd",
+   "Smith and Hawkes",
+   "Bramble and Smith",
+   "A Suffolk wedding named",
+   "Two Suffolk branches meet",
+   "Two marriages"
+  ],
+  "snow": [
+   "A Christmas wedding"
+  ],
+  "loss": [
+   "Buried on Christmas Eve",
+   "The innkeeper’s daughter",
+   "The doctor’s last address",
+   "The twins",
+   "Home for dinner",
+   "The Page couple’s deaths",
+   "Two burial records"
+  ],
+  "ruin": [
+   "Tailors in trouble",
+   "A farmer ruined"
+  ],
+  "birth": [
+   "Three christened together",
+   "The tailor’s children",
+   "William’s workhouse birth",
+   "George, son of Emily",
+   "Father and daughter baptised together",
+   "Rosetta Rudd Page",
+   "A Rudd mother",
+   "A second Rudd mother",
+   "A birthday that matches",
+   "Gordon at Andover",
+   "The family moves east",
+   "Twins, now confirmed",
+   "Two grandmothers",
+   "Beryl Jean"
+  ],
+  "fire": [
+   "Fire next door"
+  ],
+  "fight": [
+   "A fight on Timberhill",
+   "Trouble in the village",
+   "Neighbours at law"
+  ]
+ }
 }
