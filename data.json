@@ -47,7 +47,19 @@
     }
    ],
    "sex": "m",
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "2",
+      "3"
+     ],
+     "src": [
+      364
+     ],
+     "says": "Supplied by the family."
+    }
+   ]
   },
   "1T": {
    "id": "1T",
@@ -152,7 +164,20 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "4",
+      "5"
+     ],
+     "src": [
+      364,
+      2
+     ],
+     "says": "The family names both. The birth index gives his mother’s maiden name."
+    }
+   ]
   },
   "3": {
    "id": "3",
@@ -219,7 +244,20 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "6",
+      "7"
+     ],
+     "src": [
+      364,
+      1
+     ],
+     "says": "The family names both. The birth index gives her mother’s maiden name."
+    }
+   ]
   },
   "4": {
    "id": "4",
@@ -302,6 +340,19 @@
    ],
    "leads": [
     "No record of his work or cause of death has been found."
+   ],
+   "proof": [
+    {
+     "who": [
+      "8",
+      "9"
+     ],
+     "src": [
+      59,
+      5
+     ],
+     "says": "The 2009 family tree names both. The birth index gives his mother’s maiden name, Cage."
+    }
    ]
   },
   "4J": {
@@ -370,7 +421,8 @@
     "B",
     "3",
     "7",
-    "59"
+    "59",
+    "18"
    ],
    "partner": "4",
    "parents": [
@@ -415,7 +467,29 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "11"
+     ],
+     "src": [
+      7
+     ],
+     "says": "The birth index gives her mother’s maiden name, Brooker."
+    },
+    {
+     "who": [
+      "10"
+     ],
+     "src": [
+      7,
+      18
+     ],
+     "says": "The birth is registered as Howard. The only support for Thomas is his marriage to a Miss Brooker in the same city.",
+     "fits": true
+    }
+   ]
   },
   "6": {
    "id": "6",
@@ -510,6 +584,19 @@
    "leads": [
     "A Norwich group, the Ace of Clubs Dance Band, lists a Gordon Bramble among its guest singers. Nothing shows it was him.",
     "He and his mother died a day apart. No record found explains either death or connects them."
+   ],
+   "proof": [
+    {
+     "who": [
+      "12",
+      "13"
+     ],
+     "src": [
+      367,
+      8
+     ],
+     "says": "The family chart names both. The birth index gives his mother’s maiden name, Smith."
+    }
    ]
   },
   "7": {
@@ -573,6 +660,19 @@
    ],
    "leads": [
     "No other Page birth with the mother’s maiden name Chapman is in the Norfolk index from 1919 to 1933. Her birth certificate, which would name both parents, has not been bought."
+   ],
+   "proof": [
+    {
+     "who": [
+      "14",
+      "15"
+     ],
+     "src": [
+      365,
+      40
+     ],
+     "says": "The family chart names both. The birth index gives her mother’s maiden name, Chapman."
+    }
    ]
   },
   "8": {
@@ -688,6 +788,20 @@
    ],
    "leads": [
     "A different Frederick James Creasey, son of Lionel and Ada, was registered in the same district in early 1899. He is in both censuses, in other villages."
+   ],
+   "proof": [
+    {
+     "who": [
+      "16",
+      "17"
+     ],
+     "src": [
+      237,
+      238,
+      128
+     ],
+     "says": "The 1901 census has him with both, and the 1911 census with George. The birth index gives his mother’s maiden name, Thurlow."
+    }
    ]
   },
   "9": {
@@ -757,7 +871,19 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "18",
+      "19"
+     ],
+     "src": [
+      105
+     ],
+     "says": "The 1911 census has her at Sutton with both."
+    }
+   ]
   },
   "10": {
    "id": "10",
@@ -1031,6 +1157,18 @@
    ],
    "leads": [
     "The family chart gives her death as 1957. The death index says 1959."
+   ],
+   "proof": [
+    {
+     "who": [
+      "26",
+      "27"
+     ],
+     "src": [
+      120
+     ],
+     "says": "The 1911 census has her at seven with both."
+    }
    ]
   },
   "14": {
@@ -1056,7 +1194,8 @@
     "150",
     "365",
     "371",
-    "372"
+    "372",
+    "41"
    ],
    "partner": "15",
    "parents": [
@@ -1131,6 +1270,19 @@
    ],
    "leads": [
     "What he did in the First World War is not known."
+   ],
+   "proof": [
+    {
+     "who": [
+      "28",
+      "29"
+     ],
+     "src": [
+      78,
+      41
+     ],
+     "says": "His baptism names both. The birth index gives his mother’s maiden name, Rudd."
+    }
    ]
   },
   "15": {
@@ -1214,6 +1366,26 @@
    ],
    "leads": [
     "Two Chapman and Rudd couples married in the Aylsham district in the 1890s. The family chart, not the index, says her parents were William and Edith."
+   ],
+   "proof": [
+    {
+     "who": [
+      "30"
+     ],
+     "src": [
+      154
+     ],
+     "says": "Her baptism names William, a labourer."
+    },
+    {
+     "who": [
+      "31"
+     ],
+     "src": [
+      42
+     ],
+     "says": "The birth index gives her mother’s maiden name, Rudd."
+    }
    ]
   },
   "18": {
@@ -1272,7 +1444,19 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "36",
+      "37"
+     ],
+     "src": [
+      105
+     ],
+     "says": "The 1871 census has him with both."
+    }
+   ]
   },
   "19": {
    "id": "19",
@@ -1331,6 +1515,19 @@
    ],
    "leads": [
     "A contributed tree gives her birthday as 2 June 1874. No record of it has been seen."
+   ],
+   "proof": [
+    {
+     "who": [
+      "38",
+      "39"
+     ],
+     "src": [
+      106,
+      134
+     ],
+     "says": "The 1891 census has her with both. The wedding notice calls her George’s only daughter."
+    }
    ]
   },
   "36": {
@@ -1475,6 +1672,27 @@
    ],
    "leads": [
     "A Lucy Cage of Sutton, a widow of 81, died in Tattingstone Infirmary in December 1919 after a fall. She may be this Lucy, though the age is about two years too high."
+   ],
+   "proof": [
+    {
+     "who": [
+      "75"
+     ],
+     "src": [
+      280
+     ],
+     "says": "The 1851 census calls her Charlotte’s daughter."
+    },
+    {
+     "who": [
+      "74"
+     ],
+     "src": [
+      279
+     ],
+     "says": "The 1841 census has her at one in his house. That census does not state relationships.",
+     "fits": true
+    }
    ]
   },
   "38": {
@@ -1665,6 +1883,19 @@
    ],
    "leads": [
     "Contributed trees date her marriage to 1861. The entry has not been seen."
+   ],
+   "proof": [
+    {
+     "who": [
+      "78",
+      "79"
+     ],
+     "src": [
+      107,
+      106
+     ],
+     "says": "The 1851 census has her with both. In 1871 Dinah was living with her."
+    }
    ]
   },
   "75": {
@@ -1807,7 +2038,21 @@
    ],
    "leads": [
     "Contributed trees give his marriage as 24 May 1818 at Sutton and his death as March 1866. Neither record has been seen."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "156",
+      "157"
+     ],
+     "src": [
+      327,
+      329
+     ],
+     "says": "The baptism names both. In 1861 he gave his birthplace as Pettistree."
+    }
+   ],
+   "rival": "Other boys called William Gooch were baptised at Rendham in 1792 and Woodbridge in 1793. The birthplace rules them out."
   },
   "79": {
    "id": "79",
@@ -1944,6 +2189,19 @@
     "A James Smith of 14 was a butcher’s assistant at Rickmansworth in 1891, with his mother Sophia and stepfather John Howard. He may be the same person.",
     "The Chelsea register page has four names, so the index alone does not prove who married whom.",
     "A second James Smith of about the same age was born at Rickmansworth."
+   ],
+   "proof": [
+    {
+     "who": [
+      "52",
+      "53"
+     ],
+     "src": [
+      286,
+      121
+     ],
+     "says": "His baptism names both. The 1881 census has him at three with his widowed mother."
+    }
    ]
   },
   "27": {
@@ -2016,7 +2274,20 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "54",
+      "55"
+     ],
+     "src": [
+      321,
+      120
+     ],
+     "says": "The 1891 census has her at 12 with both. The 1911 census has her mother living with her."
+    }
+   ]
   },
   "28": {
    "id": "28",
@@ -2109,6 +2380,19 @@
    "leads": [
     "The chart gives his birth as 1853. Four censuses point to about 1863.",
     "A Charles Rust Page, eight months old, was buried at Claxton in May 1898. He may have been their son."
+   ],
+   "proof": [
+    {
+     "who": [
+      "56",
+      "57"
+     ],
+     "src": [
+      79,
+      77
+     ],
+     "says": "His adult baptism names both. His marriage entry names his father as Isaac Page, farmer."
+    }
    ]
   },
   "29": {
@@ -2126,7 +2410,8 @@
     "151",
     "153",
     "179",
-    "365"
+    "365",
+    "77"
    ],
    "partner": "28",
    "parents": [
@@ -2183,7 +2468,21 @@
    ],
    "leads": [
     "The draft chart gives her birth as 1858."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "58",
+      "59"
+     ],
+     "src": [
+      67,
+      77
+     ],
+     "says": "Her baptism names both. Her marriage entry names her father as Edward Rudd, brickmaker."
+    }
+   ],
+   "rival": "She is the only Amelia Rudd in the Norfolk baptism index between 1855 and 1861."
   },
   "30": {
    "id": "30",
@@ -2269,6 +2568,18 @@
    ],
    "leads": [
     "An Eliza Chapman of 16 was buried at Hackford on 29 July 1896. She may have been his sister."
+   ],
+   "proof": [
+    {
+     "who": [
+      "60",
+      "61"
+     ],
+     "src": [
+      76
+     ],
+     "says": "His baptism names both."
+    }
    ]
   },
   "31": {
@@ -2340,6 +2651,18 @@
    ],
    "leads": [
     "Her death has not been found in an official index."
+   ],
+   "proof": [
+    {
+     "who": [
+      "62",
+      "63"
+     ],
+     "src": [
+      68
+     ],
+     "says": "Her baptism names both."
+    }
    ]
   },
   "52": {
@@ -2422,7 +2745,9 @@
     "fscen",
     "121",
     "287",
-    "290"
+    "290",
+    "289",
+    "291"
    ],
    "partner": "52",
    "parents": [
@@ -2489,6 +2814,29 @@
    ],
    "leads": [
     "Her marriage to Samuel has not been found."
+   ],
+   "proof": [
+    {
+     "who": [
+      "106"
+     ],
+     "src": [
+      290
+     ],
+     "says": "The 1841 census has her at eight in his house. That census does not state relationships.",
+     "fits": true
+    },
+    {
+     "who": [
+      "107"
+     ],
+     "src": [
+      289,
+      291
+     ],
+     "says": "Ann was married to James by 1827 and was buried in 1841. No record seen names her as Sophia’s mother.",
+     "fits": true
+    }
    ]
   },
   "54": {
@@ -2574,7 +2922,20 @@
    ],
    "leads": [
     "The chart appears to give his death as 1890. The 1891 census shows that is wrong. His widow was called Crozier by 1911."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "108",
+      "109"
+     ],
+     "src": [
+      318
+     ],
+     "says": "His baptism names both. The 1871 census has him with his father."
+    }
+   ],
+   "rival": "Other boys called William Hawkes were baptised in 1853 at Thames Ditton, Birmingham and West Bromwich. All have different parents. The Southampton one is the only son of a William and Charlotte that the search found."
   },
   "55": {
    "id": "55",
@@ -2650,6 +3011,18 @@
    ],
    "leads": [
     "Her second marriage, to a Mr Crozier, has not been found."
+   ],
+   "proof": [
+    {
+     "who": [
+      "110",
+      "111"
+     ],
+     "src": [
+      123
+     ],
+     "says": "The 1871 census has her at 16 in their house."
+    }
    ]
   },
   "56": {
@@ -2671,7 +3044,10 @@
     "186",
     "189",
     "190",
-    "191"
+    "191",
+    "377",
+    "381",
+    "380"
    ],
    "partner": "57",
    "parents": [
@@ -2699,8 +3075,9 @@
     "Work": "Farmer; farm bailiff in 1874"
    },
    "story": [
-    "Isaac was baptised at Saxlingham Nethergate on 22 January 1826, the son of William Page, a farmer, and Mary. [66] He married Sarah Rust at Haveringland on 10 November 1848. [80] He was one of the surveyors of the parish of Brandiston in 1853. [185] His farm stock there, including 25 horses and colts, was auctioned in September 1863. [186]",
-    "In 1871 he was a farmer at East Tuddenham. [110] On 28 February 1874 he was declared bankrupt, by then a farm bailiff at Costessey. [190] The court described him as formerly a farmer at Tuddenham. [191] In 1881 he was a farmer at Rockland St Mary. [110]"
+    "Isaac was baptised at Saxlingham Nethergate on 22 January 1826, the son of William Page, a farmer, and Mary. [66, 377] He married Sarah Rust at Haveringland on 10 November 1848. [80] He was one of the surveyors of the parish of Brandiston in 1853. [185] His farm stock there, including 25 horses and colts, was auctioned in September 1863. [186]",
+    "In 1871 he was a farmer at East Tuddenham. [110] On 28 February 1874 he was declared bankrupt, by then a farm bailiff at Costessey. [190] The court described him as formerly a farmer at Tuddenham. [191] In 1881 he was a farmer at Rockland St Mary. [110]",
+    "In October 1856 the manor court at Trowse named him and Eliza Pegg as the only two children of William Page of Saxlingham. [381] His father’s will, proved in April 1858, left him property at Saxlingham. [380]"
    ],
    "life": [
     {
@@ -2723,6 +3100,20 @@
      "what": "Surveyor of the parish of Brandiston.",
      "src": [
       185
+     ]
+    },
+    {
+     "when": "1856",
+     "what": "Named with Eliza Pegg in the Trowse manor court.",
+     "src": [
+      381
+     ]
+    },
+    {
+     "when": "1858",
+     "what": "Left property at Saxlingham by his father’s will.",
+     "src": [
+      380
      ]
     },
     {
@@ -2765,7 +3156,30 @@
    "leads": [
     "A Mr Isaac Page was at Belaugh Hall in 1866, and an Isaac Page held a farm sale at Belaugh in 1870. Both may be him.",
     "An Isaac Page, 78, and a Sarah Page, 75, were buried at Claxton on 24 January 1898. The draft chart gives his death as 1898, but both ages are about six years too high."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "112"
+     ],
+     "src": [
+      381,
+      380,
+      377
+     ],
+     "says": "A manor court entry calls him one of William’s only two children, and William’s will calls him son. The baptism register agrees."
+    },
+    {
+     "who": [
+      "113"
+     ],
+     "src": [
+      377
+     ],
+     "says": "The baptism register names his mother as Mary."
+    }
+   ],
+   "rival": "Another Isaac Page was baptised in Norwich in 1822, the son of Isaac and Martha. The court entry and the will rule him out."
   },
   "57": {
    "id": "57",
@@ -2781,7 +3195,9 @@
     "110",
     "183",
     "184",
-    "193"
+    "193",
+    "382",
+    "82"
    ],
    "partner": "56",
    "parents": [
@@ -2808,7 +3224,8 @@
     "Work": "Servant before marriage"
    },
    "story": [
-    "Sarah was born on 18 April 1828, and her birth was entered in the register of Buxton Baptist Chapel. [193] She married Isaac Page at Haveringland on 10 November 1848. [80] The register calls her a servant and the daughter of John Rust, an innkeeper, and says she signed her name. [80] Five daughters were baptised at Brandiston between 1849 and 1856. [184] In 1871 she was at East Tuddenham with Isaac and her mother Ann. [110]"
+    "Sarah was born on 18 April 1828, and her birth was entered in the register of Buxton Baptist Chapel. [193] She married Isaac Page at Haveringland on 10 November 1848. [80] The register calls her a servant and the daughter of John Rust, an innkeeper, and says she signed her name. [80] Five daughters were baptised at Brandiston between 1849 and 1856. [184] In 1871 she was at East Tuddenham with Isaac and her mother Ann. [110]",
+    "Her father’s will of April 1867 names her as his daughter and as Isaac Page’s wife. [382] She proved it at Norwich that June. [382]"
    ],
    "life": [
     {
@@ -2834,6 +3251,13 @@
      ]
     },
     {
+     "when": "1867",
+     "what": "Proved her father’s will.",
+     "src": [
+      382
+     ]
+    },
+    {
      "when": "1871",
      "what": "At East Tuddenham with her mother.",
      "src": [
@@ -2843,7 +3267,31 @@
    ],
    "leads": [
     "The family chart gives her death as 1896. A Sarah Page, 75, was buried at Claxton in January 1898 on the same day as an Isaac Page."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "114"
+     ],
+     "src": [
+      382,
+      82,
+      80
+     ],
+     "says": "His will calls her his daughter and Isaac Page’s wife. The birth and marriage registers agree."
+    },
+    {
+     "who": [
+      "115"
+     ],
+     "src": [
+      82,
+      382
+     ],
+     "says": "The birth entry names her as Sarah’s mother, and John’s will calls Ann his wife."
+    }
+   ],
+   "rival": "Other girls called Sarah Rust were baptised at Haynford in 1831 and Walsoken in 1830. The will rules them out."
   },
   "60": {
    "id": "60",
@@ -2934,7 +3382,21 @@
    ],
    "leads": [
     "In 1875 Thomas Eglington was fined for assaulting a Robert Chapman of Kerdiston. He may be this Robert."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "120",
+      "121"
+     ],
+     "src": [
+      74,
+      75
+     ],
+     "says": "His baptism names both. His marriage entry names his father as Henry Chapman, tailor."
+    }
+   ],
+   "rival": "Other boys called Robert Chapman were baptised at Kelling in 1836 and Lyng in 1837. Their fathers were William and John, so the marriage entry rules them out."
   },
   "61": {
    "id": "61",
@@ -3179,7 +3641,27 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "220"
+     ],
+     "src": [
+      124
+     ],
+     "says": "His marriage entry names his father as John."
+    },
+    {
+     "who": [
+      "221"
+     ],
+     "src": [
+      367
+     ],
+     "says": "Only the family chart names her as his mother."
+    }
+   ]
   },
   "111": {
    "id": "111",
@@ -3244,12 +3726,33 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "222"
+     ],
+     "src": [
+      124
+     ],
+     "says": "Her marriage entry names her father as William."
+    },
+    {
+     "who": [
+      "223"
+     ],
+     "src": [
+      123
+     ],
+     "says": "The 1881 census has Caroline Baxter, 82, as the mother in their house."
+    }
+   ],
+   "rival": "No baptism of an Anne Isabella Baxter was found."
   },
   "112": {
    "id": "112",
    "name": "William Page",
-   "dates": "1778 – 1857",
+   "dates": "1777 – 17 Dec 1857",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -3261,7 +3764,13 @@
     "110",
     "194",
     "196",
-    "365"
+    "365",
+    "376",
+    "379",
+    "380",
+    "381",
+    "385",
+    "377"
    ],
    "partner": "113",
    "parents": [
@@ -3286,10 +3795,10 @@
     "Baptised": "29 May 1777, Saxlingham Nethergate, Norfolk",
     "Married": "17 April 1816, Saxlingham Nethergate",
     "Work": "Yeoman and farmer",
-    "Died": "1857, according to the family chart"
+    "Died": "On or about 17 December 1857"
    },
    "story": [
-    "William was baptised at Saxlingham Nethergate on 29 May 1777, the son of Isaac Page and Alice. [69] He married Mary Cockerill there on 17 April 1816. [194] The baptisms of his children call him a yeoman in 1819 and a farmer in 1820 and 1826. [83] Mary died in early 1830. [196] In 1851 he was 73, living with his son Isaac at Brandiston. [110] The family chart gives his death as 1857. [365]"
+    "William was baptised at Saxlingham Nethergate on 29 May 1777, the son of Isaac Page and Alice. [69] In March 1816 he bought a house with a weaving shop at Saxlingham from William Cockerill for £105. [385] He married Mary Cockerill there on 17 April 1816, and both signed. [194, 376] The baptisms of his children call him a yeoman in 1819 and a farmer in 1820 and 1826. [83] Mary died in early 1830. [196] In 1851 he was 73, living with his son Isaac at Brandiston. [110] He signed his will at Brandiston on 23 April 1851. [380] He died on or about 17 December 1857. [380]"
    ],
    "life": [
     {
@@ -3304,6 +3813,13 @@
      "what": "Married Mary Cockerill.",
      "src": [
       194
+     ]
+    },
+    {
+     "when": "1816",
+     "what": "Bought a house and weaving shop from William Cockerill.",
+     "src": [
+      385
      ]
     },
     {
@@ -3326,10 +3842,30 @@
      "src": [
       110
      ]
+    },
+    {
+     "when": "1857",
+     "what": "Died on or about 17 December.",
+     "src": [
+      380
+     ]
     }
    ],
    "leads": [
-    "A William Page was farming at Brandiston in 1845. He may be this William."
+    "A William Page was farming at Brandiston in 1845. This William was living there by 1851, but nothing found says when he came."
+   ],
+   "proof": [
+    {
+     "who": [
+      "224",
+      "225"
+     ],
+     "src": [
+      379,
+      69
+     ],
+     "says": "Isaac’s will names William of Saxlingham Nethergate as his son and Alice as his wife. The baptism names both."
+    }
    ]
   },
   "113": {
@@ -3345,7 +3881,8 @@
     "194",
     "196",
     "197",
-    "266"
+    "266",
+    "376"
    ],
    "partner": "112",
    "parents": [
@@ -3372,7 +3909,7 @@
     "Died": "Early 1830, Saxlingham, in her 43rd year"
    },
    "story": [
-    "Mary was baptised at Hempnall on 29 January 1788, the daughter of William and Phillis Cockerill. [266] She married William Page at Saxlingham Nethergate on 17 April 1816. [194] Her death notice in February 1830 calls her the daughter of William Cockerill, late of the King’s Head, Hempnall. [196]"
+    "Mary was baptised at Hempnall on 29 January 1788, the daughter of William and Phillis Cockerill. [266] She married William Page at Saxlingham Nethergate on 17 April 1816 and signed the register, with Roger and Elizabeth Cockerill as witnesses. [194, 376] Her death notice in February 1830 calls her the daughter of William Cockerill, late of the King’s Head, Hempnall. [196]"
    ],
    "life": [
     {
@@ -3405,7 +3942,28 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "226"
+     ],
+     "src": [
+      196,
+      266
+     ],
+     "says": "Her death notice and her baptism both name William Cockerill of Hempnall."
+    },
+    {
+     "who": [
+      "227"
+     ],
+     "src": [
+      266
+     ],
+     "says": "Her baptism names Phillis."
+    }
+   ]
   },
   "120": {
    "id": "120",
@@ -3421,7 +3979,9 @@
     "74",
     "117",
     "298",
-    "299"
+    "299",
+    "375",
+    "300"
    ],
    "partner": "121",
    "parents": [
@@ -3450,7 +4010,7 @@
     "Home": "Three Corners, Whitwell"
    },
    "story": [
-    "Henry married Ann Hudson at Whitwell on 24 November 1831. [61] Six children were baptised between 1832 and 1843, and each entry calls him a tailor. [74] In 1841 the family was at Three Corners, Whitwell. [117] In 1851 he was a tailor at Castle Acre with Ann, and gave his birthplace as West Acre. [298] In 1861 he was there with Hannah. [299]"
+    "Henry married Ann Hudson at Whitwell on 24 November 1831. [61, 375] Six children were baptised between 1832 and 1843, and each entry calls him a tailor. [74] In 1841 the family was at Three Corners, Whitwell. [117] In 1851 he was a tailor at Castle Acre with Ann, and gave his birthplace as West Acre. [298] In 1861 he was there with Hannah. [299]"
    ],
    "life": [
     {
@@ -3491,7 +4051,21 @@
    ],
    "leads": [
     "The baptism used for his parents, at West Acre in September 1806, is the only one found there that fits. His census ages put his birth between 1807 and 1809."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "240",
+      "241"
+     ],
+     "src": [
+      300,
+      298
+     ],
+     "says": "The baptism names both. In 1851 he gave his birthplace as West Acre."
+    }
+   ],
+   "rival": "He is the only Henry Chapman the search showed at West Acre. The surname is common, and no later record names his father."
   },
   "121": {
    "id": "121",
@@ -3507,7 +4081,8 @@
     "74",
     "117",
     "298",
-    "351"
+    "351",
+    "375"
    ],
    "partner": "120",
    "parents": [
@@ -3535,7 +4110,7 @@
     "Children": "Mary Ann, John Hudson, Robert, Sarah Ann, Henry and Harriet"
    },
    "story": [
-    "Anne Dewing Hudson was born on 6 May 1812 and baptised at Reepham on 10 May, the daughter of William Hudson and Mary Rudd. [351] She married Henry Chapman at Whitwell on 24 November 1831, signing with a mark. [61] Six children were baptised between 1832 and 1843. [74] In 1851 she was 38, at Castle Acre, born at Reepham. [298]"
+    "Anne Dewing Hudson was born on 6 May 1812 and baptised at Reepham on 10 May, the daughter of William Hudson and Mary Rudd. [351] She married Henry Chapman at Whitwell on 24 November 1831, signing with a mark. [61, 375] Six children were baptised between 1832 and 1843. [74] In 1851 she was 38, at Castle Acre, born at Reepham. [298]"
    ],
    "life": [
     {
@@ -3569,6 +4144,19 @@
    ],
    "leads": [
     "The family chart gives her birth as 1801."
+   ],
+   "proof": [
+    {
+     "who": [
+      "242",
+      "243"
+     ],
+     "src": [
+      351,
+      298
+     ],
+     "says": "The baptism register names both. In 1851 she gave her birthplace as Reepham."
+    }
    ]
   },
   "220": {
@@ -3648,6 +4236,18 @@
    "leads": [
     "J. C. Schild, a tailor of Greek Street, Soho, was declared bankrupt in 1836. The initials fit both this man and his father, and no record says which it was, or that either lived there.",
     "The family chart appears to give his marriage as 1832."
+   ],
+   "proof": [
+    {
+     "who": [
+      "440",
+      "441"
+     ],
+     "src": [
+      311
+     ],
+     "says": "His baptism names both."
+    }
    ]
   },
   "221": {
@@ -3712,7 +4312,21 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "442",
+      "443"
+     ],
+     "src": [
+      315,
+      205
+     ],
+     "says": "Her baptism names both. A John Paddy was a witness when she married there."
+    }
+   ],
+   "rival": "She is the only Mary Paddy the search showed in Kent between 1796 and 1806."
   },
   "222": {
    "id": "222",
@@ -3851,7 +4465,8 @@
     "reg",
     "70",
     "84",
-    "270"
+    "270",
+    "379"
    ],
    "partner": "225",
    "parents": [],
@@ -3864,15 +4479,16 @@
      "112"
     ]
    },
-   "job": "Unknown.",
+   "job": "Farmer at Cawston, 1827.",
    "vitals": {
     "Born": "About 1746",
     "Married": "24 February 1775, Newton Flotman, Norfolk",
     "Buried": "6 December 1830, Saxlingham Nethergate, aged 84",
-    "Died": "26 November 1830, aged 84"
+    "Died": "26 November 1830, aged 84",
+    "Work": "Farmer"
    },
    "story": [
-    "Isaac married Alice Sayer at Newton Flotman on 24 February 1775. [70] Their children were baptised at Saxlingham Nethergate between 1777 and 1797. [84] He died on 26 November 1830, aged 84, and his gravestone there says he was late of Cawston. [270] He was buried on 6 December. [84]"
+    "Isaac married Alice Sayer at Newton Flotman on 24 February 1775. [70] Their children were baptised at Saxlingham Nethergate between 1777 and 1797. [84] He was a farmer at Cawston when he made his will on 8 March 1827, with a mark in place of a signature. [379] It names his wife Alice, his sons William and Samuel, and the children of his late daughter Frances Pitts. [379] He died on 26 November 1830, aged 84, and his gravestone there says he was late of Cawston. [270] He was buried on 6 December. [84]"
    ],
    "life": [
     {
@@ -3887,6 +4503,13 @@
      "what": "Children baptised at Saxlingham Nethergate.",
      "src": [
       84
+     ]
+    },
+    {
+     "when": "1827",
+     "what": "Made his will at Cawston.",
+     "src": [
+      379
      ]
     },
     {
@@ -3905,7 +4528,8 @@
     }
    ],
    "leads": [
-    "His parents and baptism have not been found."
+    "His parents and baptism have not been found.",
+    "His gravestone says he died on 26 November 1830. The probate note on his will says 28 November."
    ]
   },
   "225": {
@@ -3918,7 +4542,8 @@
     "reg",
     "70",
     "84",
-    "270"
+    "270",
+    "379"
    ],
    "partner": "224",
    "parents": [],
@@ -3939,7 +4564,7 @@
     "Died": "3 February 1837, aged 81"
    },
    "story": [
-    "Alice Sayer married Isaac Page at Newton Flotman on 24 February 1775. [70] The baptisms at Saxlingham Nethergate from 1777 to 1797 name her as the mother. [84] She died on 3 February 1837, aged 81, and is on Isaac’s gravestone. [270] She was buried on 9 February. [84]"
+    "Alice Sayer married Isaac Page at Newton Flotman on 24 February 1775. [70] The baptisms at Saxlingham Nethergate from 1777 to 1797 name her as the mother. [84] Isaac’s will of 1827 calls her his wife and provides for her. [379] She died on 3 February 1837, aged 81, and is on Isaac’s gravestone. [270] She was buried on 9 February. [84]"
    ],
    "life": [
     {
@@ -4021,6 +4646,19 @@
    "sex": "f",
    "leads": [
     "Her death entry has not been checked."
+   ],
+   "proof": [
+    {
+     "who": [
+      "12",
+      "13"
+     ],
+     "src": [
+      367,
+      52
+     ],
+     "says": "The family chart names both. The birth index gives the mother’s maiden name, Smith."
+    }
    ]
   },
   "6S": {
@@ -4069,6 +4707,19 @@
    "sex": "f",
    "leads": [
     "Her death entry has not been checked."
+   ],
+   "proof": [
+    {
+     "who": [
+      "12",
+      "13"
+     ],
+     "src": [
+      367,
+      53
+     ],
+     "says": "The family chart names both. The birth index gives the mother’s maiden name, Smith."
+    }
    ]
   },
   "6D": {
@@ -4078,7 +4729,9 @@
    "status": "Likely",
    "facts": [],
    "src": [
-    "hchart"
+    "hchart",
+    "367",
+    "54"
    ],
    "partner": "",
    "parents": [
@@ -4098,7 +4751,20 @@
    "job": "Unknown.",
    "sex": "f",
    "leads": [],
-   "life": []
+   "life": [],
+   "proof": [
+    {
+     "who": [
+      "12",
+      "13"
+     ],
+     "src": [
+      367,
+      54
+     ],
+     "says": "The family chart names both. The birth index gives the mother’s maiden name, Smith."
+    }
+   ]
   },
   "14R": {
    "id": "14R",
@@ -4146,6 +4812,19 @@
    "sex": "f",
    "leads": [
     "Her death entry has not been checked."
+   ],
+   "proof": [
+    {
+     "who": [
+      "28",
+      "29"
+     ],
+     "src": [
+      365,
+      46
+     ],
+     "says": "The family chart names her. The birth index gives her mother’s maiden name, Rudd."
+    }
    ]
   },
   "58": {
@@ -4240,9 +4919,23 @@
     }
    ],
    "leads": [
-    "His marriage entry names his father as Charles Rudd, not Thomas. No Edward, son of Charles, has been found.",
+    "His marriage entry of 1848 names his father as Charles Rudd, a farmer, not Thomas. A search of the Norfolk baptisms on 23 December 2026 found no Edward, son of Charles. The conflict is not settled.",
     "The previews of the 1875 case do not show the verdict."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "116",
+      "117"
+     ],
+     "src": [
+      85
+     ],
+     "says": "The baptism names both.",
+     "against": "His marriage entry of 1848 gives his father as Charles Rudd, farmer. [88]"
+    }
+   ],
+   "rival": "Other boys called Edward Rudd were baptised at Swanton Morley and King’s Lynn in 1823, the sons of Robert and William. No Edward, son of Charles, was found."
   },
   "59": {
    "id": "59",
@@ -4327,7 +5020,20 @@
     "Her marriage entry names her father as Nelson Bullitude, a labourer.",
     "The draft chart calls her Maria Reeve. The register says Brewer.",
     "The 1881 census gives her birthplace as Bramerton. The 1871 census says Heckingham."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "119"
+     ],
+     "src": [
+      90,
+      271
+     ],
+     "says": "Her baptism and the minutes of the Heckingham House of Industry both name Mary Brewer of Haddiscoe."
+    }
+   ],
+   "rival": "She is the only Maria Brewer in the Norfolk baptism index between 1825 and 1831."
   },
   "116": {
    "id": "116",
@@ -4341,7 +5047,10 @@
     "65",
     "85",
     "180",
-    "182"
+    "182",
+    "373",
+    "383",
+    "86"
    ],
    "partner": "117",
    "parents": [
@@ -4368,7 +5077,8 @@
     "Work": "Farmer"
    },
    "story": [
-    "Thomas Rogers Rudd married Ann Warnes at Surlingham on 5 November 1804. [65] Ten children were baptised at Surlingham and Rockland St Mary between 1805 and 1825. [182] The entries from 1813 call him a farmer. [85] In December 1827 the farmhouse and land he occupied at Rockland were put up for sale. [180]"
+    "Thomas Rogers Rudd married Ann Warnes at Surlingham on 5 November 1804, by licence. [65, 373] Ten children were baptised at Surlingham and Rockland St Mary between 1805 and 1825. [182] The entries from 1813 call him a farmer. [85] In December 1827 the farmhouse and land he occupied at Rockland were put up for sale. [180]",
+    "His father’s will, made in March 1828, ordered the sale of the house, barn and about eight acres at Rockland that he occupied. [383] He was to have an equal share of the money with two brothers and two sisters. [383]"
    ],
    "life": [
     {
@@ -4391,11 +5101,39 @@
      "src": [
       180
      ]
+    },
+    {
+     "when": "1828",
+     "what": "His father’s will ordered the sale of the house and land he occupied.",
+     "src": [
+      383
+     ]
     }
    ],
    "leads": [
-    "A Thomas Rogers Rudd was baptised at Wymondham on 24 April 1780, the son of Joseph and Elizabeth. The match rests on the rare full name, and so do his parents on this tree.",
+    "The will of 1828 proves that his father was Joseph Rudd of Arminghall. His mother, Elizabeth, rests on the baptism of a Thomas Rogers Rudd at Wymondham on 24 April 1780.",
     "A Thomas Rudd of 14 was buried at Rockland in May 1826. He may have been a son."
+   ],
+   "proof": [
+    {
+     "who": [
+      "232"
+     ],
+     "src": [
+      383,
+      86
+     ],
+     "says": "Joseph’s will names Thomas Rogers Rudd as his son. The baptism agrees."
+    },
+    {
+     "who": [
+      "233"
+     ],
+     "src": [
+      86
+     ],
+     "says": "The baptism at Wymondham names Elizabeth."
+    }
    ]
   },
   "117": {
@@ -4410,7 +5148,8 @@
     "65",
     "182",
     "339",
-    "366"
+    "366",
+    "373"
    ],
    "partner": "116",
    "parents": [],
@@ -4545,6 +5284,19 @@
    ],
    "leads": [
     "His ages in the censuses put his birth about 1852."
+   ],
+   "proof": [
+    {
+     "who": [
+      "124",
+      "125"
+     ],
+     "src": [
+      71,
+      115
+     ],
+     "says": "His baptism names both. The 1901 census has his father living with him."
+    }
    ]
   },
   "63": {
@@ -4622,12 +5374,25 @@
    "leads": [
     "The draft chart gives her death as 1957, when she would have been about 103. A Sarah Rudd of 84 died in the Aylsham district in early 1937 and may be her.",
     "The preview of the 1892 case does not show the outcome."
+   ],
+   "proof": [
+    {
+     "who": [
+      "126",
+      "127"
+     ],
+     "src": [
+      95,
+      91
+     ],
+     "says": "Her baptism names both. Her marriage entry names her father as Benjamin Coe, labourer."
+    }
    ]
   },
   "114": {
    "id": "114",
    "name": "John Rust",
-   "dates": "c. 1806 – after 1848",
+   "dates": "c. 1806 – 29 Apr 1867",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -4635,7 +5400,8 @@
     "82",
     "183",
     "193",
-    "198"
+    "198",
+    "382"
    ],
    "partner": "115",
    "parents": [],
@@ -4648,14 +5414,16 @@
      "57"
     ]
    },
-   "job": "Landlord of the King’s Head, Haveringland, 1836 to 1845.",
+   "job": "Landlord of the King’s Head, Haveringland, 1836 to 1845; farmer at Bawburgh, 1867.",
    "vitals": {
     "Work": "Innkeeper, then farmer",
     "Home": "Haveringland",
-    "Born": "About 1806, by the 1841 census"
+    "Born": "About 1806, by the 1841 census",
+    "Died": "29 April 1867, Bawburgh, Norfolk"
    },
    "story": [
-    "John and Ann Rust’s daughter Sarah was born on 18 April 1828, and the birth was entered at Buxton Baptist Chapel. [82, 193] He was landlord of the King’s Head, Haveringland, from 1836 to 1845. [198] The marriage register of 1848 calls him an innkeeper. [80] The newspaper notice of the same wedding calls him a farmer. [183]"
+    "John and Ann Rust’s daughter Sarah was born on 18 April 1828, and the birth was entered at Buxton Baptist Chapel. [82, 193] He was landlord of the King’s Head, Haveringland, from 1836 to 1845. [198] The marriage register of 1848 calls him an innkeeper. [80] The newspaper notice of the same wedding calls him a farmer. [183]",
+    "He was a farmer at Bawburgh when he made his will on 24 April 1867, with a mark in place of a signature. [382] He died there five days later, on 29 April. [382] The will names his wife Ann and his daughter Sarah Page. [382]"
    ],
    "life": [
     {
@@ -4678,6 +5446,13 @@
      "src": [
       80
      ]
+    },
+    {
+     "when": "1867",
+     "what": "Farmer at Bawburgh. Died on 29 April.",
+     "src": [
+      382
+     ]
     }
    ],
    "leads": [
@@ -4694,7 +5469,8 @@
     "fscen",
     "82",
     "110",
-    "193"
+    "193",
+    "382"
    ],
    "partner": "114",
    "parents": [],
@@ -4712,7 +5488,7 @@
     "Born": "About 1801, Buxton, Norfolk"
    },
    "story": [
-    "Ann is named as Sarah’s mother in the Buxton register of 1828. [82] In 1871 she was 70 and living with Sarah and Isaac Page at East Tuddenham. [110]"
+    "Ann is named as Sarah’s mother in the Buxton register of 1828. [82] She was living in April 1867, when John’s will named her. [382] In 1871 she was 70 and living with Sarah and Isaac Page at East Tuddenham. [110]"
    ],
    "life": [
     {
@@ -4720,6 +5496,13 @@
      "what": "Daughter Sarah’s birth recorded at Buxton.",
      "src": [
       193
+     ]
+    },
+    {
+     "when": "1867",
+     "what": "Named as John’s wife in his will.",
+     "src": [
+      382
      ]
     },
     {
@@ -4737,13 +5520,14 @@
   "232": {
    "id": "232",
    "name": "Joseph Rudd",
-   "dates": "Married 1779 · Wymondham",
+   "dates": "m. 1779 · living in 1828",
    "status": "Likely",
    "facts": [],
    "src": [
     "86",
     "87",
-    "340"
+    "340",
+    "383"
    ],
    "partner": "233",
    "parents": [],
@@ -4756,12 +5540,15 @@
      "116"
     ]
    },
-   "job": "Unknown.",
+   "job": "Gentleman of Arminghall, 1828.",
    "vitals": {
-    "Married": "29 August 1779, Wymondham, Norfolk"
+    "Married": "29 August 1779, Wymondham, Norfolk",
+    "Home": "Arminghall, Norfolk",
+    "Work": "Gentleman"
    },
    "story": [
-    "Joseph Rudd and Elizabeth Rogers, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married at Wymondham on 29 August. [87] Their son Thomas Rogers Rudd was baptised there on 24 April 1780. [86]"
+    "Joseph Rudd and Elizabeth Rogers, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married at Wymondham on 29 August. [87] Their son Thomas Rogers Rudd was baptised there on 24 April 1780. [86]",
+    "He was a gentleman of Arminghall when he made his will on 8 March 1828. [383] It names three sons, Thomas Rogers, Joseph and William, and three daughters, Rebecca, Alice and the late Mary Elizabeth. [383]"
    ],
    "life": [
     {
@@ -4784,10 +5571,18 @@
      "src": [
       86
      ]
+    },
+    {
+     "when": "1828",
+     "what": "Made his will at Arminghall.",
+     "src": [
+      383
+     ]
     }
    ],
    "leads": [
-    "He is on this tree because the name Thomas Rogers Rudd is so rare. No record says that the boy baptised at Wymondham is the farmer of Rockland."
+    "He is on this tree because the name Thomas Rogers Rudd is so rare. No record says that the boy baptised at Wymondham is the farmer of Rockland.",
+    "His will was not brought to court until August 1835. The date of his death has not been found."
    ]
   },
   "233": {
@@ -4911,7 +5706,8 @@
     "93",
     "114",
     "115",
-    "163"
+    "163",
+    "386"
    ],
    "partner": "125",
    "parents": [
@@ -4936,7 +5732,7 @@
     "Work": "Agricultural labourer"
    },
    "story": [
-    "Alfred was baptised at Hackford on 18 July 1830, the son of William Rudd, a hairdresser, and Elizabeth. [93] He married Mary Ann Chapman there on 25 December 1851. [92] In 1857 three of their children were baptised at Whitwell. [163] In 1851 and 1871 he was a farm labourer at Hackford. [114] In 1901 he was 70, living with his son Walter at Whitwell. [115]"
+    "Alfred was baptised at Hackford on 18 July 1830, the son of William Rudd, a hairdresser, and Elizabeth. [93] In February 1848 he was in Buxton Workhouse, and the Aylsham guardians asked his father to repay the cost. [386] He married Mary Ann Chapman there on 25 December 1851. [92] In 1857 three of their children were baptised at Whitwell. [163] In 1851 and 1871 he was a farm labourer at Hackford. [114] In 1901 he was 70, living with his son Walter at Whitwell. [115]"
    ],
    "life": [
     {
@@ -4944,6 +5740,13 @@
      "what": "Baptised at Hackford.",
      "src": [
       93
+     ]
+    },
+    {
+     "when": "1848",
+     "what": "In Buxton Workhouse.",
+     "src": [
+      386
      ]
     },
     {
@@ -4968,7 +5771,21 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "248"
+     ],
+     "src": [
+      386,
+      92,
+      93
+     ],
+     "says": "The Aylsham guardians call Alfred his son. The baptism and the marriage entry agree."
+    }
+   ],
+   "rival": "Another Alfred Rudd was baptised in Norwich in 1832, the son of John. The guardians’ minute rules him out."
   },
   "125": {
    "id": "125",
@@ -5032,6 +5849,19 @@
    ],
    "leads": [
     "A Mary Ann Rudd of 52 was buried at Hackford on 1 May 1885. She may be this Mary Ann."
+   ],
+   "proof": [
+    {
+     "who": [
+      "120",
+      "121"
+     ],
+     "src": [
+      74,
+      92
+     ],
+     "says": "Her baptism names both. Her marriage entry names her father as Henry Chapman, tailor."
+    }
    ]
   },
   "248": {
@@ -5047,7 +5877,9 @@
     "165",
     "167",
     "168",
-    "169"
+    "169",
+    "386",
+    "378"
    ],
    "partner": "249",
    "parents": [],
@@ -5064,7 +5896,7 @@
    },
    "story": [
     "William Rudd, a hairdresser, and Elizabeth had three sons baptised at Hackford between 1828 and 1832, Alfred among them. [93] As a widower he married Elizabeth Lincoln there on 20 January 1840, and the entry calls his father James Rudd, a hairdresser. [165] In March 1841 a fire at Reepham reached the premises of Rudd, a hairdresser. [167]",
-    "He was listed as a hairdresser in the directories of 1854 and 1856 and in the census of 1871. [114, 168] His wife Elizabeth died on 14 October 1874. [169]"
+    "In February 1848 the Aylsham guardians asked him to say why he should not repay the relief given to his son Alfred in Buxton Workhouse. [386] He was listed as a hairdresser in the directories of 1854 and 1856 and in the census of 1871. [114, 168] His wife Elizabeth died on 14 October 1874. [169]"
    ],
    "life": [
     {
@@ -5072,6 +5904,13 @@
      "what": "Three sons baptised; a hairdresser.",
      "src": [
       93
+     ]
+    },
+    {
+     "when": "1828",
+     "what": "Son James baptised at Hackford.",
+     "src": [
+      378
      ]
     },
     {
@@ -5086,6 +5925,13 @@
      "what": "Shop caught in the Reepham fire.",
      "src": [
       167
+     ]
+    },
+    {
+     "when": "1848",
+     "what": "Asked to repay the relief given to his son Alfred.",
+     "src": [
+      386
      ]
     },
     {
@@ -5195,7 +6041,21 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "252",
+      "253"
+     ],
+     "src": [
+      97,
+      96
+     ],
+     "says": "His baptism names both. His marriage entry names his father as Benjamin Coe, labourer."
+    }
+   ],
+   "rival": "He is the only Benjamin Coe in the Norfolk baptism index between 1823 and 1829."
   },
   "127": {
    "id": "127",
@@ -5267,8 +6127,20 @@
     }
    ],
    "leads": [
-    "Her marriage entry names her father as Charles Utting. Nothing else found confirms it."
-   ]
+    "Her marriage entry names her father as Charles Utting. A Charles Utting married Anne Mure at Booton in 1814, and one of about the right age was at Brandiston in 1851. Nothing found connects either to her mother."
+   ],
+   "proof": [
+    {
+     "who": [
+      "255"
+     ],
+     "src": [
+      293
+     ],
+     "says": "Her baptism names Elizabeth."
+    }
+   ],
+   "rival": "Others called Mary Ann Vout were baptised at Coltishall in 1828 and 1832 and at Wood Dalling in 1824 and 1832. All had a father named John. She was baptised, married and buried at Booton."
   },
   "252": {
    "id": "252",
@@ -5279,7 +6151,8 @@
    "src": [
     "96",
     "97",
-    "171"
+    "171",
+    "374"
    ],
    "partner": "253",
    "parents": [],
@@ -5298,7 +6171,7 @@
     "Work": "Labourer"
    },
    "story": [
-    "Benjamin married Mary Rudd at Great Witchingham on 3 November 1823. [171] Their son Benjamin was baptised at Reepham on 15 December 1826, and the entry calls him a labourer. [97] His son’s marriage entry in 1849 also calls him a labourer. [96]"
+    "Benjamin married Mary Rudd at Great Witchingham on 3 November 1823, and both made marks. [171, 374] Their son Benjamin was baptised at Reepham on 15 December 1826, and the entry calls him a labourer. [97] His son’s marriage entry in 1849 also calls him a labourer. [96]"
    ],
    "life": [
     {
@@ -5329,7 +6202,8 @@
    "src": [
     "97",
     "171",
-    "297"
+    "297",
+    "374"
    ],
    "partner": "252",
    "parents": [
@@ -5355,7 +6229,7 @@
     "Married": "3 November 1823, Great Witchingham, Norfolk"
    },
    "story": [
-    "Mary was baptised at Reepham on 3 February 1805, the daughter of Henry Rudd and Mary, late Frost. [297] She married Benjamin Coe at Great Witchingham on 3 November 1823, with the consent of Henry Rudd. [171] Their son Benjamin was baptised at Reepham on 15 December 1826. [97]"
+    "Mary was baptised at Reepham on 3 February 1805, the daughter of Henry Rudd and Mary, late Frost. [297] She married Benjamin Coe at Great Witchingham on 3 November 1823, with the consent of Henry Rudd. [171, 374] Their son Benjamin was baptised at Reepham on 15 December 1826. [97]"
    ],
    "life": [
     {
@@ -5382,7 +6256,29 @@
    ],
    "leads": [
     "A Mary Coe, 47, was buried at Booton on 14 March 1849. She may be this Mary."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "506"
+     ],
+     "src": [
+      297,
+      374
+     ],
+     "says": "The baptism register names Henry. He gave his consent to her marriage."
+    },
+    {
+     "who": [
+      "507"
+     ],
+     "src": [
+      297
+     ],
+     "says": "The baptism register names her, late Frost."
+    }
+   ],
+   "rival": "Another Mary Rudd was baptised at Thelveton in 1805, the daughter of William. Henry’s consent rules her out."
   },
   "16": {
    "id": "16",
@@ -5486,6 +6382,17 @@
     "His father is not known. Caleb Durrant and George Reynolds of Swilland are both possible.",
     "His marriage to Jane has not been found.",
     "The 1881 census says he was born at Barham. Later ones say Framsden."
+   ],
+   "proof": [
+    {
+     "who": [
+      "33"
+     ],
+     "src": [
+      59
+     ],
+     "says": "The 2009 family tree names Emily. The birth index gives no mother’s name."
+    }
    ]
   },
   "17": {
@@ -5579,6 +6486,19 @@
    ],
    "leads": [
     "The inquest verdict has not been read, so no cause of death is given."
+   ],
+   "proof": [
+    {
+     "who": [
+      "34",
+      "35"
+     ],
+     "src": [
+      250,
+      132
+     ],
+     "says": "The 1871 census has her at five with both. The birth index gives her mother’s maiden name, Goodwin."
+    }
    ]
   },
   "33": {
@@ -5676,6 +6596,18 @@
    "leads": [
     "In September 1863 an Emily Creasy of Witnesham had a court order against George Reynolds of Swilland to support a child. He disputed it. She may be this Emily.",
     "The marriage entry has not been seen."
+   ],
+   "proof": [
+    {
+     "who": [
+      "67"
+     ],
+     "src": [
+      242,
+      243
+     ],
+     "says": "Her baptism names Mary Anne. The 1851 census has her at nine as Mary Ann’s daughter."
+    }
    ]
   },
   "67": {
@@ -5757,7 +6689,21 @@
    ],
    "leads": [
     "Her own life after 1851 has not been traced."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "134",
+      "135"
+     ],
+     "src": [
+      246,
+      243
+     ],
+     "says": "Her baptism names both. In 1851 her brother Arthur was living with her."
+    }
+   ],
+   "rival": "Another Mary Ann, from Crowfield, was baptised in 1819, the daughter of Samuel and Emma. The 1851 census says this one was born at Framsden and was Arthur’s sister, which rules the other out."
   },
   "134": {
    "id": "134",
@@ -6002,7 +6948,20 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "68",
+      "69"
+     ],
+     "src": [
+      253,
+      254
+     ],
+     "says": "His baptism names both. The 1851 census has him at ten in their house."
+    }
+   ]
   },
   "35": {
    "id": "35",
@@ -6074,6 +7033,19 @@
    ],
    "leads": [
     "Goodwin is the maiden name on her daughter Jane’s birth entry. She is the only Sarah Goodwin of the right age found at Framsden."
+   ],
+   "proof": [
+    {
+     "who": [
+      "70",
+      "71"
+     ],
+     "src": [
+      258,
+      260
+     ],
+     "says": "Her baptism names both. The 1851 census has her at eight in their house."
+    }
    ]
   },
   "68": {
@@ -6204,7 +7176,21 @@
    ],
    "leads": [
     "Contributed trees say she died in 1896. That has not been checked."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "138",
+      "139"
+     ],
+     "src": [
+      256,
+      255
+     ],
+     "says": "Her baptism names both. In 1871 her mother Hannah was living with her."
+    }
+   ],
+   "rival": "Other girls called Eliza Fulcher were baptised at Otley in 1816 and Woodbridge in 1815. Neither had a mother called Hannah."
   },
   "70": {
    "id": "70",
@@ -6451,7 +7437,9 @@
     "267",
     "268",
     "269",
-    "335"
+    "335",
+    "384",
+    "385"
    ],
    "partner": "227",
    "parents": [
@@ -6479,7 +7467,8 @@
     "Died": "15 November 1825; his gravestone says 74"
    },
    "story": [
-    "William was baptised at Saxlingham on 26 December 1751, the son of Robert and Sarah Cockerill. [335] He married Phillis Halfnight at Newton Flotman on 13 August 1777. [267] Their daughter Mary was baptised at Hempnall in January 1788. [266] He was landlord of the King’s Head, Hempnall, from 1794 to 1818. [197] He died on 15 November 1825, and his gravestone at Saxlingham Nethergate gives his age as 74. [268]"
+    "William was baptised at Saxlingham on 26 December 1751, the son of Robert and Sarah Cockerill. [335] He married Phillis Halfnight at Newton Flotman on 13 August 1777. [267] Their daughter Mary was baptised at Hempnall in January 1788. [266] He was landlord of the King’s Head, Hempnall, from 1794 to 1818. [197] He died on 15 November 1825, and his gravestone at Saxlingham Nethergate gives his age as 74. [268]",
+    "In March 1799 the manor court at Saxlingham recorded his mother’s will, which calls him William Cockerill of Hempnall, innholder. [384] In March 1816 he sold William Page a house and weaving shop there for £105. [385]"
    ],
    "life": [
     {
@@ -6511,6 +7500,20 @@
      ]
     },
     {
+     "when": "1799",
+     "what": "Named in his mother’s will.",
+     "src": [
+      384
+     ]
+    },
+    {
+     "when": "1816",
+     "what": "Sold a house and weaving shop to William Page.",
+     "src": [
+      385
+     ]
+    },
+    {
      "when": "1825",
      "what": "Died, aged 74; gravestone at Saxlingham Nethergate.",
      "src": [
@@ -6520,7 +7523,29 @@
    ],
    "leads": [
     "A William Cockerill married Sarah Long at Hempnall in 1798, weeks after Phillis was buried. He may be this William."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "453"
+     ],
+     "src": [
+      384,
+      335
+     ],
+     "says": "Her will calls William Cockerill of Hempnall her son. The baptism register agrees."
+    },
+    {
+     "who": [
+      "452"
+     ],
+     "src": [
+      335
+     ],
+     "says": "The baptism register names him."
+    }
+   ],
+   "rival": "Two others called William Cockrell were baptised in Norwich in 1757 and 1758, the sons of William and Ann. The will rules them out."
   },
   "227": {
    "id": "227",
@@ -6686,7 +7711,19 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "510",
+      "511"
+     ],
+     "src": [
+      294
+     ],
+     "says": "The 1851 census calls her their daughter."
+    }
+   ]
   },
   "510": {
    "id": "510",
@@ -6697,7 +7734,8 @@
    "src": [
     "294",
     "295",
-    "341"
+    "341",
+    "387"
    ],
    "partner": "511",
    "parents": [
@@ -6724,7 +7762,7 @@
     "Work": "Agricultural labourer"
    },
    "story": [
-    "Edward was baptised at Salle on 25 May 1783, the son of William and Mary Vout. [341] He married Barbara Fuller there on 21 February 1809. [295] In 1851 he was 67, at Booton with Barbara and their daughter Elizabeth. [294]"
+    "Edward was baptised at Salle on 25 May 1783, the son of William and Mary Vout. [341] He married Barbara Fuller there on 21 February 1809. [295] In April 1840 he and his wife, of Booton, were given a week’s poor relief because of sickness. [387] In 1851 he was 67, at Booton with Barbara and their daughter Elizabeth. [294]"
    ],
    "life": [
     {
@@ -6735,6 +7773,13 @@
      ]
     },
     {
+     "when": "1840",
+     "what": "A week’s poor relief, sick, aged 57.",
+     "src": [
+      387
+     ]
+    },
+    {
      "when": "1851",
      "what": "Pauper and farm labourer at Booton, aged 67.",
      "src": [
@@ -6742,7 +7787,20 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "1020",
+      "1021"
+     ],
+     "src": [
+      341
+     ],
+     "says": "The baptism register names both."
+    }
+   ],
+   "rival": "He is the only Edward Vout in the Norfolk baptism index between 1778 and 1788. The guardians’ minute of 1840 gives an age that fits."
   },
   "511": {
    "id": "511",
@@ -6804,7 +7862,20 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "1022",
+      "1023"
+     ],
+     "src": [
+      342
+     ],
+     "says": "Her baptism names both."
+    }
+   ],
+   "rival": "She is the only Barbara Fuller in the Norfolk baptism index between 1779 and 1789."
   },
   "1020": {
    "id": "1020",
@@ -6877,7 +7948,8 @@
    "src": [
     "171",
     "297",
-    "351"
+    "351",
+    "374"
    ],
    "partner": "507",
    "parents": [],
@@ -6895,7 +7967,7 @@
     "Home": "Reepham, Norfolk"
    },
    "story": [
-    "Henry and Mary Rudd’s daughter Mary was baptised at Reepham on 3 February 1805. [297] Another daughter, Susan, was baptised in August 1811. [351] A Henry Rudd gave consent when Mary married in 1823. [171]"
+    "Henry and Mary Rudd’s daughter Mary was baptised at Reepham on 3 February 1805. [297] Another daughter, Susan, was baptised in August 1811. [351] A Henry Rudd gave consent when Mary married in 1823, and made his mark as a witness. [171, 374]"
    ],
    "life": [
     {
@@ -7156,7 +8228,20 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "486",
+      "487"
+     ],
+     "src": [
+      347
+     ],
+     "says": "The baptism names both."
+    }
+   ],
+   "rival": "Several girls called Mary Rudd were baptised in Norfolk in those years. James and Mary had one baptised in 1789 and another in 1791. She is taken to be the younger, and the marriage entry does not name a father."
   },
   "440": {
    "id": "440",
@@ -7603,12 +8688,13 @@
   "453": {
    "id": "453",
    "name": "Sarah Wasp",
-   "dates": "m. Jan 1747",
+   "dates": "m. Jan 1747 – by Mar 1798",
    "status": "Likely",
    "facts": [],
    "src": [
     "335",
-    "336"
+    "336",
+    "384"
    ],
    "partner": "452",
    "parents": [],
@@ -7623,10 +8709,12 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Married": "14 January 1747, Saxlingham, Norfolk"
+    "Married": "14 January 1747, Saxlingham, Norfolk",
+    "Died": "By 10 March 1798"
    },
    "story": [
-    "Sarah Wasp and Robert Cockerill, both of the parish, married at Saxlingham on 14 January 1747. [336] Their son William was baptised there on 26 December 1751. [335]"
+    "Sarah Wasp and Robert Cockerill, both of the parish, married at Saxlingham on 14 January 1747. [336] Their son William was baptised there on 26 December 1751. [335]",
+    "By October 1794 she was Sarah Watson, a widow, and made her will. [384] It was proved on 10 March 1798 and names her sons Roger and William Cockerill. [384]"
    ],
    "life": [
     {
@@ -7641,6 +8729,20 @@
      "what": "Son William baptised at Saxlingham.",
      "src": [
       335
+     ]
+    },
+    {
+     "when": "1794",
+     "what": "Made her will as Sarah Watson, widow.",
+     "src": [
+      384
+     ]
+    },
+    {
+     "when": "1798",
+     "what": "Will proved on 10 March.",
+     "src": [
+      384
      ]
     }
    ],
@@ -8230,7 +9332,24 @@
   "1939 · Mabel M. and Gordon S. Bramble at the same address, Blofield and Flegg district · 1939 Register index",
   "July 1959 · Gordon Sydney Bramble and Mabel Mary Bramble · Thorpe St Andrew, Norfolk · burial index",
   "1921 · Sidney Augustine Bramble, born London 1903, at Fareham, and Isaac George Page, born 1888, in the Army · 1921 census index",
-  "1939 · Isaac G. and Minnie S. Page at the same Norwich address · 1939 Register index"
+  "1939 · Isaac G. and Minnie S. Page at the same Norwich address · 1939 Register index",
+  "5 November 1804 · Thomas Rogers Rudd, bachelor of this parish, and Ann Warnes, spinster of Kirby Bedon · marriage by licence, Surlingham, Norfolk, register copy read · FamilySearch 939F-RXSQ-KH",
+  "3 November 1823 · Benjamin Coe and Mary Rudd, with consent of Henry Rudd · marriage 36, Great Witchingham, Norfolk, register copy read · FamilySearch 939F-RX6W-Y",
+  "24 November 1831 · Henry Chapman and Anne Hudson, both of Whitwell · marriage 56, Whitwell, Norfolk, register copy read · FamilySearch 939F-R6ZV-D",
+  "17 April 1816 · William Page and Mary Cockerill · marriage 15, Saxlingham Nethergate, Norfolk, register page read · FamilySearch S3HT-65C9-VS5",
+  "22 January 1826 · Isaac, son of William and Mary Page, farmer · baptism 250, Saxlingham Nethergate, Norfolk, register page read · FamilySearch S3HT-65C9-VMF",
+  "27 April 1828 · James, son of William and Elizabeth Rudd, hairdresser · baptism 288, Hackford, Norfolk, register copy read · FamilySearch 939F-R69B-1V",
+  "8 March 1827 · will of Isaac Page of Cawston, farmer · three pages read, Norfolk wills · FamilySearch 3Q9M-CSND-59XS-N",
+  "23 April 1851 · will of William Page of Brandiston, proved 20 April 1858 · will 156, two pages read, Norfolk wills · FamilySearch 3Q9M-CS1L-4SC4-4",
+  "4 October 1856 · Isaac Page of Brandiston and Eliza Pegg, children of William Page · manor court, Trowse, Norfolk, two pages read · FamilySearch S3HY-6PH4-C79",
+  "24 April 1867 · will of John Rust of Bawburgh, farmer, proved 27 June 1867 · will 282, two pages read, Norwich wills · FamilySearch 3Q9M-C39L-HQMK-P",
+  "8 March 1828 · will of Joseph Rudd of Arminghall, gentleman · will 132, four pages read, Norfolk wills · FamilySearch 3Q9M-CSN6-Q9PD-Z",
+  "29 March 1799 · will of Sarah Watson, widow, naming her sons Roger and William Cockerill · manor court, Saxlingham, Norfolk, two pages read · FamilySearch S3HY-X4VQ-SJ",
+  "March 1816 · William Cockerill of Hempnall, innkeeper, to William Page of Saxlingham, farmer, £105 · manor court, Saxlingham, Norfolk, page read · FamilySearch S3HT-D4MQ-9J8",
+  "8 February 1848 · William Rudd of Hackford, hairdresser, asked to repay relief given to his son Alfred · minutes, Aylsham Union guardians, page read · FamilySearch S3HY-DKY9-2L7",
+  "22 April 1840 · Edward Vout, 57, and his wife, of Booton · minutes, St Faith’s Union guardians, page read · FamilySearch S3HY-DT3Q-WMG",
+  "1814 · Charles Utting and Anne Mure · marriage, Booton, Norfolk · FamilySearch index, Norfolk bishop’s transcripts",
+  "1851 · Charles Utting, born about 1788 at Carleton, with Anne · census, Brandiston, Norfolk · FamilySearch index"
  ],
  "S": {
   "F": [
@@ -8673,6 +9792,13 @@
    "440 441"
   ],
   [
+   "29 Mar 1799",
+   "Saxlingham Nethergate, Norfolk",
+   "Sarah Watson’s will",
+   "The manor court recorded a will naming her sons Roger and William Cockerill.",
+   "453 226"
+  ],
+  [
    "1816 · 17 Apr",
    "Saxlingham Nethergate, Norfolk",
    "Page and Cockerill",
@@ -8706,6 +9832,13 @@
    "Three christened together",
    "Mary Ann Creasy was baptised with Eliza and Samuel.",
    "67 134 135"
+  ],
+  [
+   "8 Mar 1828",
+   "Arminghall, Norfolk",
+   "Joseph Rudd’s will",
+   "He ordered the sale of the house and land at Rockland occupied by his son Thomas Rogers Rudd, with the money shared among his children.",
+   "232 116"
   ],
   [
    "Feb 1830",
@@ -8743,11 +9876,25 @@
    "114"
   ],
   [
+   "22 Apr 1840",
+   "Booton, Norfolk",
+   "A week’s relief",
+   "The guardians relieved Edward Vout, 57, and his wife, who were sick.",
+   "510 511"
+  ],
+  [
    "Mar 1841",
    "Reepham, Norfolk",
    "Fire at Reepham",
    "A fire reached the premises of Rudd, a hairdresser.",
    "248"
+  ],
+  [
+   "8 Feb 1848",
+   "Hackford, Norfolk",
+   "Alfred in the workhouse",
+   "The guardians asked William Rudd, hairdresser, to repay relief given to his son Alfred in Buxton Workhouse.",
+   "248 124"
   ],
   [
    "1848 · 10 Nov",
@@ -8790,6 +9937,13 @@
    "Chapman and Allen",
    "Robert Chapman, a brick maker, married Eliza Allen.",
    "60 61"
+  ],
+  [
+   "29 Apr 1867",
+   "Bawburgh, Norfolk",
+   "John Rust dies",
+   "His daughter Sarah Page proved his will that June.",
+   "114 57"
   ],
   [
    "Jan 1870",
@@ -9747,6 +10901,24 @@
    "lon": -64.382,
    "match": [
     "Cornwallis"
+   ]
+  },
+  {
+   "name": "Arminghall",
+   "map": "n",
+   "lat": 52.5905,
+   "lon": 1.3135,
+   "match": [
+    "Arminghall"
+   ]
+  },
+  {
+   "name": "Bawburgh",
+   "map": "n",
+   "lat": 52.6337,
+   "lon": 1.1813,
+   "match": [
+    "Bawburgh"
    ]
   }
  ],
@@ -10812,6 +11984,23 @@
   "Book, directory or website",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
   "Index or transcript",
   "Index or transcript"
  ],
@@ -12005,7 +13194,7 @@
   },
   {
    "title": "Charles Utting",
-   "why": "Mary Ann Vout’s marriage entry names him as her father. Her baptism names no father.",
+   "why": "Mary Ann Vout’s marriage entry names him as her father. Her baptism names no father. A Charles Utting married at Booton, her own parish, in 1814.",
    "proof": "A maintenance order or parish record naming him.",
    "people": [
     {
@@ -12018,6 +13207,20 @@
        "when": "1849",
        "what": "Named as Mary Ann’s father.",
        "src": []
+      },
+      {
+       "when": "1814",
+       "what": "A Charles Utting married Anne Mure at Booton.",
+       "src": [
+        388
+       ]
+      },
+      {
+       "when": "1851",
+       "what": "A Charles Utting, born about 1788 at Carleton, was at Brandiston with Anne.",
+       "src": [
+        389
+       ]
       }
      ]
     }
@@ -12082,5 +13285,22 @@
     }
    ]
   }
- ]
+ ],
+ "pages": {
+  "373": "Surlingham, 1804. Thomas Rogers Rudd, bachelor, of this parish, and Ann Warnes, spinster, of Kirby Bedon, were married by licence on 5 November.",
+  "374": "Great Witchingham, No. 36. Benjamin Coe, bachelor, and Mary Rudd, spinster, were married by banns with the consent of Henry Rudd on 3 November 1823. Both made a mark. Witnesses: Henry Rudd and Jemima Pummel, who also made marks.",
+  "375": "Whitwell, No. 56. Henry Chapman, single man, and Anne Hudson, single woman, both of this parish, were married by banns on 24 November 1831. She made a mark. Witnesses: John Hudson, Maria Wyer and H. Bishop.",
+  "376": "No. 15. The parish space is blank on this page; the film title says Saxlingham. William Page, bachelor, and Mary Cockerill, spinster, both of this parish, were married by banns on 17 April 1816. Both signed. Witnesses: Roger Cockerill and Elizabeth Cockerill.",
+  "377": "Saxlingham, page 32, No. 250. 22 January 1826, Isaac, son of William and Mary Page, of Saxlingham, farmer.",
+  "378": "Hackford, No. 288. 27 April 1828, James, son of William and Elizabeth Rudd, of Hackford, hairdresser.",
+  "379": "Will of Isaac Page of Cawston, farmer, 8 March 1827. He names his wife Alice; his son William Page of Saxlingham Nethergate, farmer; his son Samuel; and the children of his late daughter Frances, wife of William Pitts. He made a mark. The next page says he died on 28 November 1830.",
+  "380": "Will of William Page of Brandiston, 23 April 1851. He leaves property at Saxlingham to his son Isaac Page of Brandiston, farmer, and £500 to his daughter Eliza, wife of John Pegg of Thurning. He signed. Proved on 20 April 1858; he died on or about 17 December 1857.",
+  "381": "Manor court at Trowse, 4 October 1856. Isaac Page of Brandiston, farmer, and Eliza, wife of John Pegg, are the only two children of William Page of Saxlingham, farmer. They come into property under the will of Abraham Page.",
+  "382": "Will of John Rust of Bawburgh, farmer, 24 April 1867. He names his wife Ann and his daughter Sarah Page, wife of Isaac Page, who proved the will on 27 June 1867. He made a mark. He died on 29 April 1867 at Bawburgh.",
+  "383": "Will of Joseph Rudd of Arminghall, gentleman, 8 March 1828. His house, barn and about eight acres at Rockland, occupied by his son Thomas Rogers Rudd, are to be sold. Five sixths of the money goes to his children Thomas Rogers, Joseph, William, Rebecca, wife of Mark Mace, and Alice, wife of Robert George. One sixth goes to the children of his late daughter Mary Elizabeth, wife of Robert Gray Rudd. He signed.",
+  "384": "Manor court at Saxlingham, 29 March 1799. The will of Sarah Watson, widow, made on 6 October 1794 and proved on 10 March 1798, names her sons Roger Cockerill of Saxlingham, farmer, and William Cockerill of Hempnall, innholder.",
+  "385": "Manor court at Saxlingham, March 1816. William Cockerill of Hempnall, innkeeper, sells William Page of Saxlingham, farmer, a dwelling house with a weaving shop for £105. A note in the margin says Isaac Page was admitted in June 1863.",
+  "386": "Aylsham Union, 8 February 1848. The clerk is to write to William Rudd of Hackford, hairdresser, to show cause why he should not repay the relief granted to Alfred Rudd, his son, in Buxton Workhouse.",
+  "387": "St Faith’s Union, meeting of 22 April 1840. Edward Vout, aged 57, and his wife, belonging to Booton, to be relieved for one week on account of sickness."
+ }
 }

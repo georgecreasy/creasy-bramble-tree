@@ -48,6 +48,9 @@ python3 -m http.server 8731
   kept in chronological order.
 - `kinds` — one label per entry in `R`: original page, index or transcript, newspaper preview and so on. Add one for
   every new reference, and only say "Original page" if someone has read the page itself.
+  "Read twice independently" means a second reader, not shown our version, read it and the two were compared.
+- `pages` — reference number to a short summary of what an original page says. Link to page images, never copy them:
+  FamilySearch’s terms forbid posting them elsewhere.
 - `leads` — groups of people who are not proven, with why, what would settle it, and the records found.
 - `places` — map places. An event appears under a place when its place text contains one of the `match` words.
 
@@ -57,6 +60,10 @@ Each person can also carry a profile:
 - `story` — a list of paragraphs. **Every sentence ends with its source, like `[237]`.** No guesses, motives, feelings,
   scene-setting or opinions. If a sentence needs *probably*, it does not belong here.
 - `leads` — what is not proven or not known about this person, including conflicts between sources.
+- `proof` — one entry per parent or pair of parents: `{who, src, says}`, with `against` for a record that disagrees and
+  `fits: true` when no record states the relationship. The meter on the profile is worked out from the `kinds` of the
+  records in `src`, so cite only records that name the parent. Every parent link must have one.
+- `rival` — the same-name check: who else had this name nearby, and what rules them out.
 - `life` — `{when, what, src}` entries, where `src` holds numbers from `R`.
 
 ## Rules for contributors, human or otherwise

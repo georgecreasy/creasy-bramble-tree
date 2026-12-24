@@ -7,7 +7,20 @@ function card(k){
  let x=P[k];return '<button class="card '+(['Open','Possible'].includes(x.status)?'weak':'')+'" data-person="'+k+'"><small>'+x.status+' · '+k+'</small><b>'+esc(brief(x))+'</b><span>'+esc(x.dates)+'</span></button>'
 }
 const rels=x=>Object.entries(x.links).map(([label,ids])=>'<div class=links><small>'+label+'</small><br>'+ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(brief(P[k]))+' · '+k+'</button>').join('')+'</div>').join('')
-function record(s){return '<div class=record><strong>'+s.padStart(2,'0')+'</strong><span>'+esc(R[Number(s)-1])+'<small class=kind>'+esc(data.kinds[Number(s)-1])+'</small></span></div>'}
+// FamilySearch ids: page images live under 3:1, index entries under 1:1. We link to pages and never copy the images.
+const pageUrl=s=>{let m=R[s-1].match(/FamilySearch ((?:S3H|939|3Q)[A-Z0-9]+-[A-Z0-9-]+)/),i=!m&&R[s-1].match(/FamilySearch ([A-Z0-9]{4}-[A-Z0-9]{3,4})\b/);return m||i?'https://www.familysearch.org/ark:/61903/'+(m?'3:1:'+m[1]:'1:1:'+i[1]):''}
+const pageLink=s=>pageUrl(s)?'<a class=pagelink target="_blank" rel="noopener" href="'+pageUrl(s)+'">'+(data.kinds[s-1].startsWith('Original')?'Open the page':'Open the entry')+' ↗</a>':''
+const reading=s=>data.pages[s]?'<span class=reading><b>What the page says</b> '+esc(data.pages[s])+'</span>':''
+function record(s){return '<div class=record><strong>'+s.padStart(2,'0')+'</strong><span>'+esc(R[Number(s)-1])+'<small class=kind>'+esc(data.kinds[Number(s)-1])+'</small>'+reading(s)+pageLink(s)+'</span></div>'}
+// Evidence meter: the best record behind each parent link.
+const LEVELS=['Fits, but no record states it','Family document only','Index or transcript','Original page read'],strength=q=>q.fits?0:Math.max(...q.src.map(n=>data.kinds[n-1].startsWith('Original')?3:data.kinds[n-1]==='Family account'?1:2))
+const meter=n=>'<span class=meter aria-hidden=true>'+[1,2,3].map(i=>'<i'+(i<=n?' class=on':'')+'></i>').join('')+'</span>'
+const proof=x=>x.proof?.length?'<h3>What supports each parent</h3><div class=proof>'+x.proof.map(q=>{let n=strength(q);return '<section><div class=who>'+q.who.map(k=>'<button class=pill data-person="'+k+'">'+esc(P[k].name)+'</button>').join('')+'</div><div class=level>'+meter(n)+'<b>'+LEVELS[n]+'</b></div><p>'+esc(q.says)+' <small class=cite>'+q.src.map(source).join(' ')+'</small></p>'+(q.against?'<p class=against><b>Against:</b> '+cited(q.against)+'</p>':'')+q.src.filter(s=>data.pages[s]).map(s=>'<details><summary>What the page says · '+esc(R[s-1].split(' · ')[0])+'</summary><p>'+esc(data.pages[s])+'</p>'+pageLink(s)+'</details>').join('')+'</section>'}).join('')+(x.rival?'<p class=rival><b>Same-name check:</b> '+esc(x.rival)+'</p>':'')+'</div>':''
+function meterTotals(){
+ let n=[0,0,0,0],clash=0;people.forEach(x=>x.proof?.forEach(q=>{n[strength(q)]+=q.who.length;if(q.against)clash+=q.who.length}))
+ let t=n[0]+n[1]+n[2]+n[3]
+ return '<section class="proof totals"><h3>How well is each parent link supported?</h3><p>There are '+t+' links from a person to a parent. Each one is rated by the best record behind it.</p>'+[3,2,1,0].map(i=>'<div class=total>'+meter(i)+'<b>'+LEVELS[i]+'</b><span>'+n[i]+'</span><span class=bar><i style="width:'+n[i]/t*100+'%"></i></span></div>').join('')+'<p class=sub>An index is someone else’s typed copy of a record. '+(clash?clash+' links have a record that disagrees, shown on the profile. ':'')+'Archive rules do not let us copy the page images here, so each page we read has a link and our own summary. FamilySearch asks for a free account.</p></section>'
+}
 // Turns the [12, 34] at the end of a sentence into small source numbers. Hovering names the source and says what kind it is.
 const source=n=>'<span title="'+esc(data.kinds[n-1]+': '+R[n-1]).replaceAll('"','&quot;')+'">'+n+'</span>',cited=t=>esc(t).replace(/ ?\[([\d, ]+)\]/g,(_,g)=>' <small class=cite>'+g.split(',').map(n=>source(+n)).join(' ')+'</small>'),uncited=t=>t.replace(/ ?\[[\d, ]+\]/g,'')
 // Certainty filter, shared by Fan, Tree, People and Jobs. Only statuses present in the data get a button.
@@ -382,7 +395,7 @@ function render(){
  else if(!term&&tab==='events')timeline()
  else if(!term&&tab==='fun')fun()
  else if(!term&&tab==='leads')leads()
- else if(!term&&tab==='records')view.innerHTML='<h2>Civil register</h2><p>'+reg+' <a target="_blank" rel="noopener" href="https://www.freebmd2.org.uk/">FreeBMD ↗</a></p>'+R.map((_,i)=>record(String(i+1))).join('')
+ else if(!term&&tab==='records')view.innerHTML=meterTotals()+'<h2>Civil register</h2><p>'+reg+' <a target="_blank" rel="noopener" href="https://www.freebmd2.org.uk/">FreeBMD ↗</a></p>'+R.map((_,i)=>record(String(i+1))).join('')
  else{
  let groups=gens.map((g,i)=>{if(!i||(!term&&generation&&generation!==i))return ''
  let found=people.filter(x=>x.gen===i&&shown(x.id)&&(!term||(/^\d+[a-z]?$/.test(term)&&term.length<4?x.id.toLowerCase()===term:[x.name,x.dates,x.job||'',...(x.story||[]),...Object.values(x.vitals||{}),...x.facts].join(' ').toLowerCase().includes(term))))
@@ -412,7 +425,7 @@ function openProfile(k,button,back=false){
  let life=(x.life||[]).map(e=>'<li><time>'+esc(e.when)+'</time><div>'+esc(e.what)+(e.src?.length?'<small class=cite>'+e.src.map(source).join(' ')+'</small>':'')+'</div></li>').join('')
  let notes=x.facts.map(t=>el('p',esc(t))).join('')
  let evidence='<div class=links><small>Evidence</small><br>'+links+[...new Set([...x.src.filter(s=>!S[s]),...(x.life||[]).flatMap(e=>(e.src||[]).map(String))])].sort((a,b)=>a-b).map(record).join('')+'</div>'
- panel.innerHTML='<div class=panelhead><div class=row><small>G'+x.gen+' &nbsp; / &nbsp; '+x.status+' &nbsp; / &nbsp; '+x.id+'</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(x.name)+'</h2><div>'+esc(x.dates)+'</div></div><div class=content>'+(vit?'<dl class=vitals>'+vit+'</dl>':'')+(x.story?'<div class=tale>'+x.story.map(t=>el('p',cited(t))).join('')+'</div>':'')+(x.status==='Likely'?'<p class=sure>Likely: the records fit each other, but no single document proves the family link.</p>':'')+(x.leads?.length?'<div class=leadbox><h3>Not proven or not known</h3><ul>'+x.leads.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>':'')+(life?'<h3>Life in records</h3><ol class=life>'+life+'</ol>':'')+(x.story?rels(x)+'<details class=notes><summary>Sources</summary>'+notes+evidence+'</details>':notes+rels(x)+evidence)+'</div>'+nav
+ panel.innerHTML='<div class=panelhead><div class=row><small>G'+x.gen+' &nbsp; / &nbsp; '+x.status+' &nbsp; / &nbsp; '+x.id+'</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(x.name)+'</h2><div>'+esc(x.dates)+'</div></div><div class=content>'+(vit?'<dl class=vitals>'+vit+'</dl>':'')+(x.story?'<div class=tale>'+x.story.map(t=>el('p',cited(t))).join('')+'</div>':'')+(x.status==='Likely'?'<p class=sure>Likely: the records fit each other, but not every link between this person and today’s family has been proved.</p>':'')+proof(x)+(x.leads?.length?'<div class=leadbox><h3>Not proven or not known</h3><ul>'+x.leads.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>':'')+(life?'<h3>Life in records</h3><ol class=life>'+life+'</ol>':'')+(x.story?rels(x)+'<details class=notes><summary>Sources</summary>'+notes+evidence+'</details>':notes+rels(x)+evidence)+'</div>'+nav
  }
  if(first)panel.showModal()
  panel.scrollTop=0;panel.querySelector('.close').focus({preventScroll:true})
