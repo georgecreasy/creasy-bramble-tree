@@ -76,10 +76,11 @@ for g, title in enumerate(d['gens']):
         out += [f'<article id="person{x["id"]}"><h4>{esc(x["name"])}</h4><p>{esc(x["dates"])} · {x["status"]}</p>' + ''.join(f'<p>{esc(t)}</p>' for t in x.get('story') or x['facts']) + '</article>' for x in who]
 out.append('</div><div id=register><h3>References</h3>' + ''.join(f'<p id=reg{i}>{i} · {esc(r)}</p>' for i, r in enumerate(R, 1)) + '</div></div>')
 
+WORDS = 'Zero One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Thirteen Fourteen Fifteen Sixteen Seventeen Eighteen'.split()
 page = open('index.html', encoding='utf-8').read()
 a, b = page.index('<div id=plain>'), page.index('<div id=view>')
 page = page[:a] + ''.join(out) + page[b:]
-page = re.sub(r'<div class=sub>(?:Twelve|Ten) generations.*?</div>', f'<div class=sub>Twelve generations &nbsp; · &nbsp; {len(P)} people &nbsp; · &nbsp; Registers, censuses and newspapers</div>', page, count=1)
+page = re.sub(r'<div class=sub>\w+ generations.*?</div>', f'<div class=sub>{WORDS[max(x["gen"] for x in P.values())]} generations &nbsp; · &nbsp; {len(P)} people &nbsp; · &nbsp; Registers, censuses and newspapers</div>', page, count=1)
 page = re.sub(r'(<summary>How to read the evidence</summary>).*?</details>', lambda m: m[1] + f'<p>{esc(d["guide"])}</p><p>{esc(d["notes"])}</p></details>', page, count=1, flags=re.S)
 open('index.html', 'w', encoding='utf-8').write(page)
 print(len(P), 'people,', len(places), 'places. Events with no place on the map:', missing)

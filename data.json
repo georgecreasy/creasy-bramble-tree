@@ -9692,7 +9692,7 @@
   "487": {
    "id": "487",
    "name": "Mary Dewing",
-   "dates": "Jan 1760 – after 1791",
+   "dates": "Jan 1760 – Dec 1838",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -9700,7 +9700,8 @@
     "347",
     "351",
     "406",
-    "516"
+    "516",
+    "552"
    ],
    "partner": "486",
    "parents": [
@@ -9723,10 +9724,11 @@
    "job": "Unknown.",
    "vitals": {
     "Baptised": "3 January 1760, Reepham, Norfolk",
-    "Married": "27 April 1778, Reepham, Norfolk"
+    "Married": "27 April 1778, Reepham, Norfolk",
+    "Buried": "2 December 1838, Reepham"
    },
    "story": [
-    "Mary was baptised at Reepham on 3 January 1760, the daughter of John and Ann Dewing. [406] She married James Rudd at Reepham on 27 April 1778. [346] Their daughter Mary was baptised there on 1 September 1791. [347] Her granddaughter was baptised Anne Dewing Hudson in 1812. [351]"
+    "Mary was baptised at Reepham on 3 January 1760, the daughter of John and Ann Dewing. [406] She married James Rudd at Reepham on 27 April 1778. [346] Their daughter Mary was baptised there on 1 September 1791. [347] Her granddaughter was baptised Anne Dewing Hudson in 1812. [351] Mary, wife of James Rudd, was buried at Reepham on 2 December 1838. [552]"
    ],
    "life": [
     {
@@ -9756,10 +9758,17 @@
      "src": [
       351
      ]
+    },
+    {
+     "when": "1838",
+     "what": "Buried at Reepham on 2 December.",
+     "src": [
+      552
+     ]
     }
    ],
    "leads": [
-    "A Mary, wife of James Rudd, was buried at Reepham on 2 December 1838. She may be this Mary.",
+    "The figure for her age at burial is hard to read.",
     "James Rudd of Reepham had a wife living in the summer of 1836. The list does not name her."
    ],
    "proof": [
@@ -10693,7 +10702,8 @@
     "458",
     "459",
     "462",
-    "463"
+    "463",
+    "550"
    ],
    "partner": null,
    "parents": [
@@ -10718,10 +10728,17 @@
     "Buried": "Hemblington church"
    },
    "story": [
-    "Edward Heath was one of the sons of William Heath of Lingwood, yeoman, whose will of 1711 left him £500 and part of a marsh in Wickhampton. [458] Three of his children were baptised at Hemblington between 1697 and 1706. [462] In October 1734 he passed 12 acres at Panxworth to his son Robert in the manor court. [463]",
+    "Edward Heath was one of the sons of William Heath of Lingwood, yeoman, whose will of 1711 left him £500 and part of a marsh in Wickhampton. [458] In October 1684 his father had passed him land at Hemblington in the manor court of Strumpshaw. [550] Three of his children were baptised at Hemblington between 1697 and 1706. [462] In October 1734 he passed 12 acres at Panxworth to his son Robert in the manor court. [463]",
     "He was a gentleman of Panxworth when he made his will. He left land at Hemblington, Rockland, Wickhampton and Haddiscoe to his sons and a granddaughter, and his parlour chamber furniture to Barbary, wife of Robert Gray of Surlingham. [456] His stone in Hemblington church says he died on 7 June 1741, in his 85th year. [459]"
    ],
    "life": [
+    {
+     "when": "1684",
+     "what": "Took on land at Hemblington from his father.",
+     "src": [
+      550
+     ]
+    },
     {
      "when": "1711",
      "what": "Named in the will of his father, William.",
@@ -10757,7 +10774,8 @@
      "src": [
       458,
       457,
-      456
+      456,
+      550
      ],
      "says": "William’s will names his sons Edward, William and Thomas and his daughter Elizabeth Postell. The younger William’s will names the same brothers and sister. Neper marsh in Wickhampton passes through all three wills."
     }
@@ -10773,7 +10791,9 @@
     "457",
     "458",
     "460",
-    "521"
+    "521",
+    "550",
+    "551"
    ],
    "partner": null,
    "parents": [],
@@ -10794,8 +10814,8 @@
    },
    "story": [
     "In June 1683 his son William, 18, was admitted to Gonville and Caius College, Cambridge. The college’s printed register calls the father a gentleman of Blofield and says the son was born at Hemblington. [521]",
-    "William Heath was a yeoman of Lingwood. In his will of 30 June 1711 he left marshes in Wickhampton and Reedham and more than £1,500 in money to his children Edward, William, Thomas and Elizabeth. [458] He also left money to the poor of Blofield, Hemblington, North Burlingham and Lingwood. Robert Gray was one of the witnesses. [458]",
-    "His stone in Hemblington church says he died on 28 July 1711, in his 82nd year. [460] In 1740 his son William, a clergyman, wrote that his estate at Blofield and Hemblington had been his late father’s, and before that “of his Grandfather”. [457]"
+    "William Heath was a yeoman of Lingwood. In October 1684 he passed land at Hemblington to his son Edward in the manor court of Strumpshaw. [550] In his will of 30 June 1711 he left marshes in Wickhampton and Reedham and more than £1,500 in money to his children Edward, William, Thomas and Elizabeth. [458] He also left money to the poor of Blofield, Hemblington, North Burlingham and Lingwood. Robert Gray was one of the witnesses. [458]",
+    "His stone in Hemblington church says he died on 28 July 1711, in his 82nd year. [460] That November the manor court of Braydeston admitted his son William, a clergyman, to land at Blofield. [551] In 1740 this son wrote that his estate at Blofield and Hemblington had been his late father’s, and before that “of his Grandfather”. [457]"
    ],
    "life": [
     {
@@ -10803,6 +10823,13 @@
      "what": "His son William, 18, admitted to a Cambridge college.",
      "src": [
       521
+     ]
+    },
+    {
+     "when": "1684",
+     "what": "Passed land at Hemblington to his son Edward.",
+     "src": [
+      550
      ]
     },
     {
@@ -11141,7 +11168,8 @@
     "532",
     "533",
     "534",
-    "535"
+    "535",
+    "548"
    ],
    "partner": "881",
    "parents": [
@@ -11168,7 +11196,8 @@
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Johann Conrad was baptised in Frankfurt am Main on 1 December 1735, the son of Johann Martin and Anna Rosina Schild. [534] He married Sara Fischer there on 24 October 1763. [533] Their son Johann Christoph was baptised on 21 July 1768 and Johann Gerhard on 12 August 1773. [309, 532]"
+    "Johann Conrad was baptised in Frankfurt am Main on 1 December 1735, the son of Johann Martin and Anna Rosina Schild. [534] He married Sara Fischer there on 24 October 1763. [533] Their son Johann Christoph was baptised on 21 July 1768 and Johann Gerhard on 12 August 1773. [309, 532]",
+    "Two sons died as babies: Johann Martin, baptised in April 1764 and buried that May, and Heinrich Adolph, baptised in May 1776 and buried that July. [548]"
    ],
    "life": [
     {
@@ -11198,9 +11227,18 @@
      "src": [
       532
      ]
+    },
+    {
+     "when": "1776",
+     "what": "Son Heinrich Adolph buried on 5 July, five weeks after his baptism.",
+     "src": [
+      548
+     ]
     }
    ],
-   "leads": [],
+   "leads": [
+    "A Johann Conrad Schild was buried in Frankfurt between 1773 and 1781. He may be this man."
+   ],
    "proof": [
     {
      "who": [
@@ -11233,7 +11271,8 @@
    "src": [
     "309",
     "532",
-    "533"
+    "533",
+    "548"
    ],
    "partner": "880",
    "parents": [
@@ -11257,7 +11296,8 @@
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Sara Fischer, the daughter of David Fischer, married Johann Conrad Schild in Frankfurt am Main on 24 October 1763. [533] Their son Johann Christoph was baptised on 21 July 1768 and Johann Gerhard on 12 August 1773. [309, 532]"
+    "Sara Fischer, the daughter of David Fischer, married Johann Conrad Schild in Frankfurt am Main on 24 October 1763. [533] Their son Johann Christoph was baptised on 21 July 1768 and Johann Gerhard on 12 August 1773. [309, 532]",
+    "Two sons died as babies: Johann Martin, baptised in April 1764 and buried that May, and Heinrich Adolph, baptised in May 1776 and buried that July. [548]"
    ],
    "life": [
     {
@@ -11279,6 +11319,13 @@
      "what": "Son Johann Gerhard baptised.",
      "src": [
       532
+     ]
+    },
+    {
+     "when": "1776",
+     "what": "Son Heinrich Adolph buried on 5 July, five weeks after his baptism.",
+     "src": [
+      548
      ]
     }
    ],
@@ -11307,11 +11354,15 @@
     "533",
     "534",
     "535",
-    "536"
+    "536",
+    "545",
+    "546",
+    "547"
    ],
    "partner": "1761",
    "parents": [
-    "3520"
+    "3520",
+    "3521"
    ],
    "gen": 11,
    "links": {
@@ -11332,7 +11383,7 @@
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Johann Martin was baptised in Frankfurt am Main on 7 April 1698. [536] He married Anna Rosina Härdter there on 31 January 1731, and the entry names his father as Johann Conrad Schild. [535] Their son Johann Conrad was baptised on 1 December 1735. [534]"
+    "Johann Martin was baptised in Frankfurt am Main on 7 April 1698. [536] He married Anna Rosina Härdter there on 31 January 1731, and the entry names his father as Johann Conrad Schild. [535] Ten of their children were baptised between 1731 and 1747, among them Johann Conrad on 1 December 1735. [546, 534] His wife was buried on 4 April 1759. [547]"
    ],
    "life": [
     {
@@ -11357,6 +11408,13 @@
      ]
     },
     {
+     "when": "1759",
+     "what": "His wife Anna Rosina was buried on 4 April.",
+     "src": [
+      547
+     ]
+    },
+    {
      "when": "1763",
      "what": "Named as father when Johann Conrad married.",
      "src": [
@@ -11365,7 +11423,8 @@
     }
    ],
    "leads": [
-    "The baptism calls his father Johannes, and the marriage calls him Johann Conrad. The date of birth in the marriage papers is the same as in the baptism."
+    "The baptism calls his father Johannes, and the marriage calls him Johann Conrad. The date of birth in the marriage papers is the same as in the baptism.",
+    "A Johann Martin Schild was buried in Frankfurt in May 1767. He may be this man."
    ],
    "proof": [
     {
@@ -11376,22 +11435,39 @@
       535
      ],
      "says": "His marriage entry names his father."
+    },
+    {
+     "who": [
+      "3521"
+     ],
+     "src": [
+      536,
+      535,
+      545
+     ],
+     "says": "The baptism of 7 April 1698 names her. The marriage papers give the same date for his birth."
     }
-   ]
+   ],
+   "rival": "Another Johann Martin Schild was baptised in Frankfurt in 1704. His father was Henrich, and the date is wrong."
   },
   "1761": {
    "id": "1761",
    "name": "Anna Rosina Härdter",
-   "dates": "m. 1731 · Frankfurt",
+   "dates": "Jan 1709 – Apr 1759 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
     "534",
-    "535"
+    "535",
+    "537",
+    "543",
+    "546",
+    "547"
    ],
    "partner": "1760",
    "parents": [
-    "3522"
+    "3522",
+    "3523"
    ],
    "gen": 11,
    "links": {
@@ -11407,13 +11483,22 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Baptised": "27 January 1709, Frankfurt am Main, Germany",
     "Married": "31 January 1731, Frankfurt",
-    "Home": "Frankfurt am Main, Germany"
+    "Home": "Frankfurt am Main, Germany",
+    "Buried": "4 April 1759, Frankfurt"
    },
    "story": [
-    "Anna Rosina, the daughter of Martin Härdter, married Johann Martin Schild in Frankfurt am Main on 31 January 1731. [535] Their son Johann Conrad was baptised there on 1 December 1735. [534]"
+    "Anna Rosina, the daughter of Martin and Susanna Catharina Härdter, was baptised in Frankfurt am Main on 27 January 1709. [543] She married Johann Martin Schild there on 31 January 1731. [535] Ten of their children were baptised between 1731 and 1747, among them Johann Conrad on 1 December 1735. [546, 534] The last two, Johann Martin and Anna Rosina, were baptised on the same day, 5 March 1747. [546] She was buried on 4 April 1759. [547]"
    ],
    "life": [
+    {
+     "when": "1709",
+     "what": "Baptised in Frankfurt.",
+     "src": [
+      543
+     ]
+    },
     {
      "when": "1731",
      "what": "Married Johann Martin Schild.",
@@ -11427,6 +11512,20 @@
      "src": [
       534
      ]
+    },
+    {
+     "when": "1747",
+     "what": "Johann Martin and Anna Rosina baptised on the same day, 5 March.",
+     "src": [
+      546
+     ]
+    },
+    {
+     "when": "1759",
+     "what": "Buried in Frankfurt on 4 April.",
+     "src": [
+      547
+     ]
     }
    ],
    "leads": [],
@@ -11436,9 +11535,20 @@
       "3522"
      ],
      "src": [
-      535
+      535,
+      543
      ],
-     "says": "Her marriage entry names her father."
+     "says": "Her baptism and her marriage both name her father."
+    },
+    {
+     "who": [
+      "3523"
+     ],
+     "src": [
+      543,
+      537
+     ],
+     "says": "Her baptism names Susanna Catharina, who had married Martin Härter in 1695."
     }
    ]
   },
@@ -11480,11 +11590,12 @@
   "3520": {
    "id": "3520",
    "name": "Johann Conrad Schild",
-   "dates": "Named in 1731 · Frankfurt",
+   "dates": "Named 1700 to 1731 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
-    "535"
+    "535",
+    "545"
    ],
    "partner": null,
    "parents": [],
@@ -11499,9 +11610,16 @@
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Johann Conrad Schild is named as the groom’s father in the entry for Johann Martin Schild’s marriage in Frankfurt am Main on 31 January 1731. [535]"
+    "Five children of Johann Conrad and Maria Margaretha Schild were baptised in Frankfurt am Main between 1700 and 1713. [545] Johann Conrad is named as the groom’s father in the entry for Johann Martin Schild’s marriage there on 31 January 1731. [535]"
    ],
    "life": [
+    {
+     "when": "1713",
+     "what": "Son Johann Conrad baptised.",
+     "src": [
+      545
+     ]
+    },
     {
      "when": "1731",
      "what": "Named as father when Johann Martin married.",
@@ -11510,23 +11628,107 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [
+    "A Johann Conrad Schild was buried in Frankfurt on 30 November 1747. He may be this man or a son."
+   ]
   },
   "3522": {
    "id": "3522",
    "name": "Martin Härdter",
-   "dates": "Named in 1731 · Frankfurt",
+   "dates": "m. 1695 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
-    "535"
+    "535",
+    "537",
+    "543",
+    "544"
    ],
    "partner": null,
+   "parents": [
+    "7044"
+   ],
+   "gen": 12,
+   "links": {
+    "Parent links": [
+     "7044"
+    ],
+    "Child links": [
+     "1761"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "13 August 1695, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Martin Härter, the son of Leonhard, married Susanna Catharina Heuser in Frankfurt am Main on 13 August 1695. [537] Six of their children were baptised there between 1700 and 1706. [544] Their daughter Anna Rosina was baptised on 27 January 1709. [543] He is named as her father when she married in 1731. [535]"
+   ],
+   "life": [
+    {
+     "when": "1695",
+     "what": "Married Susanna Catharina Heuser.",
+     "src": [
+      537
+     ]
+    },
+    {
+     "when": "1702",
+     "what": "Johannes and Conrad baptised on the same day, 31 March.",
+     "src": [
+      544
+     ]
+    },
+    {
+     "when": "1709",
+     "what": "Daughter Anna Rosina baptised.",
+     "src": [
+      543
+     ]
+    },
+    {
+     "when": "1731",
+     "what": "Named as father when Anna Rosina married.",
+     "src": [
+      535
+     ]
+    }
+   ],
+   "leads": [
+    "A Martin Härdter was buried in Frankfurt on 20 November 1729. He may be this man."
+   ],
+   "proof": [
+    {
+     "who": [
+      "7044"
+     ],
+     "src": [
+      537
+     ],
+     "says": "His marriage entry names his father."
+    }
+   ]
+  },
+  "3521": {
+   "id": "3521",
+   "name": "Maria Margaretha Schild",
+   "dates": "Named 1698 to 1713 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "536",
+    "545"
+   ],
+   "partner": "3520",
    "parents": [],
    "gen": 12,
    "links": {
+    "Partner link": [
+     "3520"
+    ],
     "Child links": [
-     "1761"
+     "1760"
     ]
    },
    "job": "Unknown.",
@@ -11534,14 +11736,163 @@
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Martin Härdter is named as the bride’s father in the entry for Anna Rosina’s marriage in Frankfurt am Main on 31 January 1731. [535]"
+    "Maria Margaretha and her husband had Johann Martin baptised in Frankfurt am Main on 7 April 1698. [536] Five more children of Johann Conrad and Maria Margaretha Schild were baptised there between 1700 and 1713. [545]"
    ],
    "life": [
     {
-     "when": "1731",
-     "what": "Named as father when Anna Rosina married.",
+     "when": "1698",
+     "what": "Son Johann Martin baptised.",
      "src": [
-      535
+      536
+     ]
+    },
+    {
+     "when": "1713",
+     "what": "Son Johann Conrad baptised.",
+     "src": [
+      545
+     ]
+    }
+   ],
+   "leads": [
+    "A Conrad Schild married in Frankfurt on 20 April 1696. The index does not give the bride, so her maiden name is not known.",
+    "Johann Martin’s baptism calls his father Johannes. The later baptisms call the husband Johann Conrad."
+   ]
+  },
+  "3523": {
+   "id": "3523",
+   "name": "Susanna Catharina Heuser",
+   "dates": "m. 1695 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "537",
+    "543",
+    "544"
+   ],
+   "partner": "3522",
+   "parents": [
+    "7046"
+   ],
+   "gen": 12,
+   "links": {
+    "Parent links": [
+     "7046"
+    ],
+    "Partner link": [
+     "3522"
+    ],
+    "Child links": [
+     "1761"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "13 August 1695, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Susanna Catharina, the daughter of Christoff Heuser, married Martin Härter in Frankfurt am Main on 13 August 1695. [537] Six of their children were baptised there between 1700 and 1706. [544] Their daughter Anna Rosina was baptised on 27 January 1709. [543]"
+   ],
+   "life": [
+    {
+     "when": "1695",
+     "what": "Married Martin Härter.",
+     "src": [
+      537
+     ]
+    },
+    {
+     "when": "1702",
+     "what": "Johannes and Conrad baptised on the same day, 31 March.",
+     "src": [
+      544
+     ]
+    },
+    {
+     "when": "1709",
+     "what": "Daughter Anna Rosina baptised.",
+     "src": [
+      543
+     ]
+    }
+   ],
+   "leads": [
+    "The register spells her name Heuser once and Heisser once."
+   ],
+   "proof": [
+    {
+     "who": [
+      "7046"
+     ],
+     "src": [
+      537
+     ],
+     "says": "Her marriage entry names her father."
+    }
+   ]
+  },
+  "7044": {
+   "id": "7044",
+   "name": "Leonhard Härter",
+   "dates": "Named in 1695 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "537"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 13,
+   "links": {
+    "Child links": [
+     "3522"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {},
+   "story": [
+    "Leonhard Härter is named as the groom’s father in the entry for Martin Härter’s marriage in Frankfurt am Main on 13 August 1695. [537]"
+   ],
+   "life": [
+    {
+     "when": "1695",
+     "what": "Named as father when Martin married.",
+     "src": [
+      537
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "7046": {
+   "id": "7046",
+   "name": "Christoff Heuser",
+   "dates": "Named in 1695 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "537"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 13,
+   "links": {
+    "Child links": [
+     "3523"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {},
+   "story": [
+    "Christoff Heuser is named as the bride’s father in the entry for Susanna Catharina’s marriage in Frankfurt am Main on 13 August 1695. [537]"
+   ],
+   "life": [
+    {
+     "when": "1695",
+     "what": "Named as father when Susanna Catharina married.",
+     "src": [
+      537
      ]
     }
    ],
@@ -12090,7 +12441,19 @@
   "1861 · Edwin G. Schild, carman · census, Swan Street, Newington, London · FamilySearch Q2MG-SLSS",
   "1816 and 1822 · John Paddy, overseer of the poor · Orpington, and as a baker at Farnborough, Kent, pages read · FamilySearch 3QHV-V3D4-W3CR and 3QHV-V3D4-WQ47",
   "1842 · John Conrad Schild, tailor, and Mrs Mary Schild, hosier and glover, 2 Charlotte Street, Fitzroy Square · commercial directory of London, page read · FamilySearch 33SQ-GYWL-TGT",
-  "5 January 1839 · will of John Mann, gentleman, 2 Harleyford Place, Kennington Common · PROB 11/1905/357 · National Archives catalogue"
+  "5 January 1839 · will of John Mann, gentleman, 2 Harleyford Place, Kennington Common · PROB 11/1905/357 · National Archives catalogue",
+  "27 January 1709 · Anna Rosina, daughter of Martin and Susanna Catharina “Hörter” · baptism, Frankfurt am Main · FamilySearch QP2S-YMR7",
+  "1700 to 1706 · Susanna Elisabetha, Johannes, Conrad, Jacob, Anna Margareta and Johann Jacob, children of Martin and Susanna Catharina Härdter · baptisms, Frankfurt am Main · FamilySearch QP23-CRBB, QP2S-6363, QP2S-63DW, QP2S-VC52, QP2S-RTNV and QP2S-KHG4",
+  "1700 to 1713 · Susanna Catharina, Catharina Margareta, Johann Georg, Susanna Lucretia and Johann Conrad, children of Johann Conrad and Maria Margaretha Schild · baptisms, Frankfurt am Main · FamilySearch QP23-XYGS, QP2S-BZ71, QP2S-5FDL, QP2S-GRZY and QP23-32RN",
+  "1731 to 1747 · children of Johann Martin and Anna Rosina Schild · nine more baptisms, Frankfurt am Main · FamilySearch QP23-MT6F, QP2S-2RVR, QP2S-K3MR, QP23-9HSQ, QP2S-VV5R, QP23-9MH7, QP2S-L9YG, QP2S-TQD7 and QP2S-TQ84",
+  "4 April 1759 · Anna Rosina Schild, wife of Johann Martin, also called Härdler · burial, Frankfurt am Main · FamilySearch QPF4-BWHT",
+  "1764 to 1776 · Johann Martin, Johanna Christina Elisabetha and Heinrich Adolph, children of Johann Conrad and Sara Schild · baptisms and two burials, Frankfurt am Main · FamilySearch QP23-FCBD, QP23-H913, QP23-Q5S5, QPF4-DF4R and QPF4-V4W4",
+  "16 July 1838 · Johanna Christina Elisabethe Siebenhorn, born Schild, 73 · death, Frankfurt am Main · FamilySearch JWGW-JH9",
+  "October 1684 · William Heath, gentleman, to his son Edward, land at Hemblington · court book of Strumpshaw manor, Norfolk, page read · FamilySearch S3HT-6M8Q-BQJ",
+  "14 November 1711 · William Heath, clergyman, admitted to his late father William’s land at Blofield · court book of Braydeston manor, Norfolk, page read · FamilySearch S3HY-6XHS-LHR",
+  "2 December 1838 · Mary Rudd, wife of James Rudd · burial, Reepham, Norfolk, register copy read · FamilySearch 939F-R69S-2Y",
+  "8 November 1796 · Benjamin Coe and Virtue Alcock · marriage, Booton, Norfolk, register copy read · FamilySearch 939X-DTBY-Q",
+  "17 October 1797 and 22 April 1804 · Anne and Virtue, daughters of Benjamin and Virtue Coe · baptisms, Reepham, Norfolk · FamilySearch index"
  ],
  "S": {
   "F": [
@@ -12483,7 +12846,8 @@
   "6× great-grandparents",
   "7× great-grandparents",
   "8× great-grandparents",
-  "9× great-grandparents"
+  "9× great-grandparents",
+  "10× great-grandparents"
  ],
  "intro": "118 people across ten generations. Every sentence in a profile cites the record it comes from. Another 48 names that have not been proven are kept on the Leads page and are not part of the tree.",
  "guide": "Family means the family confirmed the relationship. Census means a household lists it. Likely means the records fit each other, but no single document proves the link. Dates marked c. come from ages in later records. Numbers after a sentence point to its source, and each source says whether it was an original page, an index or a newspaper preview.",
@@ -13070,6 +13434,20 @@
    "Samuel Smith marries Sophia Gibbard",
    "The entry names their fathers, Thomas and James.",
    "52 53 104 106"
+  ],
+  [
+   "13 Aug 1695",
+   "Frankfurt am Main",
+   "Härter and Heuser",
+   "Martin Härter married Susanna Catharina Heuser. The entry names both fathers.",
+   "3522 3523 7044 7046"
+  ],
+  [
+   "Oct 1684",
+   "Hemblington, Norfolk",
+   "From father to son",
+   "William Heath passed land at Hemblington to his son Edward in the manor court of Strumpshaw.",
+   "1862 3724"
   ]
  ],
  "chapters": [],
@@ -15085,7 +15463,19 @@
   "Index or transcript",
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
-  "Catalogue entry"
+  "Catalogue entry",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript"
  ],
  "leads": [
   {
@@ -16630,66 +17020,50 @@
    ]
   },
   {
-   "title": "Further back in Frankfurt",
-   "why": "A Martin Härter married Susanna Catharina Heuser in Frankfurt in 1695. He is the right age to be Anna Rosina’s father, but her baptism has not been checked. Maria Margaretha is named as mother in Johann Martin Schild’s baptism, where the father is Johannes and not Johann Conrad.",
-   "proof": "Anna Rosina’s baptism, and the marriage of Johann Conrad Schild.",
+   "title": "Benjamin Coe and Virtue Alcock",
+   "why": "They married at Booton in 1796 and baptised two daughters at Reepham. The younger Benjamin baptised a son at Reepham in 1826. No baptism has been found that names his parents.",
+   "proof": "Benjamin’s baptism.",
    "people": [
     {
-     "id": "3521",
-     "name": "Maria Margaretha Schild",
-     "dates": "Named in 1698 · Frankfurt",
-     "would": "Mother of Johann Martin Schild",
+     "id": "504",
+     "name": "Benjamin Coe",
+     "dates": "m. 1796 · Booton",
+     "would": "Father of Benjamin Coe",
      "life": [
       {
-       "when": "1698",
-       "what": "Son Johann Martin baptised.",
+       "when": "1796",
+       "what": "Married Virtue Alcock at Booton.",
        "src": [
-        536
+        553
+       ]
+      },
+      {
+       "when": "1797",
+       "what": "Daughter Anne baptised at Reepham.",
+       "src": [
+        554
        ]
       }
      ]
     },
     {
-     "id": "3523",
-     "name": "Susanna Catharina Heuser",
-     "dates": "m. 1695 · Frankfurt",
-     "would": "Mother of Anna Rosina Härdter",
+     "id": "505",
+     "name": "Virtue Alcock",
+     "dates": "m. 1796 · Booton",
+     "would": "Mother of Benjamin Coe",
      "life": [
       {
-       "when": "1695",
-       "what": "Married Martin Härter.",
+       "when": "1796",
+       "what": "Married Benjamin Coe at Booton.",
        "src": [
-        537
+        553
        ]
-      }
-     ]
-    },
-    {
-     "id": "7044",
-     "name": "Leonhard Härter",
-     "dates": "Named in 1695 · Frankfurt",
-     "would": "Father of Martin Härdter",
-     "life": [
+      },
       {
-       "when": "1695",
-       "what": "Named as father when Martin married.",
+       "when": "1804",
+       "what": "Daughter Virtue baptised at Reepham.",
        "src": [
-        537
-       ]
-      }
-     ]
-    },
-    {
-     "id": "7046",
-     "name": "Christoff Heuser",
-     "dates": "Named in 1695 · Frankfurt",
-     "would": "Father of Susanna Catharina Heuser",
-     "life": [
-      {
-       "when": "1695",
-       "what": "Named as father when Susanna Catharina married.",
-       "src": [
-        537
+        554
        ]
       }
      ]
@@ -16739,7 +17113,9 @@
   "517": "Printed voters’ list, Hundred of Eynsford. James Rudd of Hackford next Reepham has the vote for a freehold house in the Market Place.",
   "518": "West Acre baptisms, 1806. Henry, son of John Chapman and Maria his wife, late Maria Gipson, spinster, was baptised on 28 September.",
   "523": "Booton, copy of the register, 1794 to 1795. Jemima, daughter of Henry Rudd and Jemima his wife, late Smith, was born on 28 November 1794 and baptised the next day.",
-  "524": "Great Witchingham, copy of the register, 1801 to 1802. Marianne, daughter of Henry Rudd and Jemima his wife, late Smyth, was born on 14 January 1802 and baptised on 7 February."
+  "524": "Great Witchingham, copy of the register, 1801 to 1802. Marianne, daughter of Henry Rudd and Jemima his wife, late Smyth, was born on 14 January 1802 and baptised on 7 February.",
+  "550": "Strumpshaw manor court, October 1684, in Latin. William Heath, gentleman, gave up land at Hemblington to the use of his son Edward, who came to the court and was admitted. The clerk first wrote William and then changed it to Edward. The entry says William had taken the land at a court in October 1654.",
+  "551": "Braydeston manor court, 14 November 1711, in Latin. The court heard that William Heath was dead. His son William, a clergyman, was admitted to three pieces of land in Blofield under his father’s will."
  },
  "kids": [
   {
@@ -18389,6 +18765,21 @@
    ],
    "list": [
     [
+     "Johann Martin",
+     "baptised 23 April 1764; buried May 1764",
+     [
+      548
+     ]
+    ],
+    [
+     "Johanna Christina Elisabetha",
+     "baptised 25 June 1765; married name Siebenhorn; died 16 July 1838",
+     [
+      548,
+      549
+     ]
+    ],
+    [
      "Johann Christoph",
      "baptised 21 July 1768",
      [
@@ -18403,6 +18794,201 @@
       532,
       531
      ]
+    ],
+    [
+     "Heinrich Adolph",
+     "baptised 30 May 1776; buried 5 July 1776",
+     [
+      548
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "1760",
+    "1761"
+   ],
+   "list": [
+    [
+     "Sophia Margareta",
+     "baptised 1 November 1731",
+     [
+      546
+     ]
+    ],
+    [
+     "Anna Maria",
+     "baptised 17 March 1733",
+     [
+      546
+     ]
+    ],
+    [
+     "Susanna Elisabetha",
+     "baptised 23 July 1734",
+     [
+      546
+     ]
+    ],
+    [
+     "Johann Conrad",
+     "baptised 1 December 1735",
+     [
+      534
+     ],
+     "880"
+    ],
+    [
+     "Catharina Margareta",
+     "baptised 18 May 1738",
+     [
+      546
+     ]
+    ],
+    [
+     "Johann Friederich",
+     "baptised 25 October 1740",
+     [
+      546
+     ]
+    ],
+    [
+     "Johann Philipp",
+     "baptised 19 August 1742",
+     [
+      546
+     ]
+    ],
+    [
+     "Anna Sibylla",
+     "baptised 17 May 1744",
+     [
+      546
+     ]
+    ],
+    [
+     "Johann Martin",
+     "baptised 5 March 1747",
+     [
+      546
+     ]
+    ],
+    [
+     "Anna Rosina",
+     "baptised 5 March 1747",
+     [
+      546
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "3520",
+    "3521"
+   ],
+   "list": [
+    [
+     "Johann Martin",
+     "baptised 7 April 1698",
+     [
+      536
+     ],
+     "1760"
+    ],
+    [
+     "Susanna Catharina",
+     "baptised 12 September 1700",
+     [
+      545
+     ]
+    ],
+    [
+     "Catharina Margareta",
+     "baptised 29 August 1702",
+     [
+      545
+     ]
+    ],
+    [
+     "Johann Georg",
+     "baptised 27 September 1707",
+     [
+      545
+     ]
+    ],
+    [
+     "Susanna Lucretia",
+     "baptised 15 April 1710",
+     [
+      545
+     ]
+    ],
+    [
+     "Johann Conrad",
+     "baptised 1 June 1713",
+     [
+      545
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "3522",
+    "3523"
+   ],
+   "list": [
+    [
+     "Susanna Elisabetha",
+     "baptised 2 April 1700",
+     [
+      544
+     ]
+    ],
+    [
+     "Johannes",
+     "baptised 31 March 1702",
+     [
+      544
+     ]
+    ],
+    [
+     "Conrad",
+     "baptised 31 March 1702",
+     [
+      544
+     ]
+    ],
+    [
+     "Jacob",
+     "baptised 12 August 1703",
+     [
+      544
+     ]
+    ],
+    [
+     "Anna Margareta",
+     "baptised 21 April 1705",
+     [
+      544
+     ]
+    ],
+    [
+     "Johann Jacob",
+     "baptised 24 October 1706",
+     [
+      544
+     ]
+    ],
+    [
+     "Anna Rosina",
+     "baptised 27 January 1709",
+     [
+      543
+     ],
+     "1761"
     ]
    ]
   }
