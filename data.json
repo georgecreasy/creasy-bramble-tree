@@ -9985,7 +9985,7 @@
   "464": {
    "id": "464",
    "name": "Joseph Rudd",
-   "dates": "c. 1725 – 7 June 1806 · East Carleton",
+   "dates": "c. 1719 – 17 June 1806 · East Carleton",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -9995,7 +9995,9 @@
     "474",
     "475",
     "476",
-    "588"
+    "588",
+    "588",
+    "606"
    ],
    "partner": "465",
    "parents": [],
@@ -10010,17 +10012,17 @@
    },
    "job": "Yeoman of East Carleton, 1750.",
    "vitals": {
-    "Born": "About 1725",
+    "Born": "About 1719",
     "Married": "Elizabeth Gray, licence bond 21 February 1750",
     "Work": "Yeoman",
     "Home": "East Carleton, Norfolk",
-    "Died": "7 June 1806, aged 81",
-    "Buried": "East Carleton, Norfolk"
+    "Died": "17 June 1806, aged 87",
+    "Buried": "20 June 1806, East Carleton"
    },
    "story": [
     "Joseph Rudd of East Carleton, a yeoman and a widower, gave a bond on 21 February 1750 for a licence to marry Elizabeth Gray of Surlingham. [391] Robert, Mary and John were baptised at East Carleton between 1751 and 1758, the children of Joseph and Elizabeth Rudd. [395]",
     "He sat on the manor court’s jury at East Carleton with John Rudd between 1750 and 1766. [476] In June 1757 he signed the bond for Sarah Gray of Surlingham to marry Thomas Gent. [474] In September 1765 the lord of the manor of East Carleton appointed a Joseph Rudd as gamekeeper. [475]",
-    "In 1802 his brother-in-law John Gray made a will that calls Joseph Rudd the younger one of the sons of Joseph and Elizabeth. [390] He died on 7 June 1806, aged 81, and his gravestone stood at East Carleton. [588]"
+    "In 1802 his brother-in-law John Gray made a will that calls Joseph Rudd the younger one of the sons of Joseph and Elizabeth. [390] He died a widower on 17 June 1806, aged 87, and was buried at East Carleton on 20 June. [606]"
    ],
    "life": [
     {
@@ -10060,15 +10062,16 @@
     },
     {
      "when": "1806",
-     "what": "Died on 7 June, aged 81.",
+     "what": "Died on 17 June, aged 87.",
      "src": [
-      588
+      606
      ]
     }
    ],
    "leads": [
     "The marriage entry has not been found, only the bond.",
-    "John Rudd of East Carleton, yeoman, signed the bond with him. Nothing says how they were related."
+    "John Rudd of East Carleton, yeoman, signed the bond with him. Nothing says how they were related.",
+    "A typed list of the gravestones gives his death as 7 June 1806, aged 81. The register copy says 17 June and 87."
    ]
   },
   "465": {
@@ -13114,17 +13117,20 @@
   "7042": {
    "id": "7042",
    "name": "Johann Martin Stupplin",
-   "dates": "m. 1672 · Frankfurt",
+   "dates": "June 1643 – after 1681 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
     "585",
     "591",
-    "592"
+    "592",
+    "602",
+    "603"
    ],
    "partner": "7043",
    "parents": [
-    "14084"
+    "14084",
+    "14085"
    ],
    "gen": 13,
    "links": {
@@ -13137,13 +13143,21 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Baptised": "25 June 1643, Frankfurt",
     "Married": "January 1672, Frankfurt",
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Johann Martin Stupplin, the son of Johann Anstatt, married Susanna Haussner in Frankfurt am Main in January 1672. [592] Their daughter Maria Margaretha was baptised there on 14 February 1675. [591] He is named as her father when she married in 1696. [585]"
+    "Johann Martin was baptised in Frankfurt am Main on 25 June 1643, the son of Anstatt and Gertraudt Stupplin. [602] He married Susanna Haussner there in January 1672. [592] Their daughter Maria Margaretha was baptised there on 14 February 1675. [591] He is named as her father when she married in 1696. [585]"
    ],
    "life": [
+    {
+     "when": "1643",
+     "what": "Baptised in Frankfurt.",
+     "src": [
+      602
+     ]
+    },
     {
      "when": "1672",
      "what": "Married Susanna Haussner.",
@@ -13177,9 +13191,20 @@
       "14084"
      ],
      "src": [
-      592
+      592,
+      602
      ],
-     "says": "The marriage entry names his father."
+     "says": "The marriage entry and the baptism both name his father. No other Martin of the name was found baptised there between 1636 and 1654."
+    },
+    {
+     "who": [
+      "14085"
+     ],
+     "src": [
+      602,
+      603
+     ],
+     "says": "The baptism names his mother as Gertraudt, and Anstatt had married Gertraudt Müller in 1634."
     }
    ]
   },
@@ -13273,26 +13298,50 @@
   "14084": {
    "id": "14084",
    "name": "Johann Anstatt Stupplin",
-   "dates": "Named in 1672 · Frankfurt",
+   "dates": "m. 1634 – after 1643 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
-    "592"
+    "592",
+    "602",
+    "603"
    ],
-   "partner": null,
-   "parents": [],
+   "partner": "14085",
+   "parents": [
+    "28168"
+   ],
    "gen": 14,
    "links": {
+    "Parent links": [
+     "28168"
+    ],
     "Child links": [
      "7042"
     ]
    },
    "job": "Unknown.",
-   "vitals": {},
+   "vitals": {
+    "Married": "27 July 1634, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
    "story": [
-    "Johann Anstatt Stupplin is named as the groom’s father in the entry for Johann Martin’s marriage in Frankfurt am Main in January 1672. [592]"
+    "Anstatt Stupplin, the son of Caspar, married Gertraudt Müller in Frankfurt am Main on 27 July 1634. [603] Their son Johann Martin was baptised there on 25 June 1643. [602] The entry for Johann Martin’s marriage in January 1672 names his father as Johann Anstatt. [592]"
    ],
    "life": [
+    {
+     "when": "1634",
+     "what": "Married Gertraudt Müller.",
+     "src": [
+      603
+     ]
+    },
+    {
+     "when": "1643",
+     "what": "Son Johann Martin baptised.",
+     "src": [
+      602
+     ]
+    },
     {
      "when": "1672",
      "what": "Named as father when Johann Martin married.",
@@ -13303,6 +13352,17 @@
    ],
    "leads": [
     "An Anstatt Stüplin was buried in Frankfurt on 17 November 1679. He may be this man."
+   ],
+   "proof": [
+    {
+     "who": [
+      "28168"
+     ],
+     "src": [
+      603
+     ],
+     "says": "The marriage entry names his father."
+    }
    ]
   },
   "14086": {
@@ -13591,6 +13651,139 @@
      "what": "Named as father when Catharina married.",
      "src": [
       594
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "14085": {
+   "id": "14085",
+   "name": "Gertraudt Müller",
+   "dates": "m. 1634 – after 1643 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "602",
+    "603"
+   ],
+   "partner": "14084",
+   "parents": [
+    "28170"
+   ],
+   "gen": 14,
+   "links": {
+    "Parent links": [
+     "28170"
+    ],
+    "Partner link": [
+     "14084"
+    ],
+    "Child links": [
+     "7042"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "27 July 1634, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Gertraudt, the daughter of Martin Müller, married Anstatt Stupplin in Frankfurt am Main on 27 July 1634. [603] Their son Johann Martin was baptised there on 25 June 1643. [602]"
+   ],
+   "life": [
+    {
+     "when": "1634",
+     "what": "Married Anstatt Stupplin.",
+     "src": [
+      603
+     ]
+    },
+    {
+     "when": "1643",
+     "what": "Son Johann Martin baptised.",
+     "src": [
+      602
+     ]
+    }
+   ],
+   "leads": [
+    "A Gertraud Stuplin, wife of Johann, died in Frankfurt on 13 April 1691. She may be this woman."
+   ],
+   "proof": [
+    {
+     "who": [
+      "28170"
+     ],
+     "src": [
+      603
+     ],
+     "says": "The marriage entry names her father."
+    }
+   ]
+  },
+  "28168": {
+   "id": "28168",
+   "name": "Caspar Stupplin",
+   "dates": "Named in 1634 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "603"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 15,
+   "links": {
+    "Child links": [
+     "14084"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {},
+   "story": [
+    "Caspar Stupplin is named as the groom’s father in the entry for Anstatt’s marriage in Frankfurt am Main on 27 July 1634. [603]"
+   ],
+   "life": [
+    {
+     "when": "1634",
+     "what": "Named as father when Anstatt married.",
+     "src": [
+      603
+     ]
+    }
+   ],
+   "leads": [
+    "A Caspar Stuplin married Margretha, the daughter of Conrad Schober or Schotten, in 1608. He may be this man."
+   ]
+  },
+  "28170": {
+   "id": "28170",
+   "name": "Martin Müller",
+   "dates": "Named in 1634 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "603"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 15,
+   "links": {
+    "Child links": [
+     "14085"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {},
+   "story": [
+    "Martin Müller is named as the bride’s father in the entry for Gertraudt’s marriage in Frankfurt am Main on 27 July 1634. [603]"
+   ],
+   "life": [
+    {
+     "when": "1634",
+     "what": "Named as father when Gertraudt married.",
+     "src": [
+      603
      ]
     }
    ],
@@ -14185,7 +14378,7 @@
   "20 April 1696 · Johann Conrad Schilt, son of Johann Conrad Schilt, and Maria Margareta, daughter of Johann Martin Stupplin · marriage, Frankfurt am Main · FamilySearch QP2S-BBX4 and QP2S-BBXD",
   "1861 · Edward Vout, 78, born at Salle, and wife Barbara, 77, born at Sharrington · census, Booton, Norfolk · FamilySearch M76B-Y23",
   "1870 · Barbara Vout, 86 · death index, St Faiths district, Norfolk · FamilySearch 2JV5-KQP",
-  "7 June 1806 and 15 June 1805 · Joseph Rudd, 81, and his wife, a daughter of Robert Gray, 79 · gravestones 64 and 65, East Carleton, Norfolk, typed transcription read · FamilySearch 939X-QJXJ-6",
+  "1805 and 1806 · Joseph Rudd and his wife, a daughter of Robert Gray, 79 · gravestones 64 and 65, East Carleton, Norfolk, typed transcription read · FamilySearch 939X-QJXJ-6",
   "1 May 1810 · John Gray took land at Surlingham on 23 September 1757 under the will of his father Robert · manor court, Framingham Pigot, page read · FamilySearch S3HT-D1LL-S4",
   "1708 and 23 August 1709 · Robert, son of Robert and Anne Gray, and Anne, wife of Robert Gray · burials, Surlingham, Norfolk, register page read · FamilySearch S3HT-61R3-C6F",
   "14 February 1675 · Maria Margretha, daughter of Johann Martin and Susanna Stüplin · baptism, Frankfurt am Main · FamilySearch QP2S-PPVL",
@@ -14198,7 +14391,12 @@
   "24 October 1614 · Paulus Hausner and Catharina, daughter of Hans Wilhelm · marriage, Frankfurt am Main · FamilySearch QPF4-R7JN",
   "17 November 1644 · Anna Maria, daughter of Hartman and Catharina Haussner · baptism, Frankfurt am Main · FamilySearch QP2S-Y7SF",
   "6 April 1681 · Gertraudt, daughter of Johann Martin and Susanna Stüplin · baptism, Frankfurt am Main · FamilySearch QP23-CPG7",
-  "1 December 1696 · Johann, son of Johann Martin Stupplin, and Maria Elisabetha Emmert · marriage, Frankfurt am Main · FamilySearch QP2S-R73T"
+  "1 December 1696 · Johann, son of Johann Martin Stupplin, and Maria Elisabetha Emmert · marriage, Frankfurt am Main · FamilySearch QP2S-R73T",
+  "25 June 1643 · Johannes Martinus, son of Anstatt and Gertraudt Stöplin · baptism, Frankfurt am Main · FamilySearch QP23-3JZQ",
+  "27 July 1634 · Anstatt, son of Caspar Stöplin, and Gertraudt, daughter of Martin Müller · marriage, Frankfurt am Main · FamilySearch QP2S-81T9",
+  "April and May 1608 · Caspar Stuplin and Margretha, daughter of Conrad Schober or Schotten · marriage, two registers, Frankfurt am Main · FamilySearch QPF4-XX6B and QPFH-9WNN",
+  "1609 and 1613 · Balthasar and Philipps, sons of Caspar and Margretha Stiplin · baptisms, Frankfurt am Main · FamilySearch QP2S-NJPD and QP2S-PQTD",
+  "20 June 1806 · Joseph Rudd, widower, 87, died 17 June · burial, East Carleton, Norfolk, copy of the register read · FamilySearch 939X-DTPZ-L"
  ],
  "S": {
   "F": [
@@ -17320,7 +17518,12 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
-  "Index or transcript"
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently"
  ],
  "leads": [
   {
@@ -18850,6 +19053,57 @@
        "what": "Daughter Virtue baptised at Reepham.",
        "src": [
         554
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Caspar Stupplin’s wife",
+   "why": "A Caspar Stuplin married Margretha in 1608 and had children baptised from 1609. Anstatt married in 1634, so he could be one of theirs. His own baptism has not been found.",
+   "proof": "Anstatt’s baptism naming his mother.",
+   "people": [
+    {
+     "id": "28169",
+     "name": "Margretha Schober or Schotten",
+     "dates": "m. 1608 · Frankfurt",
+     "would": "Mother of Anstatt Stupplin",
+     "life": [
+      {
+       "when": "1608",
+       "what": "Married Caspar Stuplin.",
+       "src": [
+        604
+       ]
+      },
+      {
+       "when": "1609",
+       "what": "Son Balthasar baptised.",
+       "src": [
+        605
+       ]
+      },
+      {
+       "when": "1613",
+       "what": "Son Philipps baptised.",
+       "src": [
+        605
+       ]
+      }
+     ]
+    },
+    {
+     "id": "56338",
+     "name": "Conrad Schober or Schotten",
+     "dates": "Named in 1608 · Frankfurt",
+     "would": "Father of Margretha",
+     "life": [
+      {
+       "when": "1608",
+       "what": "Named as father when Margretha married.",
+       "src": [
+        604
        ]
       }
      ]
