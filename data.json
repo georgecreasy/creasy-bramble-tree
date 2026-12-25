@@ -1547,7 +1547,8 @@
     "433",
     "434",
     "436",
-    "437"
+    "437",
+    "569"
    ],
    "partner": "37",
    "parents": [
@@ -1569,11 +1570,12 @@
    "vitals": {
     "Born": "1836, Thurston, near Bury St Edmunds",
     "Also known as": "Charles Lanham",
+    "Married": "Lucy Foster, spring 1858, Woodbridge district",
     "Work": "Agricultural labourer",
     "Died": "Early 1881, aged 44"
    },
    "story": [
-    "Charles was baptised at Thurston on 12 June 1836, the son of Mary Ann Cage. [283] In 1851 Charles Lanham, 14, born at Thurston, was a farm labourer at Shottisham, living with his grandmother Hannah Lanham. [434] In 1861 Charles was a woodman of 24 at Leam Pit Field, Sutton, born at Thurston and living with Lucy. [282] In 1871 he was a farm labourer at Sutton. [105] The death of Charles Lanham Cage, 44, was registered at Woodbridge in early 1881. [436] In May 1894 his son’s wedding notice called him the late Charles Cage. [134]"
+    "Charles was baptised at Thurston on 12 June 1836, the son of Mary Ann Cage. [283] In 1851 Charles Lanham, 14, born at Thurston, was a farm labourer at Shottisham, living with his grandmother Hannah Lanham. [434] His marriage to Lucy Foster was registered at Woodbridge in the spring of 1858. [569] In 1861 Charles was a woodman of 24 at Leam Pit Field, Sutton, born at Thurston and living with Lucy. [282] In 1871 he was a farm labourer at Sutton. [105] The death of Charles Lanham Cage, 44, was registered at Woodbridge in early 1881. [436] In May 1894 his son’s wedding notice called him the late Charles Cage. [134]"
    ],
    "life": [
     {
@@ -1595,6 +1597,13 @@
      "what": "Farm labourer at Shottisham.",
      "src": [
       434
+     ]
+    },
+    {
+     "when": "1858",
+     "what": "Married Lucy Foster.",
+     "src": [
+      569
      ]
     },
     {
@@ -1626,9 +1635,7 @@
      ]
     }
    ],
-   "leads": [
-    "A Charles Cage’s marriage was registered at Woodbridge in the spring of 1858, on the same page as a Foster. The entry has not been seen."
-   ],
+   "leads": [],
    "proof": [
     {
      "who": [
@@ -1659,7 +1666,8 @@
     "279",
     "280",
     "282",
-    "437"
+    "437",
+    "569"
    ],
    "partner": "36",
    "parents": [
@@ -1681,10 +1689,11 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1840, Sutton, Suffolk"
+    "Born": "About 1840, Sutton, Suffolk",
+    "Married": "Charles Cage, spring 1858, Woodbridge district"
    },
    "story": [
-    "In 1841 Lucy was one, at Sutton with Joseph and Charlotte Foster. [279] In 1851 she was 11, living with her widowed mother. [280] In 1861 and 1871 she was at Sutton with Charles Cage. [105, 282]",
+    "In 1841 Lucy was one, at Sutton with Joseph and Charlotte Foster. [279] In 1851 she was 11, living with her widowed mother. [280] Her marriage to Charles Cage was registered at Woodbridge in the spring of 1858. [569] In 1861 and 1871 she was at Sutton with Charles Cage. [105, 282]",
     "In 1881 she was a widow and a charwoman at Sutton, with four children. [437] In 1885 Lucy Cage was among the people George Knappett was charged with assaulting at Sutton on 30 April. [136]"
    ],
    "life": [
@@ -1700,6 +1709,13 @@
      "what": "Aged 11, with her widowed mother.",
      "src": [
       280
+     ]
+    },
+    {
+     "when": "1858",
+     "what": "Married Charles Cage.",
+     "src": [
+      569
      ]
     },
     {
@@ -1775,7 +1791,8 @@
     "285",
     "332",
     "497",
-    "498"
+    "498",
+    "570"
    ],
    "partner": "39",
    "parents": [],
@@ -1791,13 +1808,13 @@
    "job": "Shopkeeper and postmaster of Sutton from 1875 or earlier to 1911; agricultural labourer in 1871.",
    "vitals": {
     "Born": "About 1840, Sutton, Suffolk",
-    "Married": "Mary Ann Gooch, by 1871",
+    "Married": "Mary Ann Gooch, late 1861, Woodbridge district",
     "Work": "Farm labourer, then shopkeeper and postmaster",
     "Home": "The Post Office, Sutton",
     "Died": "29 March 1916, at the Post Office, aged 76"
    },
    "story": [
-    "In 1851 George was 11, at Sutton, listed as the brother of Edgar Turner. [285] In 1871 he was a farm labourer there. [106] By 1875 he was the village shopkeeper and postmaster. [135] In 1885 he was a witness in the case against George Knappett. [136]",
+    "In 1851 George was 11, at Sutton, listed as the brother of Edgar Turner. [285] His marriage to Mary Ann Gooch was registered at Woodbridge in late 1861. [570] In 1871 he was a farm labourer at Sutton. [106] By 1875 he was the village shopkeeper and postmaster. [135] In 1885 he was a witness in the case against George Knappett. [136]",
     "Robert Skipper was still the postmaster in 1865. [498] In 1883 George was listed again as shopkeeper and postmaster. Letters came in from Woodbridge at 6.50 in the morning, and the box closed at seven in the evening. [497]",
     "In 1911 he was 71, a widower and still sub-postmaster. [106] He died at the Post Office on 29 March 1916, aged 76. [137] His smallholding in Post Office Lane was put up for auction that July. [138]"
    ],
@@ -1807,6 +1824,13 @@
      "what": "Aged 11, living with his brother Edgar Turner.",
      "src": [
       285
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Married Mary Ann Gooch.",
+     "src": [
+      570
      ]
     },
     {
@@ -1868,8 +1892,7 @@
     }
    ],
    "leads": [
-    "In 1841 a George, one, was at Sutton with John and Sarah Man and three Turner boys. They may be his parents.",
-    "Contributed trees date his marriage to 1861. The entry has not been seen."
+    "In 1841 a George, one, was at Sutton with John and Sarah Man and three Turner boys. They may be his parents."
    ]
   },
   "39": {
@@ -1885,7 +1908,8 @@
     "107",
     "139",
     "331",
-    "332"
+    "332",
+    "570"
    ],
    "partner": "38",
    "parents": [
@@ -1908,12 +1932,12 @@
    "job": "Dairy maid at Sutton, recorded in 1861.",
    "vitals": {
     "Born": "About 1841, Sutton, Suffolk",
-    "Married": "George Mann, by 1871",
+    "Married": "George Mann, late 1861, Woodbridge district",
     "Home": "The Post Office, Sutton",
     "Died": "29 August 1909, at the Post Office, aged 69"
    },
    "story": [
-    "In 1851 Mary Ann was at Sutton with her parents, William and Dinah. [107] In 1861 she was a dairy maid there, aged 21. [331] In 1871 she was married to George Mann, and Dinah was living with them. [106] In 1881 she and George had five children at home. [332] She died at the Post Office, Sutton, on 29 August 1909, aged 69. [139]"
+    "In 1851 Mary Ann was at Sutton with her parents, William and Dinah. [107] In 1861 she was a dairy maid there, aged 21. [331] Her marriage to George Mann was registered at Woodbridge in late 1861. [570] In 1871 she was married to George Mann, and Dinah was living with them. [106] In 1881 she and George had five children at home. [332] She died at the Post Office, Sutton, on 29 August 1909, aged 69. [139]"
    ],
    "life": [
     {
@@ -1928,6 +1952,13 @@
      "what": "Dairy maid at Sutton, aged 21.",
      "src": [
       331
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Married George Mann.",
+     "src": [
+      570
      ]
     },
     {
@@ -1952,9 +1983,7 @@
      ]
     }
    ],
-   "leads": [
-    "Contributed trees date her marriage to 1861. The entry has not been seen."
-   ],
+   "leads": [],
    "proof": [
     {
      "who": [
@@ -3010,7 +3039,8 @@
     "320",
     "321",
     "367",
-    "422"
+    "422",
+    "571"
    ],
    "partner": "55",
    "parents": [
@@ -3033,12 +3063,12 @@
    "job": "Baker, recorded in 1871 and 1891.",
    "vitals": {
     "Born": "1853, Southampton; baptised 20 November, St Mary’s",
-    "Married": "1877, Kensington, according to the family chart",
+    "Married": "Emma Jane Schild, early 1877, Kensington",
     "Work": "Baker",
     "Last seen": "1891, Islington, aged 37"
    },
    "story": [
-    "William was baptised at St Mary’s, Southampton, on 20 November 1853, the son of William and Charlotte. [318] In 1871 he was a baker of 18, living with his father in Hammersmith. [319] The family chart says he married Emma Jane Schild at Kensington in 1877. [367] In 1891 he was a baker of 37 in Islington, with Emma and their daughter Emma. [321]"
+    "William was baptised at St Mary’s, Southampton, on 20 November 1853, the son of William and Charlotte. [318] In 1871 he was a baker of 18, living with his father in Hammersmith. [319] His marriage to Emma Jane Schild was registered at Kensington in early 1877. [571] In 1891 he was a baker of 37 in Islington, with Emma and their daughter Emma. [321]"
    ],
    "life": [
     {
@@ -3053,6 +3083,13 @@
      "what": "A baker of 18 at Hammersmith.",
      "src": [
       319
+     ]
+    },
+    {
+     "when": "1877",
+     "what": "Married Emma Jane Schild.",
+     "src": [
+      571
      ]
     },
     {
@@ -3108,7 +3145,8 @@
     "123",
     "320",
     "321",
-    "367"
+    "367",
+    "571"
    ],
    "partner": "54",
    "parents": [
@@ -3132,10 +3170,10 @@
    "vitals": {
     "Born": "About 1855, Clapham",
     "Baptised": "May 1875, Kensington",
-    "Married": "1877, Kensington, according to the family chart; later a Mr Crozier"
+    "Married": "William Hawkes, early 1877, Kensington; later a Mr Crozier"
    },
    "story": [
-    "In 1871 Emma was 16 and living in Kensington. [123] The family chart says she married William Hawkes at Kensington in 1877. [367] In 1881 she was in her father-in-law’s house at Hammersmith with her daughter Emma. [320] In 1891 she was in Islington with William. [321] In 1911, as Emma Crozier, she was in Kentish Town with her daughter’s family. [120]"
+    "In 1871 Emma was 16 and living in Kensington. [123] Her marriage to William Hawkes was registered at Kensington in early 1877. [571] In 1881 she was in her father-in-law’s house at Hammersmith with her daughter Emma. [320] In 1891 she was in Islington with William. [321] In 1911, as Emma Crozier, she was in Kentish Town with her daughter’s family. [120]"
    ],
    "life": [
     {
@@ -3143,6 +3181,13 @@
      "what": "Aged 16, in Kensington.",
      "src": [
       123
+     ]
+    },
+    {
+     "when": "1877",
+     "what": "Married William Hawkes.",
+     "src": [
+      571
      ]
     },
     {
@@ -3589,12 +3634,19 @@
     "76",
     "118",
     "156",
-    "159"
+    "159",
+    "480",
+    "559"
    ],
    "partner": "60",
-   "parents": [],
+   "parents": [
+    "123"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "123"
+    ],
     "Partner link": [
      "60"
     ],
@@ -3605,14 +3657,29 @@
    "job": "Unknown.",
    "vitals": {
     "Born": "About 1842, Salle, Norfolk",
+    "Baptised": "April 1845, Salle",
     "Married": "19 September 1866, Reepham",
     "Children": "At least eight, 1867 to 1887",
     "Buried": "22 December 1897, Hackford, aged 54"
    },
    "story": [
-    "Eliza married Robert Chapman at Reepham on 19 September 1866. [75, 159] Eight or more children were baptised between 1867 and 1887. [76] In 1881 she was at Hackford with Robert. [118] She was buried at Hackford on 22 December 1897, aged 54. [156]"
+    "Eliza, the daughter of Sophia Allen, was baptised at Salle in April 1845. [480] In 1861 she was a nursemaid of 16 at Dunkirk, Salle. [559] Eliza married Robert Chapman at Reepham on 19 September 1866. [75, 159] Eight or more children were baptised between 1867 and 1887. [76] In 1881 she was at Hackford with Robert. [118] She was buried at Hackford on 22 December 1897, aged 54. [156]"
    ],
    "life": [
+    {
+     "when": "1845",
+     "what": "Baptised at Salle.",
+     "src": [
+      480
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "A nursemaid at Dunkirk, Salle, aged 16.",
+     "src": [
+      559
+     ]
+    },
     {
      "when": "1866",
      "what": "Married Robert Chapman.",
@@ -3639,7 +3706,21 @@
    "leads": [
     "Her marriage entry gives her father a surname that is not Allen, and the reading is unsure.",
     "The draft chart calls her Eliza Parcey. The marriage index and register say Allen."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "123"
+     ],
+     "src": [
+      480,
+      559,
+      75
+     ],
+     "says": "Sophia’s Eliza was baptised at Salle with no father named. Eliza’s marriage entry gives a father who was not an Allen. She is the only Eliza Allen born at Salle that the search showed."
+    }
+   ],
+   "rival": "The baptism was in 1845. Her ages at marriage and burial put her birth about 1843."
   },
   "106": {
    "id": "106",
@@ -6840,7 +6921,8 @@
     "237",
     "238",
     "239",
-    "240"
+    "240",
+    "568"
    ],
    "partner": "17",
    "parents": [
@@ -6862,14 +6944,14 @@
    "vitals": {
     "Born": "21 February 1863, according to the 2009 tree",
     "Also known as": "George Durrant, George Creasey-Durrant",
-    "Married": "Jane Thurlow",
+    "Married": "Jane Thurlow, early 1885, Bosmere district",
     "Work": "Agricultural labourer, then farmer",
     "Home": "Winston, then Keethes Farm, Mickfield",
     "Died": "Early 1953, Sudbury district, aged 89"
    },
    "story": [
     "The 2009 tree gives George’s birthday as 21 February 1863. [59] His birth was registered as George Creacy, with no mother’s maiden name. [130] In 1881 he was George Durrant, 18, at Framsden with Caleb and Emily Durrant. [240]",
-    "In 1891 he was a farm labourer at Winston with Jane and three sons. [239] In 1901 he was entered as George Creasey-Durrant, with six children. [237] In June 1907 he came home for dinner and found Jane dead in the kitchen. [133]",
+    "His marriage to Jane Thurlow was registered in Bosmere district in early 1885, under the name Creasy. [568] In 1891 he was a farm labourer at Winston with Jane and three sons. [239] In 1901 he was entered as George Creasey-Durrant, with six children. [237] In June 1907 he came home for dinner and found Jane dead in the kitchen. [133]",
     "In 1911 he was a widower and a farmer at Keethes Farm, Mickfield. [238] He died in the Sudbury district in early 1953, aged 89. [131]"
    ],
    "life": [
@@ -6885,6 +6967,13 @@
      "what": "George Durrant, 18, at Framsden with Caleb and Emily.",
      "src": [
       240
+     ]
+    },
+    {
+     "when": "1885",
+     "what": "Married Jane Thurlow.",
+     "src": [
+      568
      ]
     },
     {
@@ -6926,7 +7015,6 @@
    ],
    "leads": [
     "His father is not known. Caleb Durrant and George Reynolds of Swilland are both possible.",
-    "His marriage to Jane has not been found.",
     "The 1881 census says he was born at Barham. Later ones say Framsden."
    ],
    "proof": [
@@ -6954,7 +7042,8 @@
     "133",
     "237",
     "239",
-    "250"
+    "250",
+    "568"
    ],
    "partner": "16",
    "parents": [
@@ -6977,14 +7066,14 @@
    "job": "Unknown.",
    "vitals": {
     "Born": "14 December 1865, Framsden, Suffolk",
-    "Married": "George William Creasy",
+    "Married": "George William Creasy, early 1885, Bosmere district",
     "Children": "William, Sidney, Harry, Emily, George, Frederick and Alice",
     "Home": "Ipswich Road, Winston",
     "Died": "June 1907, Winston, aged 41"
    },
    "story": [
     "Jane’s birth was registered in early 1866, with the mother’s maiden name Goodwin. [132] The 2009 tree gives her birthday as 14 December 1865. [59] In 1871 she was five, at Framsden with Emanuel and Sarah Thurlow. [250]",
-    "In 1891 she was at Winston with George and three sons, and in 1901 with six children. [237, 239] She died at home on the Ipswich Road, Winston, in June 1907, and an inquest was held at Pettaugh. [133]"
+    "Her marriage to George William Creasy was registered in Bosmere district in early 1885. [568] In 1891 she was at Winston with George and three sons, and in 1901 with six children. [237, 239] She died at home on the Ipswich Road, Winston, in June 1907, and an inquest was held at Pettaugh. [133]"
    ],
    "life": [
     {
@@ -6999,6 +7088,13 @@
      "what": "Aged 5, at Framsden with her parents.",
      "src": [
       250
+     ]
+    },
+    {
+     "when": "1885",
+     "what": "Married George William Creasy.",
+     "src": [
+      568
      ]
     },
     {
@@ -7613,7 +7709,8 @@
     "253",
     "254",
     "255",
-    "257"
+    "257",
+    "572"
    ],
    "partner": "69",
    "parents": [],
@@ -7629,13 +7726,21 @@
    "job": "Agricultural labourer at Framsden, 1851 to 1871.",
    "vitals": {
     "Born": "About 1808 to 1811, Framsden, Suffolk",
+    "Married": "Eliza Fulcher, late 1840, Bosmere district",
     "Work": "Agricultural labourer",
     "Died": "By 1881"
    },
    "story": [
-    "In 1842 William’s son Emanuel was baptised, with the mother named as Eliza Fulcher. [253] In 1851 he was a farm labourer of 40 at Framsden with Eliza and four children. [254] In 1871 he was 63, and his mother-in-law Hannah Fulcher was living with them. [255] Eliza was a widow by 1881. [257]"
+    "William’s marriage to Eliza Fulcher was registered in Bosmere district in late 1840. [572] In 1842 their son Emanuel was baptised, with the mother named as Eliza Fulcher. [253] In 1851 he was a farm labourer of 40 at Framsden with Eliza and four children. [254] In 1871 he was 63, and his mother-in-law Hannah Fulcher was living with them. [255] Eliza was a widow by 1881. [257]"
    ],
    "life": [
+    {
+     "when": "1840",
+     "what": "Married Eliza Fulcher.",
+     "src": [
+      572
+     ]
+    },
     {
      "when": "1842",
      "what": "Son Emanuel baptised.",
@@ -7672,7 +7777,8 @@
     "254",
     "255",
     "256",
-    "257"
+    "257",
+    "572"
    ],
    "partner": "68",
    "parents": [
@@ -7694,10 +7800,11 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Baptised": "13 May 1819, born at Framsden, Suffolk"
+    "Baptised": "13 May 1819, born at Framsden, Suffolk",
+    "Married": "William Thurlow, late 1840, Bosmere district"
    },
    "story": [
-    "Eliza was baptised on 13 May 1819, the daughter of Isaac and Hannah Fulcher. [256] In 1851 she was at Framsden with William Thurlow and four children. [254] In 1871 her mother Hannah, 82, was living with them. [255] In 1881 she was a widow of 61, with Fanny. [257]"
+    "Eliza was baptised on 13 May 1819, the daughter of Isaac and Hannah Fulcher. [256] Her marriage to William Thurlow was registered in Bosmere district in late 1840. [572] In 1851 she was at Framsden with William Thurlow and four children. [254] In 1871 her mother Hannah, 82, was living with them. [255] In 1881 she was a widow of 61, with Fanny. [257]"
    ],
    "life": [
     {
@@ -7705,6 +7812,13 @@
      "what": "Baptised, daughter of Isaac and Hannah.",
      "src": [
       256
+     ]
+    },
+    {
+     "when": "1840",
+     "what": "Married William Thurlow.",
+     "src": [
+      572
      ]
     },
     {
@@ -9303,17 +9417,26 @@
   "157": {
    "id": "157",
    "name": "Bridget Crisp",
-   "dates": "m. 1780",
+   "dates": "July 1754 · Woodbridge",
    "status": "Likely",
    "facts": [],
    "src": [
     "327",
-    "328"
+    "328",
+    "330",
+    "555"
    ],
    "partner": "156",
-   "parents": [],
+   "parents": [
+    "314",
+    "315"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "314",
+     "315"
+    ],
     "Partner link": [
      "156"
     ],
@@ -9323,12 +9446,21 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Baptised": "12 July 1754, Woodbridge, Suffolk",
     "Married": "12 October 1780, Woodbridge"
    },
    "story": [
+    "Bridget was baptised at Woodbridge on 12 July 1754, the daughter of John and Bridget Crisp. [330]",
     "Bridget Crisp married Warner Gooch at Woodbridge on 12 October 1780. [328] She is named as William’s mother at Pettistree in July 1791. [327]"
    ],
    "life": [
+    {
+     "when": "1754",
+     "what": "Baptised at Woodbridge.",
+     "src": [
+      330
+     ]
+    },
     {
      "when": "1780",
      "what": "Married Warner Gooch.",
@@ -9344,9 +9476,22 @@
      ]
     }
    ],
-   "leads": [
-    "A Bridget, daughter of John and Bridget Crispe, was baptised at Woodbridge on 12 July 1754. She may be this Bridget."
-   ]
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "314",
+      "315"
+     ],
+     "src": [
+      330,
+      328,
+      555
+     ],
+     "says": "The baptism at Woodbridge in 1754 names both. Bridget Crisp married in the same town in 1780."
+    }
+   ],
+   "rival": "She is the only Bridget Crisp of the right age that the search showed in Suffolk. No record of Bridget Gooch gives her age."
   },
   "452": {
    "id": "452",
@@ -11897,6 +12042,572 @@
     }
    ],
    "leads": []
+  },
+  "314": {
+   "id": "314",
+   "name": "John Crisp",
+   "dates": "m. 1750 · Woodbridge",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "330",
+    "555",
+    "556"
+   ],
+   "partner": "315",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "315"
+    ],
+    "Child links": [
+     "157"
+    ]
+   },
+   "job": "Mariner at Woodbridge, 1750.",
+   "vitals": {
+    "Married": "Licence dated 20 December 1750",
+    "Work": "Mariner",
+    "Home": "Woodbridge, Suffolk"
+   },
+   "story": [
+    "John Crisp of Woodbridge was a mariner. On 20 December 1750 he signed a bond for a licence to marry Bridget Leeke of the same town. [555] Their daughters Bridget, Sarah and Leetitia were baptised at Woodbridge between 1754 and 1758. [330, 556]"
+   ],
+   "life": [
+    {
+     "when": "1750",
+     "what": "Signed the bond for a licence to marry Bridget Leeke.",
+     "src": [
+      555
+     ]
+    },
+    {
+     "when": "1754",
+     "what": "Daughter Bridget baptised at Woodbridge.",
+     "src": [
+      330
+     ]
+    },
+    {
+     "when": "1758",
+     "what": "Daughter Leetitia baptised.",
+     "src": [
+      556
+     ]
+    }
+   ],
+   "leads": [
+    "The entry for the wedding itself has not been found.",
+    "A John, son of Nathaniel and Mary Crisp, was baptised at Woodbridge on 9 September 1729. He may be this John."
+   ]
+  },
+  "315": {
+   "id": "315",
+   "name": "Bridget Leeke",
+   "dates": "b. May 1730 · Woodbridge",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "330",
+    "555",
+    "556",
+    "557",
+    "558"
+   ],
+   "partner": "314",
+   "parents": [
+    "630",
+    "631"
+   ],
+   "gen": 9,
+   "links": {
+    "Parent links": [
+     "630",
+     "631"
+    ],
+    "Partner link": [
+     "314"
+    ],
+    "Child links": [
+     "157"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "15 May 1730, Woodbridge, Suffolk",
+    "Married": "Licence dated 20 December 1750",
+    "Home": "Woodbridge, Suffolk"
+   },
+   "story": [
+    "Bridget was baptised at Woodbridge on 15 May 1730, the daughter of Stephen and Susan Leeke. [557] She was single and living at Woodbridge when the bond for her marriage to John Crisp was signed on 20 December 1750. [555] Their daughters Bridget, Sarah and Leetitia were baptised there between 1754 and 1758. [330, 556]"
+   ],
+   "life": [
+    {
+     "when": "1730",
+     "what": "Baptised at Woodbridge.",
+     "src": [
+      557
+     ]
+    },
+    {
+     "when": "1750",
+     "what": "Licence to marry John Crisp.",
+     "src": [
+      555
+     ]
+    },
+    {
+     "when": "1754",
+     "what": "Daughter Bridget baptised at Woodbridge.",
+     "src": [
+      330
+     ]
+    }
+   ],
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "630"
+     ],
+     "src": [
+      557
+     ],
+     "says": "Her baptism names her father."
+    },
+    {
+     "who": [
+      "631"
+     ],
+     "src": [
+      557,
+      558,
+      555
+     ],
+     "says": "Her baptism names Susan. A Stephen Leake had married Susan Fenn in Norwich in 1724, and a John Fenn of Norwich signed the bond for Bridget’s licence."
+    }
+   ]
+  },
+  "630": {
+   "id": "630",
+   "name": "Stephen Leeke",
+   "dates": "m. 1724 · Woodbridge",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "557",
+    "558"
+   ],
+   "partner": "631",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "631"
+    ],
+    "Child links": [
+     "315"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "12 December 1724, St Peter Mancroft, Norwich",
+    "Home": "Woodbridge, Suffolk"
+   },
+   "story": [
+    "A Stephen Leake married Susan Fenn at St Peter Mancroft, Norwich, on 12 December 1724. [558] Stephen and Susan Leeke had their daughter Bridget baptised at Woodbridge on 15 May 1730. [557]"
+   ],
+   "life": [
+    {
+     "when": "1724",
+     "what": "Married Susan Fenn in Norwich.",
+     "src": [
+      558
+     ]
+    },
+    {
+     "when": "1730",
+     "what": "Daughter Bridget baptised at Woodbridge.",
+     "src": [
+      557
+     ]
+    }
+   ],
+   "leads": [
+    "A John Leake married Bridget Pyman at Woodbridge on 1 October 1700. They may be his parents."
+   ]
+  },
+  "631": {
+   "id": "631",
+   "name": "Susan Fenn",
+   "dates": "m. 1724 · Norwich, then Woodbridge",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "557",
+    "558"
+   ],
+   "partner": "630",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "630"
+    ],
+    "Child links": [
+     "315"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "12 December 1724, St Peter Mancroft, Norwich",
+    "Home": "Woodbridge, Suffolk"
+   },
+   "story": [
+    "Susan Fenn married Stephen Leake at St Peter Mancroft, Norwich, on 12 December 1724. [558] Susan and Stephen Leeke had their daughter Bridget baptised at Woodbridge on 15 May 1730. [557]"
+   ],
+   "life": [
+    {
+     "when": "1724",
+     "what": "Married Stephen Leeke in Norwich.",
+     "src": [
+      558
+     ]
+    },
+    {
+     "when": "1730",
+     "what": "Daughter Bridget baptised at Woodbridge.",
+     "src": [
+      557
+     ]
+    }
+   ],
+   "leads": [
+    "A John Fenn of Norwich stood surety for her daughter Bridget’s licence in 1750. He may be a relation."
+   ]
+  },
+  "123": {
+   "id": "123",
+   "name": "Sophia Allen",
+   "dates": "b. Nov 1825 · Salle",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "562",
+    "480",
+    "560",
+    "561"
+   ],
+   "partner": null,
+   "parents": [
+    "246",
+    "247"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "246",
+     "247"
+    ],
+    "Child links": [
+     "61"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "27 November 1825, Salle, Norfolk",
+    "Home": "The Street, Salle"
+   },
+   "story": [
+    "Sophia was baptised at Salle on 27 November 1825, the daughter of William Allen, a labourer, and Elizabeth. [561] In 1841 she was 15, living in The Street with William, Elizabeth and three other Allens. [560] Her daughter Eliza was baptised at Salle in April 1845, and the entry names only the mother. [480]"
+   ],
+   "life": [
+    {
+     "when": "1825",
+     "what": "Baptised at Salle.",
+     "src": [
+      561
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "In The Street, Salle, with William and Elizabeth.",
+     "src": [
+      560
+     ]
+    },
+    {
+     "when": "1845",
+     "what": "Daughter Eliza baptised at Salle.",
+     "src": [
+      480
+     ]
+    }
+   ],
+   "leads": [
+    "A Sophia Allen of Cawston, daughter of William Allen, labourer, married John Warner there on 13 December 1847. She may be this Sophia."
+   ],
+   "proof": [
+    {
+     "who": [
+      "246",
+      "247"
+     ],
+     "src": [
+      561,
+      560
+     ],
+     "says": "Her baptism names both. In 1841 she was in their house."
+    }
+   ]
+  },
+  "246": {
+   "id": "246",
+   "name": "William Allen",
+   "dates": "Sept 1797 – 1850 · Salle",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "560",
+    "561",
+    "563",
+    "565",
+    "566"
+   ],
+   "partner": "247",
+   "parents": [
+    "492",
+    "493"
+   ],
+   "gen": 8,
+   "links": {
+    "Parent links": [
+     "492",
+     "493"
+    ],
+    "Partner link": [
+     "247"
+    ],
+    "Child links": [
+     "123"
+    ]
+   },
+   "job": "Labourer at Salle, 1825.",
+   "vitals": {
+    "Born": "29 September 1797, Salle, Norfolk",
+    "Married": "26 March 1820, Salle",
+    "Work": "Labourer",
+    "Buried": "12 July 1850, Salle"
+   },
+   "story": [
+    "William was born on 29 September 1797 and baptised at Salle on 1 October, the son of Thomas Allen and Ann, formerly Spooner. [565] He married Elizabeth Wright there on 26 March 1820. [563] He was a labourer when their daughter Sophia was baptised in 1825. [561] In 1841 he was 43, in The Street, Salle, with Elizabeth and four younger Allens. [560] A William Allen was buried at Salle on 12 July 1850. [566]"
+   ],
+   "life": [
+    {
+     "when": "1797",
+     "what": "Baptised at Salle.",
+     "src": [
+      565
+     ]
+    },
+    {
+     "when": "1820",
+     "what": "Married Elizabeth Wright.",
+     "src": [
+      563
+     ]
+    },
+    {
+     "when": "1825",
+     "what": "Daughter Sophia baptised. He was a labourer.",
+     "src": [
+      561
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "In The Street, Salle.",
+     "src": [
+      560
+     ]
+    },
+    {
+     "when": "1850",
+     "what": "Buried at Salle.",
+     "src": [
+      566
+     ]
+    }
+   ],
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "492",
+      "493"
+     ],
+     "src": [
+      565,
+      560
+     ],
+     "says": "His baptism names both. His age in 1841 fits it."
+    }
+   ]
+  },
+  "247": {
+   "id": "247",
+   "name": "Elizabeth Wright",
+   "dates": "m. 1820 · Salle",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "560",
+    "561",
+    "563",
+    "564"
+   ],
+   "partner": "246",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "246"
+    ],
+    "Child links": [
+     "123"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "26 March 1820, Salle, Norfolk",
+    "Home": "The Street, Salle"
+   },
+   "story": [
+    "Elizabeth Wright married William Allen at Salle on 26 March 1820. [563] Their children Maria, Sophia and William were baptised there between 1823 and 1830. [564, 561] In 1841 she was in The Street, Salle, with William. [560]"
+   ],
+   "life": [
+    {
+     "when": "1820",
+     "what": "Married William Allen at Salle.",
+     "src": [
+      563
+     ]
+    },
+    {
+     "when": "1825",
+     "what": "Daughter Sophia baptised.",
+     "src": [
+      561
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "In The Street, Salle, with William.",
+     "src": [
+      560
+     ]
+    }
+   ],
+   "leads": [
+    "The 1841 census gives her age as 57, which would make her 14 years older than William."
+   ]
+  },
+  "492": {
+   "id": "492",
+   "name": "Thomas Allen",
+   "dates": "m. 1786 · Salle",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "565",
+    "567"
+   ],
+   "partner": "493",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "493"
+    ],
+    "Child links": [
+     "246"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "2 October 1786, Briston, Norfolk",
+    "Home": "Salle, Norfolk"
+   },
+   "story": [
+    "Thomas Allen married Anne Spooner at Briston on 2 October 1786. [567] Their son William was born on 29 September 1797 and baptised at Salle. [565]"
+   ],
+   "life": [
+    {
+     "when": "1786",
+     "what": "Married Anne Spooner at Briston.",
+     "src": [
+      567
+     ]
+    },
+    {
+     "when": "1797",
+     "what": "Son William baptised at Salle.",
+     "src": [
+      565
+     ]
+    }
+   ],
+   "leads": [
+    "A Thomas Allen born about 1762 was at Salle in 1841. He may be this man."
+   ]
+  },
+  "493": {
+   "id": "493",
+   "name": "Ann Spooner",
+   "dates": "m. 1786 · Salle",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "565",
+    "567"
+   ],
+   "partner": "492",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "492"
+    ],
+    "Child links": [
+     "246"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "2 October 1786, Briston, Norfolk",
+    "Home": "Salle, Norfolk"
+   },
+   "story": [
+    "Ann Spooner married Thomas Allen at Briston on 2 October 1786. [567] The baptism of their son William at Salle in October 1797 gives her former name as Spooner. [565]"
+   ],
+   "life": [
+    {
+     "when": "1786",
+     "what": "Married Thomas Allen at Briston.",
+     "src": [
+      567
+     ]
+    },
+    {
+     "when": "1797",
+     "what": "Son William baptised at Salle.",
+     "src": [
+      565
+     ]
+    }
+   ],
+   "leads": []
   }
  },
  "R": [
@@ -12453,7 +13164,25 @@
   "14 November 1711 · William Heath, clergyman, admitted to his late father William’s land at Blofield · court book of Braydeston manor, Norfolk, page read · FamilySearch S3HY-6XHS-LHR",
   "2 December 1838 · Mary Rudd, wife of James Rudd · burial, Reepham, Norfolk, register copy read · FamilySearch 939F-R69S-2Y",
   "8 November 1796 · Benjamin Coe and Virtue Alcock · marriage, Booton, Norfolk, register copy read · FamilySearch 939X-DTBY-Q",
-  "17 October 1797 and 22 April 1804 · Anne and Virtue, daughters of Benjamin and Virtue Coe · baptisms, Reepham, Norfolk · FamilySearch index"
+  "17 October 1797 and 22 April 1804 · Anne and Virtue, daughters of Benjamin and Virtue Coe · baptisms, Reepham, Norfolk · FamilySearch index",
+  "20 December 1750 · John Crisp, mariner, and Bridget Leeke, both of Woodbridge and single · marriage bond, Norwich, page read · FamilySearch S3HT-DYF9-LKY",
+  "1756 and 1758 · Sarah and Leetitia, daughters of John and Bridget Crisp · baptisms, Woodbridge, Suffolk · FamilySearch index",
+  "15 May 1730 · Bridgett, daughter of Stephen and Susan Leek · baptism, Woodbridge, Suffolk · FamilySearch JM1Q-Q7G",
+  "12 December 1724 · Stephen Leake and Susan Fenn · marriage, St Peter Mancroft, Norwich · FamilySearch N2WQ-6HS",
+  "1861 · Eliza Allen, 16, nursemaid, born at Salle · census, Dunkirk, Salle, Norfolk · FamilySearch M76P-TYC",
+  "1841 · William Allen, 43, Elizabeth, 57, George, Maria, Sophia, 15, and William · census, The Street, Salle, Norfolk · FamilySearch M79V-V3K",
+  "27 November 1825 · Sophia, daughter of William Allen, labourer, and Elizabeth · baptism, Salle, Norfolk, register copy read · FamilySearch 939F-RF9M-8Z",
+  "13 December 1847 · John Warner and Sophia Allen, daughter of William Allen, labourer · marriage, Cawston, Norfolk, register page read · FamilySearch S3HT-DRH3-GXV",
+  "26 March 1820 · William Allen and Elizabeth Wright · marriage, Salle, Norfolk · FamilySearch NFR9-M92",
+  "1823 and 1830 · Maria and William, children of William and Elizabeth Allen · baptisms, Salle, Norfolk · FamilySearch NYHB-RF2 and NRB7-4VR",
+  "1 October 1797 · William, born 29 September, son of Thomas Allen and Ann, late Spooner · baptism, Salle, Norfolk, register copy read · FamilySearch 939X-DT3S-F",
+  "12 July 1850 · William Allen · burial, Salle, Norfolk · FamilySearch JDW4-4JH",
+  "2 October 1786 · Thomas Allen and Anne Spooner · marriage, Briston, Norfolk · FamilySearch NJMR-6QV",
+  "January to March 1885 · George William Creasy and Jane Thurlow · marriage index, Bosmere, volume 4a page 753 · FreeBMD",
+  "April to June 1858 · Charles Cage and Lucy Foster · marriage index, Woodbridge, volume 4a page 949 · FreeBMD",
+  "October to December 1861 · George Mann and Mary Ann Gooch · marriage index, Woodbridge, volume 4a page 1269 · FreeBMD",
+  "January to March 1877 · William Hawkes and Emma Jane M. Schild · marriage index, Kensington, volume 1a page 66 · FreeBMD",
+  "October to December 1840 · William Thurlow and Eliza Fulcher · marriage index, Bosmere, volume 12 page 615 · FreeBMD"
  ],
  "S": {
   "F": [
@@ -13448,6 +14177,27 @@
    "From father to son",
    "William Heath passed land at Hemblington to his son Edward in the manor court of Strumpshaw.",
    "1862 3724"
+  ],
+  [
+   "20 Dec 1750",
+   "Woodbridge, Suffolk",
+   "A mariner’s marriage licence",
+   "John Crisp, a mariner, signed a bond for his licence to marry Bridget Leeke.",
+   "314 315"
+  ],
+  [
+   "12 Dec 1724",
+   "Norwich",
+   "Leeke and Fenn",
+   "Stephen Leake married Susan Fenn at St Peter Mancroft.",
+   "630 631"
+  ],
+  [
+   "Early 1885",
+   "Bosmere district, Suffolk",
+   "George Creasy marries Jane Thurlow",
+   "The marriage was registered in the first quarter of the year.",
+   "16 17"
   ]
  ],
  "chapters": [],
@@ -15475,6 +16225,24 @@
   "Original page, read once and not double-checked",
   "Original page, read twice independently",
   "Original page, read twice independently",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -16633,43 +17401,6 @@
    ]
   },
   {
-   "title": "John and Bridget Crisp",
-   "why": "They baptised a Bridget at Woodbridge in 1754. Nothing shows she is the Bridget who married Warner Gooch there in 1780.",
-   "proof": "A record of Bridget Gooch’s age at death.",
-   "people": [
-    {
-     "id": "314",
-     "name": "John Crisp",
-     "dates": "Named in 1754",
-     "would": "Father of Bridget Crisp",
-     "life": [
-      {
-       "when": "1754",
-       "what": "Daughter Bridget baptised at Woodbridge.",
-       "src": [
-        330
-       ]
-      }
-     ]
-    },
-    {
-     "id": "315",
-     "name": "Bridget Crisp",
-     "dates": "Named in 1754",
-     "would": "Mother of Bridget Crisp",
-     "life": [
-      {
-       "when": "1754",
-       "what": "Daughter Bridget baptised at Woodbridge.",
-       "src": [
-        330
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "James and Lydia Rust",
    "why": "John Rust’s daughter was born at Buxton in 1828. A John, son of James and Lydia Rust, was baptised there in 1820 as an older child, and the entry says he was born in 1803. John Rust the innkeeper was born about 1806, going by the 1841 census.",
    "proof": "A record giving John Rust’s birthplace or his father.",
@@ -16933,28 +17664,6 @@
    ]
   },
   {
-   "title": "Sophia Allen",
-   "why": "Her daughter Eliza was baptised at Salle in 1845. Eliza Allen, who married Robert Chapman, was born at Salle about 1842. The marriage entry of 1866 appears to give her a father, and the reading is unsure.",
-   "proof": "Eliza’s marriage certificate, or a census that places her with Sophia.",
-   "people": [
-    {
-     "id": "123",
-     "name": "Sophia Allen",
-     "dates": "Named in 1845 · Salle",
-     "would": "Mother of Eliza Allen",
-     "life": [
-      {
-       "when": "1845",
-       "what": "Daughter Eliza baptised at Salle.",
-       "src": [
-        480
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "Henry and Jemima Rudd",
    "why": "The other witness at Mary’s wedding was Jemima Pummel, who was born Jemima Rudd, the daughter of this couple. They lived in the parish where Mary married, and had a daughter Marianne there in 1802. The site used to show Henry Rudd and Mary Frost of Reepham as Mary’s parents. They had a Mary baptised in 1805 and cannot be ruled out.",
    "proof": "Mary Coe’s death certificate of 1849, or a record naming her father.",
@@ -17115,7 +17824,8 @@
   "523": "Booton, copy of the register, 1794 to 1795. Jemima, daughter of Henry Rudd and Jemima his wife, late Smith, was born on 28 November 1794 and baptised the next day.",
   "524": "Great Witchingham, copy of the register, 1801 to 1802. Marianne, daughter of Henry Rudd and Jemima his wife, late Smyth, was born on 14 January 1802 and baptised on 7 February.",
   "550": "Strumpshaw manor court, October 1684, in Latin. William Heath, gentleman, gave up land at Hemblington to the use of his son Edward, who came to the court and was admitted. The clerk first wrote William and then changed it to Edward. The entry says William had taken the land at a court in October 1654.",
-  "551": "Braydeston manor court, 14 November 1711, in Latin. The court heard that William Heath was dead. His son William, a clergyman, was admitted to three pieces of land in Blofield under his father’s will."
+  "551": "Braydeston manor court, 14 November 1711, in Latin. The court heard that William Heath was dead. His son William, a clergyman, was admitted to three pieces of land in Blofield under his father’s will.",
+  "555": "A marriage bond of 20 December 1750. John Crisp of Woodbridge, mariner, and John Fenn of St George Colegate, Norwich, bound themselves for a licence. John Crisp and Bridget Leeke of Woodbridge, both single, were to marry at Woodbridge or Hasketon. John Crisp signed his name."
  },
  "kids": [
   {
@@ -18989,6 +19699,66 @@
       543
      ],
      "1761"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "314",
+    "315"
+   ],
+   "list": [
+    [
+     "Bridget",
+     "baptised 12 July 1754",
+     [
+      330
+     ],
+     "157"
+    ],
+    [
+     "Sarah",
+     "baptised 1756",
+     [
+      556
+     ]
+    ],
+    [
+     "Leetitia",
+     "baptised 1758",
+     [
+      556
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "246",
+    "247"
+   ],
+   "list": [
+    [
+     "Maria",
+     "baptised 15 November 1823",
+     [
+      564
+     ]
+    ],
+    [
+     "Sophia",
+     "baptised 27 November 1825",
+     [
+      561
+     ],
+     "123"
+    ],
+    [
+     "William",
+     "baptised 30 May 1830",
+     [
+      564
+     ]
     ]
    ]
   }
