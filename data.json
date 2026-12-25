@@ -4107,7 +4107,7 @@
   "120": {
    "id": "120",
    "name": "Henry Chapman",
-   "dates": "c. 1807 – after 1861",
+   "dates": "Sept 1806 – after 1881",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -4120,7 +4120,10 @@
     "298",
     "299",
     "375",
-    "300"
+    "300",
+    "518",
+    "519",
+    "520"
    ],
    "partner": "121",
    "parents": [
@@ -4141,17 +4144,26 @@
      "125"
     ]
    },
-   "job": "Tailor at Whitwell, recorded at six baptisms from 1832 to 1843.",
+   "job": "Tailor, recorded from 1832 to 1881.",
    "vitals": {
-    "Born": "About 1807, West Acre, Norfolk",
+    "Baptised": "28 September 1806, West Acre, Norfolk",
     "Married": "24 November 1831, Whitwell, Norfolk",
     "Work": "Tailor",
-    "Home": "Three Corners, Whitwell"
+    "Home": "Whitwell, Castle Acre, then Suffield"
    },
    "story": [
-    "Henry married Ann Hudson at Whitwell on 24 November 1831. [61, 375] Six children were baptised between 1832 and 1843, and each entry calls him a tailor. [74] In 1841 the family was at Three Corners, Whitwell. [117] In 1851 he was a tailor at Castle Acre with Ann, and gave his birthplace as West Acre. [298] In 1861 he was there with Hannah. [299]"
+    "Henry was baptised at West Acre on 28 September 1806, the son of John Chapman and Maria Gipson. [518]",
+    "Henry married Ann Hudson at Whitwell on 24 November 1831. [61, 375] Six children were baptised between 1832 and 1843, and each entry calls him a tailor. [74] In 1841 the family was at Three Corners, Whitwell. [117] In 1851 he was a tailor at Castle Acre with Ann, and gave his birthplace as West Acre. [298] In 1861 he was there with Hannah. [299]",
+    "In 1871 he was still a tailor at Castle Acre, with Hannah. [519] In 1881 he was a widower of 74 at Suffield, near Aylsham, and still a tailor. [520]"
    ],
    "life": [
+    {
+     "when": "1806",
+     "what": "Baptised at West Acre.",
+     "src": [
+      518
+     ]
+    },
     {
      "when": "1831",
      "what": "Married Ann Hudson.",
@@ -4186,10 +4198,25 @@
      "src": [
       299
      ]
+    },
+    {
+     "when": "1871",
+     "what": "A tailor at Castle Acre, with Hannah.",
+     "src": [
+      519
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "A widower and still a tailor, at Suffield.",
+     "src": [
+      520
+     ]
     }
    ],
    "leads": [
-    "The baptism used for his parents, at West Acre in September 1806, is the only one found there that fits. His census ages put his birth between 1807 and 1809."
+    "The baptism used for his parents, at West Acre in September 1806, is the only one found there that fits. His census ages put his birth between 1807 and 1809.",
+    "A Henry Chapman’s death was registered in the Erpingham district, which covers Suffield, in 1884."
    ],
    "proof": [
     {
@@ -4199,7 +4226,8 @@
      ],
      "src": [
       300,
-      298
+      298,
+      518
      ],
      "says": "The baptism names both. In 1851 he gave his birthplace as West Acre."
     }
@@ -8145,12 +8173,13 @@
   "255": {
    "id": "255",
    "name": "Elizabeth Vout",
-   "dates": "c. 1809 – after 1851",
+   "dates": "Sept 1808 – after 1851",
    "status": "Likely",
    "facts": [],
    "src": [
     "293",
-    "294"
+    "294",
+    "512"
    ],
    "partner": "254",
    "parents": [
@@ -8169,13 +8198,21 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1809, Salle, Norfolk",
+    "Born": "September 1808, Salle, Norfolk",
     "Home": "Booton, Norfolk"
    },
    "story": [
+    "Elizabeth was born and baptised at Salle in September 1808, the daughter of Edward and Barbara Vout. [512]",
     "Elizabeth’s daughter Mary Anne was baptised at Booton on 24 January 1828. [293] In 1851 she was 42, living at Booton with her parents Edward and Barbara. [294]"
    ],
    "life": [
+    {
+     "when": "1808",
+     "what": "Baptised at Salle.",
+     "src": [
+      512
+     ]
+    },
     {
      "when": "1828",
      "what": "Daughter Mary Anne baptised at Booton.",
@@ -8199,9 +8236,10 @@
       "511"
      ],
      "src": [
-      294
+      294,
+      512
      ],
-     "says": "The 1851 census calls her their daughter."
+     "says": "Her baptism names both. In 1851 she was living with them."
     }
    ]
   },
@@ -8213,9 +8251,11 @@
    "facts": [],
    "src": [
     "294",
-    "295",
     "341",
-    "387"
+    "387",
+    "295",
+    "511",
+    "512"
    ],
    "partner": "511",
    "parents": [
@@ -8238,18 +8278,26 @@
    "job": "Agricultural labourer at Booton, 1851.",
    "vitals": {
     "Born": "Baptised 25 May 1783, Salle, Norfolk",
-    "Married": "21 February 1809, Salle",
+    "Married": "21 February 1805, Salle",
     "Work": "Agricultural labourer"
    },
    "story": [
-    "Edward was baptised at Salle on 25 May 1783, the son of William and Mary Vout. [341] He married Barbara Fuller there on 21 February 1809. [295] In April 1840 he and his wife, of Booton, were given a week’s poor relief because of sickness. [387] In 1851 he was 67, at Booton with Barbara and their daughter Elizabeth. [294]"
+    "Edward was baptised at Salle on 25 May 1783, the son of William and Mary Vout. [341] He married Barbara Fuller there on 21 February 1805. [511] In April 1840 he and his wife, of Booton, were given a week’s poor relief because of sickness. [387] In 1851 he was 67, at Booton with Barbara and their daughter Elizabeth. [294]",
+    "He made a mark and Barbara signed her name. [511]"
    ],
    "life": [
     {
-     "when": "1809",
+     "when": "1805",
      "what": "Married Barbara Fuller at Salle.",
      "src": [
-      295
+      511
+     ]
+    },
+    {
+     "when": "1808",
+     "what": "Daughter Elizabeth baptised at Salle.",
+     "src": [
+      512
      ]
     },
     {
@@ -8267,7 +8315,9 @@
      ]
     }
    ],
-   "leads": [],
+   "leads": [
+    "An index gives the marriage as 1809. The register copy says 1805."
+   ],
    "proof": [
     {
      "who": [
@@ -8290,8 +8340,10 @@
    "facts": [],
    "src": [
     "294",
+    "342",
     "295",
-    "342"
+    "511",
+    "512"
    ],
    "partner": "510",
    "parents": [
@@ -8314,10 +8366,11 @@
    "job": "Unknown.",
    "vitals": {
     "Born": "Baptised 27 June 1784, Sharrington, Norfolk",
-    "Married": "21 February 1809, Salle"
+    "Married": "21 February 1805, Salle"
    },
    "story": [
-    "Barbara was baptised at Sharrington on 27 June 1784, the daughter of Thomas and Elizabeth Fuller. [342] She married Edward Vout at Salle on 21 February 1809. [295] In 1851 she was 66, at Booton. [294]"
+    "Barbara was baptised at Sharrington on 27 June 1784, the daughter of Thomas and Elizabeth Fuller. [342] She married Edward Vout at Salle on 21 February 1805. [511] In 1851 she was 66, at Booton. [294]",
+    "She signed her name and Edward made a mark. [511]"
    ],
    "life": [
     {
@@ -8328,10 +8381,17 @@
      ]
     },
     {
-     "when": "1809",
+     "when": "1805",
      "what": "Married Edward Vout at Salle.",
      "src": [
-      295
+      511
+     ]
+    },
+    {
+     "when": "1808",
+     "what": "Daughter Elizabeth baptised at Salle.",
+     "src": [
+      512
      ]
     },
     {
@@ -8342,7 +8402,9 @@
      ]
     }
    ],
-   "leads": [],
+   "leads": [
+    "An index gives the marriage as 1809. The register copy says 1805."
+   ],
    "proof": [
     {
      "who": [
@@ -8634,7 +8696,8 @@
     }
    ],
    "leads": [
-    "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found."
+    "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found.",
+    "Another couple, John and Frances Chapman, late Gibson, had children baptised at West Acre in the same years."
    ]
   },
   "241": {
@@ -8674,7 +8737,8 @@
     }
    ],
    "leads": [
-    "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found."
+    "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found.",
+    "Another couple, John and Frances Chapman, late Gibson, had children baptised at West Acre in the same years."
    ]
   },
   "242": {
@@ -9399,14 +9463,15 @@
   "1022": {
    "id": "1022",
    "name": "Thomas Fuller",
-   "dates": "m. 1783 · Sharrington",
+   "dates": "m. 1783 – by Jan 1807",
    "status": "Likely",
    "facts": [],
    "src": [
     "342",
     "343",
     "481",
-    "482"
+    "482",
+    "515"
    ],
    "partner": "1023",
    "parents": [],
@@ -9425,7 +9490,8 @@
     "Home": "Sharrington, Norfolk"
    },
    "story": [
-    "Thomas Fuller of Sharrington, a widower, married Elizabeth Hudson, a widow, at Langham on 16 December 1783. [343] Barbara, daughter of Thomas and Elizabeth, was baptised at Sharrington on 27 June 1784. [342]"
+    "Thomas Fuller of Sharrington, a widower, married Elizabeth Hudson, a widow, at Langham on 16 December 1783. [343] Barbara, daughter of Thomas and Elizabeth, was baptised at Sharrington on 27 June 1784. [342]",
+    "He had died by January 1807, when his widow Elizabeth was buried at Salle. [515]"
    ],
    "life": [
     {
@@ -9450,12 +9516,13 @@
   "1023": {
    "id": "1023",
    "name": "Elizabeth Hudson",
-   "dates": "m. 1783 · Langham",
+   "dates": "c. 1741 – Jan 1807",
    "status": "Likely",
    "facts": [],
    "src": [
     "342",
-    "343"
+    "343",
+    "515"
    ],
    "partner": "1022",
    "parents": [],
@@ -9470,10 +9537,12 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Married": "16 December 1783, Langham, Norfolk"
+    "Married": "16 December 1783, Langham, Norfolk",
+    "Buried": "4 January 1807, Salle, aged 65"
    },
    "story": [
-    "Elizabeth Hudson, a widow, married Thomas Fuller at Langham on 16 December 1783. [343] Barbara, daughter of Thomas and Elizabeth, was baptised at Sharrington on 27 June 1784. [342]"
+    "Elizabeth Hudson, a widow, married Thomas Fuller at Langham on 16 December 1783. [343] Barbara, daughter of Thomas and Elizabeth, was baptised at Sharrington on 27 June 1784. [342]",
+    "Elizabeth, widow of Thomas Fuller, was buried at Salle on 4 January 1807, aged 65. [515]"
    ],
    "life": [
     {
@@ -9489,10 +9558,18 @@
      "src": [
       342
      ]
+    },
+    {
+     "when": "1807",
+     "what": "Buried at Salle, aged 65, a widow.",
+     "src": [
+      515
+     ]
     }
    ],
    "leads": [
-    "Hudson was her earlier husband’s name. Her maiden name is not known."
+    "Hudson was her earlier husband’s name. Her maiden name is not known.",
+    "The burial is at Salle, where Barbara was living. No other record found names this Elizabeth’s family."
    ]
   },
   "486": {
@@ -9504,7 +9581,8 @@
    "src": [
     "346",
     "347",
-    "348"
+    "348",
+    "516"
    ],
    "partner": "487",
    "parents": [],
@@ -9524,7 +9602,8 @@
     "Work": "Farm labourer"
    },
    "story": [
-    "James married Mary Dewing at Reepham on 27 April 1778. [346] Their daughter Mary was baptised there on 1 September 1791. [347] In 1851 he was a widower and a pauper of 93 at Reepham, born at Whitwell and once a farm labourer. [348]"
+    "James married Mary Dewing at Reepham on 27 April 1778. [346] Their daughter Mary was baptised there on 1 September 1791. [347] In 1851 he was a widower and a pauper of 93 at Reepham, born at Whitwell and once a farm labourer. [348]",
+    "In the summer of 1836 he was on the relief list for Reepham, a husbandman with a wife, and was allowed 3s 6d a week for old age. Next on the list is Hannah Rudd, a spinster with a disability who was allowed 1s 6d, with her mother and father as her relations. [516]"
    ],
    "life": [
     {
@@ -9539,6 +9618,13 @@
      "what": "Daughter Mary baptised at Reepham.",
      "src": [
       347
+     ]
+    },
+    {
+     "when": "1836",
+     "what": "Allowed 3s 6d a week for old age.",
+     "src": [
+      516
      ]
     },
     {
@@ -9563,7 +9649,8 @@
     "346",
     "347",
     "351",
-    "406"
+    "406",
+    "516"
    ],
    "partner": "486",
    "parents": [
@@ -9622,7 +9709,8 @@
     }
    ],
    "leads": [
-    "A Mary, wife of James Rudd, was buried at Reepham on 2 December 1838. She may be this Mary."
+    "A Mary, wife of James Rudd, was buried at Reepham on 2 December 1838. She may be this Mary.",
+    "James Rudd of Reepham had a wife living in the summer of 1836. The list does not name her."
    ],
    "proof": [
     {
@@ -9997,7 +10085,8 @@
     "166",
     "401",
     "402",
-    "403"
+    "403",
+    "517"
    ],
    "partner": "497",
    "parents": [],
@@ -10013,11 +10102,12 @@
    "job": "Hairdresser at Hackford, 1836.",
    "vitals": {
     "Work": "Hairdresser",
-    "Home": "Hackford, Norfolk",
+    "Home": "Market Place, Hackford, Norfolk",
     "Buried": "18 February 1841, Hackford, aged 87"
    },
    "story": [
     "James and Mary Rudd had Mary, Maria and William baptised at Hackford between 1790 and 1802. [166, 403] A directory of 1836 lists James Rudd as a hairdresser at Hackford. [402]",
+    "The voters’ list of 1832 gives James Rudd of Hackford the vote for a freehold house in the Market Place. [517]",
     "William’s marriage entry of 1840 names his father as James Rudd, a hairdresser. [165] A James Rudd of Hackford was buried there on 18 February 1841, aged 87. [401]"
    ],
    "life": [
@@ -10026,6 +10116,13 @@
      "what": "Son William baptised at Hackford.",
      "src": [
       166
+     ]
+    },
+    {
+     "when": "1832",
+     "what": "On the voters’ list for a freehold house in the Market Place.",
+     "src": [
+      517
      ]
     },
     {
@@ -10564,7 +10661,7 @@
    "job": "Gentleman of Panxworth, 1741.",
    "vitals": {
     "Born": "About 1656",
-    "Children": "At least seven",
+    "Children": "At least eight",
     "Work": "Gentleman, a landowner",
     "Home": "Panxworth, Norfolk",
     "Died": "7 June 1741, in his 85th year",
@@ -10625,7 +10722,8 @@
    "src": [
     "457",
     "458",
-    "460"
+    "460",
+    "521"
    ],
    "partner": null,
    "parents": [],
@@ -10635,20 +10733,28 @@
      "1862"
     ]
    },
-   "job": "Yeoman of Lingwood, 1711.",
+   "job": "Yeoman of Lingwood, 1711; called a gentleman of Blofield in 1683.",
    "vitals": {
     "Born": "About 1629",
     "Children": "At least four",
     "Work": "Yeoman",
-    "Home": "Lingwood, Norfolk",
+    "Home": "Blofield, then Lingwood, Norfolk",
     "Died": "28 July 1711, in his 82nd year",
     "Buried": "Hemblington church"
    },
    "story": [
+    "In June 1683 his son William, 18, was admitted to Gonville and Caius College, Cambridge. The college’s printed register calls the father a gentleman of Blofield and says the son was born at Hemblington. [521]",
     "William Heath was a yeoman of Lingwood. In his will of 30 June 1711 he left marshes in Wickhampton and Reedham and more than £1,500 in money to his children Edward, William, Thomas and Elizabeth. [458] He also left money to the poor of Blofield, Hemblington, North Burlingham and Lingwood. Robert Gray was one of the witnesses. [458]",
     "His stone in Hemblington church says he died on 28 July 1711, in his 82nd year. [460] In 1740 his son William, a clergyman, wrote that his estate at Blofield and Hemblington had been his late father’s, and before that “of his Grandfather”. [457]"
    ],
    "life": [
+    {
+     "when": "1683",
+     "what": "His son William, 18, admitted to a Cambridge college.",
+     "src": [
+      521
+     ]
+    },
     {
      "when": "1711",
      "what": "Made his will on 30 June.",
@@ -10665,7 +10771,7 @@
     }
    ],
    "leads": [
-    "The grandfather who held the Blofield and Hemblington estate is not named. The wording could mean William’s own grandfather or his son’s."
+    "The Blofield and Hemblington estate had earlier belonged to a grandfather, who is not named."
    ]
   },
   "146": {
@@ -11361,7 +11467,19 @@
   "1842 and 1845 · William Baxter, surgeon, 2 Middlesex Place · Robson’s London directory and the London Medical Directory · machine-read text, archive.org",
   "1870 · William Dacier Baxter, Albuera Cottage, Cheltenham, qualified 1819 · Medical Directory · machine-read text, archive.org",
   "19 December 1874 · W. Dacier Baxter of Cheltenham, 80 · deaths, The Lancet · machine-read text, archive.org",
-  "1842 · J. C. Schild, tailor and hosier, 2 Charlotte Street, Fitzroy Square · Robson’s London directory · machine-read text, archive.org"
+  "1842 · J. C. Schild, tailor and hosier, 2 Charlotte Street, Fitzroy Square · Robson’s London directory · machine-read text, archive.org",
+  "21 February 1805 · Edward Vout and Barbara Fuller, both of Salle · marriage, Salle, Norfolk, register copy read · FamilySearch 939X-DTSB-3",
+  "11 September 1808 · Elizabeth, daughter of Edward and Barbara Vout, late Fuller · baptism, Salle, Norfolk, register copy read · FamilySearch 939X-DTSN-M",
+  "21 November 1811 · Mary Ann, daughter of Edward and Barbara Vout · baptism, Salle, Norfolk, register copy read · FamilySearch 939X-DTSL-3",
+  "27 December 1821 · Charles Vout, born 24 December · baptism, Booton, Norfolk, register copy read · FamilySearch 939F-RXS8-C3",
+  "4 January 1807 · Elizabeth, widow of Thomas Fuller, 65 · burial, Salle, Norfolk, register copy read · FamilySearch 939X-DTSN-F",
+  "June and July 1836 · James Rudd, husbandman, with a wife, 3s 6d a week for old age, and Hannah Rudd · relief list, Reepham, Norfolk, page read · FamilySearch S3HT-DRJT-PV",
+  "1832 · James Rudd, freehold house, Market Place · voters’ list, Hackford next Reepham, Norfolk, page read · FamilySearch S3HY-6PC3-LM8",
+  "28 September 1806 · Henry, son of John Chapman and Maria, late Gipson · baptism, West Acre, Norfolk, register page read · FamilySearch S3HY-65WS-3QX",
+  "1871 · Henry Chapman, 61, tailor, born West Acre, with Hannah · census, Castle Acre, Norfolk · FamilySearch VFXZ-GF1",
+  "1881 · Henry Chapman, 74, widower, tailor, born West Acre · census, Suffield, Norfolk · FamilySearch Q278-ST3R",
+  "7 June 1683 · William Heath, 18, son of William Heath, gentleman, of Blofield, born at Hemblington · Biographical History of Gonville and Caius College, volume 1, page 474 · machine-read text, archive.org",
+  "5 March 1723 · Elizabeth, wife of Thomas Wood of Bracon Ash and daughter of Edward Heath of Hemblington, 31 · Farrer, Church Heraldry of Norfolk, volume 1 · machine-read text, archive.org"
  ],
  "S": {
   "F": [
@@ -12299,6 +12417,27 @@
    "Dr Baxter in print",
    "A medical journal published his account of a difficult birth.",
    "222"
+  ],
+  [
+   "21 Feb 1805",
+   "Salle, Norfolk",
+   "Edward Vout marries Barbara Fuller",
+   "She signed her name and he made a mark.",
+   "510 511"
+  ],
+  [
+   "1832",
+   "Reepham, Norfolk",
+   "A hairdresser with a vote",
+   "James Rudd was on the voters’ list for his freehold house in the Market Place.",
+   "496"
+  ],
+  [
+   "June 1683",
+   "Cambridge",
+   "Young William Heath goes to Cambridge",
+   "He was 18, the brother of Edward Heath.",
+   "3724 1862"
   ]
  ],
  "chapters": [],
@@ -14282,6 +14421,18 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -15906,7 +16057,13 @@
   "479": "Settlement certificate, 11 January 1780. The parish officers of Booton tell those of Salle that William Voutt and Mary his wife are legally settled at Booton. The last figure of the year has been written over.",
   "480": "Salle, copy of the register, April 1845. Eliza, daughter of Sophia Allen of Salle, was baptised. No father is named.",
   "493": "Settlement certificate, 14 September 1761. The parish officers of Saxlingham Nethergate tell those of Tasburgh that Daniel Sayer, husbandman, his wife Elizabeth and their daughter Alice, under the age of five, are legally settled at Saxlingham.",
-  "495": "Settlement certificate, April 1786. The parish officers of Kirby Bedon tell those of Framingham Pigot that Benjamin Warnes and his daughters Ann and Elizabeth are legally settled at Kirby Bedon. Benjamin made his mark as a witness. No wife is named."
+  "495": "Settlement certificate, April 1786. The parish officers of Kirby Bedon tell those of Framingham Pigot that Benjamin Warnes and his daughters Ann and Elizabeth are legally settled at Kirby Bedon. Benjamin made his mark as a witness. No wife is named.",
+  "511": "Salle, copy of the register, 1804 to 1805. Edward Voutt, single man, and Barbara Fuller, single woman, both of the parish, were married by banns on 21 February 1805, the year written in words. He made a mark and she signed. William Voutt, who made a mark, and Thomas Colls were the witnesses.",
+  "512": "Salle, copy of the register, Easter 1808 to Easter 1809. Elizabeth, daughter of Edward and Barbara Voutt, late Barbara Fuller, was born in September 1808 and baptised that month.",
+  "515": "Salle burials, copy of the register. Elizabeth, widow of Thomas Fuller, aged 65, was buried on 4 January 1807.",
+  "516": "Aylsham Union, relief list for Reepham with Kerdiston, summer 1836. No. 1 is James Rudd, husbandman, seeking relief for old age, with a wife. He was allowed 3s 6d a week from 14 June. No. 2 is Hannah Rudd, a spinster with a disability, born about 1785, allowed 1s 6d. Her mother and father are given as her relations.",
+  "517": "Printed voters’ list, Hundred of Eynsford. James Rudd of Hackford next Reepham has the vote for a freehold house in the Market Place.",
+  "518": "West Acre baptisms, 1806. Henry, son of John Chapman and Maria his wife, late Maria Gipson, spinster, was baptised on 28 September."
  },
  "kids": [
   {
@@ -17406,6 +17563,13 @@
      ]
     ],
     [
+     "Elizabeth",
+     "born about 1692; married Thomas Wood of Bracon Ash; died 5 March 1723",
+     [
+      522
+     ]
+    ],
+    [
      "Thomas",
      "named in his father’s will",
      [
@@ -17453,8 +17617,9 @@
     ],
     [
      "William",
-     "a clergyman; made his will in 1740",
+     "born about 1665; rector of Burlingham, died 25 January 1741",
      [
+      521,
       457
      ]
     ],
@@ -17535,6 +17700,36 @@
      "baptised 12 July 1833",
      [
       485
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "510",
+    "511"
+   ],
+   "list": [
+    [
+     "Elizabeth",
+     "born September 1808",
+     [
+      512
+     ],
+     "255"
+    ],
+    [
+     "Mary Ann",
+     "baptised 21 November 1811",
+     [
+      513
+     ]
+    ],
+    [
+     "Charles",
+     "baptised 27 December 1821; the copy calls his father Edmund",
+     [
+      514
      ]
     ]
    ]
