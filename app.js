@@ -37,7 +37,8 @@ function toggle(s){
  else render()
  view.querySelector('[data-cert="'+s+'"]')?.focus({preventScroll:true})
 }
-let depth=10,zoom=1,shift=[0,0],branch=1
+const TOP=Math.max(...Object.values(P).map(x=>x.gen))
+let depth=TOP,zoom=1,shift=[0,0],branch=1
 const data=JSON.parse($('data').textContent)
 // Possible ancestors: the unproven people on the Leads tab. Off by default, and only ever drawn on the Fan and Tree.
 let possible=false
@@ -48,7 +49,7 @@ function setGhosts(on){
  if(on===!!P[ghosts[0]?.id])return
  if(!on){ghosts.forEach(x=>{delete P[x.id]});ghostKids.forEach(([k,p])=>{P[k].parents=p})}
  else{ghosts.forEach(x=>{P[x.id]=x;x.parents=[]});ghostKids.forEach(([k,p])=>{P[k].parents=[...p]});ghosts.forEach(x=>P[x.id>>1]?.parents.push(x.id));[...ghostKids.map(([k])=>P[k]),...ghosts].forEach(x=>x.parents.sort((m,n)=>m-n))}
- plan=layout();aunts=besides();look=null;branch=1;depth=on?Math.max(...everyone().map(x=>x.gen)):10;zoom=1;shift=[0,0]
+ plan=layout();aunts=besides();look=null;branch=1;depth=on?Math.max(...everyone().map(x=>x.gen)):TOP;zoom=1;shift=[0,0]
 }
 const possibleSwitch=()=>ghosts.length?'<div class="filters maybe"><button data-possible aria-pressed="'+possible+'">'+(possible?'Hide':'Show')+' possible ancestors <small>'+ghosts.length+'</small></button></div>'+(possible?'<p class="hint maybenote">Dashed names are not proven to be family.</p>':''):''
 function ghostProfile(x){
@@ -75,7 +76,7 @@ function diagram(depth,branch){
  return '<svg viewBox="-680 -680 1360 870" width="100%" aria-label="Ancestor fan" class="fanSvg">'+parts.join('')+'<g class="arc hub" data-key="'+branch+'" tabindex="0" role="button" aria-label="'+esc(P[branch].name)+'"><circle r="78" fill="#25463f"/><text fill="white" font-size="24" y="-2">'+nm[0]+'</text><text fill="white" font-size="21" y="24">'+nm.at(-1)+'</text></g></svg>'
 }
 function fan(){
- view.innerHTML='<section class="glass stage"><div class=filters><button data-branch="1" aria-pressed="'+(branch===1)+'">All</button>'+families.map((n,i)=>'<button data-branch="'+(4+i)+'" aria-pressed="'+(branch===4+i)+'"><i style="background:'+tones[i]+'"></i>'+n+'</button>').join('')+'</div>'+certainty()+possibleSwitch()+'<div class=viewport><div id=art>'+diagram(depth,branch)+'</div></div><div class=controls><label><select id=depth aria-label="Generations">'+Array.from({length:(possible?plan.top:10)-2},(_,i)=>(possible?plan.top:10)-i).map(n=>'<option value="'+n+'" '+(depth===n?'selected':'')+'>'+n+' generations</option>').join('')+'</select></label><button data-z="0.75" aria-label="Zoom out">−</button><button data-z="1" id=reset>Fit</button><button data-z="1.4" aria-label="Zoom in">+</button></div></section><p class=hint>Tap a name for its story. Drag or pinch to explore. '+(possible?'':'The Howard branch stops at Sheila’s parents, because nothing earlier is proven.')+' Widths reflect available records.</p><div class=quick>'+['1T','4J','6J','6S'].map(k=>'<button class=pill data-person="'+k+'">'+P[k].name+' ↗</button>').join('')+'</div>'
+ view.innerHTML='<section class="glass stage"><div class=filters><button data-branch="1" aria-pressed="'+(branch===1)+'">All</button>'+families.map((n,i)=>'<button data-branch="'+(4+i)+'" aria-pressed="'+(branch===4+i)+'"><i style="background:'+tones[i]+'"></i>'+n+'</button>').join('')+'</div>'+certainty()+possibleSwitch()+'<div class=viewport><div id=art>'+diagram(depth,branch)+'</div></div><div class=controls><label><select id=depth aria-label="Generations">'+Array.from({length:(possible?plan.top:TOP)-2},(_,i)=>(possible?plan.top:TOP)-i).map(n=>'<option value="'+n+'" '+(depth===n?'selected':'')+'>'+n+' generations</option>').join('')+'</select></label><button data-z="0.75" aria-label="Zoom out">−</button><button data-z="1" id=reset>Fit</button><button data-z="1.4" aria-label="Zoom in">+</button></div></section><p class=hint>Tap a name for its story. Drag or pinch to explore. '+(possible?'':'The Howard branch stops at Sheila’s parents, because nothing earlier is proven.')+' Widths reflect available records.</p><div class=quick>'+['1T','4J','6J','6S'].map(k=>'<button class=pill data-person="'+k+'">'+P[k].name+' ↗</button>').join('')+'</div>'
  let art=$('art'),box=art.parentElement
  fade()
  let svg=art.querySelector("svg"),bounds=svg.getBBox();if(bounds.width>0)svg.setAttribute("viewBox",[bounds.x-24,bounds.y-28,bounds.width+48,bounds.height+56].join(" "))
@@ -83,7 +84,7 @@ function fan(){
  function scale(f,x=0,y=0){let old=zoom;zoom=Math.max(1,Math.min(9,zoom*f));shift=shift.map((v,i)=>v*zoom/old+(i?y:x)*(1-zoom/old));if(zoom===1)shift=[0,0];apply()}
  apply()
  $('depth').onchange=e=>{depth=+e.target.value;if(depth===3)branch=1;zoom=1;shift=[0,0];fan()}
- view.querySelectorAll('[data-z],[data-branch]').forEach(btn=>btn.onclick=e=>{e.stopPropagation();let a=btn.dataset;if(a.branch){branch=+a.branch;depth=possible?plan.top:10;zoom=1;shift=[0,0];fan()}else scale(+a.z===1?1/zoom:+a.z)})
+ view.querySelectorAll('[data-z],[data-branch]').forEach(btn=>btn.onclick=e=>{e.stopPropagation();let a=btn.dataset;if(a.branch){branch=+a.branch;depth=possible?plan.top:TOP;zoom=1;shift=[0,0];fan()}else scale(+a.z===1?1/zoom:+a.z)})
  let pts=new Map(),moved=false,dist=()=>{let [a,b]=pts.values();return Math.hypot(a[0]-b[0],a[1]-b[1])}
  box.onpointerdown=e=>{if(!pts.size)moved=false;pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size>1)moved=true}
  box.onpointermove=e=>{let old=pts.get(e.pointerId);if(!old)return;let dx=e.clientX-old[0],dy=e.clientY-old[1];if(!moved&&Math.hypot(dx,dy)<4)return;moved=true;box.setPointerCapture(e.pointerId);let d=pts.size===2?dist():0;pts.set(e.pointerId,[e.clientX,e.clientY]);if(d)scale(dist()/d);else{shift[0]+=dx;shift[1]+=dy;apply()}}
@@ -472,7 +473,7 @@ document.addEventListener('click',e=>{
  if(b.id==='play'||['route','jump','town','shut'].some(k=>k in a))return // the map looks after its own buttons
  if(b.id==='previous'){profile.pop();return openProfile(profile.at(-1),null,true)}
  if(a.center){$('meet')?.close();if(panel.open)panel.close();focusId=a.center;tab='tree';q.value='';render();view.scrollIntoView({block:'nearest'});return}
- if(a.tab){if(a.tab==='fan'){zoom=1;shift=[0,0];branch=1;depth=possible?plan.top:10}if(a.tab==='tree')look=null;tab=a.tab;generation=0;q.value=''}
+ if(a.tab){if(a.tab==='fan'){zoom=1;shift=[0,0];branch=1;depth=possible?plan.top:TOP}if(a.tab==='tree')look=null;tab=a.tab;generation=0;q.value=''}
  if(a.gen)generation=Number(a.gen)
  if(b.id==='clear')q.value=''
  render()

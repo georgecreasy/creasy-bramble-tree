@@ -79,7 +79,7 @@ out.append('</div><div id=register><h3>References</h3>' + ''.join(f'<p id=reg{i}
 page = open('index.html', encoding='utf-8').read()
 a, b = page.index('<div id=plain>'), page.index('<div id=view>')
 page = page[:a] + ''.join(out) + page[b:]
-page = re.sub(r'<div class=sub>(?:Twelve|Ten) generations.*?</div>', f'<div class=sub>Ten generations &nbsp; · &nbsp; {len(P)} people &nbsp; · &nbsp; Registers, censuses and newspapers</div>', page, count=1)
+page = re.sub(r'<div class=sub>(?:Twelve|Ten) generations.*?</div>', f'<div class=sub>Twelve generations &nbsp; · &nbsp; {len(P)} people &nbsp; · &nbsp; Registers, censuses and newspapers</div>', page, count=1)
 page = re.sub(r'(<summary>How to read the evidence</summary>).*?</details>', lambda m: m[1] + f'<p>{esc(d["guide"])}</p><p>{esc(d["notes"])}</p></details>', page, count=1, flags=re.S)
 open('index.html', 'w', encoding='utf-8').write(page)
 print(len(P), 'people,', len(places), 'places. Events with no place on the map:', missing)

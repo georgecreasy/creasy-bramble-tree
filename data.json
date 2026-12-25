@@ -1972,7 +1972,8 @@
     "279",
     "280",
     "281",
-    "282"
+    "282",
+    "490"
    ],
    "partner": "74",
    "parents": [],
@@ -1991,7 +1992,8 @@
     "Married": "Joseph Foster, 16 July 1822, Sutton"
    },
    "story": [
-    "Charlotte Clow married Joseph Foster at Sutton on 16 July 1822. [281] In 1851 she was a widow at Sutton with her daughter Lucy, 11. [280] In 1871 she was living with the Cage family. [105]"
+    "Charlotte Clow married Joseph Foster at Sutton on 16 July 1822. [281] In 1851 she was a widow at Sutton with her daughter Lucy, 11. [280] In 1871 she was living with the Cage family. [105]",
+    "The death of a Charlotte Foster, 67, was registered at Woodbridge in 1872. [490]"
    ],
    "life": [
     {
@@ -2028,11 +2030,16 @@
      "src": [
       105
      ]
+    },
+    {
+     "when": "1872",
+     "what": "The death of a Charlotte Foster, 67, was registered at Woodbridge in 1872.",
+     "src": [
+      490
+     ]
     }
    ],
-   "leads": [
-    "A Charlotte Foster’s death was registered at Woodbridge in 1872. It may be hers."
-   ]
+   "leads": []
   },
   "78": {
    "id": "78",
@@ -3545,8 +3552,7 @@
    ],
    "leads": [
     "Her marriage entry gives her father a surname that is not Allen, and the reading is unsure.",
-    "The draft chart calls her Eliza Parcey. The marriage index and register say Allen.",
-    "An Eliza, daughter of Sophia Allen, was baptised at Salle in 1845. She may be this Eliza."
+    "The draft chart calls her Eliza Parcey. The marriage index and register say Allen."
    ]
   },
   "106": {
@@ -5717,7 +5723,8 @@
     "390",
     "391",
     "392",
-    "394"
+    "394",
+    "477"
    ],
    "partner": "233",
    "parents": [
@@ -5748,7 +5755,7 @@
    },
    "story": [
     "Joseph Rudd and Elizabeth Rogers, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married at Wymondham on 29 August. [87] Their son Thomas Rogers Rudd was baptised there on 24 April 1780. [86]",
-    "Six more children were baptised at Surlingham between 1781 and 1793. [394] In May 1810 he was a farmer there, and the manor court admitted him to land left to him by his uncle John Gray. [390] He was a gentleman of Arminghall when he made his will on 8 March 1828. [383] It names three sons, Thomas Rogers, Joseph and William, and three daughters, Rebecca, Alice and the late Mary Elizabeth. [383]",
+    "Six more children were baptised at Surlingham between 1781 and 1793. [394] In October 1809 he bought more than eight acres at Kirby Bedon for £440. [477] In May 1810 he was a farmer at Surlingham, and the manor court admitted him to land left to him by his uncle John Gray. [390] He was a gentleman of Arminghall when he made his will on 8 March 1828. [383] It names three sons, Thomas Rogers, Joseph and William, and three daughters, Rebecca, Alice and the late Mary Elizabeth. [383]",
     "He died a widower on 21 May 1835, aged 82, and was buried at Bramerton on 26 May. [392]"
    ],
    "life": [
@@ -5771,6 +5778,13 @@
      "what": "Son Thomas Rogers baptised.",
      "src": [
       86
+     ]
+    },
+    {
+     "when": "1809",
+     "what": "Bought more than eight acres at Kirby Bedon for £440.",
+     "src": [
+      477
      ]
     },
     {
@@ -7087,7 +7101,8 @@
     "249",
     "275",
     "360",
-    "361"
+    "361",
+    "488"
    ],
    "partner": "134",
    "parents": [],
@@ -7106,7 +7121,8 @@
     "Married": "13 December 1818, Framsden"
    },
    "story": [
-    "Maria married Samuel Creasy at Framsden on 13 December 1818. [247] In 1851 she was 53, born at Witnesham. [248] In December 1869 she gave evidence when her granddaughter Isabella took James Eade to court. [360, 361] In 1881 she was a widow of 81 at Framsden, supported by the parish. [275]"
+    "Maria married Samuel Creasy at Framsden on 13 December 1818. [247] In 1851 she was 53, born at Witnesham. [248] In December 1869 she gave evidence when her granddaughter Isabella took James Eade to court. [360, 361] In 1881 she was a widow of 81 at Framsden, supported by the parish. [275]",
+    "The death of a Maria Creasey, 91, was registered at Bosmere in 1891. [488]"
    ],
    "life": [
     {
@@ -7142,6 +7158,13 @@
      "what": "A widow of 81 at Framsden, supported by the parish.",
      "src": [
       275
+     ]
+    },
+    {
+     "when": "1891",
+     "what": "The death of a Maria Creasey, 91, was registered at Bosmere in 1891.",
+     "src": [
+      488
      ]
     }
    ],
@@ -7573,7 +7596,8 @@
    "src": [
     "259",
     "260",
-    "261"
+    "261",
+    "491"
    ],
    "partner": "70",
    "parents": [],
@@ -7592,7 +7616,8 @@
     "Married": "27 January 1835, Framsden"
    },
    "story": [
-    "Mary married Julius Caesar Goodwin at Framsden on 27 January 1835. [259] In 1851 she was 39, born at Gosbeck, with Sarah among her children. [260] In 1871 she was 59, at Framsden with Julius and Julia, 17. [261]"
+    "Mary married Julius Caesar Goodwin at Framsden on 27 January 1835. [259] In 1851 she was 39, born at Gosbeck, with Sarah among her children. [260] In 1871 she was 59, at Framsden with Julius and Julia, 17. [261]",
+    "The death of a Mary Goodwin, 67, was registered at Bosmere in 1879. [491]"
    ],
    "life": [
     {
@@ -7615,6 +7640,13 @@
      "src": [
       261
      ]
+    },
+    {
+     "when": "1879",
+     "what": "The death of a Mary Goodwin, 67, was registered at Bosmere in 1879.",
+     "src": [
+      491
+     ]
     }
    ],
    "leads": [
@@ -7629,7 +7661,8 @@
    "facts": [],
    "src": [
     "256",
-    "274"
+    "274",
+    "489"
    ],
    "partner": "139",
    "parents": [],
@@ -7647,7 +7680,8 @@
     "Home": "Framsden, Suffolk"
    },
    "story": [
-    "Isaac and Hannah Fulcher’s daughter Eliza was baptised on 13 May 1819. [256] In 1861 Isaac was 71, at Framsden with Hannah. [274]"
+    "Isaac and Hannah Fulcher’s daughter Eliza was baptised on 13 May 1819. [256] In 1861 Isaac was 71, at Framsden with Hannah. [274]",
+    "The death of a Isaac Fulcher, 75, was registered at Bosmere in 1861. [489]"
    ],
    "life": [
     {
@@ -7662,6 +7696,13 @@
      "what": "Farm labourer at Framsden, aged 71, with Hannah.",
      "src": [
       274
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "The death of a Isaac Fulcher, 75, was registered at Bosmere in 1861.",
+     "src": [
+      489
      ]
     }
    ],
@@ -8178,11 +8219,13 @@
   "1020": {
    "id": "1020",
    "name": "William Vout",
-   "dates": "Named in 1783",
+   "dates": "m. 1779 · Salle",
    "status": "Likely",
    "facts": [],
    "src": [
-    "341"
+    "341",
+    "478",
+    "479"
    ],
    "partner": "1021",
    "parents": [],
@@ -8197,22 +8240,48 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Married": "2 December 1779, Booton, Norfolk",
     "Home": "Salle, Norfolk"
    },
    "story": [
+    "William Vout of Salle married Mary Graver of Booton at Booton on 2 December 1779. [478] In January 1780 the officers of Booton gave Salle a certificate that the couple were legally settled at Booton. [479]",
     "William and Mary Vout had their son Edward baptised at Salle on 25 May 1783. [341]"
    ],
-   "life": [],
+   "life": [
+    {
+     "when": "1779",
+     "what": "Married Mary Graver at Booton.",
+     "src": [
+      478
+     ]
+    },
+    {
+     "when": "1780",
+     "what": "Certified as legally settled at Booton.",
+     "src": [
+      479
+     ]
+    },
+    {
+     "when": "1783",
+     "what": "Son Edward baptised at Salle.",
+     "src": [
+      341
+     ]
+    }
+   ],
    "leads": []
   },
   "1021": {
    "id": "1021",
-   "name": "Mary Vout",
-   "dates": "Named in 1783",
+   "name": "Mary Graver",
+   "dates": "m. 1779 · Booton, then Salle",
    "status": "Likely",
    "facts": [],
    "src": [
-    "341"
+    "341",
+    "478",
+    "479"
    ],
    "partner": "1020",
    "parents": [],
@@ -8227,14 +8296,38 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Married": "2 December 1779, Booton, Norfolk",
     "Home": "Salle, Norfolk"
    },
    "story": [
+    "Mary Graver of Booton married William Vout of Salle at Booton on 2 December 1779. [478] In January 1780 the officers of Booton gave Salle a certificate that the couple were legally settled at Booton. [479]",
     "Mary and William Vout had their son Edward baptised at Salle on 25 May 1783. [341]"
    ],
-   "life": [],
+   "life": [
+    {
+     "when": "1779",
+     "what": "Married William Vout at Booton.",
+     "src": [
+      478
+     ]
+    },
+    {
+     "when": "1780",
+     "what": "Certified as legally settled at Booton.",
+     "src": [
+      479
+     ]
+    },
+    {
+     "when": "1783",
+     "what": "Son Edward baptised at Salle.",
+     "src": [
+      341
+     ]
+    }
+   ],
    "leads": [
-    "Her maiden name is not known."
+    "Her baptism and parents have not been found."
    ]
   },
   "506": {
@@ -8904,7 +8997,8 @@
    "facts": [],
    "src": [
     "327",
-    "328"
+    "328",
+    "487"
    ],
    "partner": "157",
    "parents": [],
@@ -8923,7 +9017,8 @@
     "Home": "Pettistree, Suffolk"
    },
    "story": [
-    "Warner Gooch married Bridget Crisp at Woodbridge on 12 October 1780. [328] Their son William was baptised at Pettistree on 1 July 1791. [327]"
+    "Warner Gooch married Bridget Crisp at Woodbridge on 12 October 1780. [328] Their son William was baptised at Pettistree on 1 July 1791. [327]",
+    "The death of a Warner Gooch, 88, was registered at Woodbridge in 1840. [487]"
    ],
    "life": [
     {
@@ -8938,6 +9033,13 @@
      "what": "Son William baptised at Pettistree.",
      "src": [
       327
+     ]
+    },
+    {
+     "when": "1840",
+     "what": "The death of a Warner Gooch, 88, was registered at Woodbridge in 1840.",
+     "src": [
+      487
      ]
     }
    ],
@@ -9159,7 +9261,9 @@
    "facts": [],
    "src": [
     "342",
-    "343"
+    "343",
+    "481",
+    "482"
    ],
    "partner": "1023",
    "parents": [],
@@ -9197,7 +9301,7 @@
     }
    ],
    "leads": [
-    "An Alice Fuller was buried at Sharrington in August 1783. She may have been his first wife."
+    "A Thomas Fuller married Elizabeth West at Brinton in 1758 and Alice Clarke, a widow, at Sharrington in 1775. An Alice Fuller was buried at Sharrington in August 1783. They may be his earlier wives."
    ]
   },
   "1023": {
@@ -9401,7 +9505,10 @@
    "src": [
     "390",
     "391",
-    "395"
+    "395",
+    "474",
+    "475",
+    "476"
    ],
    "partner": "465",
    "parents": [],
@@ -9422,6 +9529,7 @@
    },
    "story": [
     "Joseph Rudd of East Carleton, a yeoman and a widower, gave a bond on 21 February 1750 for a licence to marry Elizabeth Gray of Surlingham. [391] Robert, Mary and John were baptised at East Carleton between 1751 and 1758, the children of Joseph and Elizabeth Rudd. [395]",
+    "He sat on the manor court’s jury at East Carleton with John Rudd between 1750 and 1766. [476] In June 1757 he signed the bond for Sarah Gray of Surlingham to marry Thomas Gent. [474] In September 1765 the lord of the manor of East Carleton appointed a Joseph Rudd as gamekeeper. [475]",
     "In 1802 his brother-in-law John Gray made a will that calls Joseph Rudd the younger one of the sons of Joseph and Elizabeth. [390]"
    ],
    "life": [
@@ -9430,6 +9538,27 @@
      "what": "Marriage licence bond with Elizabeth Gray.",
      "src": [
       391
+     ]
+    },
+    {
+     "when": "1757",
+     "what": "Signed the marriage bond of Sarah Gray of Surlingham.",
+     "src": [
+      474
+     ]
+    },
+    {
+     "when": "1765",
+     "what": "A Joseph Rudd appointed gamekeeper for the manor of East Carleton.",
+     "src": [
+      475
+     ]
+    },
+    {
+     "when": "1766",
+     "what": "On the manor jury with John Rudd.",
+     "src": [
+      476
      ]
     },
     {
@@ -9529,14 +9658,17 @@
   "930": {
    "id": "930",
    "name": "Robert Gray",
-   "dates": "m. 1710 · Surlingham",
+   "dates": "m. 1710 – Nov 1756 · Surlingham",
    "status": "Likely",
    "facts": [],
    "src": [
     "397",
     "398",
     "399",
-    "400"
+    "400",
+    "456",
+    "465",
+    "466"
    ],
    "partner": "931",
    "parents": [],
@@ -9549,14 +9681,17 @@
      "465"
     ]
    },
-   "job": "Unknown.",
+   "job": "Called a gentleman, 1741.",
    "vitals": {
     "Married": "8 April 1710, Norwich",
-    "Home": "Surlingham, Norfolk"
+    "Work": "Called a gentleman in 1741",
+    "Home": "Surlingham, Norfolk",
+    "Buried": "1 November 1756, Surlingham"
    },
    "story": [
     "A Robert Gray married Barbara Heath in Norwich on 8 April 1710. [399] Children of Robert and Barbara Gray were baptised at Surlingham between 1711 and 1729. [397, 398]",
-    "William Heath’s will of 1747 names John Gray, the son of Robert and Barbary Gray of Surlingham. [400]"
+    "William Heath’s will of 1747 names John Gray, the son of Robert and Barbary Gray of Surlingham. [400]",
+    "In June 1738 a Robert Gray sat on the jury of the manor court at Framingham Pigot. [466] Edward Heath’s will calls him Robert Gray of Surlingham, gentleman. [456] He was buried at Surlingham on 1 November 1756. [465]"
    ],
    "life": [
     {
@@ -9574,33 +9709,62 @@
      ]
     },
     {
+     "when": "1738",
+     "what": "A Robert Gray on the manor jury at Framingham Pigot.",
+     "src": [
+      466
+     ]
+    },
+    {
+     "when": "1741",
+     "what": "Called a gentleman in his father-in-law’s will.",
+     "src": [
+      456
+     ]
+    },
+    {
      "when": "1747",
      "what": "Named in William Heath’s will.",
      "src": [
       400
      ]
+    },
+    {
+     "when": "1756",
+     "what": "Buried at Surlingham on 1 November.",
+     "src": [
+      465
+     ]
     }
    ],
    "leads": [
-    "A contributed tree gives his dates as 1677 to 1756. No record of either has been seen."
+    "A Robert Grey married Anne Newman at Surlingham in January, probably 1704. He may be this Robert."
    ]
   },
   "931": {
    "id": "931",
    "name": "Barbara Heath",
-   "dates": "m. 1710 · Surlingham",
+   "dates": "m. 1710 – c. 1760 · Surlingham",
    "status": "Likely",
    "facts": [],
    "src": [
     "397",
     "398",
     "399",
-    "400"
+    "400",
+    "456",
+    "457",
+    "465"
    ],
    "partner": "930",
-   "parents": [],
+   "parents": [
+    "1862"
+   ],
    "gen": 10,
    "links": {
+    "Parent links": [
+     "1862"
+    ],
     "Partner link": [
      "930"
     ],
@@ -9611,10 +9775,12 @@
    "job": "Unknown.",
    "vitals": {
     "Married": "8 April 1710, Norwich",
-    "Home": "Surlingham, Norfolk"
+    "Home": "Surlingham, Norfolk",
+    "Buried": "26 April, about 1760, Surlingham"
    },
    "story": [
-    "Barbara Heath married Robert Gray in Norwich on 8 April 1710. [399] Children of Robert and Barbara Gray were baptised at Surlingham between 1711 and 1729. [397, 398] William Heath’s will of 1747 calls her Barbary and names her son John. [400]"
+    "Barbara Heath married Robert Gray in Norwich on 8 April 1710. [399] Children of Robert and Barbara Gray were baptised at Surlingham between 1711 and 1729. [397, 398] William Heath’s will of 1747 calls her Barbary and names her son John. [400]",
+    "She was a daughter of Edward Heath of Panxworth, and her uncle William Heath, a clergyman, left her £100 in his will of 1740. [457] Her father left her the furniture of his parlour chamber. [456] She was buried at Surlingham on 26 April, about 1760. [465]"
    ],
    "life": [
     {
@@ -9632,15 +9798,49 @@
      ]
     },
     {
+     "when": "1740",
+     "what": "Left £100 by her uncle William Heath.",
+     "src": [
+      457
+     ]
+    },
+    {
+     "when": "1741",
+     "what": "Left furniture by her father, Edward.",
+     "src": [
+      456
+     ]
+    },
+    {
      "when": "1747",
      "what": "Named in William Heath’s will.",
      "src": [
       400
      ]
+    },
+    {
+     "when": "1760",
+     "what": "Buried at Surlingham on 26 April; the year is not certain.",
+     "src": [
+      465
+     ]
     }
    ],
    "leads": [
-    "Edward Heath of Panxworth, gentleman, left goods to Barbary, wife of Robert Gray, in a will proved in 1741. It does not call her his daughter."
+    "Her baptism has not been found."
+   ],
+   "proof": [
+    {
+     "who": [
+      "1862"
+     ],
+     "src": [
+      457,
+      456,
+      400
+     ],
+     "says": "William Heath, clerk, names Barbara Grey among the sons and daughters of his brother Edward. Edward’s own will leaves furniture to Barbary, wife of Robert Gray of Surlingham."
+    }
    ]
   },
   "496": {
@@ -10071,30 +10271,51 @@
   "73": {
    "id": "73",
    "name": "Mary Ann Cage",
-   "dates": "c. 1816 – after 1842",
+   "dates": "Oct 1813 – c. 1843",
    "status": "Likely",
    "facts": [],
    "src": [
     "283",
     "433",
-    "435"
+    "435",
+    "483",
+    "485",
+    "486"
    ],
    "partner": null,
-   "parents": [],
+   "parents": [
+    "146",
+    "147"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "146",
+     "147"
+    ],
     "Child links": [
      "36"
     ]
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Thurston, then Shottisham, Suffolk"
+    "Baptised": "24 October 1813, Thurston",
+    "Home": "Thurston, then Shottisham, Suffolk",
+    "Died": "Early 1843, if the death index entry is hers"
    },
    "story": [
-    "Mary Ann Cage’s son Charles was baptised at Thurston on 12 June 1836, and the index names no father. [283] In 1841 Charles Lanham, five, was at Shottisham with James and Mary Lanham. [433] Two Lanham births registered at Woodbridge in 1838 and 1842 give the mother’s maiden name as Cage. [435]"
+    "Mary Ann was baptised at Thurston on 24 October 1813, the daughter of William and Charlotte Cage. [483]",
+    "Mary Ann Cage’s son Charles was baptised at Thurston on 12 June 1836, and the index names no father. [283] In 1841 Charles Lanham, five, was at Shottisham with James and Mary Lanham. [433] Two Lanham births registered at Woodbridge in 1838 and 1842 give the mother’s maiden name as Cage. [435]",
+    "The death of a Mary Ann Lanham, 28, was registered at Woodbridge early in 1843. [486]"
    ],
    "life": [
+    {
+     "when": "1813",
+     "what": "Baptised at Thurston.",
+     "src": [
+      483
+     ]
+    },
     {
      "when": "1836",
      "what": "Son Charles baptised at Thurston.",
@@ -10115,11 +10336,266 @@
      "src": [
       435
      ]
+    },
+    {
+     "when": "1843",
+     "what": "The death of a Mary Ann Lanham, 28, registered at Woodbridge.",
+     "src": [
+      486
+     ]
     }
    ],
    "leads": [
     "James Lanham may be Charles’s stepfather or his father. No record found says which.",
-    "Her marriage to James, her baptism and her parents have not been found."
+    "Her marriage to James has not been found."
+   ],
+   "proof": [
+    {
+     "who": [
+      "146",
+      "147"
+     ],
+     "src": [
+      483,
+      485
+     ],
+     "says": "The baptism index names both. Her son Charles was baptised in the same parish in 1836."
+    }
+   ],
+   "rival": "The other girls called Mary Ann Cage found in the Suffolk index were baptised in other parishes, and their ages or marriages do not fit."
+  },
+  "1862": {
+   "id": "1862",
+   "name": "Edward Heath",
+   "dates": "c. 1656 – 7 June 1741",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "456",
+    "457",
+    "458",
+    "459",
+    "462",
+    "463"
+   ],
+   "partner": null,
+   "parents": [
+    "3724"
+   ],
+   "gen": 11,
+   "links": {
+    "Parent links": [
+     "3724"
+    ],
+    "Child links": [
+     "931"
+    ]
+   },
+   "job": "Gentleman of Panxworth, 1741.",
+   "vitals": {
+    "Born": "About 1656",
+    "Children": "At least seven",
+    "Work": "Gentleman, a landowner",
+    "Home": "Panxworth, Norfolk",
+    "Died": "7 June 1741, in his 85th year",
+    "Buried": "Hemblington church"
+   },
+   "story": [
+    "Edward Heath was one of the sons of William Heath of Lingwood, yeoman, whose will of 1711 left him £500 and part of a marsh in Wickhampton. [458] Three of his children were baptised at Hemblington between 1697 and 1706. [462] In October 1734 he passed 12 acres at Panxworth to his son Robert in the manor court. [463]",
+    "He was a gentleman of Panxworth when he made his will. He left land at Hemblington, Rockland, Wickhampton and Haddiscoe to his sons and a granddaughter, and his parlour chamber furniture to Barbary, wife of Robert Gray of Surlingham. [456] His stone in Hemblington church says he died on 7 June 1741, in his 85th year. [459]"
+   ],
+   "life": [
+    {
+     "when": "1711",
+     "what": "Named in the will of his father, William.",
+     "src": [
+      458
+     ]
+    },
+    {
+     "when": "1734",
+     "what": "Passed 12 acres at Panxworth to his son Robert.",
+     "src": [
+      463
+     ]
+    },
+    {
+     "when": "1741",
+     "what": "Died on 7 June. His will was proved on 25 June.",
+     "src": [
+      459,
+      456
+     ]
+    }
+   ],
+   "leads": [
+    "Barbara’s mother has not been identified.",
+    "A gravestone index gives his name as Edmond. The photograph reads Edwd."
+   ],
+   "proof": [
+    {
+     "who": [
+      "3724"
+     ],
+     "src": [
+      458,
+      457,
+      456
+     ],
+     "says": "William’s will names his sons Edward, William and Thomas and his daughter Elizabeth Postell. The younger William’s will names the same brothers and sister. Neper marsh in Wickhampton passes through all three wills."
+    }
+   ]
+  },
+  "3724": {
+   "id": "3724",
+   "name": "William Heath",
+   "dates": "c. 1629 – 28 July 1711",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "457",
+    "458",
+    "460"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 12,
+   "links": {
+    "Child links": [
+     "1862"
+    ]
+   },
+   "job": "Yeoman of Lingwood, 1711.",
+   "vitals": {
+    "Born": "About 1629",
+    "Children": "At least four",
+    "Work": "Yeoman",
+    "Home": "Lingwood, Norfolk",
+    "Died": "28 July 1711, in his 82nd year",
+    "Buried": "Hemblington church"
+   },
+   "story": [
+    "William Heath was a yeoman of Lingwood. In his will of 30 June 1711 he left marshes in Wickhampton and Reedham and more than £1,500 in money to his children Edward, William, Thomas and Elizabeth. [458] He also left money to the poor of Blofield, Hemblington, North Burlingham and Lingwood. Robert Gray was one of the witnesses. [458]",
+    "His stone in Hemblington church says he died on 28 July 1711, in his 82nd year. [460] In 1740 his son William, a clergyman, wrote that his estate at Blofield and Hemblington had been his late father’s, and before that “of his Grandfather”. [457]"
+   ],
+   "life": [
+    {
+     "when": "1711",
+     "what": "Made his will on 30 June.",
+     "src": [
+      458
+     ]
+    },
+    {
+     "when": "1711",
+     "what": "Died on 28 July.",
+     "src": [
+      460
+     ]
+    }
+   ],
+   "leads": [
+    "The grandfather who held the Blofield and Hemblington estate is not named. The wording could mean William’s own grandfather or his son’s."
+   ]
+  },
+  "146": {
+   "id": "146",
+   "name": "William Cage",
+   "dates": "Named 1813 to 1833 · Thurston",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "483",
+    "485"
+   ],
+   "partner": "147",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "147"
+    ],
+    "Child links": [
+     "73"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Children": "At least eight",
+    "Home": "Thurston, Suffolk"
+   },
+   "story": [
+    "William and Charlotte Cage had their daughter Mary Ann baptised at Thurston on 24 October 1813, and the index spells the name Cadge. [483] Seven more of their children were baptised there between 1816 and 1833. [485]"
+   ],
+   "life": [
+    {
+     "when": "1813",
+     "what": "Daughter Mary Ann baptised at Thurston.",
+     "src": [
+      483
+     ]
+    },
+    {
+     "when": "1833",
+     "what": "Son Charles baptised at Thurston.",
+     "src": [
+      485
+     ]
+    }
+   ],
+   "leads": [
+    "His marriage, baptism and burial have not been found."
+   ]
+  },
+  "147": {
+   "id": "147",
+   "name": "Charlotte Cage",
+   "dates": "c. 1796 – after 1841 · Thurston",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "483",
+    "484",
+    "485"
+   ],
+   "partner": "146",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "146"
+    ],
+    "Child links": [
+     "73"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1796, Suffolk",
+    "Children": "At least eight",
+    "Home": "Thurston, Suffolk"
+   },
+   "story": [
+    "Charlotte and William Cage had their daughter Mary Ann baptised at Thurston on 24 October 1813. [483] Seven more of their children were baptised there between 1816 and 1833. [485] In 1841 a Charlotte Cage, 45, was at Thurston with James, Eliza and Maria. [484]"
+   ],
+   "life": [
+    {
+     "when": "1813",
+     "what": "Daughter Mary Ann baptised at Thurston.",
+     "src": [
+      483
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Thurston, aged 45, with James, Eliza and Maria.",
+     "src": [
+      484
+     ]
+    }
+   ],
+   "leads": [
+    "Her maiden name is not known."
    ]
   }
  },
@@ -10578,7 +11054,44 @@
   "9 March 1935 · Thomas Charles Howard of Norwich · probate calendar, Norwich, 27 March 1935 · FamilySearch QPLX-4C35",
   "July to September 1884 · Thomas Charles Howard, mother’s maiden name Wigger · birth index, Norwich, volume 4b page 129 · General Register Office",
   "18 June 1820 · John, Sophia, Martha and Sarah, children of James and Lydia Rust · baptisms 113 to 116, Buxton, Norfolk, page read · FamilySearch S3HT-D487-QD",
-  "31 January 1708, now counted as 1709 · Robert, son of Robert and Margaret Cockerill · baptism, Saxlingham, Norfolk, register page read · FamilySearch film"
+  "31 January 1708, now counted as 1709 · Robert, son of Robert and Margaret Cockerill · baptism, Saxlingham, Norfolk, register page read · FamilySearch film",
+  "26 May, proved 25 June 1741 · will of Edward Heath of Panxworth, gentleman · Norfolk wills, two pages read · FamilySearch 3Q9M-CS2L-LQHR-3 and LQHG-T",
+  "9 January 1739, now counted as 1740 · will of William Heath of Lingwood, clerk · Norfolk wills, three pages read · FamilySearch 3Q9M-CSN6-CR68, CRWN and CR8N",
+  "30 June 1711, proved August 1711 · will of William Heath of Lingwood, yeoman · Norfolk wills, two pages read · FamilySearch 3Q9M-C398-ZDCG and ZDZS",
+  "7 June 1741 · Edward Heath, in his 85th year · gravestone, Hemblington church, Norfolk · photograph, Find a Grave 248409265",
+  "28 July 1711 · William Heath, in his 82nd year · gravestone, Hemblington church, Norfolk · photograph, Find a Grave 248410018",
+  "1 January 1709 · Katherine, wife of William Heath, 74 · gravestone, Hemblington church, Norfolk · photograph, Find a Grave 137590773",
+  "1697 to 1706 · William, Ann and Robert, children of Edward Heath · baptisms, Hemblington, Norfolk · FamilySearch NX52-ZNP, NX52-DVM and NTW9-5VV",
+  "29 October 1734 · Edward Heath and his son Robert, 12 acres at Panxworth · manor court · FamilySearch full-text transcript, S3HY-DKTS-PTK",
+  "17 April 1672 · Thomas, son of William and Temperance Heath · baptism, Hemblington, Norfolk · FamilySearch NX52-Z6P",
+  "1 November 1756 and 26 April, about 1760 · Robert Gray, and Barbary, wife of Robert Gray · burials, Surlingham, Norfolk, register page read · FamilySearch S3HT-61T3-SY",
+  "12 June 1738 · Robert Gray, juror · manor court, Framingham Pigot, Norfolk · FamilySearch full-text transcript, S3HY-X479-6ZB",
+  "20 October 1674 · Andrew Gray and Mary Spooner · marriage, Great Yarmouth, Norfolk · FamilySearch NXB5-8JN",
+  "February 1680, now counted as 1681 · goods of Andrew Gray of Surlingham, granted to his widow Mary, with John Spooner · administration bond, Norfolk · FamilySearch 3Q9M-CS62-HKKX",
+  "30 November 1644 · Andrew, son of Richard and Mary Gray · baptism, Surlingham, Norfolk · FamilySearch JWFB-S7C",
+  "April 1672 · goods of Richard Gray of Surlingham, granted to Andrew Gray of Surlingham, husbandman · administration bond, Norfolk · FamilySearch 3Q9M-CSHS-SSSS",
+  "9 February 1713, now counted as 1714 · Edward Rudd and Ann Route · marriage, Norwich · FamilySearch NF51-RXG",
+  "8 October 1738 · Edward Rudd · burial, East Carleton, Norfolk, page read · FamilySearch 939X-DTGB-Y",
+  "4 November 1738 · goods of Edward Rudd of East Carleton, yeoman, granted to his widow Ann · administration bond, Norfolk · FamilySearch 3Q9M-CSHS-49PL-5",
+  "4 June 1757 · Joseph Rudd, bondsman for Thomas Gent of Rockland St Mary and Sarah Gray of Surlingham · marriage licence bond, Norfolk, page read · FamilySearch S3HT-62Q4-9B",
+  "28 September 1765 · Joseph Rudd, gamekeeper’s deputation for the manor of East Carleton · FamilySearch full-text transcript, S3HT-DTH6-CG",
+  "1750 to 1766 · Joseph and John Rudd, jurors · manor court, East Carleton, Norfolk · FamilySearch full-text transcript, S3HT-D48S-8Q2, D6W and 6GC",
+  "30 October 1809 · Joseph Rudd, more than eight acres at Kirby Bedon, £440 · manor court · FamilySearch full-text transcript, S3HY-D1WW-ZFK",
+  "2 December 1779 · William Vout of Salle, single man, and Mary Graver of Booton, spinster · marriage, Booton, Norfolk, register copy read · FamilySearch 939X-DTBY-9",
+  "11 January 1780 · William Voutt and Mary his wife, legally settled at Booton · settlement certificate given to Salle, Norfolk, page read · FamilySearch S3HT-D1L7-WFS",
+  "April 1845 · Eliza, daughter of Sophia Allen · baptism, Salle, Norfolk, register copy read · FamilySearch 939F-RDKM-R",
+  "26 October 1758 · Thomas Fuller and Elizabeth West · marriage, Brinton, Norfolk, page read · FamilySearch S3HY-DRKB-YF",
+  "25 July 1775 · Thomas Fuller and Alice Clarke, widow · marriage, Sharrington, Norfolk, register copy read · FamilySearch 939X-DY1F-F",
+  "24 October 1813 · Mary Ann, daughter of William and Charlotte Cadge · baptism, Thurston, Suffolk · FamilySearch NKXC-YB3",
+  "1841 · Charlotte Cage, 45, with James, 15, Eliza, 12, and Maria, 10 · census, Thurston, Suffolk · FamilySearch M73S-698",
+  "1816 to 1833 · Charlotte, Emily, Charles, George, James, Eliza and Charles, children of William and Charlotte Cage or Cadge · baptisms, Thurston, Suffolk · FamilySearch N5YZ-LB6, NBZ9-BPP, JWVR-WQH, J7WM-932, JWVR-XZ6, N5BT-VHZ and J9S8-YYM",
+  "January to March 1843 · Mary Ann Lanham, 28 · death index, Woodbridge, volume 12 page 341 · General Register Office",
+  "October to December 1840 · Warner Gooch, 88 · death index, Woodbridge, volume 12 page 329 · General Register Office",
+  "January to March 1891 · Maria Creasey, 91 · death index, Bosmere, volume 4a page 529 · General Register Office",
+  "April to June 1861 · Isaac Fulcher, 75 · death index, Bosmere, volume 4a page 349 · General Register Office",
+  "January to March 1872 · Charlotte Foster, 67 · death index, Woodbridge, volume 4a page 432 · General Register Office",
+  "April to June 1879 · Mary Goodwin, 67 · death index, Bosmere, volume 4a page 400 · General Register Office",
+  "July to September 1839 · John Mann, mother’s maiden name Turner · birth index, Woodbridge, volume 12 page 462 · General Register Office"
  ],
  "S": {
   "F": [
@@ -11467,6 +11980,34 @@
    "Charles Cage baptised",
    "The index names his mother, Mary Ann Cage, and no father.",
    "36 73"
+  ],
+  [
+   "30 June 1711",
+   "Lingwood, Norfolk",
+   "William Heath makes his will",
+   "He left marshes and more than £1,500 to his four children. He died four weeks later.",
+   "3724 1862"
+  ],
+  [
+   "7 June 1741",
+   "Panxworth, Norfolk",
+   "Edward Heath dies",
+   "He was in his 85th year. He left his parlour furniture to his daughter Barbary.",
+   "1862 931"
+  ],
+  [
+   "2 Dec 1779",
+   "Booton, Norfolk",
+   "William Vout marries Mary Graver",
+   "He came from Salle and she lived in Booton.",
+   "1020 1021"
+  ],
+  [
+   "24 Oct 1813",
+   "Thurston, Suffolk",
+   "Mary Ann Cage baptised",
+   "The daughter of William and Charlotte Cage.",
+   "73 146 147"
   ]
  ],
  "chapters": [],
@@ -12219,6 +12760,33 @@
    "lon": 1.386,
    "match": [
     "Shottisham"
+   ]
+  },
+  {
+   "name": "Panxworth",
+   "map": "n",
+   "lat": 52.672,
+   "lon": 1.476,
+   "match": [
+    "Panxworth"
+   ]
+  },
+  {
+   "name": "Lingwood",
+   "map": "n",
+   "lat": 52.622,
+   "lon": 1.487,
+   "match": [
+    "Lingwood"
+   ]
+  },
+  {
+   "name": "Hemblington",
+   "map": "n",
+   "lat": 52.645,
+   "lon": 1.466,
+   "match": [
+    "Hemblington"
    ]
   }
  ],
@@ -13368,7 +13936,44 @@
   "Index or transcript",
   "Index or transcript",
   "Original page, read once and not double-checked",
-  "Original page, read once and not double-checked"
+  "Original page, read once and not double-checked",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript"
  ],
  "leads": [
   {
@@ -14407,7 +15012,7 @@
   },
   {
    "title": "John and Sarah Man",
-   "why": "George, aged one, was in their house at Sutton in 1841. That census does not state relationships.",
+   "why": "George, aged one, was in their house at Sutton in 1841. That census does not state relationships. A John Mann, whose mother’s maiden name was Turner, was registered at Woodbridge in 1839. He may be George under another first name.",
    "proof": "George Mann’s birth or marriage certificate.",
    "people": [
     {
@@ -14421,6 +15026,13 @@
        "what": "Probably the couple in court, after Sarah charged John with a breach of the peace.",
        "src": [
         307
+       ]
+      },
+      {
+       "when": "1839",
+       "what": "A John Mann registered at Woodbridge, mother’s maiden name Turner.",
+       "src": [
+        492
        ]
       },
       {
@@ -14450,6 +15062,13 @@
        "what": "Probably the couple in court, after Sarah charged John with a breach of the peace.",
        "src": [
         307
+       ]
+      },
+      {
+       "when": "1839",
+       "what": "A John Mann registered at Woodbridge, mother’s maiden name Turner.",
+       "src": [
+        492
        ]
       },
       {
@@ -14731,6 +15350,217 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Katherine and Thomazin Heath",
+   "why": "Katherine, wife of William Heath, has a stone in the same church as his. She was born about 1635, which fits Edward’s age. But a William and Temperance Heath had a son baptised there in 1672. Thomazin was the wife of an Edward Heath at Hemblington in 1703.",
+   "proof": "Marriage entries, or baptisms naming the mothers of Edward and Barbara.",
+   "people": [
+    {
+     "id": "3725",
+     "name": "Katherine Heath",
+     "dates": "c. 1635 – 1709 · Hemblington",
+     "would": "Mother of Edward Heath",
+     "life": [
+      {
+       "when": "1672",
+       "what": "A Thomas, son of William and Temperance Heath, baptised at Hemblington.",
+       "src": [
+        464
+       ]
+      },
+      {
+       "when": "1709",
+       "what": "Died on 1 January, aged 74, the wife of William Heath.",
+       "src": [
+        461
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1863",
+     "name": "Thomazin Heath",
+     "dates": "Named in 1703 · Hemblington",
+     "would": "Mother of Barbara Heath",
+     "life": [
+      {
+       "when": "1703",
+       "what": "Named when Ann, daughter of Edward Heath, was baptised.",
+       "src": [
+        462
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The earlier Grays of Surlingham",
+   "why": "Andrew and Mary were at Surlingham at the right time to be Robert Gray’s parents. No baptism of Robert has been found, and no record calls him Andrew’s son.",
+   "proof": "A baptism, will or court entry naming Robert’s father.",
+   "people": [
+    {
+     "id": "1860",
+     "name": "Andrew Gray",
+     "dates": "1644 – c. 1681 · Surlingham",
+     "would": "Father of Robert Gray",
+     "life": [
+      {
+       "when": "1644",
+       "what": "Baptised at Surlingham, son of Richard and Mary.",
+       "src": [
+        469
+       ]
+      },
+      {
+       "when": "1672",
+       "what": "Dealt with the goods of Richard Gray.",
+       "src": [
+        470
+       ]
+      },
+      {
+       "when": "1674",
+       "what": "Married Mary Spooner at Great Yarmouth.",
+       "src": [
+        467
+       ]
+      },
+      {
+       "when": "1681",
+       "what": "His widow Mary dealt with his goods.",
+       "src": [
+        468
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1861",
+     "name": "Mary Spooner",
+     "dates": "m. 1674 · Surlingham",
+     "would": "Mother of Robert Gray",
+     "life": [
+      {
+       "when": "1674",
+       "what": "Married Andrew Gray at Great Yarmouth.",
+       "src": [
+        467
+       ]
+      },
+      {
+       "when": "1681",
+       "what": "A widow. John Spooner signed the bond with her.",
+       "src": [
+        468
+       ]
+      }
+     ]
+    },
+    {
+     "id": "3720",
+     "name": "Richard Gray",
+     "dates": "Died by 1672 · Surlingham",
+     "would": "Grandfather of Robert Gray",
+     "life": [
+      {
+       "when": "1644",
+       "what": "Son Andrew baptised at Surlingham.",
+       "src": [
+        469
+       ]
+      },
+      {
+       "when": "1672",
+       "what": "Andrew Gray dealt with his goods.",
+       "src": [
+        470
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Edward and Ann Rudd",
+   "why": "Edward Rudd was a yeoman of East Carleton, as Joseph was, and married about six years before Joseph was born. Two other Rudd men lived in the parish, and no record names Joseph’s father.",
+   "proof": "Joseph’s baptism, or a will or manor court entry naming his father.",
+   "people": [
+    {
+     "id": "928",
+     "name": "Edward Rudd",
+     "dates": "m. 1714 – Oct 1738 · East Carleton",
+     "would": "Father of Joseph Rudd",
+     "life": [
+      {
+       "when": "1714",
+       "what": "Married Ann Route in Norwich.",
+       "src": [
+        471
+       ]
+      },
+      {
+       "when": "1738",
+       "what": "Buried at East Carleton on 8 October.",
+       "src": [
+        472
+       ]
+      },
+      {
+       "when": "1738",
+       "what": "His widow Ann dealt with his goods.",
+       "src": [
+        473
+       ]
+      }
+     ]
+    },
+    {
+     "id": "929",
+     "name": "Ann Route",
+     "dates": "m. 1714 · East Carleton",
+     "would": "Mother of Joseph Rudd",
+     "life": [
+      {
+       "when": "1714",
+       "what": "Married Edward Rudd in Norwich.",
+       "src": [
+        471
+       ]
+      },
+      {
+       "when": "1738",
+       "what": "Dealt with her husband’s goods.",
+       "src": [
+        473
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Sophia Allen",
+   "why": "Her daughter Eliza was baptised at Salle in 1845. Eliza Allen, who married Robert Chapman, was born at Salle about 1842. The marriage entry of 1866 appears to give her a father, and the reading is unsure.",
+   "proof": "Eliza’s marriage certificate, or a census that places her with Sophia.",
+   "people": [
+    {
+     "id": "123",
+     "name": "Sophia Allen",
+     "dates": "Named in 1845 · Salle",
+     "would": "Mother of Eliza Allen",
+     "life": [
+      {
+       "when": "1845",
+       "what": "Daughter Eliza baptised at Salle.",
+       "src": [
+        480
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "pages": {
@@ -14758,7 +15588,14 @@
   "412": "Saxlingham, No. 34. John Watson, widower, and Sarah Cockeril, widow, both of the parish, were married by banns in August 1766. The day looks like the 15th. He signed and she made a mark. John Wasp, one of the witnesses, also made a mark.",
   "413": "Saxlingham baptisms. Sarah, daughter of John Waspe and Mary his wife, was baptised on 29 March 1725. The entry was written twice and one copy is struck through.",
   "419": "St James with Pockthorpe, Norwich, No. 133. Banns between John Rust, bachelor, and Ann Stibbans, spinster, both of the parish, were read on 28 October and 4 and 11 November 1827.",
-  "428": "St Anne, Soho, burial fees. Christopher Schild, brought from Newington, aged 81, was buried on 28 February 1847."
+  "428": "St Anne, Soho, burial fees. Christopher Schild, brought from Newington, aged 81, was buried on 28 February 1847.",
+  "456": "Will of Edward Heath of Panxworth, gentleman, dated 26 May, proved at Norwich on 25 June 1741. The year of the will is unclear in the copy. He leaves land at Hemblington to his son Edward; at Rockland to Elizabeth, daughter of his late son John; at Wickhampton to his son William, a baker in Norwich; at Haddiscoe to his son Thomas; and marshes, including Neper marsh in Wickhampton, to his son Robert. Barbary, wife of Robert Gray of Surlingham, gentleman, has the furniture of his parlour chamber.",
+  "457": "Will of William Heath of Lingwood, clerk, 9 January 1739 in the old calendar. He leaves £100 each to Edward, William, Thomas and Robert Heath, Barbara Grey and Anne Edwards, whom he calls the sons and daughters of his brother Edward Heath. His estate at Blofield and Hemblington had been his late father’s and, before that, “of his Grandfather”. His part of Neper marsh goes to Robert, Edward’s son.",
+  "458": "Will of William Heath of Lingwood, yeoman, 30 June 1711. Part of Neper marsh in Wickhampton and £500 go to his son Edward, with £20 to each of Edward’s children. The rest of the marsh and £520 go to his son William, and Monks marsh in Reedham and £500 to his son Thomas. £200 is held for his daughter Elizabeth, wife of Christopher Postell. He leaves money to the poor of Blofield, Hemblington, North Burlingham and Lingwood. Robert Gray was a witness.",
+  "465": "Surlingham burials. Robert Gray was buried on 1 November 1756. Barbary, the wife of Robert Gray, was buried on 26 April. Her entry is squeezed in between those of 1759 and 1760, so the year is not certain.",
+  "478": "Booton, copy of the register from Easter 1779 to Easter 1780. William Vout, single man, of Salle, and Mary Graver, spinster, of Booton, were married by banns on 2 December 1779. John Vout and Mary Bircham were the witnesses.",
+  "479": "Settlement certificate, 11 January 1780. The parish officers of Booton tell those of Salle that William Voutt and Mary his wife are legally settled at Booton. The last figure of the year has been written over.",
+  "480": "Salle, copy of the register, April 1845. Eliza, daughter of Sophia Allen of Salle, was baptised. No father is named."
  },
  "kids": [
   {
@@ -16227,6 +17064,167 @@
       163
      ],
      "62"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "1862"
+   ],
+   "list": [
+    [
+     "Edward",
+     "named in his father’s will",
+     [
+      456
+     ]
+    ],
+    [
+     "John",
+     "died before his father",
+     [
+      456
+     ]
+    ],
+    [
+     "William",
+     "baptised 1 August 1697; a baker in Norwich",
+     [
+      462,
+      456
+     ]
+    ],
+    [
+     "Thomas",
+     "named in his father’s will",
+     [
+      456
+     ]
+    ],
+    [
+     "Ann",
+     "baptised 7 March 1703; married name Edwards",
+     [
+      462,
+      457
+     ]
+    ],
+    [
+     "Robert",
+     "baptised 29 September 1706",
+     [
+      462,
+      456
+     ]
+    ],
+    [
+     "Barbara",
+     "married 1710",
+     [
+      399
+     ],
+     "931"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "3724"
+   ],
+   "list": [
+    [
+     "Edward",
+     "born about 1656",
+     [
+      459
+     ],
+     "1862"
+    ],
+    [
+     "William",
+     "a clergyman; made his will in 1740",
+     [
+      457
+     ]
+    ],
+    [
+     "Thomas",
+     "named in his father’s will",
+     [
+      458
+     ]
+    ],
+    [
+     "Elizabeth",
+     "married Christopher Postell",
+     [
+      458
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "146",
+    "147"
+   ],
+   "list": [
+    [
+     "Mary Ann",
+     "baptised 24 October 1813",
+     [
+      483
+     ],
+     "73"
+    ],
+    [
+     "Charlotte",
+     "baptised 5 May 1816",
+     [
+      485
+     ]
+    ],
+    [
+     "Emily",
+     "baptised 12 July 1818",
+     [
+      485
+     ]
+    ],
+    [
+     "Charles",
+     "baptised 8 October 1822",
+     [
+      485
+     ]
+    ],
+    [
+     "George",
+     "baptised 16 November 1823",
+     [
+      485
+     ]
+    ],
+    [
+     "James",
+     "baptised 30 April 1826",
+     [
+      485
+     ]
+    ],
+    [
+     "Eliza",
+     "baptised 17 August 1828",
+     [
+      485
+     ]
+    ],
+    [
+     "Charles",
+     "baptised 12 July 1833",
+     [
+      485
+     ]
     ]
    ]
   }
