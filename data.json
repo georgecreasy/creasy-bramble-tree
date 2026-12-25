@@ -31,8 +31,8 @@
    "job": "US Director of Product Data Management at Quick Release. The company also records his Ford North America account and US East leadership roles.",
    "vitals": {
     "Born": "7 November 1994",
-    "Lives": "Chicago, United States",
-    "Work": "US Director of Product Data Management, Quick Release"
+    "Work": "US Director of Product Data Management, Quick Release",
+    "Lives": "Chicago, United States"
    },
    "story": [
     "George was born on 7 November 1994. [59] He graduated from Warwick in 2015 and joined Quick Release in Britain. [368] In 2017 he moved to Michigan to help start its US business. [368] He lives in Chicago. [364]"
@@ -930,7 +930,7 @@
     }
    ],
    "leads": [
-    "His middle name, birthplace, parents and work are not known. The 1933 marriage certificate would name his father."
+    "He may be Thomas Charles Howard, born in Norwich in early 1912, whose mother was a Skeet. He is the closest match found, but no record says so. The 1933 marriage certificate would name his father."
    ]
   },
   "11": {
@@ -989,7 +989,7 @@
     }
    ],
    "leads": [
-    "She may be Winifred Hayes Brooker, eight months old at Northall Green, East Dereham, in 1911. The initial fits, but no record joins the two. Every earlier name on this branch depended on that match, so they are all on the Leads page."
+    "She may be Winifred Hayes Brooker, eight months old at Northall Green, East Dereham, in 1911. She is the only Winifred H. Brooker in the birth indexes checked, and the only one found marrying. No record joins the two, so that branch stays on the Leads page."
    ]
   },
   "12": {
@@ -1533,7 +1533,7 @@
   "36": {
    "id": "36",
    "name": "Charles Cage",
-   "dates": "c. 1836 – by 1894",
+   "dates": "June 1836 – early 1881",
    "status": "Census",
    "facts": [],
    "src": [
@@ -1542,12 +1542,22 @@
     "fscen",
     "105",
     "134",
-    "282"
+    "282",
+    "283",
+    "433",
+    "434",
+    "436",
+    "437"
    ],
    "partner": "37",
-   "parents": [],
+   "parents": [
+    "73"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "73"
+    ],
     "Partner link": [
      "37"
     ],
@@ -1557,14 +1567,36 @@
    },
    "job": "Agricultural labourer at Sutton, recorded in 1871.",
    "vitals": {
-    "Born": "About 1836, Thurston, near Bury St Edmunds",
+    "Born": "1836, Thurston, near Bury St Edmunds",
+    "Also known as": "Charles Lanham",
     "Work": "Agricultural labourer",
-    "Died": "By May 1894"
+    "Died": "Early 1881, aged 44"
    },
    "story": [
-    "In 1861 Charles was a woodman of 24 at Leam Pit Field, Sutton, born at Thurston and living with Lucy. [282] In 1871 he was a farm labourer at Sutton. [105] He had died by May 1894, when his son’s wedding notice called him the late Charles Cage. [134]"
+    "Charles was baptised at Thurston on 12 June 1836, the son of Mary Ann Cage. [283] In 1851 Charles Lanham, 14, born at Thurston, was a farm labourer at Shottisham, living with his grandmother Hannah Lanham. [434] In 1861 Charles was a woodman of 24 at Leam Pit Field, Sutton, born at Thurston and living with Lucy. [282] In 1871 he was a farm labourer at Sutton. [105] The death of Charles Lanham Cage, 44, was registered at Woodbridge in early 1881. [436] In May 1894 his son’s wedding notice called him the late Charles Cage. [134]"
    ],
    "life": [
+    {
+     "when": "1836",
+     "what": "Baptised at Thurston.",
+     "src": [
+      283
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Shottisham as Charles Lanham.",
+     "src": [
+      433
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Farm labourer at Shottisham.",
+     "src": [
+      434
+     ]
+    },
     {
      "when": "1861",
      "what": "Woodman at Leam Pit Field, Sutton, aged 24.",
@@ -1580,6 +1612,13 @@
      ]
     },
     {
+     "when": "1881",
+     "what": "Death registered at Woodbridge.",
+     "src": [
+      436
+     ]
+    },
+    {
      "when": "1894",
      "what": "Named as the late Charles Cage in his son’s wedding notice.",
      "src": [
@@ -1588,9 +1627,23 @@
     }
    ],
    "leads": [
-    "A Charles Cage, son of Mary Ann Cage, was baptised at Thurston on 12 June 1836. He may be the same man.",
-    "Contributed trees say he married Lucy Foster in 1858. The entry has not been seen."
-   ]
+    "A Charles Cage’s marriage was registered at Woodbridge in the spring of 1858, on the same page as a Foster. The entry has not been seen."
+   ],
+   "proof": [
+    {
+     "who": [
+      "73"
+     ],
+     "src": [
+      283,
+      434,
+      436,
+      437
+     ],
+     "says": "The Thurston baptism names her. He grew up as Charles Lanham, born at Thurston, and his death was registered as Charles Lanham Cage. Lucy was a widow weeks later."
+    }
+   ],
+   "rival": "Two other boys called Charles Cage were baptised nearby, at Thurston in 1833 and Bardwell in 1838. Both died as infants."
   },
   "37": {
    "id": "37",
@@ -1605,7 +1658,8 @@
     "136",
     "279",
     "280",
-    "282"
+    "282",
+    "437"
    ],
    "partner": "36",
    "parents": [
@@ -1631,7 +1685,7 @@
    },
    "story": [
     "In 1841 Lucy was one, at Sutton with Joseph and Charlotte Foster. [279] In 1851 she was 11, living with her widowed mother. [280] In 1861 and 1871 she was at Sutton with Charles Cage. [105, 282]",
-    "In 1885 Lucy Cage was among the people George Knappett was charged with assaulting at Sutton on 30 April. [136]"
+    "In 1881 she was a widow and a charwoman at Sutton, with four children. [437] In 1885 Lucy Cage was among the people George Knappett was charged with assaulting at Sutton on 30 April. [136]"
    ],
    "life": [
     {
@@ -1660,6 +1714,13 @@
      "what": "At Sutton with Charles and their son.",
      "src": [
       105
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "Widow and charwoman at Sutton.",
+     "src": [
+      437
      ]
     },
     {
@@ -1985,7 +2046,8 @@
     "fscen",
     "107",
     "327",
-    "329"
+    "329",
+    "438"
    ],
    "partner": "79",
    "parents": [
@@ -2008,10 +2070,11 @@
    "job": "Agricultural labourer at Sutton, recorded in 1851.",
    "vitals": {
     "Born": "29 June 1791, Pettistree, Suffolk",
+    "Married": "Dianna Hines, 24 May 1818, Sutton",
     "Work": "Agricultural labourer"
    },
    "story": [
-    "William was born on 29 June 1791 and baptised at Pettistree on 1 July, the son of Warner Gooch and Bridget Crisp. [327] In 1851 he was a farm labourer at Sutton. [107] In 1861 he was 70, at Sutton with Dinah, and gave his birthplace as Pettistree. [329]"
+    "William was born on 29 June 1791 and baptised at Pettistree on 1 July, the son of Warner Gooch and Bridget Crisp. [327] He married Dianna Hines at Sutton on 24 May 1818. [438] In 1851 he was a farm labourer at Sutton. [107] In 1861 he was 70, at Sutton with Dinah, and gave his birthplace as Pettistree. [329]"
    ],
    "life": [
     {
@@ -2019,6 +2082,13 @@
      "what": "Baptised at Pettistree.",
      "src": [
       327
+     ]
+    },
+    {
+     "when": "1818",
+     "what": "Married Dianna Hines at Sutton.",
+     "src": [
+      438
      ]
     },
     {
@@ -2037,7 +2107,7 @@
     }
    ],
    "leads": [
-    "Contributed trees give his marriage as 24 May 1818 at Sutton and his death as March 1866. Neither record has been seen."
+    "The death of a William Gooch, 75, was registered at Woodbridge in early 1866. It may be his."
    ],
    "proof": [
     {
@@ -2065,7 +2135,9 @@
     "G8X5-J6Y",
     "106",
     "107",
-    "329"
+    "329",
+    "438",
+    "439"
    ],
    "partner": "78",
    "parents": [],
@@ -2080,12 +2152,20 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1798, Tuddenham, Suffolk"
+    "Born": "About 1798, Tuddenham, Suffolk",
+    "Married": "William Gooch, 24 May 1818, Sutton"
    },
    "story": [
-    "Dinah was at Sutton with William Gooch in 1851. [107] In 1861 she was 63 and gave her birthplace as Tuddenham. [329] In 1871 she was living with her daughter Mary Ann and George Mann. [106]"
+    "Dianna Hines married William Gooch at Sutton on 24 May 1818. [438] The birth index gives their daughter Mary Ann’s mother as Hines. [439] Dinah was at Sutton with William Gooch in 1851. [107] In 1861 she was 63 and gave her birthplace as Tuddenham. [329] In 1871 she was living with her daughter Mary Ann and George Mann. [106]"
    ],
    "life": [
+    {
+     "when": "1818",
+     "what": "Married William Gooch at Sutton.",
+     "src": [
+      438
+     ]
+    },
     {
      "when": "1851",
      "what": "At Sutton with William, aged 53.",
@@ -2109,7 +2189,7 @@
     }
    ],
    "leads": [
-    "Her maiden name, her wedding date of 24 May 1818 and her death in March 1877 come from contributed trees. No record of them has been seen."
+    "The death of a Diana Gooch, 80, was registered at Woodbridge in early 1877. It may be hers."
    ]
   },
   "26": {
@@ -2363,17 +2443,17 @@
      ]
     },
     {
-     "when": "1895",
-     "what": "Twins buried at Claxton.",
-     "src": [
-      151
-     ]
-    },
-    {
      "when": "1891–1901",
      "what": "Brick maker at Claxton.",
      "src": [
       111
+     ]
+    },
+    {
+     "when": "1895",
+     "what": "Twins buried at Claxton.",
+     "src": [
+      151
      ]
     }
    ],
@@ -2747,7 +2827,8 @@
     "287",
     "290",
     "289",
-    "291"
+    "291",
+    "432"
    ],
    "partner": "52",
    "parents": [
@@ -2831,10 +2912,11 @@
       "107"
      ],
      "src": [
-      289,
-      291
+      290,
+      432,
+      289
      ],
-     "says": "Ann was married to James by 1827 and was buried in 1841. No record seen names her as Sophia’s mother.",
+     "says": "Sarah, three, in the same house in 1841, was registered with the mother’s maiden name Hollaman. No record names Ann as Sophia’s mother.",
      "fits": true
     }
    ]
@@ -2853,7 +2935,8 @@
     "319",
     "320",
     "321",
-    "367"
+    "367",
+    "422"
    ],
    "partner": "55",
    "parents": [
@@ -2930,9 +3013,10 @@
       "109"
      ],
      "src": [
-      318
+      318,
+      422
      ],
-     "says": "His baptism names both. The 1871 census has him with his father."
+     "says": "His baptism names both. The 1871 census has him with his father. The birth index gives his mother’s maiden name, Medhurst."
     }
    ],
    "rival": "Other boys called William Hawkes were baptised in 1853 at Thames Ditton, Birmingham and West Bromwich. All have different parents. The Southampton one is the only son of a William and Charlotte that the search found."
@@ -3492,8 +3576,8 @@
    "job": "Unknown.",
    "vitals": {
     "Born": "About 1802",
-    "Home": "Chalfont St Giles, Buckinghamshire",
-    "Married": "3 November 1827, Chalfont St Giles"
+    "Married": "3 November 1827, Chalfont St Giles",
+    "Home": "Chalfont St Giles, Buckinghamshire"
    },
    "story": [
     "James married Ann Holliman at Chalfont St Giles on 3 November 1827. [289] Ann was buried there on 11 March 1841. [291] That summer’s census has James at Chalfont St Giles with six children, including Sophia, eight. [290]"
@@ -3528,7 +3612,8 @@
    "src": [
     "hchart",
     "289",
-    "291"
+    "291",
+    "432"
    ],
    "partner": "106",
    "parents": [],
@@ -3548,7 +3633,7 @@
     "Buried": "11 March 1841, Chalfont St Giles, aged 37"
    },
    "story": [
-    "Ann married James Gibbard at Chalfont St Giles on 3 November 1827. [289] She was buried there on 11 March 1841, aged 37. [291]"
+    "Ann married James Gibbard at Chalfont St Giles on 3 November 1827. [289] She was buried there on 11 March 1841, aged 37. [291] Births registered to the Gibbards at Amersham between 1838 and 1841 give the mother’s maiden name as Hollaman or Holeman. [432]"
    ],
    "life": [
     {
@@ -3666,7 +3751,7 @@
   "111": {
    "id": "111",
    "name": "Anne Isabella Baxter",
-   "dates": "1821 – 1894",
+   "dates": "1821 – 7 Apr 1898",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -3674,7 +3759,8 @@
     "fscen",
     "123",
     "124",
-    "367"
+    "367",
+    "426"
    ],
    "partner": "110",
    "parents": [
@@ -3698,10 +3784,10 @@
    "vitals": {
     "Born": "About 1822, Marylebone",
     "Married": "29 October 1850, Kennington",
-    "Died": "1894, according to the family chart"
+    "Died": "7 April 1898"
    },
    "story": [
-    "Anne married Edwin Schild at Kennington on 29 October 1850, and the entry names her father as William. [124] In 1851 she was 28. [123] In 1881 she was in Chelsea with Edwin and her mother, Caroline Baxter, 82. [123] The family chart gives her death as 1894. [367]"
+    "Anne married Edwin Schild at Kennington on 29 October 1850, and the entry names her father as William. [124] In 1851 she was 28. [123] In 1881 she was in Chelsea with Edwin and her mother, Caroline Baxter, 82. [123] She died on 7 April 1898, and probate was granted to Emma Jane Mary Hawkes that June. [426]"
    ],
    "life": [
     {
@@ -3724,9 +3810,18 @@
      "src": [
       123
      ]
+    },
+    {
+     "when": "1898",
+     "what": "Died on 7 April.",
+     "src": [
+      426
+     ]
     }
    ],
-   "leads": [],
+   "leads": [
+    "The family chart gives her death as 1894. The probate calendar says 1898."
+   ],
    "proof": [
     {
      "who": [
@@ -4261,7 +4356,8 @@
     "fscen",
     "123",
     "205",
-    "315"
+    "315",
+    "430"
    ],
    "partner": "220",
    "parents": [
@@ -4310,9 +4406,18 @@
      "src": [
       123
      ]
+    },
+    {
+     "when": "1861",
+     "what": "A Mrs Schild, 61, at Croydon. May be her.",
+     "src": [
+      430
+     ]
     }
    ],
-   "leads": [],
+   "leads": [
+    "In 1861 a Mrs Schild, a widow of 61, was at Croydon and gave her birthplace as Cudham, Kent. She may be this Mary."
+   ],
    "proof": [
     {
      "who": [
@@ -4399,7 +4504,8 @@
     }
    ],
    "leads": [
-    "His parents and birthplace are not known. The family chart makes him a grandson of the American Loyalist Simon Baxter. No record found supports that."
+    "His parents and birthplace are not known. The family chart makes him a grandson of the American Loyalist Simon Baxter. No record found supports that.",
+    "A book of 1943 on Simon Baxter mentions a claimed son in London, a Dr William Jebb Baxter, whom an inquiry in England could not find."
    ]
   },
   "223": {
@@ -4413,7 +4519,8 @@
     "fscen",
     "123",
     "126",
-    "200"
+    "200",
+    "427"
    ],
    "partner": "222",
    "parents": [],
@@ -4428,11 +4535,12 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1798, Pembroke, Wales",
+    "Born": "About 1798. The censuses disagree on where",
     "Married": "24 March 1821, Romsey, Hampshire"
    },
    "story": [
-    "Caroline married Dr William Dacier Baxter at Romsey on 24 March 1821. [126, 200] The notice calls her the youngest daughter of John Mann Esq. of Kennington. [200] In 1881 she was 82, living in Chelsea with Edwin and Anne Schild. [123]"
+    "Caroline married Dr William Dacier Baxter at Romsey on 24 March 1821. [126, 200] The notice calls her the youngest daughter of John Mann Esq. of Kennington. [200] In 1881 she was 82, living in Chelsea with Edwin and Anne Schild. [123]",
+    "The censuses give three birthplaces for her: Kennington in 1851, Lambeth in 1871 and Pembroke in 1881. [427]"
    ],
    "life": [
     {
@@ -4451,7 +4559,8 @@
     }
    ],
    "leads": [
-    "The family chart names her mother as Anne Farrer. No record of that has been found."
+    "The family chart names her mother as Anne Farrer. No record of that has been found.",
+    "A John, son of John and Amelia Man, was baptised at Lambeth in January 1802. That fits John Mann’s only son, who died in 1823 aged 21, and counts against Anne Farrer."
    ]
   },
   "224": {
@@ -4483,9 +4592,9 @@
    "vitals": {
     "Born": "About 1746",
     "Married": "24 February 1775, Newton Flotman, Norfolk",
-    "Buried": "6 December 1830, Saxlingham Nethergate, aged 84",
+    "Work": "Farmer",
     "Died": "26 November 1830, aged 84",
-    "Work": "Farmer"
+    "Buried": "6 December 1830, Saxlingham Nethergate, aged 84"
    },
    "story": [
     "Isaac married Alice Sayer at Newton Flotman on 24 February 1775. [70] Their children were baptised at Saxlingham Nethergate between 1777 and 1797. [84] He was a farmer at Cawston when he made his will on 8 March 1827, with a mark in place of a signature. [379] It names his wife Alice, his sons William and Samuel, and the children of his late daughter Frances Pitts. [379] He died on 26 November 1830, aged 84, and his gravestone there says he was late of Cawston. [270] He was buried on 6 December. [84]"
@@ -4560,8 +4669,8 @@
    "vitals": {
     "Born": "About 1756",
     "Married": "24 February 1775, Newton Flotman, Norfolk",
-    "Buried": "9 February 1837, Saxlingham Nethergate, aged 81",
-    "Died": "3 February 1837, aged 81"
+    "Died": "3 February 1837, aged 81",
+    "Buried": "9 February 1837, Saxlingham Nethergate, aged 81"
    },
    "story": [
     "Alice Sayer married Isaac Page at Newton Flotman on 24 February 1775. [70] The baptisms at Saxlingham Nethergate from 1777 to 1797 name her as the mother. [84] Isaac’s will of 1827 calls her his wife and provides for her. [379] She died on 3 February 1837, aged 81, and is on Isaac’s gravestone. [270] She was buried on 9 February. [84]"
@@ -5050,7 +5159,9 @@
     "182",
     "373",
     "383",
-    "86"
+    "86",
+    "393",
+    "394"
    ],
    "partner": "117",
    "parents": [
@@ -5111,8 +5222,8 @@
     }
    ],
    "leads": [
-    "The will of 1828 proves that his father was Joseph Rudd of Arminghall. His mother, Elizabeth, rests on the baptism of a Thomas Rogers Rudd at Wymondham on 24 April 1780.",
-    "A Thomas Rudd of 14 was buried at Rockland in May 1826. He may have been a son."
+    "A Thomas Rudd of 14 was buried at Rockland in May 1826. He may have been a son.",
+    "His death has not been found. He is not in the Rockland burials between July 1834 and June 1843."
    ],
    "proof": [
     {
@@ -5130,16 +5241,19 @@
       "233"
      ],
      "src": [
-      86
+      86,
+      393,
+      394,
+      383
      ],
-     "says": "The baptism at Wymondham names Elizabeth."
+     "says": "The baptism at Wymondham names Elizabeth. The children of Joseph and Elizabeth, late Rogers, at Surlingham match those in his father’s will."
     }
    ]
   },
   "117": {
    "id": "117",
    "name": "Ann Warnes",
-   "dates": "by 1783 – 1841",
+   "dates": "1782 – 1841",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -5149,12 +5263,21 @@
     "182",
     "339",
     "366",
-    "373"
+    "373",
+    "404",
+    "405"
    ],
    "partner": "116",
-   "parents": [],
+   "parents": [
+    "234",
+    "235"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "234",
+     "235"
+    ],
     "Partner link": [
      "116"
     ],
@@ -5164,15 +5287,22 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "By October 1783",
+    "Baptised": "10 March 1782, Kirby Bedon, Norfolk",
     "Married": "5 November 1804, Surlingham",
     "Children": "Ten baptised, 1805 to 1825",
     "Died": "1841, according to the family chart"
    },
    "story": [
-    "Ann married Thomas Rogers Rudd at Surlingham on 5 November 1804. [65] The marriage licence says she was of Kirby Bedon. [339] Ten children were baptised between 1805 and 1825. [182] The draft chart gives her death as 1841. [366]"
+    "Ann was baptised at Kirby Bedon on 10 March 1782, the daughter of Benjamin and Hannah Warnes. [404] She married Thomas Rogers Rudd at Surlingham on 5 November 1804. [65] The marriage licence says she was of Kirby Bedon. [339] Ten children were baptised between 1805 and 1825. [182] The draft chart gives her death as 1841. [366]"
    ],
    "life": [
+    {
+     "when": "1782",
+     "what": "Baptised at Kirby Bedon.",
+     "src": [
+      404
+     ]
+    },
     {
      "when": "1804",
      "what": "Married Thomas Rogers Rudd.",
@@ -5195,7 +5325,32 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [
+    "The chart’s date of 1841 is in doubt. An Ann Rudd was at Rockland in the census that June, and no Ann Rudd is in the burials there between July 1834 and June 1843."
+   ],
+   "proof": [
+    {
+     "who": [
+      "234"
+     ],
+     "src": [
+      404,
+      339
+     ],
+     "says": "The baptism names him, and Ann’s marriage licence says she was of Kirby Bedon."
+    },
+    {
+     "who": [
+      "235"
+     ],
+     "src": [
+      404,
+      405
+     ],
+     "says": "The baptism names Hannah. Her sister’s baptism gives the name Walsingham."
+    }
+   ],
+   "rival": "No other Ann Warnes was found baptised near Kirby Bedon at the right time."
   },
   "62": {
    "id": "62",
@@ -5401,7 +5556,9 @@
     "183",
     "193",
     "198",
-    "382"
+    "382",
+    "419",
+    "420"
    ],
    "partner": "115",
    "parents": [],
@@ -5416,16 +5573,25 @@
    },
    "job": "Landlord of the King’s Head, Haveringland, 1836 to 1845; farmer at Bawburgh, 1867.",
    "vitals": {
+    "Born": "About 1806, by the 1841 census",
+    "Married": "23 November 1827, Norwich",
     "Work": "Innkeeper, then farmer",
     "Home": "Haveringland",
-    "Born": "About 1806, by the 1841 census",
     "Died": "29 April 1867, Bawburgh, Norfolk"
    },
    "story": [
-    "John and Ann Rust’s daughter Sarah was born on 18 April 1828, and the birth was entered at Buxton Baptist Chapel. [82, 193] He was landlord of the King’s Head, Haveringland, from 1836 to 1845. [198] The marriage register of 1848 calls him an innkeeper. [80] The newspaper notice of the same wedding calls him a farmer. [183]",
+    "John married Ann Stibbens in Norwich on 23 November 1827. [419, 420] John and Ann Rust’s daughter Sarah was born on 18 April 1828, and the birth was entered at Buxton Baptist Chapel. [82, 193] He was landlord of the King’s Head, Haveringland, from 1836 to 1845. [198] The marriage register of 1848 calls him an innkeeper. [80] The newspaper notice of the same wedding calls him a farmer. [183]",
     "He was a farmer at Bawburgh when he made his will on 24 April 1867, with a mark in place of a signature. [382] He died there five days later, on 29 April. [382] The will names his wife Ann and his daughter Sarah Page. [382]"
    ],
    "life": [
+    {
+     "when": "1827",
+     "what": "Married Ann Stibbens in Norwich.",
+     "src": [
+      419,
+      420
+     ]
+    },
     {
      "when": "1828",
      "what": "Daughter Sarah born at Buxton.",
@@ -5461,7 +5627,7 @@
   },
   "115": {
    "id": "115",
-   "name": "Ann Rust · maiden name unconfirmed",
+   "name": "Ann Stibbens",
    "dates": "c. 1801 · Buxton",
    "status": "Likely",
    "facts": [],
@@ -5470,7 +5636,10 @@
     "82",
     "110",
     "193",
-    "382"
+    "382",
+    "419",
+    "420",
+    "421"
    ],
    "partner": "114",
    "parents": [],
@@ -5485,17 +5654,33 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1801, Buxton, Norfolk"
+    "Born": "About 1801, Buxton, Norfolk",
+    "Married": "John Rust, 23 November 1827, Norwich"
    },
    "story": [
-    "Ann is named as Sarah’s mother in the Buxton register of 1828. [82] She was living in April 1867, when John’s will named her. [382] In 1871 she was 70 and living with Sarah and Isaac Page at East Tuddenham. [110]"
+    "Banns for John Rust and Ann Stibbens were read at St James, Norwich, in October and November 1827. [419] They married in Norwich on 23 November. [420] Ann is named as Sarah’s mother in the Buxton register of 1828. [82] She was living in April 1867, when John’s will named her. [382] In 1871 she was 70 and living with Sarah and Isaac Page at East Tuddenham. [110]"
    ],
    "life": [
+    {
+     "when": "1827",
+     "what": "Married John Rust in Norwich.",
+     "src": [
+      419,
+      420
+     ]
+    },
     {
      "when": "1828",
      "what": "Daughter Sarah’s birth recorded at Buxton.",
      "src": [
       193
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At the King’s Head, Haveringland, with Sophia Stibbons, 15, in the house.",
+     "src": [
+      421
      ]
     },
     {
@@ -5514,25 +5699,37 @@
     }
    ],
    "leads": [
-    "An Ann Stibbens married a John Rust in Norwich in November 1827. She may be this Ann."
+    "No record states her maiden name outright. It rests on the marriage and on Sophia Stibbons living with the family in 1841.",
+    "A Christian, daughter of John and Ann Stibbens of Buxton, was born in 1804. She may be a sister."
    ]
   },
   "232": {
    "id": "232",
    "name": "Joseph Rudd",
-   "dates": "m. 1779 · living in 1828",
+   "dates": "c. 1753 – 21 May 1835",
    "status": "Likely",
    "facts": [],
    "src": [
     "86",
     "87",
     "340",
-    "383"
+    "383",
+    "390",
+    "391",
+    "392",
+    "394"
    ],
    "partner": "233",
-   "parents": [],
+   "parents": [
+    "464",
+    "465"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "464",
+     "465"
+    ],
     "Partner link": [
      "233"
     ],
@@ -5540,15 +5737,19 @@
      "116"
     ]
    },
-   "job": "Gentleman of Arminghall, 1828.",
+   "job": "Farmer at Surlingham, 1810; gentleman of Arminghall, 1828.",
    "vitals": {
+    "Born": "About 1753",
     "Married": "29 August 1779, Wymondham, Norfolk",
+    "Work": "Farmer, later called gentleman",
     "Home": "Arminghall, Norfolk",
-    "Work": "Gentleman"
+    "Died": "21 May 1835, aged 82",
+    "Buried": "26 May 1835, Bramerton"
    },
    "story": [
     "Joseph Rudd and Elizabeth Rogers, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married at Wymondham on 29 August. [87] Their son Thomas Rogers Rudd was baptised there on 24 April 1780. [86]",
-    "He was a gentleman of Arminghall when he made his will on 8 March 1828. [383] It names three sons, Thomas Rogers, Joseph and William, and three daughters, Rebecca, Alice and the late Mary Elizabeth. [383]"
+    "Six more children were baptised at Surlingham between 1781 and 1793. [394] In May 1810 he was a farmer there, and the manor court admitted him to land left to him by his uncle John Gray. [390] He was a gentleman of Arminghall when he made his will on 8 March 1828. [383] It names three sons, Thomas Rogers, Joseph and William, and three daughters, Rebecca, Alice and the late Mary Elizabeth. [383]",
+    "He died a widower on 21 May 1835, aged 82, and was buried at Bramerton on 26 May. [392]"
    ],
    "life": [
     {
@@ -5573,28 +5774,56 @@
      ]
     },
     {
+     "when": "1810",
+     "what": "Admitted to land left by his uncle, John Gray.",
+     "src": [
+      390
+     ]
+    },
+    {
      "when": "1828",
      "what": "Made his will at Arminghall.",
      "src": [
       383
      ]
+    },
+    {
+     "when": "1835",
+     "what": "Died on 21 May. Buried at Bramerton.",
+     "src": [
+      392
+     ]
     }
    ],
    "leads": [
-    "He is on this tree because the name Thomas Rogers Rudd is so rare. No record says that the boy baptised at Wymondham is the farmer of Rockland.",
-    "His will was not brought to court until August 1835. The date of his death has not been found."
-   ]
+    "His baptism has not been found."
+   ],
+   "proof": [
+    {
+     "who": [
+      "464",
+      "465"
+     ],
+     "src": [
+      390,
+      391
+     ],
+     "says": "John Gray’s will calls Joseph Rudd of Surlingham his nephew, a son of Joseph Rudd and of Elizabeth, John’s sister."
+    }
+   ],
+   "rival": "Two other boys called Joseph Rudd were baptised at Ashwellthorpe in 1745 and 1750. Their parents have different names."
   },
   "233": {
    "id": "233",
    "name": "Elizabeth Rogers",
-   "dates": "Married 1779 · Wymondham",
+   "dates": "Married 1779 · Wymondham, then Surlingham",
    "status": "Likely",
    "facts": [],
    "src": [
     "86",
     "87",
-    "340"
+    "340",
+    "393"
    ],
    "partner": "232",
    "parents": [],
@@ -5612,7 +5841,7 @@
     "Married": "29 August 1779, Wymondham, Norfolk"
    },
    "story": [
-    "Elizabeth Rogers and Joseph Rudd, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married on 29 August. [87] Their son Thomas Rogers Rudd was baptised on 24 April 1780. [86]"
+    "Elizabeth Rogers and Joseph Rudd, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married on 29 August. [87] Their son Thomas Rogers Rudd was baptised on 24 April 1780. [86] The Surlingham register of 1790 calls her late Elizabeth Rogers when her son Joseph was baptised. [393]"
    ],
    "life": [
     {
@@ -5635,10 +5864,18 @@
      "src": [
       86
      ]
+    },
+    {
+     "when": "1790",
+     "what": "Son Joseph baptised at Surlingham.",
+     "src": [
+      393
+     ]
     }
    ],
    "leads": [
-    "She is on this tree because the name Thomas Rogers Rudd is so rare. No record says that the boy baptised at Wymondham is the farmer of Rockland."
+    "Her baptism, parents and burial have not been found.",
+    "An Elizabeth Rudd, 72, was buried at Rockland St Mary in October 1834. She may be this Elizabeth."
    ]
   },
   "119": {
@@ -5707,16 +5944,19 @@
     "114",
     "115",
     "163",
-    "386"
+    "386",
+    "94"
    ],
    "partner": "125",
    "parents": [
-    "248"
+    "248",
+    "249"
    ],
    "gen": 7,
    "links": {
     "Parent links": [
-     "248"
+     "248",
+     "249"
     ],
     "Partner link": [
      "125"
@@ -5783,6 +6023,17 @@
       93
      ],
      "says": "The Aylsham guardians call Alfred his son. The baptism and the marriage entry agree."
+    },
+    {
+     "who": [
+      "249"
+     ],
+     "src": [
+      93,
+      94
+     ],
+     "says": "His baptism names Elizabeth. William had married Elizabeth Philipps in the same parish less than three years before.",
+     "fits": true
     }
    ],
    "rival": "Another Alfred Rudd was baptised in Norwich in 1832, the son of John. The guardians’ minute rules him out."
@@ -5867,7 +6118,7 @@
   "248": {
    "id": "248",
    "name": "William Rudd",
-   "dates": "Named 1828 to 1874",
+   "dates": "28 Nov 1802 – after 1871",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -5879,26 +6130,53 @@
     "168",
     "169",
     "386",
-    "378"
+    "378",
+    "94",
+    "166"
    ],
    "partner": "249",
-   "parents": [],
+   "parents": [
+    "496",
+    "497"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "496",
+     "497"
+    ],
+    "Partner link": [
+     "249"
+    ],
     "Child links": [
      "124"
     ]
    },
    "job": "Hairdresser at Hackford, recorded from 1828 to 1871; also called a barber.",
    "vitals": {
-    "Married": "20 January 1840, Elizabeth Lincoln, as a widower",
+    "Born": "28 November 1802, Hackford, Norfolk",
+    "Married": "Elizabeth Philipps, 30 October 1827; Elizabeth Lincoln, 20 January 1840",
     "Work": "Hairdresser and barber"
    },
    "story": [
-    "William Rudd, a hairdresser, and Elizabeth had three sons baptised at Hackford between 1828 and 1832, Alfred among them. [93] As a widower he married Elizabeth Lincoln there on 20 January 1840, and the entry calls his father James Rudd, a hairdresser. [165] In March 1841 a fire at Reepham reached the premises of Rudd, a hairdresser. [167]",
+    "William was born on 28 November 1802 and baptised at Hackford on 1 December, the son of James Rudd and Mary Smith. [166] He married Elizabeth Philipps there on 30 October 1827. [94] He was a hairdresser, and they had three sons baptised at Hackford between 1828 and 1832, Alfred among them. [93] As a widower he married Elizabeth Lincoln there on 20 January 1840, and the entry calls his father James Rudd, a hairdresser. [165] In March 1841 a fire at Reepham reached the premises of Rudd, a hairdresser. [167]",
     "In February 1848 the Aylsham guardians asked him to say why he should not repay the relief given to his son Alfred in Buxton Workhouse. [386] He was listed as a hairdresser in the directories of 1854 and 1856 and in the census of 1871. [114, 168] His wife Elizabeth died on 14 October 1874. [169]"
    ],
    "life": [
+    {
+     "when": "1802",
+     "what": "Baptised at Hackford on 1 December.",
+     "src": [
+      166
+     ]
+    },
+    {
+     "when": "1827",
+     "what": "Married Elizabeth Philipps.",
+     "src": [
+      94
+     ]
+    },
     {
      "when": "1828–32",
      "what": "Three sons baptised; a hairdresser.",
@@ -5957,9 +6235,28 @@
     }
    ],
    "leads": [
-    "A William Rudd, son of James and Mary, was born on 28 November 1802 and baptised at Hackford. He may be this William.",
-    "A William Rudd married Elizabeth Philipps at Hackford on 30 October 1827. She may be his first wife, and Alfred’s mother.",
-    "An Elizabeth Rudd, 29, was buried at Hackford on 13 December 1832."
+    "A contributed tree gives his death as 1879. No record of it has been seen."
+   ],
+   "proof": [
+    {
+     "who": [
+      "496"
+     ],
+     "src": [
+      165,
+      166
+     ],
+     "says": "His marriage entry of 1840 names his father as James Rudd, a hairdresser. The baptism of 1802 agrees."
+    },
+    {
+     "who": [
+      "497"
+     ],
+     "src": [
+      166
+     ],
+     "says": "The baptism names Mary, formerly Smith."
+    }
    ]
   },
   "126": {
@@ -6432,9 +6729,9 @@
    "vitals": {
     "Born": "14 December 1865, Framsden, Suffolk",
     "Married": "George William Creasy",
+    "Children": "William, Sidney, Harry, Emily, George, Frederick and Alice",
     "Home": "Ipswich Road, Winston",
-    "Died": "June 1907, Winston, aged 41",
-    "Children": "William, Sidney, Harry, Emily, George, Frederick and Alice"
+    "Died": "June 1907, Winston, aged 41"
    },
    "story": [
     "Jane’s birth was registered in early 1866, with the mother’s maiden name Goodwin. [132] The 2009 tree gives her birthday as 14 December 1865. [59] In 1871 she was five, at Framsden with Emanuel and Sarah Thurlow. [250]",
@@ -6463,17 +6760,17 @@
      ]
     },
     {
-     "when": "1901",
-     "what": "At Winston with six children.",
-     "src": [
-      237
-     ]
-    },
-    {
      "when": "1899",
      "what": "Son Frederick James registered.",
      "src": [
       128
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "At Winston with six children.",
+     "src": [
+      237
      ]
     },
     {
@@ -6643,8 +6940,8 @@
    "vitals": {
     "Born": "About 1821, Framsden, Suffolk",
     "Baptised": "6 January 1826, Framsden",
-    "Work": "Huckster",
-    "Children": "Emily and Isabella"
+    "Children": "Emily and Isabella",
+    "Work": "Huckster"
    },
    "story": [
     "Mary Ann was baptised at Framsden on 6 January 1826 with Eliza and Samuel, children of Samuel and Maria Creasy. [246] Her daughter Emily was baptised in December 1841. [242] In 1851 she was 30, unmarried and a huckster at Framsden, with Emily, Isabella and her brother Arthur in the house. [243]",
@@ -7601,7 +7898,8 @@
     }
    ],
    "leads": [
-    "Her baptism has not been found. Newton Flotman has no register for 1759 to 1763."
+    "Her baptism has not been found. Newton Flotman has no register for 1759 to 1763.",
+    "The Norfolk Record Office lists the marriage bond under 2 August 1776, a year before the index date. The marriage entry itself has not been seen."
    ]
   },
   "74": {
@@ -7949,7 +8247,9 @@
     "171",
     "297",
     "351",
-    "374"
+    "374",
+    "409",
+    "411"
    ],
    "partner": "507",
    "parents": [],
@@ -7964,10 +8264,11 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Married": "12 November 1805, Reepham",
     "Home": "Reepham, Norfolk"
    },
    "story": [
-    "Henry and Mary Rudd’s daughter Mary was baptised at Reepham on 3 February 1805. [297] Another daughter, Susan, was baptised in August 1811. [351] A Henry Rudd gave consent when Mary married in 1823, and made his mark as a witness. [171, 374]"
+    "Henry married Mary Frost at Reepham on 12 November 1805. [409] Their daughter Mary had been baptised there on 3 February 1805. [297] Another daughter, Susan, was baptised in August 1811. [351] A Henry Rudd gave consent when Mary married in 1823, and made his mark as a witness. [171, 374]"
    ],
    "life": [
     {
@@ -7976,9 +8277,25 @@
      "src": [
       297
      ]
+    },
+    {
+     "when": "1805",
+     "what": "Married Mary Frost on 12 November.",
+     "src": [
+      409
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "A Henry Rudd, 73, Chelsea Pensioner, at Whitwell. May be him.",
+     "src": [
+      411
+     ]
     }
    ],
-   "leads": []
+   "leads": [
+    "In 1851 a Henry Rudd of 73, a Chelsea Pensioner born at Whitwell, was living there with Mary, 69, born at Reepham. They may be this couple."
+   ]
   },
   "507": {
    "id": "507",
@@ -7989,7 +8306,8 @@
    "src": [
     "297",
     "344",
-    "351"
+    "351",
+    "409"
    ],
    "partner": "506",
    "parents": [],
@@ -8004,10 +8322,12 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Married": "12 November 1805, Reepham",
     "Home": "Reepham, Norfolk"
    },
    "story": [
-    "Mary Frost’s son Henry Rudd was baptised at Reepham on 13 April 1803. [344] When Henry Rudd’s daughter Mary was baptised in February 1805, the entry calls the mother Mary, late Frost. [297] Susan’s baptism in August 1811 does the same. [351]"
+    "Mary Frost’s son Henry Rudd was baptised at Reepham on 13 April 1803. [344] When Henry Rudd’s daughter Mary was baptised in February 1805, the entry calls the mother Mary, late Frost. [297] Susan’s baptism in August 1811 does the same. [351]",
+    "She and Henry married at Reepham on 12 November 1805. [409]"
    ],
    "life": [
     {
@@ -8022,6 +8342,13 @@
      "what": "Daughter Mary baptised at Reepham.",
      "src": [
       297
+     ]
+    },
+    {
+     "when": "1805",
+     "what": "Married Henry Rudd on 12 November.",
+     "src": [
+      409
      ]
     },
     {
@@ -8140,8 +8467,8 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Reepham, Norfolk",
-    "Married": "7 January 1810, Reepham"
+    "Married": "7 January 1810, Reepham",
+    "Home": "Reepham, Norfolk"
    },
    "story": [
     "William Hudson married Mary Rudd at Reepham on 7 January 1810. [352] Their daughter Anne Dewing was baptised there on 10 May 1812. [351]"
@@ -8198,9 +8525,9 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Reepham, Norfolk",
     "Born": "Baptised 1 September 1791, Reepham",
-    "Married": "7 January 1810, Reepham"
+    "Married": "7 January 1810, Reepham",
+    "Home": "Reepham, Norfolk"
    },
    "story": [
     "Mary was baptised at Reepham on 1 September 1791, the daughter of James Rudd and Mary Dewing. [347] She married William Hudson there on 7 January 1810. [352] Their daughter was baptised Anne Dewing on 10 May 1812. [351]"
@@ -8251,7 +8578,8 @@
    "facts": [],
    "src": [
     "310",
-    "311"
+    "311",
+    "428"
    ],
    "partner": "441",
    "parents": [],
@@ -8285,12 +8613,19 @@
      "src": [
       311
      ]
+    },
+    {
+     "when": "1847",
+     "what": "A Christopher Schild, 81, buried at St Anne, Soho. May be him.",
+     "src": [
+      428
+     ]
     }
    ],
    "leads": [
     "A Johann Christoph, son of Johann Conrad Schild and Sara Fischer, was baptised in Frankfurt am Main in July 1768. The family chart has a Johann Schild and a Sarah Fisher who married in 1763. No record says that the Frankfurt boy is this man.",
     "A J. C. Schild was a tailor in Greek Street, Soho, and was declared bankrupt in 1836. He may be this man or his son.",
-    "A John Christopher Schild’s death was registered in Southwark in 1847. It may be his."
+    "A John Christopher Schild’s death was registered in Southwark in early 1847. A Christopher Schild of 81, brought from Newington, was buried at St Anne, Soho, that February. He may be this man."
    ]
   },
   "441": {
@@ -8503,12 +8838,15 @@
   },
   "109": {
    "id": "109",
-   "name": "Charlotte Hawkes",
-   "dates": "Named in 1853",
+   "name": "Charlotte Medhurst",
+   "dates": "c. 1821 – after 1853",
    "status": "Likely",
    "facts": [],
    "src": [
-    "318"
+    "318",
+    "422",
+    "423",
+    "424"
    ],
    "partner": "108",
    "parents": [],
@@ -8523,12 +8861,28 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Home": "Southampton in 1853"
+    "Born": "About 1821, Surrey",
+    "Married": "William Hawkes, 1849, Bermondsey",
+    "Home": "Hammersmith, then Southampton"
    },
    "story": [
-    "Charlotte is named as William’s mother at his baptism at St Mary’s, Southampton, on 20 November 1853. [318]"
+    "Charlotte Medhurst’s marriage was registered in Bermondsey in the summer of 1849, on the same page as a William Hawkes. [423] In 1851 Charlotte Hawkes, 30, was at Hammersmith with her husband William. [424] Her son William’s birth was registered at Southampton in 1853 with the mother’s maiden name Medhurst. [422] He was baptised at St Mary’s there on 20 November 1853. [318]"
    ],
    "life": [
+    {
+     "when": "1849",
+     "what": "Marriage registered in Bermondsey.",
+     "src": [
+      423
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Hammersmith with William.",
+     "src": [
+      424
+     ]
+    },
     {
      "when": "1853",
      "what": "Son William baptised at St Mary’s, Southampton.",
@@ -8538,7 +8892,8 @@
     }
    ],
    "leads": [
-    "Her maiden name and death have not been found."
+    "A Charlotte Hawkes, 37, died in Bermondsey in late 1857. She may be this Charlotte.",
+    "The marriage index lists several couples on one page and does not pair them."
    ]
   },
   "156": {
@@ -8639,12 +8994,13 @@
   "452": {
    "id": "452",
    "name": "Robert Cockerill",
-   "dates": "m. Jan 1747",
+   "dates": "m. Jan 1747 – by Aug 1766",
    "status": "Likely",
    "facts": [],
    "src": [
     "335",
-    "336"
+    "336",
+    "412"
    ],
    "partner": "453",
    "parents": [],
@@ -8660,10 +9016,12 @@
    "job": "Unknown.",
    "vitals": {
     "Married": "14 January 1747, Saxlingham, Norfolk",
-    "Children": "Robert, Roger, William and John"
+    "Children": "Robert, Roger, William and John",
+    "Died": "Before August 1766"
    },
    "story": [
-    "Robert Cockerill and Sarah Wasp, both of the parish, married at Saxlingham on 14 January 1747. [336] Their son William was baptised there on 26 December 1751. [335]"
+    "Robert Cockerill and Sarah Wasp, both of the parish, married at Saxlingham on 14 January 1747. [336] Their son William was baptised there on 26 December 1751. [335]",
+    "Sarah was a widow when she married again in August 1766. [412]"
    ],
    "life": [
     {
@@ -8679,6 +9037,13 @@
      "src": [
       335
      ]
+    },
+    {
+     "when": "1766",
+     "what": "His widow married again in August.",
+     "src": [
+      412
+     ]
     }
    ],
    "leads": [
@@ -8688,18 +9053,27 @@
   "453": {
    "id": "453",
    "name": "Sarah Wasp",
-   "dates": "m. Jan 1747 – by Mar 1798",
+   "dates": "Mar 1725 – by Mar 1798",
    "status": "Likely",
    "facts": [],
    "src": [
     "335",
     "336",
-    "384"
+    "384",
+    "412",
+    "413"
    ],
    "partner": "452",
-   "parents": [],
+   "parents": [
+    "906",
+    "907"
+   ],
    "gen": 9,
    "links": {
+    "Parent links": [
+     "906",
+     "907"
+    ],
     "Partner link": [
      "452"
     ],
@@ -8709,14 +9083,22 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Married": "14 January 1747, Saxlingham, Norfolk",
+    "Baptised": "29 March 1725, Saxlingham, Norfolk",
+    "Married": "Robert Cockerill, 14 January 1747; John Watson, August 1766",
     "Died": "By 10 March 1798"
    },
    "story": [
-    "Sarah Wasp and Robert Cockerill, both of the parish, married at Saxlingham on 14 January 1747. [336] Their son William was baptised there on 26 December 1751. [335]",
-    "By October 1794 she was Sarah Watson, a widow, and made her will. [384] It was proved on 10 March 1798 and names her sons Roger and William Cockerill. [384]"
+    "Sarah was baptised at Saxlingham on 29 March 1725, the daughter of John and Mary Waspe. [413] Sarah Wasp and Robert Cockerill, both of the parish, married at Saxlingham on 14 January 1747. [336] Their son William was baptised there on 26 December 1751. [335]",
+    "As a widow she married John Watson, a widower, there in August 1766. [412] By October 1794 she was a widow again and made her will as Sarah Watson. [384] It was proved on 10 March 1798 and names her sons Roger and William Cockerill. [384]"
    ],
    "life": [
+    {
+     "when": "1725",
+     "what": "Baptised at Saxlingham.",
+     "src": [
+      413
+     ]
+    },
     {
      "when": "1747",
      "what": "Married Robert Cockerill at Saxlingham.",
@@ -8729,6 +9111,13 @@
      "what": "Son William baptised at Saxlingham.",
      "src": [
       335
+     ]
+    },
+    {
+     "when": "1766",
+     "what": "Married John Watson.",
+     "src": [
+      412
      ]
     },
     {
@@ -8746,7 +9135,21 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "906",
+      "907"
+     ],
+     "src": [
+      413,
+      336
+     ],
+     "says": "The baptism names both, in the parish where Sarah married in 1747."
+    }
+   ],
+   "rival": "She is the only Sarah Wasp baptised at Saxlingham who fits. She could have been baptised in another parish."
   },
   "1022": {
    "id": "1022",
@@ -8906,18 +9309,26 @@
   "487": {
    "id": "487",
    "name": "Mary Dewing",
-   "dates": "m. 1778",
+   "dates": "Jan 1760 – after 1791",
    "status": "Likely",
    "facts": [],
    "src": [
     "346",
     "347",
-    "351"
+    "351",
+    "406"
    ],
    "partner": "486",
-   "parents": [],
+   "parents": [
+    "974",
+    "975"
+   ],
    "gen": 9,
    "links": {
+    "Parent links": [
+     "974",
+     "975"
+    ],
     "Partner link": [
      "486"
     ],
@@ -8927,12 +9338,20 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Baptised": "3 January 1760, Reepham, Norfolk",
     "Married": "27 April 1778, Reepham, Norfolk"
    },
    "story": [
-    "Mary Dewing married James Rudd at Reepham on 27 April 1778. [346] Their daughter Mary was baptised there on 1 September 1791. [347] Her granddaughter was baptised Anne Dewing Hudson in 1812. [351]"
+    "Mary was baptised at Reepham on 3 January 1760, the daughter of John and Ann Dewing. [406] She married James Rudd at Reepham on 27 April 1778. [346] Their daughter Mary was baptised there on 1 September 1791. [347] Her granddaughter was baptised Anne Dewing Hudson in 1812. [351]"
    ],
    "life": [
+    {
+     "when": "1760",
+     "what": "Baptised at Reepham.",
+     "src": [
+      406
+     ]
+    },
     {
      "when": "1778",
      "what": "Married James Rudd at Reepham.",
@@ -8957,6 +9376,750 @@
    ],
    "leads": [
     "A Mary, wife of James Rudd, was buried at Reepham on 2 December 1838. She may be this Mary."
+   ],
+   "proof": [
+    {
+     "who": [
+      "974",
+      "975"
+     ],
+     "src": [
+      406,
+      346
+     ],
+     "says": "The baptism names both, in the parish where Mary married James Rudd in 1778."
+    }
+   ],
+   "rival": "She is the only Mary Dewing in the Norfolk baptism index between 1748 and 1762."
+  },
+  "464": {
+   "id": "464",
+   "name": "Joseph Rudd",
+   "dates": "m. 1750 · East Carleton",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "390",
+    "391",
+    "395"
+   ],
+   "partner": "465",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "465"
+    ],
+    "Child links": [
+     "232"
+    ]
+   },
+   "job": "Yeoman of East Carleton, 1750.",
+   "vitals": {
+    "Married": "Elizabeth Gray, licence bond 21 February 1750",
+    "Work": "Yeoman",
+    "Home": "East Carleton, Norfolk"
+   },
+   "story": [
+    "Joseph Rudd of East Carleton, a yeoman and a widower, gave a bond on 21 February 1750 for a licence to marry Elizabeth Gray of Surlingham. [391] Robert, Mary and John were baptised at East Carleton between 1751 and 1758, the children of Joseph and Elizabeth Rudd. [395]",
+    "In 1802 his brother-in-law John Gray made a will that calls Joseph Rudd the younger one of the sons of Joseph and Elizabeth. [390]"
+   ],
+   "life": [
+    {
+     "when": "1750",
+     "what": "Marriage licence bond with Elizabeth Gray.",
+     "src": [
+      391
+     ]
+    },
+    {
+     "when": "1802",
+     "what": "Named in the will of John Gray, his wife’s brother.",
+     "src": [
+      390
+     ]
+    }
+   ],
+   "leads": [
+    "The marriage entry has not been found, only the bond.",
+    "An index of gravestones has a Joseph Rudd, born 22 May 1720, who died on 7 June 1806. He may be this Joseph.",
+    "John Rudd of East Carleton, yeoman, signed the bond with him. Nothing says how they were related."
+   ]
+  },
+  "465": {
+   "id": "465",
+   "name": "Elizabeth Gray",
+   "dates": "Mar 1724 – June 1805",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "390",
+    "391",
+    "396",
+    "397",
+    "398"
+   ],
+   "partner": "464",
+   "parents": [
+    "930",
+    "931"
+   ],
+   "gen": 9,
+   "links": {
+    "Parent links": [
+     "930",
+     "931"
+    ],
+    "Partner link": [
+     "464"
+    ],
+    "Child links": [
+     "232"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "8 March 1724, Surlingham, Norfolk",
+    "Married": "Joseph Rudd, licence bond 21 February 1750",
+    "Buried": "19 June 1805, East Carleton"
+   },
+   "story": [
+    "Elizabeth was baptised at Surlingham on 8 March 1724, the daughter of Robert and Barbara Gray. [397] Her licence bond with Joseph Rudd, a widower, is dated 21 February 1750. [391]",
+    "Her brother John Gray left property at Surlingham to her son Joseph by his will of 1802. [390] She was buried at East Carleton on 19 June 1805, aged 81, and the entry calls her late Gray. [396]"
+   ],
+   "life": [
+    {
+     "when": "1724",
+     "what": "Baptised at Surlingham.",
+     "src": [
+      397
+     ]
+    },
+    {
+     "when": "1750",
+     "what": "Marriage licence bond with Joseph Rudd.",
+     "src": [
+      391
+     ]
+    },
+    {
+     "when": "1805",
+     "what": "Buried at East Carleton, aged 81.",
+     "src": [
+      396
+     ]
+    }
+   ],
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "930",
+      "931"
+     ],
+     "src": [
+      397,
+      398,
+      390
+     ],
+     "says": "Her baptism names both. The manor court of 1810 names John, Sarah and Elizabeth as brother and sisters, and all three were baptised to this couple."
+    }
+   ]
+  },
+  "930": {
+   "id": "930",
+   "name": "Robert Gray",
+   "dates": "m. 1710 · Surlingham",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "397",
+    "398",
+    "399",
+    "400"
+   ],
+   "partner": "931",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "931"
+    ],
+    "Child links": [
+     "465"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "8 April 1710, Norwich",
+    "Home": "Surlingham, Norfolk"
+   },
+   "story": [
+    "A Robert Gray married Barbara Heath in Norwich on 8 April 1710. [399] Children of Robert and Barbara Gray were baptised at Surlingham between 1711 and 1729. [397, 398]",
+    "William Heath’s will of 1747 names John Gray, the son of Robert and Barbary Gray of Surlingham. [400]"
+   ],
+   "life": [
+    {
+     "when": "1710",
+     "what": "Married Barbara Heath in Norwich.",
+     "src": [
+      399
+     ]
+    },
+    {
+     "when": "1724",
+     "what": "Daughter Elizabeth baptised.",
+     "src": [
+      397
+     ]
+    },
+    {
+     "when": "1747",
+     "what": "Named in William Heath’s will.",
+     "src": [
+      400
+     ]
+    }
+   ],
+   "leads": [
+    "A contributed tree gives his dates as 1677 to 1756. No record of either has been seen."
+   ]
+  },
+  "931": {
+   "id": "931",
+   "name": "Barbara Heath",
+   "dates": "m. 1710 · Surlingham",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "397",
+    "398",
+    "399",
+    "400"
+   ],
+   "partner": "930",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "930"
+    ],
+    "Child links": [
+     "465"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "8 April 1710, Norwich",
+    "Home": "Surlingham, Norfolk"
+   },
+   "story": [
+    "Barbara Heath married Robert Gray in Norwich on 8 April 1710. [399] Children of Robert and Barbara Gray were baptised at Surlingham between 1711 and 1729. [397, 398] William Heath’s will of 1747 calls her Barbary and names her son John. [400]"
+   ],
+   "life": [
+    {
+     "when": "1710",
+     "what": "Married Robert Gray in Norwich.",
+     "src": [
+      399
+     ]
+    },
+    {
+     "when": "1724",
+     "what": "Daughter Elizabeth baptised.",
+     "src": [
+      397
+     ]
+    },
+    {
+     "when": "1747",
+     "what": "Named in William Heath’s will.",
+     "src": [
+      400
+     ]
+    }
+   ],
+   "leads": [
+    "Edward Heath of Panxworth, gentleman, left goods to Barbary, wife of Robert Gray, in a will proved in 1741. It does not call her his daughter."
+   ]
+  },
+  "496": {
+   "id": "496",
+   "name": "James Rudd",
+   "dates": "c. 1754 – Feb 1841",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "165",
+    "166",
+    "401",
+    "402",
+    "403"
+   ],
+   "partner": "497",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "497"
+    ],
+    "Child links": [
+     "248"
+    ]
+   },
+   "job": "Hairdresser at Hackford, 1836.",
+   "vitals": {
+    "Work": "Hairdresser",
+    "Home": "Hackford, Norfolk",
+    "Buried": "18 February 1841, Hackford, aged 87"
+   },
+   "story": [
+    "James and Mary Rudd had Mary, Maria and William baptised at Hackford between 1790 and 1802. [166, 403] A directory of 1836 lists James Rudd as a hairdresser at Hackford. [402]",
+    "William’s marriage entry of 1840 names his father as James Rudd, a hairdresser. [165] A James Rudd of Hackford was buried there on 18 February 1841, aged 87. [401]"
+   ],
+   "life": [
+    {
+     "when": "1802",
+     "what": "Son William baptised at Hackford.",
+     "src": [
+      166
+     ]
+    },
+    {
+     "when": "1836",
+     "what": "Listed as a hairdresser at Hackford.",
+     "src": [
+      402
+     ]
+    },
+    {
+     "when": "1840",
+     "what": "Named as a hairdresser when William married.",
+     "src": [
+      165
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "A James Rudd, 87, buried at Hackford on 18 February.",
+     "src": [
+      401
+     ]
+    }
+   ],
+   "leads": [
+    "The burial does not give a trade, so it rests on the name, the place and the age.",
+    "His parents and his marriage have not been found."
+   ]
+  },
+  "497": {
+   "id": "497",
+   "name": "Mary Smith",
+   "dates": "Named 1790 to 1802",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "166",
+    "403"
+   ],
+   "partner": "496",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "496"
+    ],
+    "Child links": [
+     "248"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Hackford, Norfolk"
+   },
+   "story": [
+    "Mary and James Rudd had Mary, Maria and William baptised at Hackford between 1790 and 1802. [166, 403] William’s baptism says she was formerly Smith. [166]"
+   ],
+   "life": [
+    {
+     "when": "1802",
+     "what": "Son William baptised at Hackford.",
+     "src": [
+      166
+     ]
+    }
+   ],
+   "leads": [
+    "In 1841 a Mary Rudd of 80 was at Back Street, Hackford, with two boys, James and William. She may be James’s widow."
+   ]
+  },
+  "249": {
+   "id": "249",
+   "name": "Elizabeth Philipps",
+   "dates": "c. 1803 – Dec 1832",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "93",
+    "94",
+    "165",
+    "170"
+   ],
+   "partner": "248",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "248"
+    ],
+    "Child links": [
+     "124"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "30 October 1827, Hackford",
+    "Buried": "13 December 1832, Hackford, aged 29"
+   },
+   "story": [
+    "Elizabeth Philipps married William Rudd at Hackford on 30 October 1827. [94] Three sons of William and Elizabeth were baptised there between 1828 and 1832. [93] An Elizabeth Rudd was buried at Hackford on 13 December 1832, aged 29. [170] William was a widower when he married again in 1840. [165]"
+   ],
+   "life": [
+    {
+     "when": "1827",
+     "what": "Married William Rudd at Hackford.",
+     "src": [
+      94
+     ]
+    },
+    {
+     "when": "1830",
+     "what": "Son Alfred baptised.",
+     "src": [
+      93
+     ]
+    },
+    {
+     "when": "1832",
+     "what": "An Elizabeth Rudd, 29, buried at Hackford on 13 December.",
+     "src": [
+      170
+     ]
+    }
+   ],
+   "leads": [
+    "The baptisms call the mother Elizabeth and do not give her maiden name.",
+    "The marriage index spells her name Philippo."
+   ]
+  },
+  "234": {
+   "id": "234",
+   "name": "Benjamin Warnes",
+   "dates": "Named 1782 to 1784",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "404",
+    "405"
+   ],
+   "partner": "235",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "235"
+    ],
+    "Child links": [
+     "117"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Kirby Bedon, Norfolk"
+   },
+   "story": [
+    "Benjamin and Hannah Warnes had Ann baptised at Kirby Bedon on 10 March 1782. [404] Their daughter Elizabeth was born on 29 December 1783 and baptised there in January 1784. [405]"
+   ],
+   "life": [
+    {
+     "when": "1782",
+     "what": "Daughter Ann baptised at Kirby Bedon.",
+     "src": [
+      404
+     ]
+    },
+    {
+     "when": "1784",
+     "what": "Daughter Elizabeth baptised there.",
+     "src": [
+      405
+     ]
+    }
+   ],
+   "leads": [
+    "A Robert Warnes, 92, was buried at Kirby Bedon in April 1784. Nothing found says whether they were related."
+   ]
+  },
+  "235": {
+   "id": "235",
+   "name": "Hannah Walsingham",
+   "dates": "Named 1782 to 1784",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "404",
+    "405"
+   ],
+   "partner": "234",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "234"
+    ],
+    "Child links": [
+     "117"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Kirby Bedon, Norfolk"
+   },
+   "story": [
+    "Hannah and Benjamin Warnes had Ann baptised at Kirby Bedon on 10 March 1782. [404] When Elizabeth was baptised there in January 1784, the entry called Hannah late Walsingham. [405]"
+   ],
+   "life": [
+    {
+     "when": "1782",
+     "what": "Daughter Ann baptised at Kirby Bedon.",
+     "src": [
+      404
+     ]
+    },
+    {
+     "when": "1784",
+     "what": "Named as late Walsingham.",
+     "src": [
+      405
+     ]
+    }
+   ],
+   "leads": [
+    "Her marriage has not been found."
+   ]
+  },
+  "974": {
+   "id": "974",
+   "name": "John Dewing",
+   "dates": "Named 1751 to 1760",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "406",
+    "407"
+   ],
+   "partner": "975",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "975"
+    ],
+    "Child links": [
+     "487"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Reepham, Norfolk"
+   },
+   "story": [
+    "John and Ann Dewing had five children baptised at Reepham between 1751 and 1760, Mary the last of them. [406, 407]"
+   ],
+   "life": [
+    {
+     "when": "1760",
+     "what": "Daughter Mary baptised at Reepham.",
+     "src": [
+      406
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "975": {
+   "id": "975",
+   "name": "Ann Dewing · maiden name not known",
+   "dates": "Named 1751 to 1760",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "406",
+    "407"
+   ],
+   "partner": "974",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "974"
+    ],
+    "Child links": [
+     "487"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Reepham, Norfolk"
+   },
+   "story": [
+    "Ann and John Dewing had five children baptised at Reepham between 1751 and 1760, Mary the last of them. [406, 407]"
+   ],
+   "life": [
+    {
+     "when": "1760",
+     "what": "Daughter Mary baptised at Reepham.",
+     "src": [
+      406
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "906": {
+   "id": "906",
+   "name": "John Waspe",
+   "dates": "Named 1722 to 1727",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "413",
+    "414"
+   ],
+   "partner": "907",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "907"
+    ],
+    "Child links": [
+     "453"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Saxlingham, Norfolk"
+   },
+   "story": [
+    "John and Mary Waspe had Samuel, Sarah and John baptised at Saxlingham between 1722 and 1727. [413, 414] Sarah was baptised on 29 March 1725. [413]"
+   ],
+   "life": [
+    {
+     "when": "1725",
+     "what": "Daughter Sarah baptised at Saxlingham.",
+     "src": [
+      413
+     ]
+    }
+   ],
+   "leads": [
+    "The Norfolk Record Office lists a marriage bond of 23 July 1722 for John Waspe of Mulbarton and Mary Capon of Saxlingham. They may be this couple."
+   ]
+  },
+  "907": {
+   "id": "907",
+   "name": "Mary Waspe · maiden name not known",
+   "dates": "Named 1722 to 1727",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "413",
+    "414"
+   ],
+   "partner": "906",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "906"
+    ],
+    "Child links": [
+     "453"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Saxlingham, Norfolk"
+   },
+   "story": [
+    "Mary and John Waspe had Samuel, Sarah and John baptised at Saxlingham between 1722 and 1727. [413, 414] Sarah was baptised on 29 March 1725. [413]"
+   ],
+   "life": [
+    {
+     "when": "1725",
+     "what": "Daughter Sarah baptised at Saxlingham.",
+     "src": [
+      413
+     ]
+    }
+   ],
+   "leads": [
+    "The Norfolk Record Office lists a marriage bond of 23 July 1722 for John Waspe of Mulbarton and Mary Capon of Saxlingham. They may be this couple."
+   ]
+  },
+  "73": {
+   "id": "73",
+   "name": "Mary Ann Cage",
+   "dates": "c. 1816 – after 1842",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "283",
+    "433",
+    "435"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Child links": [
+     "36"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Thurston, then Shottisham, Suffolk"
+   },
+   "story": [
+    "Mary Ann Cage’s son Charles was baptised at Thurston on 12 June 1836, and the index names no father. [283] In 1841 Charles Lanham, five, was at Shottisham with James and Mary Lanham. [433] Two Lanham births registered at Woodbridge in 1838 and 1842 give the mother’s maiden name as Cage. [435]"
+   ],
+   "life": [
+    {
+     "when": "1836",
+     "what": "Son Charles baptised at Thurston.",
+     "src": [
+      283
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "A Mary Lanham, 25, at Shottisham with James and Charles.",
+     "src": [
+      433
+     ]
+    },
+    {
+     "when": "1842",
+     "what": "A Lanham birth registered with the mother’s maiden name Cage.",
+     "src": [
+      435
+     ]
+    }
+   ],
+   "leads": [
+    "James Lanham may be Charles’s stepfather or his father. No record found says which.",
+    "Her marriage to James, her baptism and her parents have not been found."
    ]
   }
  },
@@ -9349,7 +10512,73 @@
   "8 February 1848 · William Rudd of Hackford, hairdresser, asked to repay relief given to his son Alfred · minutes, Aylsham Union guardians, page read · FamilySearch S3HY-DKY9-2L7",
   "22 April 1840 · Edward Vout, 57, and his wife, of Booton · minutes, St Faith’s Union guardians, page read · FamilySearch S3HY-DT3Q-WMG",
   "1814 · Charles Utting and Anne Mure · marriage, Booton, Norfolk · FamilySearch index, Norfolk bishop’s transcripts",
-  "1851 · Charles Utting, born about 1788 at Carleton, with Anne · census, Brandiston, Norfolk · FamilySearch index"
+  "1851 · Charles Utting, born about 1788 at Carleton, with Anne · census, Brandiston, Norfolk · FamilySearch index",
+  "1 May 1810 · Joseph Rudd of Surlingham, farmer, nephew of John Gray · manor court, Framingham Pigot, Norfolk, two pages read · FamilySearch S3HT-D1L5-NH and S3HT-D1LG-V9",
+  "21 February 1749, now counted as 1750 · Joseph Rudd of East Carleton, yeoman, widower, and Elizabeth Gray of Surlingham, single woman · marriage licence bond, Norfolk, page read · FamilySearch S3HY-DT39-6MV",
+  "26 May 1835 · Joseph Rudd of Arminghall, widower, 82, died 21 May · burial, Bramerton, Norfolk, register copy read · FamilySearch 939F-RF2T-D",
+  "30 May 1790 · Joseph, born 23 May, son of Joseph Rudd and Elizabeth, late Rogers · baptism, Surlingham, Norfolk, register page read · FamilySearch S3HT-61T9-Q1",
+  "1781 to 1793 · Mary Elizabeth, Rebecca, Alice, Alice, Joseph and William, children of Joseph and Elizabeth Rudd · baptisms, Surlingham, Norfolk · FamilySearch N587-XYH, JWFB-9Z3, JWFB-95S, JMTF-5JS and others",
+  "1751 to 1758 · Robert, Mary and John, children of Joseph and Elizabeth Rudd · baptisms, East Carleton, Norfolk · FreeREG transcript",
+  "19 June 1805 · Elizabeth Rudd, late Gray, 81 · burial, East Carleton, Norfolk, register copy read · FamilySearch 939F-RXSS-BD",
+  "8 March 1723, now counted as 1724 · Elizabeth, daughter of Robert and Barbara Grey · baptism, Surlingham, Norfolk · FamilySearch N587-DHJ",
+  "1711 to 1729 · children of Robert and Barbara Gray, among them John, 4 September 1720, and Sarah, 10 April 1729 · baptisms, Surlingham, Norfolk · FamilySearch JMTF-TZD, N587-X7M and others",
+  "8 April 1710 · Robert Gray and Barbara Heath · marriage, Norwich · FamilySearch NFR9-CLQ",
+  "7 July 1747 · will of William Heath, naming John Gray, son of Robert and Barbary Gray of Surlingham · Norfolk wills · FamilySearch full-text transcript, 3Q9M-C39F-27TR-B",
+  "18 February 1841 · James Rudd, 87 · burial 308, Hackford, Norfolk, register copy read · FamilySearch 939F-R69Y-MV",
+  "1836 · James Rudd, hair dresser, Hackford · White’s directory of Norfolk · machine-read text, archive.org",
+  "1790 and 1793 · Mary and Maria, daughters of James and Mary Rudd · baptisms, Hackford, Norfolk · FreeREG transcript",
+  "10 March 1782 · Ann, daughter of Benjamin and Hannah Warnes · baptism, Kirby Bedon, Norfolk · FreeREG transcript",
+  "January 1784 · Elizabeth, born 29 December 1783, daughter of Benjamin Warnes and Hannah, late Walsingham · baptism, Kirby Bedon, Norfolk, register copy read · FamilySearch 9392-VLGY-S",
+  "3 January 1760 · Mary, daughter of John and Anne Dewing · baptism, Reepham, Norfolk · FamilySearch JSYG-VFC",
+  "1751 to 1758 · John, Ann, John and William, children of John and Ann Dewing · baptisms, Reepham, Norfolk · FamilySearch index",
+  "1783 to 1796 · William, Hannah, Mary, Mary, James and Edward, children of James and Mary Rudd · baptisms, Reepham, Norfolk · FamilySearch NX7F-GJV, JW34-J3P, JW34-J4S, N2TY-G9F, NBB8-NZ6 and NBB8-FD9",
+  "12 November 1805 · Henry Rudd and Mary Frost · marriage, Reepham, Norfolk · FamilySearch NF5B-H6T",
+  "1803 to 1815 · Henry, John, Henry, Anne, Susan and Martha, children of Henry Rudd and Mary Frost · baptisms, Reepham, Norfolk · FreeREG transcript",
+  "1851 · Henry Rudd, 73, Chelsea Pensioner, born Whitwell, with Mary, 69, born Reepham · census, Whitwell, Norfolk · FamilySearch SGXH-SHR",
+  "August 1766 · John Watson, widower, and Sarah Cockerill, widow · marriage 34, Saxlingham, Norfolk, register page read · FamilySearch S3HT-65C9-J17",
+  "29 March 1725 · Sarah, daughter of John and Mary Waspe · baptism, Saxlingham, Norfolk, register page read · FamilySearch S3HT-65C9-J8W",
+  "1722 and 1727 · Samuel and John, sons of John and Mary Waspe · baptisms, Saxlingham, Norfolk · FamilySearch JSC3-TJJ and NJZ6-4GD",
+  "1747 to 1753 · Robert, Roger and John, sons of Robert and Sarah Cockerill · baptisms, Saxlingham, Norfolk · FamilySearch S3HT-65C9-J5S, NJZ6-4MN and S3HT-65C9-JFF",
+  "1777 to 1793 · children of William and Phillis Cockerill · baptisms, Saxlingham and Hempnall, Norfolk · FamilySearch JSC3-YYV, VNN5-H52, VNN5-886, VNN5-29R, VNN5-8QR and VNN5-6JY",
+  "1779 to 1797 · Fanny, Samuel, Elizabeth, John and Samuel, children of Isaac and Alice Page · baptisms, Saxlingham Nethergate, Norfolk · FamilySearch NL8S-4J5, JSC3-YHM, JS1H-2JC, NJZ6-HPJ and JQHQ-7LC",
+  "1820 · Eliza, daughter of William and Mary Page · baptism, Saxlingham Nethergate, Norfolk · FamilySearch 27CF-WJ6",
+  "28 October to 11 November 1827 · John Rust, bachelor, and Ann Stibbans, spinster · banns 133, St James with Pockthorpe, Norwich, page read · FamilySearch S3HT-DR1C-HQ",
+  "23 November 1827 · John Rust and Ann Stibbens · marriage, Norwich · FamilySearch V5V6-B9G",
+  "1841 · John Rust, 35, Anna, 38, Sarah, 10, and Sophia Stibbons, 15 · census, King’s Head, Haveringland, Norfolk · FamilySearch M79V-XQ7",
+  "July to September 1853 · William Hawkes, mother’s maiden name Medhurst · birth index, Southampton, volume 2c page 11 · General Register Office",
+  "July to September 1849 · Charlotte Medhurst · marriage index, Bermondsey, volume 4 page 5, with a William Hawkes on the same page · FamilySearch 2DSC-DKR",
+  "1851 · Charlotte Hawkes, 30, wife of William, born “Fitsy”, Surrey · census, Hammersmith · FamilySearch SG6R-LPW",
+  "April to June 1851 · Mary Ann Hawkes, mother’s maiden name Medhurst · birth index, Kensington, volume 3 page 358 · General Register Office",
+  "7 April 1898 · Anne Isabella Schild · probate granted 6 June 1898 to Emma Jane Mary Hawkes · probate calendar · FamilySearch 7X6S-S9ZM",
+  "1851, 1871 and 1881 · Caroline Baxter, birthplace given as Kennington, Lambeth and Pembroke · census · FamilySearch SG1C-7TM, VB8B-QQK and QK65-XQ9L",
+  "28 February 1847 · Christopher Schild, from Newington, 81 · burial fee book, St Anne, Soho, page read · FamilySearch 33S7-9YWK-RL8",
+  "1802 to 1808 · John, Thomas William and Susannah, children of John and Mary Paddy · baptisms, Farnborough, Kent · FamilySearch NB6B-158, NB6B-BHC and NRCF-JQ2",
+  "1861 · Mrs Schild, widow, 61, born Cudham, Kent · census, Croydon · FamilySearch Q2MP-SHBZ",
+  "1828 and 1830 · John and Daniel, sons of James and Ann Gibbard · baptisms, Chalfont St Giles, Buckinghamshire · FamilySearch 685S-MW1M and 685S-DM68",
+  "1838 to 1841 · Sarah, a boy and Ann Gibbard, mother’s maiden name written Hollaman and Holeman · birth index, Amersham, volume 6 pages 281, 293 and 305 · General Register Office",
+  "1841 · Charles Lanham, 5, with James, 30, Mary, 25, and John, 3 · census, Shottisham, Suffolk · FamilySearch M73W-TJ2",
+  "1851 · Charles Lanham, 14, farm labourer, born Thurston, grandson of Hannah Lanham · census, Shottisham, Suffolk · FamilySearch SGRJ-SFH",
+  "1838 and 1842 · John Lanham and an unnamed boy, mother’s maiden name Cage · birth index, Woodbridge, volume 12 pages 473 and 482 · General Register Office",
+  "January to March 1881 · Charles Lanham Cage, 44 · death index, Woodbridge, volume 4a page 471 · FamilySearch 2JZT-L5M",
+  "1881 · Lucy Cage, 41, widow, charwoman, with George, James, Charles and Sarah Ann · census, Sutton, Suffolk · FamilySearch Q27D-TZ2Y",
+  "24 May 1818 · William Gooch and Dianna Hines · marriage, Sutton, Suffolk · FamilySearch N28K-SZG",
+  "1840 · Mary Ann Gooch, mother’s maiden name Hines · birth index, Woodbridge, volume 12 page 436 · General Register Office",
+  "1781 to 1793 · Bridget, Charlotte, Warner, Hannah, Sophia, Warner and John, children of Warner and Bridget Gooch · baptisms, Pettistree, Suffolk · FamilySearch JWJW-Q8V, J3NH-S8W, N5KS-N57 and others",
+  "1819 to 1845 · William, Arthur, George, Emma, Jeremiah, Susan, Harriet, Jeremiah and Sophia, children of Samuel and Maria Creasy · baptisms, Framsden, Suffolk · FamilySearch N5XD-B9F, J3F6-2G7, JSLD-D6T, N156-3QJ and others",
+  "1813 to 1833 · children of Isaac and Hannah Fulcher · baptisms, Framsden and Cretingham, Suffolk · FamilySearch J3JB-9RV, N5B3-ZFV, J77T-8MN, NYSZ-QZ1 and others",
+  "1845 and 1851 · George and William, sons of William and Eliza Thurlow · baptisms, Framsden, Suffolk · FamilySearch NB39-9GQ and JQXF-6P8",
+  "1838 to 1850 · children of Julius and Mary Goodwin · baptisms, Framsden, Suffolk · FamilySearch JSVS-LXZ, N15D-3ZL, J71F-G2R, JWXT-RJ5, JWVY-MP1 and others",
+  "1824 to 1833 · Ann Mary, George, Frederick and Frederick, children of Benjamin and Mary Coe · baptisms, Great Witchingham, Reepham and Booton, Norfolk · FamilySearch 939F-R6LQ-L, 939F-RF9W-6L, 939F-R69Y-SL and index",
+  "8 April 1810 · John, son of William Hudson and Mary, late Rudd · baptism, Reepham, Norfolk, page read · FamilySearch S3HT-DR8V-8",
+  "7 September 1801 · Sarah, daughter of John and Maria Chapman · baptism, West Acre, Norfolk · FamilySearch index",
+  "27 February 1780 · Elizabeth, daughter of William and Mary Vout · baptism, Salle, Norfolk, register copy read · FamilySearch 939X-DT38-M",
+  "July to September 1910 · Winifred Hayes Brooker, mother’s maiden name Baxter · birth index, Mitford, volume 4b page 228 · General Register Office",
+  "January to March 1912 · Thomas Charles Howard, mother’s maiden name Skeet · birth index, Norwich, volume 4b page 203 · General Register Office",
+  "January to March 1909 · Thomas Charles Howard and Ada Eliza Skeet · marriage index, Norwich, volume 4b page 236 · FreeBMD",
+  "9 March 1935 · Thomas Charles Howard of Norwich · probate calendar, Norwich, 27 March 1935 · FamilySearch QPLX-4C35",
+  "July to September 1884 · Thomas Charles Howard, mother’s maiden name Wigger · birth index, Norwich, volume 4b page 129 · General Register Office",
+  "18 June 1820 · John, Sophia, Martha and Sarah, children of James and Lydia Rust · baptisms 113 to 116, Buxton, Norfolk, page read · FamilySearch S3HT-D487-QD",
+  "31 January 1708, now counted as 1709 · Robert, son of Robert and Margaret Cockerill · baptism, Saxlingham, Norfolk, register page read · FamilySearch film"
  ],
  "S": {
   "F": [
@@ -10203,6 +11432,41 @@
    "George in Chicago",
    "George lives in Chicago.",
    "1"
+  ],
+  [
+   "29 Mar 1725",
+   "Saxlingham Nethergate, Norfolk",
+   "Sarah Waspe baptised",
+   "The daughter of John and Mary Waspe. She married twice in the same parish.",
+   "453 906 907"
+  ],
+  [
+   "21 Feb 1750",
+   "East Carleton, Norfolk",
+   "A licence for Joseph and Elizabeth",
+   "Joseph Rudd, yeoman and widower, gave a bond to marry Elizabeth Gray of Surlingham.",
+   "464 465"
+  ],
+  [
+   "1 May 1810",
+   "Surlingham, Norfolk",
+   "Land from Uncle John",
+   "The manor court admitted Joseph Rudd to land left to him by his mother’s brother, John Gray.",
+   "232 464 465"
+  ],
+  [
+   "21 May 1835",
+   "Arminghall, Norfolk",
+   "Joseph Rudd dies",
+   "He was a widower of 82 and was buried at Bramerton.",
+   "232"
+  ],
+  [
+   "12 June 1836",
+   "Thurston, Suffolk",
+   "Charles Cage baptised",
+   "The index names his mother, Mary Ann Cage, and no father.",
+   "36 73"
   ]
  ],
  "chapters": [],
@@ -10919,6 +12183,42 @@
    "lon": 1.1813,
    "match": [
     "Bawburgh"
+   ]
+  },
+  {
+   "name": "East Carleton",
+   "map": "n",
+   "lat": 52.572,
+   "lon": 1.226,
+   "match": [
+    "East Carleton"
+   ]
+  },
+  {
+   "name": "Kirby Bedon",
+   "map": "n",
+   "lat": 52.605,
+   "lon": 1.372,
+   "match": [
+    "Kirby Bedon"
+   ]
+  },
+  {
+   "name": "Bramerton",
+   "map": "n",
+   "lat": 52.594,
+   "lon": 1.386,
+   "match": [
+    "Bramerton"
+   ]
+  },
+  {
+   "name": "Shottisham",
+   "map": "s",
+   "lat": 52.054,
+   "lon": 1.386,
+   "match": [
+    "Shottisham"
    ]
   }
  ],
@@ -12002,12 +13302,78 @@
   "Original page, read twice independently",
   "Original page, read twice independently",
   "Index or transcript",
-  "Index or transcript"
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked"
  ],
  "leads": [
   {
    "title": "Winifred Brooker and everyone behind her",
-   "why": "Sheila’s mother was Winifred H. Brooker, who married Thomas Howard in Norwich in 1933. She may be Winifred Hayes Brooker, a baby at East Dereham in 1911. The initial fits, but no record joins them, and every name here depends on it.",
+   "why": "Sheila’s mother was Winifred H. Brooker, who married Thomas Howard in Norwich in 1933. Winifred Hayes Brooker, a baby at East Dereham in 1911, is the only Winifred H. Brooker in the birth indexes checked. That is a strong match, but no record joins them, and every name here depends on it.",
    "proof": "The 1933 marriage certificate, which would give Winifred’s age and father.",
    "people": [
     {
@@ -12675,6 +14041,71 @@
    ]
   },
   {
+   "title": "The Howards of Norwich",
+   "why": "Winifred married Thomas C. Howard in Norwich in 1933. A Thomas Charles Howard was born there in early 1912, and he is the closest match found. The groom could have come from somewhere else.",
+   "proof": "The 1933 marriage certificate, which would name Thomas’s father.",
+   "people": [
+    {
+     "id": "20",
+     "name": "Thomas Charles Howard",
+     "dates": "1884 – 9 Mar 1935",
+     "would": "Father of Thomas C Howard",
+     "life": [
+      {
+       "when": "1884",
+       "what": "Birth registered in Norwich.",
+       "src": [
+        453
+       ]
+      },
+      {
+       "when": "1909",
+       "what": "Marriage to Ada Skeet registered in Norwich.",
+       "src": [
+        451
+       ]
+      },
+      {
+       "when": "1912",
+       "what": "Son Thomas Charles’s birth registered.",
+       "src": [
+        450
+       ]
+      },
+      {
+       "when": "1935",
+       "what": "Died on 9 March.",
+       "src": [
+        452
+       ]
+      }
+     ]
+    },
+    {
+     "id": "21",
+     "name": "Ada Eliza Skeet",
+     "dates": "m. 1909 · Norwich",
+     "would": "Mother of Thomas C Howard",
+     "life": [
+      {
+       "when": "1909",
+       "what": "Marriage to Thomas Charles Howard registered in Norwich.",
+       "src": [
+        451
+       ]
+      },
+      {
+       "when": "1912",
+       "what": "Named as Skeet when Thomas Charles was registered.",
+       "src": [
+        450
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "title": "The Schilds of Frankfurt",
    "why": "The family chart has a Johann Schild and a Sarah Fisher, married in 1763. Frankfurt’s registers have Johann Conrad Schild and Sara Fischer, who baptised a Johann Christoph in 1768. No record says he is the John Christopf Schild who married in London in 1796.",
    "proof": "A London record giving John Christopher’s birthplace or parents.",
@@ -12713,7 +14144,7 @@
   },
   {
    "title": "The Loyalist Baxters",
-   "why": "The family chart makes Dr William Dacier Baxter a grandson of Simon Baxter, a Loyalist in the American Revolution. Simon was real, but nothing found connects him to the English doctor.",
+   "why": "The family chart makes Dr William Dacier Baxter a grandson of Simon Baxter, a Loyalist in the American Revolution. Simon was real, but nothing found connects him to the English doctor. A published list of William Baxter’s children does not include him.",
    "proof": "A record naming Dr Baxter’s father or birthplace.",
    "people": [
     {
@@ -12865,7 +14296,7 @@
   },
   {
    "title": "John Mann and Anne Farrer",
-   "why": "The 1821 wedding notice names Caroline’s father as John Mann Esq. of Kennington. The details of his life and his wife’s name rest on the family chart and on matching a common name.",
+   "why": "The 1821 wedding notice names Caroline’s father as John Mann Esq. of Kennington. The details of his life and his wife’s name rest on the family chart and on matching a common name. A baptism at Lambeth in 1802 names a John Man’s wife as Amelia, which counts against Anne Farrer.",
    "proof": "Caroline’s baptism.",
    "people": [
     {
@@ -12968,28 +14399,6 @@
        "what": "Son Nelson baptised.",
        "src": [
         272
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Mary Ann Cage",
-   "why": "She had a son Charles baptised at Thurston in 1836. Charles Cage of Sutton said he was born there.",
-   "proof": "Charles and Lucy’s marriage certificate.",
-   "people": [
-    {
-     "id": "73",
-     "name": "Mary Ann Cage",
-     "dates": "Named in 1836",
-     "would": "Mother of Charles Cage",
-     "life": [
-      {
-       "when": "1836",
-       "what": "Son Charles baptised at Thurston.",
-       "src": [
-        283
        ]
       }
      ]
@@ -13157,42 +14566,6 @@
    ]
   },
   {
-   "title": "Elizabeth Philipps",
-   "why": "She married a William Rudd at Hackford in 1827. The baptisms of the hairdresser’s sons give his wife only as Elizabeth.",
-   "proof": "A record giving Alfred’s mother’s maiden name.",
-   "people": [
-    {
-     "id": "249",
-     "name": "Elizabeth Philipps",
-     "dates": "c. 1803 – Dec 1832",
-     "would": "Mother of Alfred Rudd",
-     "life": [
-      {
-       "when": "1827",
-       "what": "Probable marriage to William Rudd.",
-       "src": [
-        94
-       ]
-      },
-      {
-       "when": "1828–32",
-       "what": "Three sons baptised.",
-       "src": [
-        93
-       ]
-      },
-      {
-       "when": "1832",
-       "what": "Probably buried on 13 December.",
-       "src": [
-        170
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "Charles Utting",
    "why": "Mary Ann Vout’s marriage entry names him as her father. Her baptism names no father. A Charles Utting married at Booton, her own parish, in 1814.",
    "proof": "A maintenance order or parish record naming him.",
@@ -13284,6 +14657,80 @@
      ]
     }
    ]
+  },
+  {
+   "title": "James and Lydia Rust",
+   "why": "John Rust’s daughter was born at Buxton in 1828. A John, son of James and Lydia Rust, was baptised there in 1820 as an older child, and the entry says he was born in 1803. John Rust the innkeeper was born about 1806, going by the 1841 census.",
+   "proof": "A record giving John Rust’s birthplace or his father.",
+   "people": [
+    {
+     "id": "228",
+     "name": "James Rust",
+     "dates": "Named in 1820",
+     "would": "Father of John Rust",
+     "life": [
+      {
+       "when": "1820",
+       "what": "Four children baptised at Buxton.",
+       "src": [
+        454
+       ]
+      }
+     ]
+    },
+    {
+     "id": "229",
+     "name": "Lydia Rust",
+     "dates": "Named in 1820",
+     "would": "Mother of John Rust",
+     "life": [
+      {
+       "when": "1820",
+       "what": "Four children baptised at Buxton.",
+       "src": [
+        454
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Robert and Margaret Cockerill",
+   "why": "They had a son Robert baptised at Saxlingham in 1709. He would have been 37 when Robert Cockerill married Sarah Wasp. Other Cockerill families lived nearby.",
+   "proof": "A will or court entry naming Robert’s parents.",
+   "people": [
+    {
+     "id": "904",
+     "name": "Robert Cockerill",
+     "dates": "Named in 1709",
+     "would": "Father of Robert Cockerill",
+     "life": [
+      {
+       "when": "1709",
+       "what": "Son Robert baptised at Saxlingham.",
+       "src": [
+        455
+       ]
+      }
+     ]
+    },
+    {
+     "id": "905",
+     "name": "Margaret Cockerill",
+     "dates": "Named in 1709",
+     "would": "Mother of Robert Cockerill",
+     "life": [
+      {
+       "when": "1709",
+       "what": "Son Robert baptised at Saxlingham.",
+       "src": [
+        455
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "pages": {
@@ -13301,6 +14748,1487 @@
   "384": "Manor court at Saxlingham, 29 March 1799. The will of Sarah Watson, widow, made on 6 October 1794 and proved on 10 March 1798, names her sons Roger Cockerill of Saxlingham, farmer, and William Cockerill of Hempnall, innholder.",
   "385": "Manor court at Saxlingham, March 1816. William Cockerill of Hempnall, innkeeper, sells William Page of Saxlingham, farmer, a dwelling house with a weaving shop for £105. A note in the margin says Isaac Page was admitted in June 1863.",
   "386": "Aylsham Union, 8 February 1848. The clerk is to write to William Rudd of Hackford, hairdresser, to show cause why he should not repay the relief granted to Alfred Rudd, his son, in Buxton Workhouse.",
-  "387": "St Faith’s Union, meeting of 22 April 1840. Edward Vout, aged 57, and his wife, belonging to Booton, to be relieved for one week on account of sickness."
- }
+  "387": "St Faith’s Union, meeting of 22 April 1840. Edward Vout, aged 57, and his wife, belonging to Booton, to be relieved for one week on account of sickness.",
+  "390": "Manor court at Framingham Pigot, 1 May 1810. Joseph Rudd of Surlingham, farmer, brings an extract from John Gray’s will of 25 March 1802, which leaves property at Surlingham to him as John’s nephew, one of the sons of Joseph Rudd and of Elizabeth, John’s sister. John Gent, son of Sarah Gent, formerly Gray, and Robert Gray Rudd of Bramerton, eldest son of the late Robert Rudd, give up their claims. The court names Sarah Gent and Elizabeth Rudd as John Gray’s sisters.",
+  "391": "Marriage licence bond, 21 February 1749 in the old calendar. Joseph Rudd of East Carleton, yeoman and widower, intends to marry Elizabeth Gray of Surlingham, single woman, aged 25 or over. John Rudd of the same place, yeoman, is bound with him. Both men signed.",
+  "392": "Bramerton burials, 1835. Joseph Rudd, widower, of Arminghall, was buried on 26 May, having died on 21 May, aged 82.",
+  "393": "Surlingham baptisms, 1790. Joseph, son of Joseph Rudd and Elizabeth his wife, late Elizabeth Rogers, spinster, was born on 23 May and baptised on 30 May.",
+  "401": "Hackford burials, No. 308. James Rudd, of Hackford, was buried on 18 February, aged 87. The entry gives no year, but it falls between entries of January and October 1841. It does not give his trade.",
+  "405": "Kirby Bedon, copy of the register from Easter 1783 to Easter 1784. Elizabeth, daughter of Benjamin Warnes and Hannah his wife, late Hannah Walsingham, spinster, was born on 29 December 1783 and baptised in January 1784.",
+  "412": "Saxlingham, No. 34. John Watson, widower, and Sarah Cockeril, widow, both of the parish, were married by banns in August 1766. The day looks like the 15th. He signed and she made a mark. John Wasp, one of the witnesses, also made a mark.",
+  "413": "Saxlingham baptisms. Sarah, daughter of John Waspe and Mary his wife, was baptised on 29 March 1725. The entry was written twice and one copy is struck through.",
+  "419": "St James with Pockthorpe, Norwich, No. 133. Banns between John Rust, bachelor, and Ann Stibbans, spinster, both of the parish, were read on 28 October and 4 and 11 November 1827.",
+  "428": "St Anne, Soho, burial fees. Christopher Schild, brought from Newington, aged 81, was buried on 28 February 1847."
+ },
+ "kids": [
+  {
+   "of": [
+    "464",
+    "465"
+   ],
+   "list": [
+    [
+     "Robert",
+     "baptised about 1751",
+     [
+      395
+     ]
+    ],
+    [
+     "Joseph",
+     "born about 1753",
+     [
+      390
+     ],
+     "232"
+    ],
+    [
+     "Mary",
+     "baptised 1756",
+     [
+      395
+     ]
+    ],
+    [
+     "John",
+     "baptised 1758",
+     [
+      395
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "930",
+    "931"
+   ],
+   "list": [
+    [
+     "John",
+     "baptised 4 September 1720",
+     [
+      398
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 8 March 1724",
+     [
+      397
+     ],
+     "465"
+    ],
+    [
+     "Sarah",
+     "baptised 10 April 1729",
+     [
+      398
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "232",
+    "233"
+   ],
+   "list": [
+    [
+     "Thomas Rogers",
+     "baptised 24 April 1780",
+     [
+      86
+     ],
+     "116"
+    ],
+    [
+     "Mary Elizabeth",
+     "baptised 1781",
+     [
+      394
+     ]
+    ],
+    [
+     "Rebecca",
+     "baptised 1784",
+     [
+      394
+     ]
+    ],
+    [
+     "Alice",
+     "baptised 1785",
+     [
+      394
+     ]
+    ],
+    [
+     "Alice",
+     "baptised 1787",
+     [
+      394
+     ]
+    ],
+    [
+     "Joseph",
+     "baptised 30 May 1790",
+     [
+      393
+     ]
+    ],
+    [
+     "William",
+     "baptised 1793",
+     [
+      394
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "116",
+    "117"
+   ],
+   "list": [
+    [
+     "Henry",
+     "baptised 1805",
+     [
+      182
+     ]
+    ],
+    [
+     "Joseph",
+     "baptised 1807",
+     [
+      182
+     ]
+    ],
+    [
+     "William",
+     "baptised 1809",
+     [
+      182
+     ]
+    ],
+    [
+     "Thomas",
+     "baptised 1811",
+     [
+      182
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 1813",
+     [
+      182
+     ]
+    ],
+    [
+     "Rebecca",
+     "baptised 1815",
+     [
+      182
+     ]
+    ],
+    [
+     "John",
+     "baptised 1816",
+     [
+      182
+     ]
+    ],
+    [
+     "Mary Anne",
+     "baptised 1819",
+     [
+      182
+     ]
+    ],
+    [
+     "Barbara",
+     "baptised 1821",
+     [
+      182
+     ]
+    ],
+    [
+     "Edward",
+     "baptised November 1825",
+     [
+      85
+     ],
+     "58"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "58",
+    "59"
+   ],
+   "list": [
+    [
+     "George",
+     "baptised between 1849 and 1869",
+     [
+      179
+     ]
+    ],
+    [
+     "George",
+     "baptised between 1849 and 1869",
+     [
+      179
+     ]
+    ],
+    [
+     "Mary Ann",
+     "baptised between 1849 and 1869",
+     [
+      179
+     ]
+    ],
+    [
+     "Barbara",
+     "baptised between 1849 and 1869",
+     [
+      179
+     ]
+    ],
+    [
+     "Amelia",
+     "baptised 4 November 1860",
+     [
+      67
+     ],
+     "29"
+    ],
+    [
+     "Henry",
+     "baptised between 1849 and 1869",
+     [
+      179
+     ]
+    ],
+    [
+     "Rosetta",
+     "baptised between 1849 and 1869",
+     [
+      179
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "496",
+    "497"
+   ],
+   "list": [
+    [
+     "Mary",
+     "baptised 1790",
+     [
+      403
+     ]
+    ],
+    [
+     "Maria",
+     "baptised 1793",
+     [
+      403
+     ]
+    ],
+    [
+     "William",
+     "baptised 1 December 1802",
+     [
+      166
+     ],
+     "248"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "248",
+    "249"
+   ],
+   "list": [
+    [
+     "James",
+     "baptised 1828",
+     [
+      93
+     ]
+    ],
+    [
+     "Alfred",
+     "baptised 18 July 1830",
+     [
+      93
+     ],
+     "124"
+    ],
+    [
+     "William Chapman",
+     "baptised 1832",
+     [
+      93
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "234",
+    "235"
+   ],
+   "list": [
+    [
+     "Ann",
+     "baptised 10 March 1782",
+     [
+      404
+     ],
+     "117"
+    ],
+    [
+     "Elizabeth",
+     "baptised January 1784",
+     [
+      405
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "974",
+    "975"
+   ],
+   "list": [
+    [
+     "John",
+     "baptised 1751",
+     [
+      407
+     ]
+    ],
+    [
+     "Ann",
+     "baptised 1753",
+     [
+      407
+     ]
+    ],
+    [
+     "John",
+     "baptised 1755",
+     [
+      407
+     ]
+    ],
+    [
+     "William",
+     "baptised 1758",
+     [
+      407
+     ]
+    ],
+    [
+     "Mary",
+     "baptised 3 January 1760",
+     [
+      406
+     ],
+     "487"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "486",
+    "487"
+   ],
+   "list": [
+    [
+     "William",
+     "baptised 1783",
+     [
+      408
+     ]
+    ],
+    [
+     "Hannah",
+     "baptised 1786",
+     [
+      408
+     ]
+    ],
+    [
+     "Mary",
+     "baptised 1789",
+     [
+      408
+     ]
+    ],
+    [
+     "Mary",
+     "baptised 1 September 1791",
+     [
+      347
+     ],
+     "243"
+    ],
+    [
+     "James",
+     "baptised 1794",
+     [
+      408
+     ]
+    ],
+    [
+     "Edward",
+     "baptised 1796",
+     [
+      408
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "506",
+    "507"
+   ],
+   "list": [
+    [
+     "Henry",
+     "baptised 13 April 1803",
+     [
+      344
+     ]
+    ],
+    [
+     "Mary",
+     "baptised 3 February 1805",
+     [
+      297
+     ],
+     "253"
+    ],
+    [
+     "John",
+     "baptised 1807",
+     [
+      410
+     ]
+    ],
+    [
+     "Henry",
+     "baptised 1808",
+     [
+      410
+     ]
+    ],
+    [
+     "Anne",
+     "baptised 1809",
+     [
+      410
+     ]
+    ],
+    [
+     "Susan",
+     "baptised 1811",
+     [
+      410
+     ]
+    ],
+    [
+     "Martha",
+     "baptised 1815",
+     [
+      410
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "906",
+    "907"
+   ],
+   "list": [
+    [
+     "Samuel",
+     "baptised 2 December 1722",
+     [
+      414
+     ]
+    ],
+    [
+     "Sarah",
+     "baptised 29 March 1725",
+     [
+      413
+     ],
+     "453"
+    ],
+    [
+     "John",
+     "baptised 2 October 1727",
+     [
+      414
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "452",
+    "453"
+   ],
+   "list": [
+    [
+     "Robert",
+     "baptised 10 August 1747",
+     [
+      415
+     ]
+    ],
+    [
+     "Roger",
+     "baptised 6 November 1748",
+     [
+      415,
+      384
+     ]
+    ],
+    [
+     "William",
+     "baptised 26 December 1751",
+     [
+      335
+     ],
+     "226"
+    ],
+    [
+     "John",
+     "baptised 31 December 1753",
+     [
+      415
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "226",
+    "227"
+   ],
+   "list": [
+    [
+     "Philemon Halfnight",
+     "baptised 21 September 1777",
+     [
+      416
+     ]
+    ],
+    [
+     "John",
+     "baptised 1782",
+     [
+      416
+     ]
+    ],
+    [
+     "Sarah",
+     "baptised 1783",
+     [
+      416
+     ]
+    ],
+    [
+     "Mary",
+     "baptised 29 January 1788",
+     [
+      266
+     ],
+     "113"
+    ],
+    [
+     "Elizabeth",
+     "baptised 1790",
+     [
+      416
+     ]
+    ],
+    [
+     "Ann",
+     "baptised 1792",
+     [
+      416
+     ]
+    ],
+    [
+     "William",
+     "baptised 1793",
+     [
+      416
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "224",
+    "225"
+   ],
+   "list": [
+    [
+     "William",
+     "baptised 29 May 1777",
+     [
+      69
+     ],
+     "112"
+    ],
+    [
+     "Fanny, or Frances",
+     "baptised 14 January 1779",
+     [
+      417,
+      379
+     ]
+    ],
+    [
+     "Samuel",
+     "baptised 25 March 1783",
+     [
+      417
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 26 July 1791",
+     [
+      417
+     ]
+    ],
+    [
+     "John",
+     "baptised 21 September 1794",
+     [
+      417
+     ]
+    ],
+    [
+     "Samuel",
+     "baptised 1 January 1797",
+     [
+      417
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "112",
+    "113"
+   ],
+   "list": [
+    [
+     "Eliza",
+     "baptised 1820",
+     [
+      418,
+      380
+     ]
+    ],
+    [
+     "Isaac",
+     "baptised 22 January 1826",
+     [
+      377
+     ],
+     "56"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "56",
+    "57"
+   ],
+   "list": [
+    [
+     "Marianne",
+     "baptised between 1849 and 1856",
+     [
+      184
+     ]
+    ],
+    [
+     "Emma",
+     "baptised between 1849 and 1856",
+     [
+      184
+     ]
+    ],
+    [
+     "Georgiana",
+     "baptised between 1849 and 1856",
+     [
+      184
+     ]
+    ],
+    [
+     "Eliza Caroline",
+     "baptised between 1849 and 1856",
+     [
+      184
+     ]
+    ],
+    [
+     "Sarah Alice",
+     "baptised between 1849 and 1856",
+     [
+      184
+     ]
+    ],
+    [
+     "Isaac",
+     "named in his parents’ house and at his baptism",
+     [
+      79
+     ],
+     "28"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "120",
+    "121"
+   ],
+   "list": [
+    [
+     "Mary Anne",
+     "baptised 26 February 1832",
+     [
+      74
+     ],
+     "125"
+    ],
+    [
+     "John Hudson",
+     "baptised 1833",
+     [
+      74
+     ]
+    ],
+    [
+     "Robert",
+     "baptised 24 January 1836",
+     [
+      74
+     ],
+     "60"
+    ],
+    [
+     "Sarah Ann",
+     "baptised 1838",
+     [
+      74
+     ]
+    ],
+    [
+     "Henry",
+     "baptised 1840",
+     [
+      74
+     ]
+    ],
+    [
+     "Harriet",
+     "baptised 1843",
+     [
+      74
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "240",
+    "241"
+   ],
+   "list": [
+    [
+     "Sarah",
+     "baptised 7 September 1801",
+     [
+      447
+     ]
+    ],
+    [
+     "Henry",
+     "baptised 28 September 1806",
+     [
+      300
+     ],
+     "120"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "242",
+    "243"
+   ],
+   "list": [
+    [
+     "John",
+     "baptised 8 April 1810",
+     [
+      446
+     ]
+    ],
+    [
+     "Anne Dewing",
+     "baptised 10 May 1812",
+     [
+      351
+     ],
+     "121"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "252",
+    "253"
+   ],
+   "list": [
+    [
+     "Ann Mary",
+     "baptised 12 December 1824",
+     [
+      445
+     ]
+    ],
+    [
+     "Benjamin",
+     "baptised 15 December 1826",
+     [
+      97
+     ],
+     "126"
+    ],
+    [
+     "George",
+     "baptised 24 February 1829",
+     [
+      445
+     ]
+    ],
+    [
+     "Frederick",
+     "baptised 15 June 1831",
+     [
+      445
+     ]
+    ],
+    [
+     "Frederick",
+     "baptised 15 December 1833",
+     [
+      445
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "126",
+    "127"
+   ],
+   "list": [
+    [
+     "Ann Elizabeth",
+     "baptised between 1850 and 1863",
+     [
+      176
+     ]
+    ],
+    [
+     "Sarah",
+     "baptised between 1850 and 1863",
+     [
+      176
+     ]
+    ],
+    [
+     "Jane",
+     "baptised between 1850 and 1863",
+     [
+      176
+     ]
+    ],
+    [
+     "Mary",
+     "baptised between 1850 and 1863",
+     [
+      176
+     ]
+    ],
+    [
+     "Edward",
+     "baptised between 1850 and 1863",
+     [
+      176
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "1020",
+    "1021"
+   ],
+   "list": [
+    [
+     "Elizabeth",
+     "baptised 27 February 1780",
+     [
+      448
+     ]
+    ],
+    [
+     "Edward",
+     "baptised 25 May 1783",
+     [
+      341
+     ],
+     "510"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "134",
+    "135"
+   ],
+   "list": [
+    [
+     "William",
+     "baptised 13 October 1819",
+     [
+      441
+     ]
+    ],
+    [
+     "Mary Ann",
+     "baptised 6 January 1826",
+     [
+      246
+     ],
+     "67"
+    ],
+    [
+     "Eliza",
+     "baptised 6 January 1826",
+     [
+      246
+     ]
+    ],
+    [
+     "Samuel",
+     "baptised 6 January 1826",
+     [
+      246
+     ]
+    ],
+    [
+     "Arthur",
+     "baptised 7 February 1828",
+     [
+      441
+     ]
+    ],
+    [
+     "George",
+     "born 20 March 1829",
+     [
+      441
+     ]
+    ],
+    [
+     "Emma",
+     "born 4 November 1831",
+     [
+      441
+     ]
+    ],
+    [
+     "Jeremiah",
+     "born 28 February 1833",
+     [
+      441
+     ]
+    ],
+    [
+     "Susan",
+     "baptised 5 June 1835",
+     [
+      441
+     ]
+    ],
+    [
+     "Harriet",
+     "baptised 19 March 1837",
+     [
+      441
+     ]
+    ],
+    [
+     "Jeremiah",
+     "baptised 5 August 1841",
+     [
+      441
+     ]
+    ],
+    [
+     "Sophia",
+     "baptised 17 August 1845",
+     [
+      441
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "138",
+    "139"
+   ],
+   "list": [
+    [
+     "Lydia",
+     "baptised 2 May 1813",
+     [
+      442
+     ]
+    ],
+    [
+     "John",
+     "baptised 19 March 1815",
+     [
+      273
+     ]
+    ],
+    [
+     "Hannah",
+     "baptised 28 April 1816",
+     [
+      442
+     ]
+    ],
+    [
+     "Eliza",
+     "baptised 13 May 1819",
+     [
+      256
+     ],
+     "69"
+    ],
+    [
+     "Mary Anne",
+     "baptised 25 August 1827",
+     [
+      442
+     ]
+    ],
+    [
+     "Phoebe",
+     "baptised 25 August 1827",
+     [
+      442
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 25 August 1827",
+     [
+      442
+     ]
+    ],
+    [
+     "Emma",
+     "baptised 28 April 1833",
+     [
+      273
+     ]
+    ],
+    [
+     "Jane",
+     "baptised 28 April 1833",
+     [
+      442
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "68",
+    "69"
+   ],
+   "list": [
+    [
+     "Emmanuel",
+     "baptised 27 March 1842",
+     [
+      253
+     ],
+     "34"
+    ],
+    [
+     "George",
+     "baptised 26 February 1845",
+     [
+      443
+     ]
+    ],
+    [
+     "William",
+     "baptised 2 November 1851",
+     [
+      443
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "70",
+    "71"
+   ],
+   "list": [
+    [
+     "George",
+     "baptised 9 November 1838",
+     [
+      444
+     ]
+    ],
+    [
+     "Eliza",
+     "baptised 5 January 1843",
+     [
+      444
+     ]
+    ],
+    [
+     "Sarah",
+     "baptised 5 January 1843",
+     [
+      258
+     ],
+     "35"
+    ],
+    [
+     "William",
+     "baptised 5 January 1843",
+     [
+      444
+     ]
+    ],
+    [
+     "Edgar",
+     "baptised 21 June 1844",
+     [
+      444
+     ]
+    ],
+    [
+     "Caroline",
+     "baptised 20 June 1846",
+     [
+      444
+     ]
+    ],
+    [
+     "Emma",
+     "baptised 19 April 1847",
+     [
+      444
+     ]
+    ],
+    [
+     "Juliana",
+     "baptised 9 September 1850",
+     [
+      444
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "156",
+    "157"
+   ],
+   "list": [
+    [
+     "Bridget",
+     "baptised 14 March 1781",
+     [
+      440
+     ]
+    ],
+    [
+     "Charlotte",
+     "baptised 29 September 1782",
+     [
+      440
+     ]
+    ],
+    [
+     "Warner",
+     "baptised 5 June 1785",
+     [
+      440
+     ]
+    ],
+    [
+     "Hannah",
+     "baptised 19 March 1787",
+     [
+      440
+     ]
+    ],
+    [
+     "Sophia",
+     "baptised 24 February 1788",
+     [
+      440
+     ]
+    ],
+    [
+     "Warner",
+     "baptised 24 January 1790",
+     [
+      440
+     ]
+    ],
+    [
+     "William",
+     "baptised 1 July 1791",
+     [
+      327
+     ],
+     "78"
+    ],
+    [
+     "John",
+     "baptised 7 January 1793",
+     [
+      440
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "36",
+    "37"
+   ],
+   "list": [
+    [
+     "George",
+     "17 in 1881",
+     [
+      437
+     ]
+    ],
+    [
+     "James",
+     "13 in 1881",
+     [
+      437
+     ]
+    ],
+    [
+     "Charles",
+     "10 in 1881",
+     [
+      437
+     ],
+     "18"
+    ],
+    [
+     "Sarah Ann",
+     "8 in 1881",
+     [
+      437
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "108",
+    "109"
+   ],
+   "list": [
+    [
+     "Mary Ann",
+     "birth registered in 1851",
+     [
+      425
+     ]
+    ],
+    [
+     "William",
+     "birth registered in 1853",
+     [
+      422
+     ],
+     "54"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "106",
+    "107"
+   ],
+   "list": [
+    [
+     "John",
+     "baptised 24 August 1828",
+     [
+      431
+     ]
+    ],
+    [
+     "Daniel",
+     "baptised 26 September 1830",
+     [
+      431
+     ]
+    ],
+    [
+     "Sophia",
+     "eight in 1841",
+     [
+      290
+     ],
+     "53"
+    ],
+    [
+     "Sarah",
+     "birth registered in 1838",
+     [
+      432
+     ]
+    ],
+    [
+     "A boy, not named",
+     "birth registered in 1839",
+     [
+      432
+     ]
+    ],
+    [
+     "Ann",
+     "birth registered in 1841",
+     [
+      432
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "442",
+    "443"
+   ],
+   "list": [
+    [
+     "Mary",
+     "baptised 1 March 1801",
+     [
+      315
+     ],
+     "221"
+    ],
+    [
+     "John",
+     "baptised 1802",
+     [
+      429
+     ]
+    ],
+    [
+     "Thomas William",
+     "baptised December 1803",
+     [
+      429
+     ]
+    ],
+    [
+     "Susannah",
+     "baptised 25 September 1808",
+     [
+      429
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "124",
+    "125"
+   ],
+   "list": [
+    [
+     "Mary Ann",
+     "baptised in 1857 or 1859",
+     [
+      163
+     ]
+    ],
+    [
+     "William",
+     "baptised in 1857 or 1859",
+     [
+      163
+     ]
+    ],
+    [
+     "Alfred",
+     "baptised in 1857 or 1859",
+     [
+      163
+     ]
+    ],
+    [
+     "Walter",
+     "baptised in 1857 or 1859",
+     [
+      163
+     ],
+     "62"
+    ]
+   ]
+  }
+ ]
 }

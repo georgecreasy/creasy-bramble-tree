@@ -1,8 +1,9 @@
 # Creasy & Bramble · Family archive
 
 An interactive family history for the Creasy, Howard, Bramble, Page and Chapman
-lines of Norfolk and East Anglia. Ten generations and 118 people. Every sentence in a
-profile cites a record. Another 48 unproven names are kept apart, on the Leads tab.
+lines of Norfolk and East Anglia. Ten generations and 132 people. Every sentence in a
+profile cites a record. Another 52 unproven names are kept apart, on the Leads tab.
+The “Show possible ancestors” switch draws them, dashed, on the Fan and Tree. It is off by default.
 
 **Live site:** see the repository's Pages URL.
 
@@ -52,6 +53,8 @@ python3 -m http.server 8731
 - `pages` — reference number to a short summary of what an original page says. Link to page images, never copy them:
   FamilySearch’s terms forbid posting them elsewhere.
 - `leads` — groups of people who are not proven, with why, what would settle it, and the records found.
+- `kids` — brothers, sisters and children named in records but not on our own line. One entry per couple:
+  `{of: [parent ids], list: [[name, when, [refs], id if in the tree]]}`. Shown on the profiles of the parents and the child.
 - `places` — map places. An event appears under a place when its place text contains one of the `match` words.
 
 Each person can also carry a profile:
