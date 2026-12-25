@@ -8461,7 +8461,7 @@
   "510": {
    "id": "510",
    "name": "Edward Vout",
-   "dates": "1783 – after 1851",
+   "dates": "1783 – after 1861",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -8470,7 +8470,8 @@
     "387",
     "295",
     "511",
-    "512"
+    "512",
+    "586"
    ],
    "partner": "511",
    "parents": [
@@ -8497,7 +8498,7 @@
     "Work": "Agricultural labourer"
    },
    "story": [
-    "Edward was baptised at Salle on 25 May 1783, the son of William and Mary Vout. [341] He married Barbara Fuller there on 21 February 1805. [511] In April 1840 he and his wife, of Booton, were given a week’s poor relief because of sickness. [387] In 1851 he was 67, at Booton with Barbara and their daughter Elizabeth. [294]",
+    "Edward was baptised at Salle on 25 May 1783, the son of William and Mary Vout. [341] He married Barbara Fuller there on 21 February 1805. [511] In April 1840 he and his wife, of Booton, were given a week’s poor relief because of sickness. [387] In 1851 he was 67, at Booton with Barbara and their daughter Elizabeth. [294] In 1861 he was 78 and still at Booton with Barbara. [586]",
     "He made a mark and Barbara signed her name. [511]"
    ],
    "life": [
@@ -8528,6 +8529,13 @@
      "src": [
       294
      ]
+    },
+    {
+     "when": "1861",
+     "what": "At Booton, both in their late seventies.",
+     "src": [
+      586
+     ]
     }
    ],
    "leads": [
@@ -8550,7 +8558,7 @@
   "511": {
    "id": "511",
    "name": "Barbara Fuller",
-   "dates": "June 1784 – after 1851",
+   "dates": "June 1784 – 1870",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -8558,7 +8566,9 @@
     "342",
     "295",
     "511",
-    "512"
+    "512",
+    "586",
+    "587"
    ],
    "partner": "510",
    "parents": [
@@ -8581,10 +8591,11 @@
    "job": "Unknown.",
    "vitals": {
     "Born": "Baptised 27 June 1784, Sharrington, Norfolk",
-    "Married": "21 February 1805, Salle"
+    "Married": "21 February 1805, Salle",
+    "Died": "1870, St Faiths district, Norfolk"
    },
    "story": [
-    "Barbara was baptised at Sharrington on 27 June 1784, the daughter of Thomas and Elizabeth Fuller. [342] She married Edward Vout at Salle on 21 February 1805. [511] In 1851 she was 66, at Booton. [294]",
+    "Barbara was baptised at Sharrington on 27 June 1784, the daughter of Thomas and Elizabeth Fuller. [342] She married Edward Vout at Salle on 21 February 1805. [511] In 1851 she was 66, at Booton. [294] In 1861 she was 77 and still there with Edward. [586] Her death at 86 was registered in 1870. [587]",
     "She signed her name and Edward made a mark. [511]"
    ],
    "life": [
@@ -8614,6 +8625,20 @@
      "what": "At Booton, aged 66.",
      "src": [
       294
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "At Booton, both in their late seventies.",
+     "src": [
+      586
+     ]
+    },
+    {
+     "when": "1870",
+     "what": "Died aged 86.",
+     "src": [
+      587
      ]
     }
    ],
@@ -9960,7 +9985,7 @@
   "464": {
    "id": "464",
    "name": "Joseph Rudd",
-   "dates": "m. 1750 · East Carleton",
+   "dates": "c. 1725 – 7 June 1806 · East Carleton",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -9969,7 +9994,8 @@
     "395",
     "474",
     "475",
-    "476"
+    "476",
+    "588"
    ],
    "partner": "465",
    "parents": [],
@@ -9984,14 +10010,17 @@
    },
    "job": "Yeoman of East Carleton, 1750.",
    "vitals": {
+    "Born": "About 1725",
     "Married": "Elizabeth Gray, licence bond 21 February 1750",
     "Work": "Yeoman",
-    "Home": "East Carleton, Norfolk"
+    "Home": "East Carleton, Norfolk",
+    "Died": "7 June 1806, aged 81",
+    "Buried": "East Carleton, Norfolk"
    },
    "story": [
     "Joseph Rudd of East Carleton, a yeoman and a widower, gave a bond on 21 February 1750 for a licence to marry Elizabeth Gray of Surlingham. [391] Robert, Mary and John were baptised at East Carleton between 1751 and 1758, the children of Joseph and Elizabeth Rudd. [395]",
     "He sat on the manor court’s jury at East Carleton with John Rudd between 1750 and 1766. [476] In June 1757 he signed the bond for Sarah Gray of Surlingham to marry Thomas Gent. [474] In September 1765 the lord of the manor of East Carleton appointed a Joseph Rudd as gamekeeper. [475]",
-    "In 1802 his brother-in-law John Gray made a will that calls Joseph Rudd the younger one of the sons of Joseph and Elizabeth. [390]"
+    "In 1802 his brother-in-law John Gray made a will that calls Joseph Rudd the younger one of the sons of Joseph and Elizabeth. [390] He died on 7 June 1806, aged 81, and his gravestone stood at East Carleton. [588]"
    ],
    "life": [
     {
@@ -10028,18 +10057,24 @@
      "src": [
       390
      ]
+    },
+    {
+     "when": "1806",
+     "what": "Died on 7 June, aged 81.",
+     "src": [
+      588
+     ]
     }
    ],
    "leads": [
     "The marriage entry has not been found, only the bond.",
-    "An index of gravestones has a Joseph Rudd, born 22 May 1720, who died on 7 June 1806. He may be this Joseph.",
     "John Rudd of East Carleton, yeoman, signed the bond with him. Nothing says how they were related."
    ]
   },
   "465": {
    "id": "465",
    "name": "Elizabeth Gray",
-   "dates": "Mar 1724 – June 1805",
+   "dates": "Mar 1724 – 15 June 1805",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -10047,7 +10082,8 @@
     "391",
     "396",
     "397",
-    "398"
+    "398",
+    "588"
    ],
    "partner": "464",
    "parents": [
@@ -10071,11 +10107,12 @@
    "vitals": {
     "Baptised": "8 March 1724, Surlingham, Norfolk",
     "Married": "Joseph Rudd, licence bond 21 February 1750",
+    "Died": "15 June 1805",
     "Buried": "19 June 1805, East Carleton"
    },
    "story": [
     "Elizabeth was baptised at Surlingham on 8 March 1724, the daughter of Robert and Barbara Gray. [397] Her licence bond with Joseph Rudd, a widower, is dated 21 February 1750. [391]",
-    "Her brother John Gray left property at Surlingham to her son Joseph by his will of 1802. [390] She was buried at East Carleton on 19 June 1805, aged 81, and the entry calls her late Gray. [396]"
+    "Her brother John Gray left property at Surlingham to her son Joseph by his will of 1802. [390] She died on 15 June 1805, and her gravestone called her the second daughter of Robert Gray. [588] She was buried at East Carleton on 19 June, aged 81, and the entry calls her late Gray. [396]"
    ],
    "life": [
     {
@@ -10098,9 +10135,18 @@
      "src": [
       396
      ]
+    },
+    {
+     "when": "1805",
+     "what": "Died on 15 June.",
+     "src": [
+      588
+     ]
     }
    ],
-   "leads": [],
+   "leads": [
+    "The gravestone gives her age as 79. The burial register says 81, which fits her baptism."
+   ],
    "proof": [
     {
      "who": [
@@ -10110,9 +10156,10 @@
      "src": [
       397,
       398,
-      390
+      390,
+      588
      ],
-     "says": "Her baptism names both. The manor court of 1810 names John, Sarah and Elizabeth as brother and sisters, and all three were baptised to this couple."
+     "says": "Her baptism names both. The manor court of 1810 names John, Sarah and Elizabeth as brother and sisters, and all three were baptised to this couple. Her gravestone also names her father."
     }
    ]
   },
@@ -10129,7 +10176,9 @@
     "400",
     "456",
     "465",
-    "466"
+    "466",
+    "590",
+    "589"
    ],
    "partner": "931",
    "parents": [],
@@ -10152,7 +10201,7 @@
    "story": [
     "A Robert Gray married Barbara Heath in Norwich on 8 April 1710. [399] Children of Robert and Barbara Gray were baptised at Surlingham between 1711 and 1729. [397, 398]",
     "William Heath’s will of 1747 names John Gray, the son of Robert and Barbary Gray of Surlingham. [400]",
-    "In June 1738 a Robert Gray sat on the jury of the manor court at Framingham Pigot. [466] Edward Heath’s will calls him Robert Gray of Surlingham, gentleman. [456] He was buried at Surlingham on 1 November 1756. [465]"
+    "In June 1738 a Robert Gray sat on the jury of the manor court at Framingham Pigot. [466] Edward Heath’s will calls him Robert Gray of Surlingham, gentleman. [456] He was buried at Surlingham on 1 November 1756. [465] In September 1757 his son John took up land at Surlingham under Robert’s will. [589]"
    ],
    "life": [
     {
@@ -10196,10 +10245,17 @@
      "src": [
       465
      ]
+    },
+    {
+     "when": "1757",
+     "what": "His son John took up land under his will.",
+     "src": [
+      589
+     ]
     }
    ],
    "leads": [
-    "A Robert Grey married Anne Newman at Surlingham in January, probably 1704. He may be this Robert."
+    "A Robert Grey married Anne Newman at Surlingham in January, probably 1704. A Robert Gray’s wife Anne was buried there on 23 August 1709. He may be this Robert, marrying again in 1710."
    ]
   },
   "931": {
@@ -11761,29 +11817,44 @@
   "3520": {
    "id": "3520",
    "name": "Johann Conrad Schild",
-   "dates": "Named 1700 to 1731 · Frankfurt",
+   "dates": "m. 1696 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
     "535",
-    "545"
+    "545",
+    "536",
+    "585"
    ],
-   "partner": null,
-   "parents": [],
+   "partner": "3521",
+   "parents": [
+    "7040"
+   ],
    "gen": 12,
    "links": {
+    "Parent links": [
+     "7040"
+    ],
     "Child links": [
      "1760"
     ]
    },
    "job": "Unknown.",
    "vitals": {
+    "Married": "20 April 1696, Frankfurt",
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Five children of Johann Conrad and Maria Margaretha Schild were baptised in Frankfurt am Main between 1700 and 1713. [545] Johann Conrad is named as the groom’s father in the entry for Johann Martin Schild’s marriage there on 31 January 1731. [535]"
+    "Johann Conrad Schild, the son of Johann Conrad, married Maria Margaretha Stupplin in Frankfurt am Main on 20 April 1696. [585] Five children of Johann Conrad and Maria Margaretha Schild were baptised in Frankfurt am Main between 1700 and 1713. [545] Johann Conrad is named as the groom’s father in the entry for Johann Martin Schild’s marriage there on 31 January 1731. [535]"
    ],
    "life": [
+    {
+     "when": "1696",
+     "what": "Married Maria Margaretha Stupplin.",
+     "src": [
+      585
+     ]
+    },
     {
      "when": "1713",
      "what": "Son Johann Conrad baptised.",
@@ -11801,6 +11872,18 @@
    ],
    "leads": [
     "A Johann Conrad Schild was buried in Frankfurt on 30 November 1747. He may be this man or a son."
+   ],
+   "proof": [
+    {
+     "who": [
+      "7040"
+     ],
+     "src": [
+      585,
+      536
+     ],
+     "says": "The marriage entry names his father. The couple’s forenames match the later baptisms, and the first child was baptised two years after."
+    }
    ]
   },
   "3522": {
@@ -11883,18 +11966,27 @@
   },
   "3521": {
    "id": "3521",
-   "name": "Maria Margaretha Schild",
-   "dates": "Named 1698 to 1713 · Frankfurt",
+   "name": "Maria Margaretha Stupplin",
+   "dates": "Feb 1675 – after 1713 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
     "536",
-    "545"
+    "545",
+    "585",
+    "591",
+    "592"
    ],
    "partner": "3520",
-   "parents": [],
+   "parents": [
+    "7042",
+    "7043"
+   ],
    "gen": 12,
    "links": {
+    "Parent links": [
+     "7042"
+    ],
     "Partner link": [
      "3520"
     ],
@@ -11904,12 +11996,28 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Baptised": "14 February 1675, Frankfurt",
+    "Married": "20 April 1696, Frankfurt",
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Maria Margaretha and her husband had Johann Martin baptised in Frankfurt am Main on 7 April 1698. [536] Five more children of Johann Conrad and Maria Margaretha Schild were baptised there between 1700 and 1713. [545]"
+    "Maria Margaretha was baptised in Frankfurt am Main on 14 February 1675, the daughter of Johann Martin and Susanna Stupplin. [591] She married Johann Conrad Schild there on 20 April 1696. [585] They had Johann Martin baptised there on 7 April 1698. [536] Five more children of Johann Conrad and Maria Margaretha Schild were baptised there between 1700 and 1713. [545]"
    ],
    "life": [
+    {
+     "when": "1675",
+     "what": "Baptised in Frankfurt.",
+     "src": [
+      591
+     ]
+    },
+    {
+     "when": "1696",
+     "what": "Married Johann Conrad Schild.",
+     "src": [
+      585
+     ]
+    },
     {
      "when": "1698",
      "what": "Son Johann Martin baptised.",
@@ -11926,8 +12034,30 @@
     }
    ],
    "leads": [
-    "A Conrad Schild married in Frankfurt on 20 April 1696. The index does not give the bride, so her maiden name is not known.",
+    "The spelling of her family name comes from an index. The register page has not been read.",
     "Johann Martin’s baptism calls his father Johannes. The later baptisms call the husband Johann Conrad."
+   ],
+   "proof": [
+    {
+     "who": [
+      "7042"
+     ],
+     "src": [
+      585,
+      591
+     ],
+     "says": "The marriage entry and the baptism both name her father."
+    },
+    {
+     "who": [
+      "7043"
+     ],
+     "src": [
+      591,
+      592
+     ],
+     "says": "The baptism names her mother as Susanna, and Johann Martin had married Susanna Haussner three years before."
+    }
    ]
   },
   "3523": {
@@ -12947,6 +13077,524 @@
     }
    ],
    "leads": []
+  },
+  "7040": {
+   "id": "7040",
+   "name": "Johann Conrad Schild",
+   "dates": "Named in 1696 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "585"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 13,
+   "links": {
+    "Child links": [
+     "3520"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {},
+   "story": [
+    "Johann Conrad Schild is named as the groom’s father in the entry for his son Johann Conrad’s marriage in Frankfurt am Main on 20 April 1696. [585]"
+   ],
+   "life": [
+    {
+     "when": "1696",
+     "what": "Named as father when Johann Conrad married.",
+     "src": [
+      585
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "7042": {
+   "id": "7042",
+   "name": "Johann Martin Stupplin",
+   "dates": "m. 1672 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "585",
+    "591",
+    "592"
+   ],
+   "partner": "7043",
+   "parents": [
+    "14084"
+   ],
+   "gen": 13,
+   "links": {
+    "Parent links": [
+     "14084"
+    ],
+    "Child links": [
+     "3521"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "January 1672, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Johann Martin Stupplin, the son of Johann Anstatt, married Susanna Haussner in Frankfurt am Main in January 1672. [592] Their daughter Maria Margaretha was baptised there on 14 February 1675. [591] He is named as her father when she married in 1696. [585]"
+   ],
+   "life": [
+    {
+     "when": "1672",
+     "what": "Married Susanna Haussner.",
+     "src": [
+      592
+     ]
+    },
+    {
+     "when": "1675",
+     "what": "Daughter Maria Margaretha baptised.",
+     "src": [
+      591
+     ]
+    },
+    {
+     "when": "1696",
+     "what": "Named as father when Maria Margaretha married.",
+     "src": [
+      585
+     ]
+    }
+   ],
+   "leads": [
+    "The spelling of the name comes from an index. The register page has not been read.",
+    "The two registers date the marriage 14 and 21 January 1672. The index to one reads his father’s name as August.",
+    "A Johann Martin Stupplin was buried in Frankfurt on 24 April 1704. He may be this man."
+   ],
+   "proof": [
+    {
+     "who": [
+      "14084"
+     ],
+     "src": [
+      592
+     ],
+     "says": "The marriage entry names his father."
+    }
+   ]
+  },
+  "7043": {
+   "id": "7043",
+   "name": "Susanna Haussner",
+   "dates": "Aug 1642 – after 1681 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "591",
+    "592",
+    "593",
+    "594",
+    "600"
+   ],
+   "partner": "7042",
+   "parents": [
+    "14086",
+    "14087"
+   ],
+   "gen": 13,
+   "links": {
+    "Parent links": [
+     "14086",
+     "14087"
+    ],
+    "Partner link": [
+     "7042"
+    ],
+    "Child links": [
+     "3521"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "25 August 1642, Frankfurt",
+    "Married": "January 1672, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Susanna was baptised in Frankfurt am Main on 25 August 1642, the daughter of Hartman and Catharina Haussner. [593] She married Johann Martin Stupplin there in January 1672. [592] Their daughter Maria Margaretha was baptised on 14 February 1675. [591] Another daughter, Gertraudt, was baptised on 6 April 1681. [600]"
+   ],
+   "life": [
+    {
+     "when": "1642",
+     "what": "Baptised in Frankfurt.",
+     "src": [
+      593
+     ]
+    },
+    {
+     "when": "1672",
+     "what": "Married Johann Martin Stupplin.",
+     "src": [
+      592
+     ]
+    },
+    {
+     "when": "1675",
+     "what": "Daughter Maria Margaretha baptised.",
+     "src": [
+      591
+     ]
+    }
+   ],
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "14086"
+     ],
+     "src": [
+      592,
+      593
+     ],
+     "says": "The marriage entry and the baptism both name her father."
+    },
+    {
+     "who": [
+      "14087"
+     ],
+     "src": [
+      593,
+      594
+     ],
+     "says": "The baptism names her mother as Catharina, and Hartmann had married Catharina Günckel in 1635."
+    }
+   ]
+  },
+  "14084": {
+   "id": "14084",
+   "name": "Johann Anstatt Stupplin",
+   "dates": "Named in 1672 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "592"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 14,
+   "links": {
+    "Child links": [
+     "7042"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {},
+   "story": [
+    "Johann Anstatt Stupplin is named as the groom’s father in the entry for Johann Martin’s marriage in Frankfurt am Main in January 1672. [592]"
+   ],
+   "life": [
+    {
+     "when": "1672",
+     "what": "Named as father when Johann Martin married.",
+     "src": [
+      592
+     ]
+    }
+   ],
+   "leads": [
+    "An Anstatt Stüplin was buried in Frankfurt on 17 November 1679. He may be this man."
+   ]
+  },
+  "14086": {
+   "id": "14086",
+   "name": "Hartmann Haussner",
+   "dates": "Apr 1612 – after 1644 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "596",
+    "593",
+    "594",
+    "595",
+    "599"
+   ],
+   "partner": "14087",
+   "parents": [
+    "28172",
+    "28173"
+   ],
+   "gen": 14,
+   "links": {
+    "Parent links": [
+     "28172",
+     "28173"
+    ],
+    "Partner link": [
+     "14087"
+    ],
+    "Child links": [
+     "7043"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "9 April 1612, Frankfurt",
+    "Married": "May 1635, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Hartmann was baptised in Frankfurt am Main on 9 April 1612, the son of Paul and Sabina Haussner. [595] He married Catharina Günckel there in May 1635. [594] Their daughter Susanna was baptised on 25 August 1642. [593] Anna Maria followed on 17 November 1644. [599]"
+   ],
+   "life": [
+    {
+     "when": "1612",
+     "what": "Baptised in Frankfurt.",
+     "src": [
+      595
+     ]
+    },
+    {
+     "when": "1635",
+     "what": "Married Catharina Günckel.",
+     "src": [
+      594
+     ]
+    },
+    {
+     "when": "1642",
+     "what": "Daughter Susanna baptised.",
+     "src": [
+      593
+     ]
+    }
+   ],
+   "leads": [
+    "A Hartman Haussner was buried in Frankfurt on 12 May 1648. He may be this man."
+   ],
+   "proof": [
+    {
+     "who": [
+      "28172"
+     ],
+     "src": [
+      594,
+      595
+     ],
+     "says": "The marriage entry and the baptism both name his father."
+    },
+    {
+     "who": [
+      "28173"
+     ],
+     "src": [
+      595
+     ],
+     "says": "The baptism names his mother."
+    }
+   ]
+  },
+  "14087": {
+   "id": "14087",
+   "name": "Catharina Günckel",
+   "dates": "m. 1635 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "593",
+    "594",
+    "599"
+   ],
+   "partner": "14086",
+   "parents": [
+    "28174"
+   ],
+   "gen": 14,
+   "links": {
+    "Parent links": [
+     "28174"
+    ],
+    "Partner link": [
+     "14086"
+    ],
+    "Child links": [
+     "7043"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "May 1635, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Catharina, the daughter of Nicolaus Günckel, married Hartmann Haussner in Frankfurt am Main in May 1635. [594] Their daughter Susanna was baptised there on 25 August 1642. [593] Another daughter, Anna Maria, was baptised on 17 November 1644. [599]"
+   ],
+   "life": [
+    {
+     "when": "1635",
+     "what": "Married Hartmann Haussner.",
+     "src": [
+      594
+     ]
+    },
+    {
+     "when": "1642",
+     "what": "Daughter Susanna baptised.",
+     "src": [
+      593
+     ]
+    }
+   ],
+   "leads": [
+    "One register’s index spells her family name Hünckel."
+   ],
+   "proof": [
+    {
+     "who": [
+      "28174"
+     ],
+     "src": [
+      594
+     ],
+     "says": "The marriage entry names her father."
+    }
+   ]
+  },
+  "28172": {
+   "id": "28172",
+   "name": "Paul Haussner",
+   "dates": "Named 1612 and 1635 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "594",
+    "595",
+    "597",
+    "598"
+   ],
+   "partner": "28173",
+   "parents": [],
+   "gen": 15,
+   "links": {
+    "Partner link": [
+     "28173"
+    ],
+    "Child links": [
+     "14086"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Paul Haussner and his wife Sabina had Hartmann baptised in Frankfurt am Main on 9 April 1612. [595] His wife Sabina was buried on 8 February 1614. [597] A Paulus Hausner married Catharina Wilhelm on 24 October that year. [598] Paul is named as the groom’s father in the entry for Hartmann’s marriage there in May 1635. [594]"
+   ],
+   "life": [
+    {
+     "when": "1612",
+     "what": "Son Hartmann baptised.",
+     "src": [
+      595
+     ]
+    },
+    {
+     "when": "1614",
+     "what": "His wife Sabina buried.",
+     "src": [
+      597
+     ]
+    },
+    {
+     "when": "1635",
+     "what": "Named as father when Hartmann married.",
+     "src": [
+      594
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "28173": {
+   "id": "28173",
+   "name": "Sabina Haussner",
+   "dates": "Named 1612 – Feb 1614 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "595",
+    "597"
+   ],
+   "partner": "28172",
+   "parents": [],
+   "gen": 15,
+   "links": {
+    "Partner link": [
+     "28172"
+    ],
+    "Child links": [
+     "14086"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Frankfurt am Main, Germany",
+    "Buried": "8 February 1614, Sachsenhausen, Frankfurt"
+   },
+   "story": [
+    "Sabina Haussner and her husband Paul had Hartmann baptised in Frankfurt am Main on 9 April 1612. [595] Sabina, the wife of Paul Haussner, was buried at Sachsenhausen in Frankfurt on 8 February 1614. [597]"
+   ],
+   "life": [
+    {
+     "when": "1612",
+     "what": "Son Hartmann baptised.",
+     "src": [
+      595
+     ]
+    },
+    {
+     "when": "1614",
+     "what": "Buried at Sachsenhausen, Frankfurt.",
+     "src": [
+      597
+     ]
+    }
+   ],
+   "leads": [
+    "Her maiden name is not known."
+   ]
+  },
+  "28174": {
+   "id": "28174",
+   "name": "Nicolaus Günckel",
+   "dates": "Named in 1635 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "594"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 15,
+   "links": {
+    "Child links": [
+     "14087"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {},
+   "story": [
+    "Nicolaus Günckel is named as the bride’s father in the entry for Catharina’s marriage in Frankfurt am Main in May 1635. [594]"
+   ],
+   "life": [
+    {
+     "when": "1635",
+     "what": "Named as father when Catharina married.",
+     "src": [
+      594
+     ]
+    }
+   ],
+   "leads": []
   }
  },
  "R": [
@@ -13528,12 +14176,29 @@
   "1841 · Thomas Allen, 77, Thomas, 36, John, 17, and Mary “Smisson”, 40 · census, The Common, Salle, Norfolk · FamilySearch M79V-V75",
   "1 August 1767 · Elizabeth, daughter of Thomas and Elizabeth Allen · birth in the baptism register, Briston, Norfolk · FamilySearch S3HT-XS9S-6DP, machine transcript",
   "1851 · Elizabeth Allen, 66, widow, born at Oulton, with William, 21, and granddaughter Elizabeth, 5 · census, Salle, Norfolk · FamilySearch SGXH-95Q",
-  "29 June 1785 · Elizabeth, daughter of Absalom and Lydia Wright · baptism, Oulton, Norfolk · FamilySearch NXR3-Y4X",
+  "29 June 1785 · Elizabeth, daughter of Absalom and Lydia Wright · private baptism, Oulton, Norfolk, copy of the register read · FamilySearch 939X-DY9W-NR",
   "8 April 1782 · Absalom Wright and Lydia Smith · marriage, Oulton, Norfolk · FamilySearch NF91-TTG",
   "7 November 1811 · Absalom Wright · burial, Oulton, Norfolk · FamilySearch JD4W-ZL7",
   "4 November 1787 and 4 February 1790 · Thomas and Absalom, sons of Absalom and Lydia Wright · baptisms, Oulton, Norfolk · FamilySearch index",
   "27 June 1791 and 15 November 1803 · Absalom Wright to Ann Overton and to Ann Neal · marriages, Oulton, Norfolk · FamilySearch index",
-  "12 November 1824 · Elizabeth, wife of Joseph Rudd, in her 73rd year · gravestone 83, Bramerton, Norfolk, typed transcription read · FamilySearch 939X-33T2-1"
+  "12 November 1824 · Elizabeth, wife of Joseph Rudd, in her 73rd year · gravestone 83, Bramerton, Norfolk, typed transcription read · FamilySearch 939X-33T2-1",
+  "20 April 1696 · Johann Conrad Schilt, son of Johann Conrad Schilt, and Maria Margareta, daughter of Johann Martin Stupplin · marriage, Frankfurt am Main · FamilySearch QP2S-BBX4 and QP2S-BBXD",
+  "1861 · Edward Vout, 78, born at Salle, and wife Barbara, 77, born at Sharrington · census, Booton, Norfolk · FamilySearch M76B-Y23",
+  "1870 · Barbara Vout, 86 · death index, St Faiths district, Norfolk · FamilySearch 2JV5-KQP",
+  "7 June 1806 and 15 June 1805 · Joseph Rudd, 81, and his wife, a daughter of Robert Gray, 79 · gravestones 64 and 65, East Carleton, Norfolk, typed transcription read · FamilySearch 939X-QJXJ-6",
+  "1 May 1810 · John Gray took land at Surlingham on 23 September 1757 under the will of his father Robert · manor court, Framingham Pigot, page read · FamilySearch S3HT-D1LL-S4",
+  "1708 and 23 August 1709 · Robert, son of Robert and Anne Gray, and Anne, wife of Robert Gray · burials, Surlingham, Norfolk, register page read · FamilySearch S3HT-61R3-C6F",
+  "14 February 1675 · Maria Margretha, daughter of Johann Martin and Susanna Stüplin · baptism, Frankfurt am Main · FamilySearch QP2S-PPVL",
+  "January 1672 · Johann Martin, son of Johann Anstatt Stüplin, and Susanna, daughter of Hartmann Haussner · marriage, two registers, Frankfurt am Main · FamilySearch QP23-HBKJ and QPFH-ZNLY",
+  "25 August 1642 · Susanna, daughter of Hartman and Catharina Haussner · baptism, Frankfurt am Main · FamilySearch QP2S-LRVT",
+  "May 1635 · Hartman, son of Paul Haussner, and Catharina, daughter of Nicolaus Günckel · marriage, two registers, Frankfurt am Main · FamilySearch QP23-ZDLY and QPFW-MB3J",
+  "9 April 1612 · Hartmann, son of Paulus and Sabina Hausner · baptism, Frankfurt am Main · FamilySearch QP2S-TVM4",
+  "12 May 1648 · Hartman Haussner · burial, Frankfurt am Main · FamilySearch QPF4-2YN5",
+  "8 February 1614 · Sabina, wife of Paul Haussner · burial, Sachsenhausen, Frankfurt · FamilySearch QPFH-MKFY",
+  "24 October 1614 · Paulus Hausner and Catharina, daughter of Hans Wilhelm · marriage, Frankfurt am Main · FamilySearch QPF4-R7JN",
+  "17 November 1644 · Anna Maria, daughter of Hartman and Catharina Haussner · baptism, Frankfurt am Main · FamilySearch QP2S-Y7SF",
+  "6 April 1681 · Gertraudt, daughter of Johann Martin and Susanna Stüplin · baptism, Frankfurt am Main · FamilySearch QP23-CPG7",
+  "1 December 1696 · Johann, son of Johann Martin Stupplin, and Maria Elisabetha Emmert · marriage, Frankfurt am Main · FamilySearch QP2S-R73T"
  ],
  "S": {
   "F": [
@@ -13927,7 +14592,9 @@
   "7× great-grandparents",
   "8× great-grandparents",
   "9× great-grandparents",
-  "10× great-grandparents"
+  "10× great-grandparents",
+  "11× great-grandparents",
+  "12× great-grandparents"
  ],
  "intro": "118 people across ten generations. Every sentence in a profile cites the record it comes from. Another 48 names that have not been proven are kept on the Leads page and are not part of the tree.",
  "guide": "Family means the family confirmed the relationship. Census means a household lists it. Likely means the records fit each other, but no single document proves the link. Dates marked c. come from ages in later records. Numbers after a sentence point to its source, and each source says whether it was an original page, an index or a newspaper preview.",
@@ -13935,11 +14602,123 @@
  "reg": "Registration year and quarter, event, district, volume and page. Q1 begins in January, Q2 in April, Q3 in July and Q4 in October. The last surname on a birth entry is the mother’s maiden name when available. Some FreeBMD entries have only one transcription.",
  "events": [
   [
+   "9 Apr 1612",
+   "Frankfurt am Main, Germany",
+   "Hartmann Haussner baptised",
+   "He was the son of Paul and Sabina.",
+   "14086 28172 28173"
+  ],
+  [
+   "May 1635",
+   "Frankfurt am Main, Germany",
+   "Haussner and Günckel",
+   "Hartmann Haussner married Catharina Günckel.",
+   "14086 14087"
+  ],
+  [
+   "June 1683",
+   "Cambridge",
+   "Young William Heath goes to Cambridge",
+   "He was 18, the brother of Edward Heath.",
+   "3724 1862"
+  ],
+  [
+   "Oct 1684",
+   "Hemblington, Norfolk",
+   "From father to son",
+   "William Heath passed land at Hemblington to his son Edward in the manor court of Strumpshaw.",
+   "1862 3724"
+  ],
+  [
+   "13 Aug 1695",
+   "Frankfurt am Main",
+   "Härter and Heuser",
+   "Martin Härter married Susanna Catharina Heuser. The entry names both fathers.",
+   "3522 3523 7044 7046"
+  ],
+  [
+   "30 June 1711",
+   "Lingwood, Norfolk",
+   "William Heath makes his will",
+   "He left marshes and more than £1,500 to his four children. He died four weeks later.",
+   "3724 1862"
+  ],
+  [
+   "23 July 1722",
+   "Norwich",
+   "John Waspe marries Mary Capon",
+   "He came from Mulbarton and she from Saxlingham.",
+   "906 907"
+  ],
+  [
+   "12 Dec 1724",
+   "Norwich",
+   "Leeke and Fenn",
+   "Stephen Leake married Susan Fenn at St Peter Mancroft.",
+   "630 631"
+  ],
+  [
+   "29 Mar 1725",
+   "Saxlingham Nethergate, Norfolk",
+   "Sarah Waspe baptised",
+   "The daughter of John and Mary Waspe. She married twice in the same parish.",
+   "453 906 907"
+  ],
+  [
+   "31 Jan 1731",
+   "Frankfurt am Main",
+   "Schild and Härdter",
+   "Johann Martin Schild married Anna Rosina Härdter. The entry names both fathers.",
+   "1760 1761 3520 3522"
+  ],
+  [
+   "7 June 1741",
+   "Panxworth, Norfolk",
+   "Edward Heath dies",
+   "He was in his 85th year. He left his parlour furniture to his daughter Barbary.",
+   "1862 931"
+  ],
+  [
    "14 Jan 1747",
    "Saxlingham, Norfolk",
    "Cockerill and Wasp",
    "Robert Cockerill married Sarah Wasp, both of the parish.",
    "452 453"
+  ],
+  [
+   "21 Feb 1750",
+   "East Carleton, Norfolk",
+   "A licence for Joseph and Elizabeth",
+   "Joseph Rudd, yeoman and widower, gave a bond to marry Elizabeth Gray of Surlingham.",
+   "464 465"
+  ],
+  [
+   "20 Dec 1750",
+   "Woodbridge, Suffolk",
+   "A mariner’s marriage licence",
+   "John Crisp, a mariner, signed a bond for his licence to marry Bridget Leeke.",
+   "314 315"
+  ],
+  [
+   "14 Sept 1761",
+   "Saxlingham Nethergate, Norfolk",
+   "Alice Sayer, under five",
+   "A parish certificate names her with her parents, Daniel and Elizabeth.",
+   "225 450 451"
+  ],
+  [
+   "1 Aug 1762",
+   "Briston, Norfolk",
+   "Allen and Hendrey",
+   "Thomas Allen married Elizabeth Hendrey.",
+   "984 985"
+  ],
+  [
+   "24 Oct 1763",
+   "Frankfurt am Main",
+   "A Frankfurt wedding",
+   "Johann Conrad Schild married Sara Fischer, the daughter of David Fischer.",
+   "880 881 1762"
   ],
   [
    "24 Feb 1775",
@@ -13963,6 +14742,13 @@
    "232 233"
   ],
   [
+   "2 Dec 1779",
+   "Booton, Norfolk",
+   "William Vout marries Mary Graver",
+   "He came from Salle and she lived in Booton.",
+   "1020 1021"
+  ],
+  [
    "12 Oct 1780",
    "Woodbridge, Suffolk",
    "Gooch and Crisp",
@@ -13984,6 +14770,27 @@
    "453 226"
   ],
   [
+   "21 Feb 1805",
+   "Salle, Norfolk",
+   "Edward Vout marries Barbara Fuller",
+   "She signed her name and he made a mark.",
+   "510 511"
+  ],
+  [
+   "1 May 1810",
+   "Surlingham, Norfolk",
+   "Land from Uncle John",
+   "The manor court admitted Joseph Rudd to land left to him by his mother’s brother, John Gray.",
+   "232 464 465"
+  ],
+  [
+   "24 Oct 1813",
+   "Thurston, Suffolk",
+   "Mary Ann Cage baptised",
+   "The daughter of William and Charlotte Cage.",
+   "73 146 147"
+  ],
+  [
    "1816 · 17 Apr",
    "Saxlingham Nethergate, Norfolk",
    "Page and Cockerill",
@@ -14003,6 +14810,13 @@
    "Baxter and Mann",
    "Dr William Dacier Baxter married Caroline Maria Mann, youngest daughter of John Mann Esq. of Kennington.",
    "222 223"
+  ],
+  [
+   "Dec 1822",
+   "London",
+   "Dr Baxter in print",
+   "A medical journal published his account of a difficult birth.",
+   "222"
   ],
   [
    "1825 · 3 Nov",
@@ -14040,6 +14854,13 @@
    "120 121"
   ],
   [
+   "1832",
+   "Reepham, Norfolk",
+   "A hairdresser with a vote",
+   "James Rudd was on the voters’ list for his freehold house in the Market Place.",
+   "496"
+  ],
+  [
    "1832 · 26 Feb",
    "Whitwell, Norfolk",
    "The tailor’s children",
@@ -14054,11 +14875,25 @@
    "70 71"
   ],
   [
+   "21 May 1835",
+   "Arminghall, Norfolk",
+   "Joseph Rudd dies",
+   "He was a widower of 82 and was buried at Bramerton.",
+   "232"
+  ],
+  [
    "1836 to 1845",
    "Haveringland, Norfolk",
    "The King’s Head, Haveringland",
    "John Rust was the landlord.",
    "114"
+  ],
+  [
+   "12 June 1836",
+   "Thurston, Suffolk",
+   "Charles Cage baptised",
+   "The index names his mother, Mary Ann Cage, and no father.",
+   "36 73"
   ],
   [
    "22 Apr 1840",
@@ -14108,6 +14943,13 @@
    "Rudd and Chapman",
    "Alfred Rudd, a barber’s son, married Mary Ann Chapman, a tailor’s daughter, on Christmas Day.",
    "124 125"
+  ],
+  [
+   "27 June 1858",
+   "Rickmansworth, Hertfordshire",
+   "Samuel Smith marries Sophia Gibbard",
+   "The entry names their fathers, Thomas and James.",
+   "52 53 104 106"
   ],
   [
    "21 Feb 1863",
@@ -14194,18 +15036,25 @@
    "28 29"
   ],
   [
-   "30 Apr 1885",
-   "Sutton, Suffolk",
-   "Assaults at Sutton",
-   "George Knappett was charged with several assaults on one day. Lucy Cage was among those named, and George Mann was a witness.",
-   "37 38"
-  ],
-  [
    "1885 Q3",
    "Loddon",
    "Rosetta Rudd Page",
    "Rosetta’s birth was registered with the mother’s maiden name Rudd.",
    "14R 28 29"
+  ],
+  [
+   "Early 1885",
+   "Bosmere district, Suffolk",
+   "George Creasy marries Jane Thurlow",
+   "The marriage was registered in the first quarter of the year.",
+   "16 17"
+  ],
+  [
+   "30 Apr 1885",
+   "Sutton, Suffolk",
+   "Assaults at Sutton",
+   "George Knappett was charged with several assaults on one day. Lucy Cage was among those named, and George Mann was a witness.",
+   "37 38"
   ],
   [
    "1888 Q1",
@@ -14388,174 +15237,6 @@
    "George in Chicago",
    "George lives in Chicago.",
    "1"
-  ],
-  [
-   "29 Mar 1725",
-   "Saxlingham Nethergate, Norfolk",
-   "Sarah Waspe baptised",
-   "The daughter of John and Mary Waspe. She married twice in the same parish.",
-   "453 906 907"
-  ],
-  [
-   "21 Feb 1750",
-   "East Carleton, Norfolk",
-   "A licence for Joseph and Elizabeth",
-   "Joseph Rudd, yeoman and widower, gave a bond to marry Elizabeth Gray of Surlingham.",
-   "464 465"
-  ],
-  [
-   "1 May 1810",
-   "Surlingham, Norfolk",
-   "Land from Uncle John",
-   "The manor court admitted Joseph Rudd to land left to him by his mother’s brother, John Gray.",
-   "232 464 465"
-  ],
-  [
-   "21 May 1835",
-   "Arminghall, Norfolk",
-   "Joseph Rudd dies",
-   "He was a widower of 82 and was buried at Bramerton.",
-   "232"
-  ],
-  [
-   "12 June 1836",
-   "Thurston, Suffolk",
-   "Charles Cage baptised",
-   "The index names his mother, Mary Ann Cage, and no father.",
-   "36 73"
-  ],
-  [
-   "30 June 1711",
-   "Lingwood, Norfolk",
-   "William Heath makes his will",
-   "He left marshes and more than £1,500 to his four children. He died four weeks later.",
-   "3724 1862"
-  ],
-  [
-   "7 June 1741",
-   "Panxworth, Norfolk",
-   "Edward Heath dies",
-   "He was in his 85th year. He left his parlour furniture to his daughter Barbary.",
-   "1862 931"
-  ],
-  [
-   "2 Dec 1779",
-   "Booton, Norfolk",
-   "William Vout marries Mary Graver",
-   "He came from Salle and she lived in Booton.",
-   "1020 1021"
-  ],
-  [
-   "24 Oct 1813",
-   "Thurston, Suffolk",
-   "Mary Ann Cage baptised",
-   "The daughter of William and Charlotte Cage.",
-   "73 146 147"
-  ],
-  [
-   "14 Sept 1761",
-   "Saxlingham Nethergate, Norfolk",
-   "Alice Sayer, under five",
-   "A parish certificate names her with her parents, Daniel and Elizabeth.",
-   "225 450 451"
-  ],
-  [
-   "23 July 1722",
-   "Norwich",
-   "John Waspe marries Mary Capon",
-   "He came from Mulbarton and she from Saxlingham.",
-   "906 907"
-  ],
-  [
-   "Dec 1822",
-   "London",
-   "Dr Baxter in print",
-   "A medical journal published his account of a difficult birth.",
-   "222"
-  ],
-  [
-   "21 Feb 1805",
-   "Salle, Norfolk",
-   "Edward Vout marries Barbara Fuller",
-   "She signed her name and he made a mark.",
-   "510 511"
-  ],
-  [
-   "1832",
-   "Reepham, Norfolk",
-   "A hairdresser with a vote",
-   "James Rudd was on the voters’ list for his freehold house in the Market Place.",
-   "496"
-  ],
-  [
-   "June 1683",
-   "Cambridge",
-   "Young William Heath goes to Cambridge",
-   "He was 18, the brother of Edward Heath.",
-   "3724 1862"
-  ],
-  [
-   "24 Oct 1763",
-   "Frankfurt am Main",
-   "A Frankfurt wedding",
-   "Johann Conrad Schild married Sara Fischer, the daughter of David Fischer.",
-   "880 881 1762"
-  ],
-  [
-   "31 Jan 1731",
-   "Frankfurt am Main",
-   "Schild and Härdter",
-   "Johann Martin Schild married Anna Rosina Härdter. The entry names both fathers.",
-   "1760 1761 3520 3522"
-  ],
-  [
-   "27 June 1858",
-   "Rickmansworth, Hertfordshire",
-   "Samuel Smith marries Sophia Gibbard",
-   "The entry names their fathers, Thomas and James.",
-   "52 53 104 106"
-  ],
-  [
-   "13 Aug 1695",
-   "Frankfurt am Main",
-   "Härter and Heuser",
-   "Martin Härter married Susanna Catharina Heuser. The entry names both fathers.",
-   "3522 3523 7044 7046"
-  ],
-  [
-   "Oct 1684",
-   "Hemblington, Norfolk",
-   "From father to son",
-   "William Heath passed land at Hemblington to his son Edward in the manor court of Strumpshaw.",
-   "1862 3724"
-  ],
-  [
-   "20 Dec 1750",
-   "Woodbridge, Suffolk",
-   "A mariner’s marriage licence",
-   "John Crisp, a mariner, signed a bond for his licence to marry Bridget Leeke.",
-   "314 315"
-  ],
-  [
-   "12 Dec 1724",
-   "Norwich",
-   "Leeke and Fenn",
-   "Stephen Leake married Susan Fenn at St Peter Mancroft.",
-   "630 631"
-  ],
-  [
-   "Early 1885",
-   "Bosmere district, Suffolk",
-   "George Creasy marries Jane Thurlow",
-   "The marriage was registered in the first quarter of the year.",
-   "16 17"
-  ],
-  [
-   "1 Aug 1762",
-   "Briston, Norfolk",
-   "Allen and Hendrey",
-   "Thomas Allen married Elizabeth Hendrey.",
-   "984 985"
   ]
  ],
  "chapters": [],
@@ -16614,6 +17295,23 @@
   "Original page, read twice independently",
   "Original page, read twice independently",
   "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
@@ -20190,6 +20888,59 @@
      "baptised 4 February 1790",
      [
       582
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "7042",
+    "7043"
+   ],
+   "list": [
+    [
+     "Maria Margaretha",
+     "baptised 14 February 1675",
+     [
+      591
+     ],
+     "3521"
+    ],
+    [
+     "Gertraudt",
+     "baptised 6 April 1681",
+     [
+      600
+     ]
+    ],
+    [
+     "Johann",
+     "married 1 December 1696",
+     [
+      601
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "14086",
+    "14087"
+   ],
+   "list": [
+    [
+     "Susanna",
+     "baptised 25 August 1642",
+     [
+      593
+     ],
+     "7043"
+    ],
+    [
+     "Anna Maria",
+     "baptised 17 November 1644",
+     [
+      599
      ]
     ]
    ]
