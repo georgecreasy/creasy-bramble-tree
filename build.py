@@ -2,10 +2,15 @@
 the place maps, the no-JavaScript fallback and the header count.
 Run it after changing data.json:  python3 build.py
 """
-import html, json, re
+import html, json, re, sys
+
+from check import check
 
 d = json.load(open('data.json', encoding='utf-8'))
 P, R, E = d['P'], d['R'], d['events']
+problems = check(d)
+if problems:  # nothing is written until these are fixed
+    sys.exit('\n'.join(['Not built. Problems found:'] + problems))
 esc = html.escape
 MAPS = [  # key, title, lon range, lat range (top first), coast path
     ('s', 'Suffolk', (1.0, 1.42), (52.25, 52.03), ''),

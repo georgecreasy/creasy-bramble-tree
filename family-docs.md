@@ -105,10 +105,10 @@ Footer "The Creasys". Generation numbers at left. "o" = born, "†" = died, "x" 
 
 ### The line down to George
 - 5. Fredrick James Creasy (10/6/1899 – 15/1/1962) × Nelly Florence Cage (17/8/1902 – 6/12/1984), m. 22/1/1925, All Saints Church, Sutton, Woodbridge, Suffolk
-  - 6. Raymond Frank Creasy (2/7/1932 – 2/11/1966) × Sheila Faith Howard (b. 5/11/1937), m. 12/11/1955, Jessop Road Church, Norwich
-    - 7. **Paul Raymond Creasy (b. 28/9/1961) × Karen Sandra Marilyn Bramble (b. 2/1/1955), m. 5/4/1991, St Giles Registry Office, Norwich**
-      - 8. Thomas Paul Gordon Creasy (b. 24/9/1991)
-      - 8. **George Alex Terry Creasy (b. 7/11/1994)**
+  - 6. Raymond Frank Creasy (2/7/1932 – 2/11/1966) × Sheila Faith Howard (b. 1937), m. 12/11/1955, Jessop Road Church, Norwich
+    - 7. **Paul Raymond Creasy (b. 1961) × Karen Sandra Marilyn Bramble (b. 1955), m. 5/4/1991, St Giles Registry Office, Norwich**
+      - 8. Thomas Paul Gordon Creasy (b. 1991)
+      - 8. **George Alex Terry Creasy (b. 1994)**
 
 ### Other branches on pages 2 and 3
 
@@ -154,7 +154,7 @@ index). No certificate was ordered.
 | Fredrick James Creasy 10/6/1899 – 15/1/1962 | Consistent with the index; removes the doubt previously held over the 1962 death |
 | Nelly Florence Cage 17/8/1902 – 6/12/1984 | Consistent; confirms a birth date previously queried |
 | Raymond Frank and Joycelyn Mary Creasy both b. 2/7/1932 | Confirms as twins what two Forehoe registrations had only suggested |
-| Thomas Paul Gordon Creasy b. 24/9/1991 | **Conflicts** with the family-supplied 20 September 1991. Four days apart; one is wrong |
+| Thomas Paul Gordon Creasy b. 1991 | **Conflicts** with the family-supplied birthday. Four days apart; one is wrong |
 
 ### Not checked
 

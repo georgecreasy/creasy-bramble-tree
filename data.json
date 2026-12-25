@@ -30,17 +30,17 @@
    },
    "job": "US Director of Product Data Management at Quick Release. The company also records his Ford North America account and US East leadership roles.",
    "vitals": {
-    "Born": "7 November 1994",
+    "Born": "1994",
     "Work": "US Director of Product Data Management, Quick Release",
     "Lives": "Chicago, United States"
    },
    "story": [
-    "George was born on 7 November 1994. [59] He graduated from Warwick in 2015 and joined Quick Release in Britain. [368] In 2017 he moved to Michigan to help start its US business. [368] He lives in Chicago. [364]"
+    "George was born in 1994. [59] He graduated from Warwick in 2015 and joined Quick Release in Britain. [368] In 2017 he moved to Michigan to help start its US business. [368] He lives in Chicago. [364]"
    ],
    "life": [
     {
      "when": "1994",
-     "what": "Born on 7 November, according to the 2009 Creasy tree.",
+     "what": "Born, according to the 2009 Creasy tree.",
      "src": [
       59
      ]
@@ -64,7 +64,7 @@
   "1T": {
    "id": "1T",
    "name": "Thomas Paul Gordon Creasy",
-   "dates": "20 Sep 1991",
+   "dates": "b. 1991",
    "status": "Family",
    "facts": [],
    "src": [
@@ -83,7 +83,7 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "September 1991"
+    "Born": "1991"
    },
    "story": [
     "Thomas is George’s elder brother and the son of Paul Creasy and Karen Bramble. [364]"
@@ -91,7 +91,7 @@
    "life": [
     {
      "when": "1991",
-     "what": "Born in September.",
+     "what": "Born.",
      "src": [
       59
      ]
@@ -99,13 +99,13 @@
    ],
    "sex": "m",
    "leads": [
-    "The family gives his birthday as 20 September 1991. The 2009 tree says 24 September."
+    "The family and the 2009 tree give birthdays four days apart."
    ]
   },
   "2": {
    "id": "2",
    "name": "Paul Raymond Creasy",
-   "dates": "28 Sep 1961",
+   "dates": "b. 1961",
    "status": "Family",
    "facts": [],
    "src": [
@@ -135,7 +135,7 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "28 September 1961",
+    "Born": "1961",
     "Married": "5 April 1991, Norwich"
    },
    "story": [
@@ -182,7 +182,7 @@
   "3": {
    "id": "3",
    "name": "Karen Sandra Marilyn Bramble",
-   "dates": "2 Jan 1955",
+   "dates": "b. 1955",
    "status": "Family",
    "facts": [],
    "src": [
@@ -215,7 +215,7 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "2 January 1955",
+    "Born": "1955",
     "Married": "5 April 1991, Norwich"
    },
    "story": [
@@ -413,7 +413,7 @@
   "5": {
    "id": "5",
    "name": "Sheila F Howard",
-   "dates": "5 Nov 1937",
+   "dates": "b. 1937",
    "status": "Family",
    "facts": [],
    "src": [
@@ -444,7 +444,7 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "5 November 1937, Norwich",
+    "Born": "1937, Norwich",
     "Married": "12 November 1955, Norwich"
    },
    "story": [
@@ -602,7 +602,7 @@
   "7": {
    "id": "7",
    "name": "Beryl Jean Page",
-   "dates": "6 Dec 1934",
+   "dates": "b. 1934",
    "status": "Family",
    "facts": [],
    "src": [
@@ -636,7 +636,7 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "6 December 1934, Norwich",
+    "Born": "1934, Norwich",
     "Married": "Spring 1953, Norwich"
    },
    "story": [
@@ -22642,6 +22642,148 @@
      ]
     ]
    ]
+  }
+ ],
+ "searched": [
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "224"
+   ],
+   "what": "A second copy of the burial of an Isaac Page at Brooke in March 1761",
+   "where": "Both yearly copies of the Brooke register",
+   "result": "Neither covers March 1761.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "120",
+    "240"
+   ],
+   "what": "John Chapman, or any payment for Henry, at West Acre",
+   "where": "Poor relief accounts, 1806 to 1824",
+   "result": "They mention “Chapman in need” in 1808 to 1809 and a “Widow Chapman” in 1823 to 1824, with no first names.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "240",
+    "241"
+   ],
+   "what": "A Chapman baptism at Anmer",
+   "where": "The parish register, 1795 to 1812",
+   "result": "There is none.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "3724"
+   ],
+   "what": "A will left by a Heath before 1711",
+   "where": "Norwich court indexes for Hemblington, Blofield, Lingwood and Burlingham",
+   "result": "There is none, so William’s grandfather is still not named.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "14084"
+   ],
+   "what": "The baptism of Anstatt Stupplin",
+   "where": "The Frankfurt baptism index",
+   "result": "It was not found, so his mother is not known.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "974",
+    "975"
+   ],
+   "what": "The marriage of John and Ann Dewing",
+   "where": "The marriage index, 1740 to 1752, and the yearly copies for Reepham",
+   "result": "It was not found. The copies were searched by computer reading only.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "26",
+    "27"
+   ],
+   "what": "The deaths of James and Emma Smith",
+   "where": "FreeBMD",
+   "result": "There are too many people with the same names and ages to pick one.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "54"
+   ],
+   "what": "The death of William Hawkes",
+   "where": "FreeBMD, 1891 to 1911",
+   "result": "There are several of the right age, and nothing picks one out.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Locked at home",
+   "ids": [
+    "224",
+    "225"
+   ],
+   "what": "The witnesses at the marriage of Isaac Page and Alice Sayer in 1775",
+   "where": "FamilySearch, Newton Flotman, film 8069683, item 6",
+   "result": "This typed copy opens only at a FamilySearch center. The marriage register for those years has not been filmed.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Locked at home",
+   "ids": [
+    "134"
+   ],
+   "what": "Creasy marriages and burials at Framsden",
+   "where": "FamilySearch, film 7907921, item 4",
+   "result": "This typed copy covers marriages from 1560 and burials from 1558, both to 1812. Its baptisms stop in 1773, so Samuel’s will not be there.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Locked at home",
+   "ids": [
+    "224",
+    "465"
+   ],
+   "what": "Norfolk Archdeaconry wills",
+   "where": "FamilySearch, including films 8045799, 8045800 and 8045811",
+   "result": "The pages open only at a FamilySearch center.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Not searched yet",
+   "ids": [
+    "16",
+    "18",
+    "220",
+    "440"
+   ],
+   "what": "Medal cards for the Creasy and Cage brothers, naturalisation of the Schilds, and the Weldon court papers",
+   "where": "The National Archives catalogue",
+   "result": "It was out of service.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Not searched yet",
+   "ids": [
+    "16",
+    "18"
+   ],
+   "what": "War graves for the Creasy and Cage brothers",
+   "where": "The Commonwealth War Graves Commission",
+   "result": "The site did not let our browser in.",
+   "when": "25 December 2026"
   }
  ]
 }

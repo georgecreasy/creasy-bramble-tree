@@ -24,6 +24,27 @@ function meterTotals(){
  let t=n[0]+n[1]+n[2]+n[3]
  return '<section class="proof totals"><h3>How well is each parent link supported?</h3><p>There are '+t+' links from a person to a parent. Each one is rated by the best record behind it.</p>'+[3,2,1,0].map(i=>'<div class=total>'+meter(i)+'<b>'+LEVELS[i]+'</b><span>'+n[i]+'</span><span class=bar><i style="width:'+n[i]/t*100+'%"></i></span></div>').join('')+'<p class=sub>An index is someone else’s typed copy of a record. '+(clash?clash+' links have a record that disagrees, shown on the profile. ':'')+'Archive rules do not let us copy the page images here, so each page we read has a link and our own summary. FamilySearch asks for a free account.</p></section>'
 }
+// How a person connects to George and Thomas, one step at a time. The idea of naming the weakest link comes from Found (MIT), github.com/0xBreadguy/found.
+const kinship=k=>{let n=P[k].gen-1,w=+k%2?'mother':'father';return n<2?w:n===2?'grand'+w:(n>3?n-2+'× ':'')+'great-grand'+w}
+const link=(k,p)=>P[k].proof?.find(q=>q.who.includes(p))
+// Links the family knows first-hand are not rated by their records.
+const known=(k,p)=>P[k].status==='Family'&&P[p].status==='Family'
+function related(x){
+ if(x.ghost||!/^\d+$/.test(x.id)||x.gen<2)return ''
+ let path=[x.id];while(+path[0]>1)path.unshift(String(path[0]>>1))
+ let steps=path.slice(1).map((p,i)=>({k:path[i],p,q:link(path[i],p)})),rated=steps.filter(s=>!known(s.k,s.p)),low=Math.min(...rated.map(s=>strength(s.q))),weak=rated.filter(s=>strength(s.q)===low),nm=k=>esc(P[k].name)
+ let verdict=!rated.length?'':low===3?'Every step rests on an original page someone has read.':weak.length===1?'<b>Weakest link:</b> '+nm(weak[0].k)+' to '+nm(weak[0].p)+'. '+LEVELS[low]+'.':'<b>Weakest links:</b> '+(weak.length===rated.length?'all '+weak.length:weak.length+' of the '+rated.length)+' steps traced from records share the lowest rating, “'+LEVELS[low].toLowerCase()+'”.'
+ return '<details class="brood kin"><summary>How George and Thomas are related <small>'+kinship(x.id)+'</small></summary>'+(verdict?'<p>'+verdict+'</p>':'')+'<ol><li><b>George and Thomas</b></li>'+steps.map((s,i)=>'<li'+(weak.length<3&&low<3&&weak.includes(s)?' class=weakest':'')+'><button class=pill data-person="'+s.p+'">'+nm(s.p)+'</button> <small>'+kinship(s.p)+'</small>'+'<div class=level>'+(known(s.k,s.p)?'Known to the family':meter(strength(s.q))+LEVELS[strength(s.q)])+'</div></li>').join('')+'</ol></details>'
+}
+// Links nobody has read an original page for, with the ones that hold up the most people first.
+function worthReading(){
+ let behind=(k,s=new Set())=>{if(!s.has(k)){s.add(k);P[k].parents.forEach(p=>behind(p,s))}return s}
+ let list=people.filter(x=>/^\d+$/.test(x.id)&&x.gen>1).flatMap(x=>x.parents.map(p=>({x,p,q:link(x.id,p),n:behind(p).size}))).filter(l=>!known(l.x.id,l.p)&&strength(l.q)<3).sort((a,b)=>b.n-a.n||strength(a.q)-strength(b.q))
+ return '<section class="proof next"><h3>Records most worth reading</h3><p>No one has read an original page for these links. The first ones hold up the most people, so reading them would help the tree most. Recent certificates cost money.</p><ol>'+list.slice(0,12).map(l=>'<li><button class=pill data-person="'+l.x.id+'">'+esc(l.x.name)+'</button> to '+esc(P[l.p].name)+'<div class=level>'+meter(strength(l.q))+LEVELS[strength(l.q)]+' · '+(l.n===1?'1 person rests':l.n+' people rest')+' on it</div></li>').join('')+'</ol></section>'
+}
+// Searches that led nowhere, so nobody repeats them.
+const searches=list=>'<ul class=searched>'+list.map(s=>'<li><b>'+esc(s.what)+'</b><br>'+esc(s.where)+'. '+esc(s.result)+' <small>'+esc(s.when)+'</small></li>').join('')+'</ul>'
+const searchedFor=x=>{let l=(data.searched||[]).filter(s=>s.ids.includes(x.id));return l.length?'<details class=brood><summary>Already searched <small>'+l.length+'</small></summary>'+searches(l)+'</details>':''}
 // Turns the [12, 34] at the end of a sentence into small source numbers. Hovering names the source and says what kind it is.
 const source=n=>'<span title="'+esc(data.kinds[n-1]+': '+R[n-1]).replaceAll('"','&quot;')+'">'+n+'</span>',cited=t=>esc(t).replace(/ ?\[([\d, ]+)\]/g,(_,g)=>' <small class=cite>'+g.split(',').map(n=>source(+n)).join(' ')+'</small>'),uncited=t=>t.replace(/ ?\[[\d, ]+\]/g,'')
 // Certainty filter, shared by Fan, Tree, People and Jobs. Only statuses present in the data get a button.
@@ -403,7 +424,7 @@ function meet(){
 // Names that are not proven. They are not in the tree, and each group says why and what would settle it.
 function leads(){
  let n=data.leads.reduce((t,g)=>t+g.people.length,0)
- view.innerHTML='<h2>Leads, not ancestors</h2><p>'+n+' names came up in the research but have not been proven to belong to this family. They are not in the tree. The records listed are real, but nothing shows that these people are ours.</p>'+data.leads.map(g=>'<section class="glass leadgroup"><h3>'+esc(g.title)+'</h3><p>'+esc(g.why)+'</p><p><b>What would settle it:</b> '+esc(g.proof)+'</p><details><summary>'+g.people.length+(g.people.length===1?' name':' names')+' and the records found</summary>'+g.people.map(p=>'<article><h4>'+esc(p.name)+' <small>'+esc(p.dates)+'</small></h4><p>'+esc('Would be the '+p.would.replace(/^./,c=>c.toLowerCase())+'.')+'</p><ul>'+p.life.map(l=>'<li>'+esc(l.when)+' · '+esc(l.what)+(l.src.length?' <small class=cite>'+l.src.map(source).join(' ')+'</small>':'')+'</li>').join('')+'</ul></article>').join('')+'</details></section>').join('')
+ view.innerHTML='<h2>Leads, not ancestors</h2><p>'+n+' names came up in the research but have not been proven to belong to this family. They are not in the tree. The records listed are real, but nothing shows that these people are ours.</p>'+data.leads.map(g=>'<section class="glass leadgroup"><h3>'+esc(g.title)+'</h3><p>'+esc(g.why)+'</p><p><b>What would settle it:</b> '+esc(g.proof)+'</p><details><summary>'+g.people.length+(g.people.length===1?' name':' names')+' and the records found</summary>'+g.people.map(p=>'<article><h4>'+esc(p.name)+' <small>'+esc(p.dates)+'</small></h4><p>'+esc('Would be the '+p.would.replace(/^./,c=>c.toLowerCase())+'.')+'</p><ul>'+p.life.map(l=>'<li>'+esc(l.when)+' · '+esc(l.what)+(l.src.length?' <small class=cite>'+l.src.map(source).join(' ')+'</small>':'')+'</li>').join('')+'</ul></article>').join('')+'</details></section>').join('')+'<h2>Already searched</h2><p>These searches led nowhere. They are listed so nobody has to repeat them.</p>'+[...new Set(data.searched.map(s=>s.kind))].map(t=>'<section class="glass leadgroup"><h3>'+esc(t)+'</h3>'+searches(data.searched.filter(s=>s.kind===t))+'</section>').join('')
 }
 function render(){
  closeMap()
@@ -417,7 +438,7 @@ function render(){
  else if(!term&&tab==='events')timeline()
  else if(!term&&tab==='fun')fun()
  else if(!term&&tab==='leads')leads()
- else if(!term&&tab==='records')view.innerHTML=meterTotals()+'<h2>Civil register</h2><p>'+reg+' <a target="_blank" rel="noopener" href="https://www.freebmd2.org.uk/">FreeBMD ↗</a></p>'+R.map((_,i)=>record(String(i+1))).join('')
+ else if(!term&&tab==='records')view.innerHTML=meterTotals()+worthReading()+'<h2>Civil register</h2><p>'+reg+' <a target="_blank" rel="noopener" href="https://www.freebmd2.org.uk/">FreeBMD ↗</a></p>'+R.map((_,i)=>record(String(i+1))).join('')
  else{
  let groups=gens.map((g,i)=>{if(!i||(!term&&generation&&generation!==i))return ''
  let found=people.filter(x=>x.gen===i&&shown(x.id)&&(!term||(/^\d+[a-z]?$/.test(term)&&term.length<4?x.id.toLowerCase()===term:[x.name,x.dates,x.job||'',...(x.story||[]),...Object.values(x.vitals||{}),...x.facts].join(' ').toLowerCase().includes(term))))
@@ -448,7 +469,7 @@ function openProfile(k,button,back=false){
  let life=(x.life||[]).map(e=>'<li><time>'+esc(e.when)+'</time><div>'+esc(e.what)+(e.src?.length?'<small class=cite>'+e.src.map(source).join(' ')+'</small>':'')+'</div></li>').join('')
  let notes=x.facts.map(t=>el('p',esc(t))).join('')
  let evidence='<div class=links><small>Evidence</small><br>'+links+[...new Set([...x.src.filter(s=>!S[s]),...(x.life||[]).flatMap(e=>(e.src||[]).map(String))])].sort((a,b)=>a-b).map(record).join('')+'</div>'
- panel.innerHTML='<div class=panelhead><div class=row><small>G'+x.gen+' &nbsp; / &nbsp; '+x.status+' &nbsp; / &nbsp; '+x.id+'</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(x.name)+'</h2><div>'+esc(x.dates)+'</div></div><div class=content>'+(vit?'<dl class=vitals>'+vit+'</dl>':'')+(x.story?'<div class=tale>'+x.story.map(t=>el('p',cited(t))).join('')+'</div>':'')+(x.status==='Likely'?'<p class=sure>Likely: the records fit each other, but not every link between this person and today’s family has been proved.</p>':'')+proof(x)+(x.leads?.length?'<div class=leadbox><h3>Not proven or not known</h3><ul>'+x.leads.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>':'')+(life?'<h3>Life in records</h3><ol class=life>'+life+'</ol>':'')+(x.story?rels(x)+brood(x)+'<details class=notes><summary>Sources</summary>'+notes+evidence+'</details>':notes+rels(x)+evidence)+'</div>'+nav
+ panel.innerHTML='<div class=panelhead><div class=row><small>G'+x.gen+' &nbsp; / &nbsp; '+x.status+' &nbsp; / &nbsp; '+x.id+'</small><button class=close aria-label="Minimise profile" data-close>×</button></div><h2 id=who>'+esc(x.name)+'</h2><div>'+esc(x.dates)+'</div></div><div class=content>'+(vit?'<dl class=vitals>'+vit+'</dl>':'')+(x.story?'<div class=tale>'+x.story.map(t=>el('p',cited(t))).join('')+'</div>':'')+(x.status==='Likely'?'<p class=sure>Likely: the records fit each other, but not every link between this person and today’s family has been proved.</p>':'')+related(x)+proof(x)+(x.leads?.length?'<div class=leadbox><h3>Not proven or not known</h3><ul>'+x.leads.map(t=>'<li>'+esc(t)+'</li>').join('')+'</ul></div>':'')+searchedFor(x)+(life?'<h3>Life in records</h3><ol class=life>'+life+'</ol>':'')+(x.story?rels(x)+brood(x)+'<details class=notes><summary>Sources</summary>'+notes+evidence+'</details>':notes+rels(x)+evidence)+'</div>'+nav
  }
  if(first)panel.showModal()
  panel.scrollTop=0;panel.querySelector('.close').focus({preventScroll:true})
