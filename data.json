@@ -4434,7 +4434,8 @@
     "117",
     "298",
     "351",
-    "375"
+    "375",
+    "617"
    ],
    "partner": "120",
    "parents": [
@@ -4505,9 +4506,10 @@
      ],
      "src": [
       351,
-      298
+      298,
+      617
      ],
-     "says": "The baptism register names both. In 1851 she gave her birthplace as Reepham."
+     "says": "The baptism register names both. In 1851 she gave her birthplace as Reepham. In 1851 William had two Chapman grandchildren living with him."
     }
    ]
   },
@@ -5495,7 +5497,7 @@
   "116": {
    "id": "116",
    "name": "Thomas Rogers Rudd",
-   "dates": "Married 1804",
+   "dates": "Apr 1780 – 1866",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -5509,7 +5511,11 @@
     "383",
     "86",
     "393",
-    "394"
+    "394",
+    "611",
+    "612",
+    "613",
+    "614"
    ],
    "partner": "117",
    "parents": [
@@ -5533,11 +5539,13 @@
    "vitals": {
     "Married": "5 November 1804, Surlingham",
     "Children": "Ten baptised, 1805 to 1825",
-    "Work": "Farmer"
+    "Work": "Farmer",
+    "Died": "1866, Blything district, Suffolk"
    },
    "story": [
     "Thomas Rogers Rudd married Ann Warnes at Surlingham on 5 November 1804, by licence. [65, 373] Ten children were baptised at Surlingham and Rockland St Mary between 1805 and 1825. [182] The entries from 1813 call him a farmer. [85] In December 1827 the farmhouse and land he occupied at Rockland were put up for sale. [180]",
-    "His father’s will, made in March 1828, ordered the sale of the house, barn and about eight acres at Rockland that he occupied. [383] He was to have an equal share of the money with two brothers and two sisters. [383]"
+    "His father’s will, made in March 1828, ordered the sale of the house, barn and about eight acres at Rockland that he occupied. [383] He was to have an equal share of the money with two brothers and two sisters. [383]",
+    "In 1841 Thomas and Ann were at Rockland, with Joseph, Barbara and Edward in the house. [611] In 1861 Thomas was 83, a former farmer, living at Hulver Street in Suffolk with his daughter Barbara and her husband William Nobbs, an innkeeper. [612, 613] The death of Thomas R. Rudd was registered in the same district in 1866. [614]"
    ],
    "life": [
     {
@@ -5567,11 +5575,32 @@
      "src": [
       383
      ]
+    },
+    {
+     "when": "1841",
+     "what": "At Rockland with Ann.",
+     "src": [
+      611
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Living with his daughter Barbara at Hulver Street, Suffolk.",
+     "src": [
+      612
+     ]
+    },
+    {
+     "when": "1866",
+     "what": "Died. Registered in Blything district, Suffolk.",
+     "src": [
+      614
+     ]
     }
    ],
    "leads": [
     "A Thomas Rudd of 14 was buried at Rockland in May 1826. He may have been a son.",
-    "His death has not been found. He is not in the Rockland burials between July 1834 and June 1843."
+    "The death index gives his age as 93. His baptism in 1780 would make him about 86."
    ],
    "proof": [
     {
@@ -6430,7 +6459,8 @@
    "src": [
     "74",
     "92",
-    "163"
+    "163",
+    "617"
    ],
    "partner": "124",
    "parents": [],
@@ -6456,7 +6486,7 @@
     "Married": "25 December 1851, Hackford"
    },
    "story": [
-    "Mary Ann was baptised at Whitwell on 26 February 1832, the daughter of Henry Chapman, a tailor, and Ann. [74] She married Alfred Rudd at Hackford on 25 December 1851. [92] Four children were baptised in 1857 and 1859. [163]"
+    "Mary Ann was baptised at Whitwell on 26 February 1832, the daughter of Henry Chapman, a tailor, and Ann. [74] In 1851 Mary Chapman, 19, was with her grandfather William Hudson at Whitwell. [617] She married Alfred Rudd at Hackford on 25 December 1851. [92] Four children were baptised in 1857 and 1859. [163]"
    ],
    "life": [
     {
@@ -6471,6 +6501,13 @@
      "what": "Married Alfred Rudd.",
      "src": [
       92
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "With her grandfather William Hudson at Whitwell.",
+     "src": [
+      617
      ]
     },
     {
@@ -8858,18 +8895,27 @@
   "242": {
    "id": "242",
    "name": "William Hudson",
-   "dates": "m. 1810",
+   "dates": "Apr 1792 – after 1851 · Whitwell",
    "status": "Likely",
    "facts": [],
    "src": [
     "301",
     "351",
-    "352"
+    "352",
+    "618",
+    "615",
+    "616",
+    "617"
    ],
    "partner": "243",
-   "parents": [],
+   "parents": [
+    "485"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "485"
+    ],
     "Partner link": [
      "243"
     ],
@@ -8877,15 +8923,24 @@
      "121"
     ]
    },
-   "job": "Unknown.",
+   "job": "Husbandman in 1814, and gardener in 1851.",
    "vitals": {
+    "Born": "4 April 1792, Hackford with Whitwell",
     "Married": "7 January 1810, Reepham",
-    "Home": "Reepham, Norfolk"
+    "Work": "Husbandman, then gardener",
+    "Home": "Reepham, then Whitwell, Norfolk"
    },
    "story": [
-    "William Hudson married Mary Rudd at Reepham on 7 January 1810. [352] Their daughter Anne Dewing was baptised there on 10 May 1812. [351]"
+    "William was born on 4 April 1792 and privately baptised on 7 April, the base-born child of Elizabeth Hudson. [615] He married Mary Rudd at Reepham on 7 January 1810. [352] Their daughter Anne Dewing was baptised there on 10 May 1812. [351] In June 1814 he was a husbandman at Whitwell, when his son William was baptised. [616] In 1851 he was a gardener of 59 at Whitwell, with his grandchildren Mary Chapman, 19, and Henry Chapman, one. [617]"
    ],
    "life": [
+    {
+     "when": "1792",
+     "what": "Born on 4 April.",
+     "src": [
+      615
+     ]
+    },
     {
      "when": "1810",
      "what": "Married at Reepham.",
@@ -8899,10 +8954,37 @@
      "src": [
       301
      ]
+    },
+    {
+     "when": "1814",
+     "what": "A husbandman at Whitwell. Son William baptised.",
+     "src": [
+      616
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "A gardener at Whitwell, aged 59.",
+     "src": [
+      617
+     ]
     }
    ],
    "leads": [
-    "A William Hudson, 47, was living with Ann and Henry Chapman in 1841. He may be her father."
+    "His father is not named.",
+    "A William Hudson was buried at Whitwell on 21 January 1861. He may be this man."
+   ],
+   "proof": [
+    {
+     "who": [
+      "485"
+     ],
+     "src": [
+      615,
+      617
+     ],
+     "says": "The baptism names only his mother. In 1851 he was 59 and born at Whitwell, and no other William Hudson was found baptised there who fits."
+    }
    ]
   },
   "243": {
@@ -10181,7 +10263,8 @@
     "465",
     "466",
     "590",
-    "589"
+    "589",
+    "610"
    ],
    "partner": "931",
    "parents": [],
@@ -10258,7 +10341,8 @@
     }
    ],
    "leads": [
-    "A Robert Grey married Anne Newman at Surlingham in January, probably 1704. A Robert Gray’s wife Anne was buried there on 23 August 1709. He may be this Robert, marrying again in 1710."
+    "A Robert Grey married Anne Newman at Surlingham in January, probably 1704. A Robert Gray’s wife Anne was buried there on 23 August 1709. He may be this Robert, marrying again in 1710.",
+    "Mary Seaman, formerly Gray, had died by October 1765. The manor court names John Gray as her brother and heir. She may be another daughter."
    ]
   },
   "931": {
@@ -13211,7 +13295,7 @@
   "7043": {
    "id": "7043",
    "name": "Susanna Haussner",
-   "dates": "Aug 1642 – after 1681 · Frankfurt",
+   "dates": "Aug 1642 – Jan 1726 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -13219,7 +13303,8 @@
     "592",
     "593",
     "594",
-    "600"
+    "600",
+    "607"
    ],
    "partner": "7042",
    "parents": [
@@ -13243,10 +13328,11 @@
    "vitals": {
     "Baptised": "25 August 1642, Frankfurt",
     "Married": "January 1672, Frankfurt",
-    "Home": "Frankfurt am Main, Germany"
+    "Home": "Frankfurt am Main, Germany",
+    "Buried": "3 January 1726, Frankfurt"
    },
    "story": [
-    "Susanna was baptised in Frankfurt am Main on 25 August 1642, the daughter of Hartman and Catharina Haussner. [593] She married Johann Martin Stupplin there in January 1672. [592] Their daughter Maria Margaretha was baptised on 14 February 1675. [591] Another daughter, Gertraudt, was baptised on 6 April 1681. [600]"
+    "Susanna was baptised in Frankfurt am Main on 25 August 1642, the daughter of Hartman and Catharina Haussner. [593] She married Johann Martin Stupplin there in January 1672. [592] Their daughter Maria Margaretha was baptised on 14 February 1675. [591] Another daughter, Gertraudt, was baptised on 6 April 1681. [600] She was buried on 3 January 1726, and the entry gives her name at birth as Haussner. [607]"
    ],
    "life": [
     {
@@ -13269,6 +13355,13 @@
      "src": [
       591
      ]
+    },
+    {
+     "when": "1726",
+     "what": "Buried in Frankfurt on 3 January.",
+     "src": [
+      607
+     ]
     }
    ],
    "leads": [],
@@ -13279,7 +13372,8 @@
      ],
      "src": [
       592,
-      593
+      593,
+      607
      ],
      "says": "The marriage entry and the baptism both name her father."
     },
@@ -13522,14 +13616,15 @@
   "28172": {
    "id": "28172",
    "name": "Paul Haussner",
-   "dates": "Named 1612 and 1635 · Frankfurt",
+   "dates": "Named 1604 to 1635 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
     "594",
     "595",
     "597",
-    "598"
+    "598",
+    "609"
    ],
    "partner": "28173",
    "parents": [],
@@ -13547,9 +13642,16 @@
     "Home": "Frankfurt am Main, Germany"
    },
    "story": [
-    "Paul Haussner and his wife Sabina had Hartmann baptised in Frankfurt am Main on 9 April 1612. [595] His wife Sabina was buried on 8 February 1614. [597] A Paulus Hausner married Catharina Wilhelm on 24 October that year. [598] Paul is named as the groom’s father in the entry for Hartmann’s marriage there in May 1635. [594]"
+    "Paul Haussner and his wife Sabina had Michael baptised in Frankfurt am Main on 25 May 1604. [609] Hartmann followed on 9 April 1612. [595] His wife Sabina was buried on 8 February 1614. [597] A Paulus Hausner married Catharina Wilhelm on 24 October that year. [598] Paul is named as the groom’s father in the entry for Hartmann’s marriage there in May 1635. [594]"
    ],
    "life": [
+    {
+     "when": "1604",
+     "what": "Son Michael baptised.",
+     "src": [
+      609
+     ]
+    },
     {
      "when": "1612",
      "what": "Son Hartmann baptised.",
@@ -13572,17 +13674,20 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [
+    "A Hanss Rudolph, son of Paulus and Catharina Hausner, was baptised on the same day as Hartmann. There may have been two men called Paul."
+   ]
   },
   "28173": {
    "id": "28173",
    "name": "Sabina Haussner",
-   "dates": "Named 1612 – Feb 1614 · Frankfurt",
+   "dates": "Named 1604 – Feb 1614 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
     "595",
-    "597"
+    "597",
+    "609"
    ],
    "partner": "28172",
    "parents": [],
@@ -13601,9 +13706,16 @@
     "Buried": "8 February 1614, Sachsenhausen, Frankfurt"
    },
    "story": [
-    "Sabina Haussner and her husband Paul had Hartmann baptised in Frankfurt am Main on 9 April 1612. [595] Sabina, the wife of Paul Haussner, was buried at Sachsenhausen in Frankfurt on 8 February 1614. [597]"
+    "Sabina Haussner and her husband Paul had Michael baptised in Frankfurt am Main on 25 May 1604. [609] Hartmann followed on 9 April 1612. [595] Sabina, the wife of Paul Haussner, was buried at Sachsenhausen in Frankfurt on 8 February 1614. [597]"
    ],
    "life": [
+    {
+     "when": "1604",
+     "what": "Son Michael baptised.",
+     "src": [
+      609
+     ]
+    },
     {
      "when": "1612",
      "what": "Son Hartmann baptised.",
@@ -13788,6 +13900,43 @@
     }
    ],
    "leads": []
+  },
+  "485": {
+   "id": "485",
+   "name": "Elizabeth Hudson",
+   "dates": "Named in 1792 · Whitwell",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "615"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Child links": [
+     "242"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Hackford with Whitwell, Norfolk"
+   },
+   "story": [
+    "Elizabeth Hudson’s son William was born on 4 April 1792, and privately baptised in the parish of Hackford with Whitwell on 7 April. [615] The register calls him base-born, and names no father. [615]"
+   ],
+   "life": [
+    {
+     "when": "1792",
+     "what": "Son William born.",
+     "src": [
+      615
+     ]
+    }
+   ],
+   "leads": [
+    "An Elizabeth Hudson had a base-born daughter Mary there in 1785. She may be the same woman."
+   ]
   }
  },
  "R": [
@@ -14396,7 +14545,19 @@
   "27 July 1634 · Anstatt, son of Caspar Stöplin, and Gertraudt, daughter of Martin Müller · marriage, Frankfurt am Main · FamilySearch QP2S-81T9",
   "April and May 1608 · Caspar Stuplin and Margretha, daughter of Conrad Schober or Schotten · marriage, two registers, Frankfurt am Main · FamilySearch QPF4-XX6B and QPFH-9WNN",
   "1609 and 1613 · Balthasar and Philipps, sons of Caspar and Margretha Stiplin · baptisms, Frankfurt am Main · FamilySearch QP2S-NJPD and QP2S-PQTD",
-  "20 June 1806 · Joseph Rudd, widower, 87, died 17 June · burial, East Carleton, Norfolk, copy of the register read · FamilySearch 939X-DTPZ-L"
+  "20 June 1806 · Joseph Rudd, widower, 87, died 17 June · burial, East Carleton, Norfolk, copy of the register read · FamilySearch 939X-DTPZ-L",
+  "3 January 1726 · Susanna Stupplin, born Haussner, wife of Johann Martin Stupplin · burial, Frankfurt am Main · FamilySearch QPF4-CKC7",
+  "13 November 1607 · Catarina, wife of Caspar Stüpflich · burial, Frankfurt am Main · FamilySearch QPF4-ZVLX",
+  "25 May 1604 · Michael, son of Paulus and Sabina Heussner · baptism, Frankfurt am Main · FamilySearch QP2S-G14V",
+  "17 November 1766 · John Gray, brother and heir of Mary Seaman, formerly Mary Gray, admitted to her land at Surlingham · manor court, Rockland, page read · FamilySearch S3HT-D133-N4M",
+  "1841 · Thomas Rudd, 60, Ann, 60, Joseph, 35, Barbara, 15, Edward, 15, and others · census, Rockland, Norfolk · FamilySearch M795-86Q",
+  "1861 · Thomas Rudd, 83, formerly a farmer, with William Nobbs, innkeeper, and Barbara Nobbs, 39, born at Rockland · census, Hulver Street, Suffolk · FamilySearch M7DK-WZ9",
+  "23 August 1857 · Barbara, daughter of William Nobbs and Barbara Rudd · baptism, Suffolk · FamilySearch NBZK-RJ4",
+  "1866 · Thomas R Rudd · death index, Blything district, Suffolk · FamilySearch 2V9F-JY5",
+  "4 April 1792 · William, base-born child of Elizabeth Hudson · birth and private baptism on 7 April, Hackford with Whitwell, Norfolk, copy of the register read · FamilySearch 939X-DT7P-5",
+  "20 June 1814 · William, son of William Hudson, husbandman, and Mary · baptism, Whitwell, Norfolk, register page read · FamilySearch S3HY-6LM3-9JQ",
+  "1851 · William Hudson, 59, gardener, born at Whitwell, with grandchildren Mary Chapman, 19, and Henry Chapman, 1 · census, Whitwell, Norfolk · FamilySearch SGXH-SH1",
+  "21 January 1861 · William Hudson · burial, Whitwell, Norfolk · FamilySearch J862-P4X"
  ],
  "S": {
   "F": [
@@ -17523,7 +17684,19 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
-  "Original page, read twice independently"
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript"
  ],
  "leads": [
   {
@@ -19061,7 +19234,7 @@
   },
   {
    "title": "Caspar Stupplin’s wife",
-   "why": "A Caspar Stuplin married Margretha in 1608 and had children baptised from 1609. Anstatt married in 1634, so he could be one of theirs. His own baptism has not been found.",
+   "why": "A Caspar Stuplin married Margretha in 1608 and had children baptised from 1609. A Catarina, wife of Caspar, had been buried in November 1607. Anstatt married in 1634 and could be the son of either wife. His baptism has not been found.",
    "proof": "Anstatt’s baptism naming his mother.",
    "people": [
     {
@@ -19070,6 +19243,13 @@
      "dates": "m. 1608 · Frankfurt",
      "would": "Mother of Anstatt Stupplin",
      "life": [
+      {
+       "when": "1607",
+       "what": "Catarina, an earlier wife of a Caspar, buried.",
+       "src": [
+        608
+       ]
+      },
       {
        "when": "1608",
        "what": "Married Caspar Stuplin.",
@@ -19947,6 +20127,13 @@
       351
      ],
      "121"
+    ],
+    [
+     "William",
+     "baptised 20 June 1814",
+     [
+      616
+     ]
     ]
    ]
   },
@@ -21196,6 +21383,29 @@
      [
       599
      ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "28172",
+    "28173"
+   ],
+   "list": [
+    [
+     "Michael",
+     "baptised 25 May 1604",
+     [
+      609
+     ]
+    ],
+    [
+     "Hartmann",
+     "baptised 9 April 1612",
+     [
+      595
+     ],
+     "14086"
     ]
    ]
   }
