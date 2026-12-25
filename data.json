@@ -1773,7 +1773,9 @@
     "137",
     "138",
     "285",
-    "332"
+    "332",
+    "497",
+    "498"
    ],
    "partner": "39",
    "parents": [],
@@ -1796,6 +1798,7 @@
    },
    "story": [
     "In 1851 George was 11, at Sutton, listed as the brother of Edgar Turner. [285] In 1871 he was a farm labourer there. [106] By 1875 he was the village shopkeeper and postmaster. [135] In 1885 he was a witness in the case against George Knappett. [136]",
+    "Robert Skipper was still the postmaster in 1865. [498] In 1883 George was listed again as shopkeeper and postmaster. Letters came in from Woodbridge at 6.50 in the morning, and the box closed at seven in the evening. [497]",
     "In 1911 he was 71, a widower and still sub-postmaster. [106] He died at the Post Office on 29 March 1916, aged 76. [137] His smallholding in Post Office Lane was put up for auction that July. [138]"
    ],
    "life": [
@@ -1825,6 +1828,13 @@
      "what": "Grocer and gardener at Sutton, aged 41.",
      "src": [
       332
+     ]
+    },
+    {
+     "when": "1883",
+     "what": "Listed as shopkeeper and postmaster.",
+     "src": [
+      497
      ]
     },
     {
@@ -3138,7 +3148,10 @@
     "191",
     "377",
     "381",
-    "380"
+    "380",
+    "499",
+    "500",
+    "501"
    ],
    "partner": "57",
    "parents": [
@@ -3167,6 +3180,7 @@
    },
    "story": [
     "Isaac was baptised at Saxlingham Nethergate on 22 January 1826, the son of William Page, a farmer, and Mary. [66, 377] He married Sarah Rust at Haveringland on 10 November 1848. [80] He was one of the surveyors of the parish of Brandiston in 1853. [185] His farm stock there, including 25 horses and colts, was auctioned in September 1863. [186]",
+    "A directory of 1853 lists him as one of two farmers at Brandiston. [499] In 1864 and 1865 an Isaac Page was farming at Lodge Farm, Bawburgh. [500, 501]",
     "In 1871 he was a farmer at East Tuddenham. [110] On 28 February 1874 he was declared bankrupt, by then a farm bailiff at Costessey. [190] The court described him as formerly a farmer at Tuddenham. [191] In 1881 he was a farmer at Rockland St Mary. [110]",
     "In October 1856 the manor court at Trowse named him and Eliza Pegg as the only two children of William Page of Saxlingham. [381] His father’s will, proved in April 1858, left him property at Saxlingham. [380]"
    ],
@@ -3194,6 +3208,13 @@
      ]
     },
     {
+     "when": "1853",
+     "what": "One of two farmers listed at Brandiston.",
+     "src": [
+      499
+     ]
+    },
+    {
      "when": "1856",
      "what": "Named with Eliza Pegg in the Trowse manor court.",
      "src": [
@@ -3212,6 +3233,14 @@
      "what": "Sold his stock at Brandiston.",
      "src": [
       186
+     ]
+    },
+    {
+     "when": "1864–65",
+     "what": "An Isaac Page at Lodge Farm, Bawburgh.",
+     "src": [
+      500,
+      501
      ]
     },
     {
@@ -3871,7 +3900,8 @@
     "380",
     "381",
     "385",
-    "377"
+    "377",
+    "505"
    ],
    "partner": "113",
    "parents": [
@@ -3899,7 +3929,8 @@
     "Died": "On or about 17 December 1857"
    },
    "story": [
-    "William was baptised at Saxlingham Nethergate on 29 May 1777, the son of Isaac Page and Alice. [69] In March 1816 he bought a house with a weaving shop at Saxlingham from William Cockerill for £105. [385] He married Mary Cockerill there on 17 April 1816, and both signed. [194, 376] The baptisms of his children call him a yeoman in 1819 and a farmer in 1820 and 1826. [83] Mary died in early 1830. [196] In 1851 he was 73, living with his son Isaac at Brandiston. [110] He signed his will at Brandiston on 23 April 1851. [380] He died on or about 17 December 1857. [380]"
+    "William was baptised at Saxlingham Nethergate on 29 May 1777, the son of Isaac Page and Alice. [69] In March 1816 he bought a house with a weaving shop at Saxlingham from William Cockerill for £105. [385] He married Mary Cockerill there on 17 April 1816, and both signed. [194, 376] The baptisms of his children call him a yeoman in 1819 and a farmer in 1820 and 1826. [83] Mary died in early 1830. [196] In 1851 he was 73, living with his son Isaac at Brandiston. [110] He signed his will at Brandiston on 23 April 1851. [380] He died on or about 17 December 1857. [380]",
+    "A William Page of Brandiston voted in the county election of January 1835. [505]"
    ],
    "life": [
     {
@@ -3935,6 +3966,13 @@
      "what": "Widowed.",
      "src": [
       196
+     ]
+    },
+    {
+     "when": "1835",
+     "what": "A William Page of Brandiston voted in the county election.",
+     "src": [
+      505
      ]
     },
     {
@@ -4273,7 +4311,8 @@
     "205",
     "311",
     "313",
-    "314"
+    "314",
+    "510"
    ],
    "partner": "221",
    "parents": [
@@ -4336,7 +4375,8 @@
    ],
    "leads": [
     "J. C. Schild, a tailor of Greek Street, Soho, was declared bankrupt in 1836. The initials fit both this man and his father, and no record says which it was, or that either lived there.",
-    "The family chart appears to give his marriage as 1832."
+    "The family chart appears to give his marriage as 1832.",
+    "A J. C. Schild was a tailor and hosier at 2 Charlotte Street, Fitzroy Square, in 1842. That could be this man or his father."
    ],
    "proof": [
     {
@@ -4453,7 +4493,11 @@
     "200",
     "201",
     "202",
-    "322"
+    "322",
+    "506",
+    "507",
+    "508",
+    "509"
    ],
    "partner": "223",
    "parents": [],
@@ -4475,15 +4519,39 @@
     "Died": "5 December 1874, Albuera Cottage, Cheltenham"
    },
    "story": [
-    "William married Caroline Maria Mann at Romsey on 24 March 1821. [126] The newspaper notice calls him Dr William Dacier Baxter. [200] In May 1863, described as an M.D. of Eastbourne Terrace, Hyde Park, he was granted the estate of his daughter Caroline Juliana. [322] In 1866 Dr W. D. Baxter was a candidate for medical officer at Cheltenham. [201] He died at Albuera Cottage, Cheltenham, on 5 December 1874. [202]"
+    "William married Caroline Maria Mann at Romsey on 24 March 1821. [126] The newspaper notice calls him Dr William Dacier Baxter. [200] In May 1863, described as an M.D. of Eastbourne Terrace, Hyde Park, he was granted the estate of his daughter Caroline Juliana. [322] In 1866 Dr W. D. Baxter was a candidate for medical officer at Cheltenham. [201] He died at Albuera Cottage, Cheltenham, on 5 December 1874. [202]",
+    "In December 1822 a medical journal printed his account of a hard birth. He had been called out at half past nine on a September evening to a Mrs H. of Adam Street West, in labour at seven months. Two babies were born. The second lived about half an hour, and the mother recovered. [506]",
+    "He became a member of the Royal College of Surgeons in 1819. [508] In 1842 and 1845 he was a surgeon at 2 Middlesex Place, London. [507]",
+    "The Lancet reported his death, aged 80. [509]"
    ],
    "life": [
+    {
+     "when": "1819",
+     "what": "Became a member of the Royal College of Surgeons.",
+     "src": [
+      508
+     ]
+    },
     {
      "when": "1821",
      "what": "Married Caroline Mann at Romsey.",
      "src": [
       126,
       200
+     ]
+    },
+    {
+     "when": "1822",
+     "what": "Published an account of a difficult birth.",
+     "src": [
+      506
+     ]
+    },
+    {
+     "when": "1842–45",
+     "what": "A surgeon at 2 Middlesex Place, London.",
+     "src": [
+      507
      ]
     },
     {
@@ -4501,11 +4569,25 @@
      ]
     },
     {
+     "when": "1870",
+     "what": "At Albuera Cottage, Cheltenham.",
+     "src": [
+      508
+     ]
+    },
+    {
      "when": "1874",
      "what": "Died on 5 December.",
      "src": [
       127,
       202
+     ]
+    },
+    {
+     "when": "1874",
+     "what": "His death reported in The Lancet, aged 80.",
+     "src": [
+      509
      ]
     }
    ],
@@ -4658,12 +4740,20 @@
     "70",
     "84",
     "270",
-    "379"
+    "379",
+    "493"
    ],
    "partner": "224",
-   "parents": [],
+   "parents": [
+    "450",
+    "451"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "450",
+     "451"
+    ],
     "Partner link": [
      "224"
     ],
@@ -4679,9 +4769,17 @@
     "Buried": "9 February 1837, Saxlingham Nethergate, aged 81"
    },
    "story": [
+    "In September 1761 Alice, under five, was named with her parents, Daniel and Elizabeth Sayer, in a certificate from Saxlingham Nethergate to Tasburgh. [493]",
     "Alice Sayer married Isaac Page at Newton Flotman on 24 February 1775. [70] The baptisms at Saxlingham Nethergate from 1777 to 1797 name her as the mother. [84] Isaac’s will of 1827 calls her his wife and provides for her. [379] She died on 3 February 1837, aged 81, and is on Isaac’s gravestone. [270] She was buried on 9 February. [84]"
    ],
    "life": [
+    {
+     "when": "1761",
+     "what": "Named with her parents in a certificate for Tasburgh.",
+     "src": [
+      493
+     ]
+    },
     {
      "when": "1775",
      "what": "Married Isaac Page.",
@@ -4713,7 +4811,21 @@
    ],
    "leads": [
     "The framed family chart calls Isaac’s wife Sarah Hopus. The registers say Alice Sayer."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "450",
+      "451"
+     ],
+     "src": [
+      493,
+      84
+     ],
+     "says": "The certificate names Alice as their daughter. Alice Sayer raised her children in the same parish."
+    }
+   ],
+   "rival": "The certificate says Alice was under five in September 1761. The age given at her death would make her at least five and a half. No other Alice Sayer who fits was found in the Norfolk index."
   },
   "6J": {
    "id": "6J",
@@ -5271,7 +5383,8 @@
     "366",
     "373",
     "404",
-    "405"
+    "405",
+    "495"
    ],
    "partner": "116",
    "parents": [
@@ -5299,7 +5412,8 @@
     "Died": "1841, according to the family chart"
    },
    "story": [
-    "Ann was baptised at Kirby Bedon on 10 March 1782, the daughter of Benjamin and Hannah Warnes. [404] She married Thomas Rogers Rudd at Surlingham on 5 November 1804. [65] The marriage licence says she was of Kirby Bedon. [339] Ten children were baptised between 1805 and 1825. [182] The draft chart gives her death as 1841. [366]"
+    "Ann was baptised at Kirby Bedon on 10 March 1782, the daughter of Benjamin and Hannah Warnes. [404] She married Thomas Rogers Rudd at Surlingham on 5 November 1804. [65] The marriage licence says she was of Kirby Bedon. [339] Ten children were baptised between 1805 and 1825. [182] The draft chart gives her death as 1841. [366]",
+    "In April 1786 she was named with her father and her sister Elizabeth in a certificate from Kirby Bedon to Framingham Pigot. [495]"
    ],
    "life": [
     {
@@ -5307,6 +5421,13 @@
      "what": "Baptised at Kirby Bedon.",
      "src": [
       404
+     ]
+    },
+    {
+     "when": "1786",
+     "what": "Named with her father and sister in a certificate for Framingham Pigot.",
+     "src": [
+      495
      ]
     },
     {
@@ -5341,9 +5462,10 @@
      ],
      "src": [
       404,
-      339
+      339,
+      495
      ],
-     "says": "The baptism names him, and Ann’s marriage licence says she was of Kirby Bedon."
+     "says": "The baptism names him, and a certificate of 1786 names Ann and Elizabeth as his daughters."
     },
     {
      "who": [
@@ -6132,7 +6254,7 @@
   "248": {
    "id": "248",
    "name": "William Rudd",
-   "dates": "28 Nov 1802 – after 1871",
+   "dates": "28 Nov 1802 – after 1875",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -6146,7 +6268,9 @@
     "386",
     "378",
     "94",
-    "166"
+    "166",
+    "503",
+    "504"
    ],
    "partner": "249",
    "parents": [
@@ -6166,7 +6290,7 @@
      "124"
     ]
    },
-   "job": "Hairdresser at Hackford, recorded from 1828 to 1871; also called a barber.",
+   "job": "Hairdresser at Hackford, recorded from 1828 to 1875; also called a barber.",
    "vitals": {
     "Born": "28 November 1802, Hackford, Norfolk",
     "Married": "Elizabeth Philipps, 30 October 1827; Elizabeth Lincoln, 20 January 1840",
@@ -6174,7 +6298,8 @@
    },
    "story": [
     "William was born on 28 November 1802 and baptised at Hackford on 1 December, the son of James Rudd and Mary Smith. [166] He married Elizabeth Philipps there on 30 October 1827. [94] He was a hairdresser, and they had three sons baptised at Hackford between 1828 and 1832, Alfred among them. [93] As a widower he married Elizabeth Lincoln there on 20 January 1840, and the entry calls his father James Rudd, a hairdresser. [165] In March 1841 a fire at Reepham reached the premises of Rudd, a hairdresser. [167]",
-    "In February 1848 the Aylsham guardians asked him to say why he should not repay the relief given to his son Alfred in Buxton Workhouse. [386] He was listed as a hairdresser in the directories of 1854 and 1856 and in the census of 1871. [114, 168] His wife Elizabeth died on 14 October 1874. [169]"
+    "In February 1848 the Aylsham guardians asked him to say why he should not repay the relief given to his son Alfred in Buxton Workhouse. [386] He was listed as a hairdresser in the directories of 1854 and 1856 and in the census of 1871. [114, 168] His wife Elizabeth died on 14 October 1874. [169]",
+    "Directories of 1864, 1865 and 1875 also list William Rudd as a hairdresser. [503, 504]"
    ],
    "life": [
     {
@@ -6245,6 +6370,13 @@
      "what": "Second wife died suddenly.",
      "src": [
       169
+     ]
+    },
+    {
+     "when": "1875",
+     "what": "Still listed as a hairdresser.",
+     "src": [
+      504
      ]
     }
    ],
@@ -7777,7 +7909,8 @@
     "269",
     "335",
     "384",
-    "385"
+    "385",
+    "502"
    ],
    "partner": "227",
    "parents": [
@@ -7806,6 +7939,7 @@
    },
    "story": [
     "William was baptised at Saxlingham on 26 December 1751, the son of Robert and Sarah Cockerill. [335] He married Phillis Halfnight at Newton Flotman on 13 August 1777. [267] Their daughter Mary was baptised at Hempnall in January 1788. [266] He was landlord of the King’s Head, Hempnall, from 1794 to 1818. [197] He died on 15 November 1825, and his gravestone at Saxlingham Nethergate gives his age as 74. [268]",
+    "In July 1795 he voted in the election of a coroner for Norfolk, as an innkeeper of Hempnall with a freehold at Saxlingham. [502]",
     "In March 1799 the manor court at Saxlingham recorded his mother’s will, which calls him William Cockerill of Hempnall, innholder. [384] In March 1816 he sold William Page a house and weaving shop there for £105. [385]"
    ],
    "life": [
@@ -7828,6 +7962,13 @@
      "what": "Daughter Mary baptised at Hempnall.",
      "src": [
       266
+     ]
+    },
+    {
+     "when": "1795",
+     "what": "Voted in the election of a county coroner.",
+     "src": [
+      502
      ]
     },
     {
@@ -9163,7 +9304,8 @@
     "336",
     "384",
     "412",
-    "413"
+    "413",
+    "496"
    ],
    "partner": "452",
    "parents": [
@@ -9246,9 +9388,10 @@
      ],
      "src": [
       413,
-      336
+      336,
+      496
      ],
-     "says": "The baptism names both, in the parish where Sarah married in 1747."
+     "says": "The baptism names both, in the parish where Sarah married in 1747. John Waspe and Mary Capon married in July 1722, before the first baptism."
     }
    ],
    "rival": "She is the only Sarah Wasp baptised at Saxlingham who fits. She could have been baptised in another parish."
@@ -10015,12 +10158,13 @@
   "234": {
    "id": "234",
    "name": "Benjamin Warnes",
-   "dates": "Named 1782 to 1784",
+   "dates": "Named 1782 to 1786",
    "status": "Likely",
    "facts": [],
    "src": [
     "404",
-    "405"
+    "405",
+    "495"
    ],
    "partner": "235",
    "parents": [],
@@ -10038,7 +10182,8 @@
     "Home": "Kirby Bedon, Norfolk"
    },
    "story": [
-    "Benjamin and Hannah Warnes had Ann baptised at Kirby Bedon on 10 March 1782. [404] Their daughter Elizabeth was born on 29 December 1783 and baptised there in January 1784. [405]"
+    "Benjamin and Hannah Warnes had Ann baptised at Kirby Bedon on 10 March 1782. [404] Their daughter Elizabeth was born on 29 December 1783 and baptised there in January 1784. [405]",
+    "In April 1786 the officers of Kirby Bedon gave Framingham Pigot a certificate for Benjamin and his daughters Ann and Elizabeth. No wife is named. He signed as a witness with a mark. [495]"
    ],
    "life": [
     {
@@ -10053,6 +10198,13 @@
      "what": "Daughter Elizabeth baptised there.",
      "src": [
       405
+     ]
+    },
+    {
+     "when": "1786",
+     "what": "Given a certificate for Framingham Pigot with Ann and Elizabeth.",
+     "src": [
+      495
      ]
     }
    ],
@@ -10189,12 +10341,13 @@
   "906": {
    "id": "906",
    "name": "John Waspe",
-   "dates": "Named 1722 to 1727",
+   "dates": "m. 1722 · Saxlingham",
    "status": "Likely",
    "facts": [],
    "src": [
     "413",
-    "414"
+    "414",
+    "496"
    ],
    "partner": "907",
    "parents": [],
@@ -10209,12 +10362,21 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Married": "23 July 1722, St Helen, Norwich",
     "Home": "Saxlingham, Norfolk"
    },
    "story": [
+    "John Waspe of Mulbarton married Mary Capon of Saxlingham at St Helen, Norwich, on 23 July 1722. [496]",
     "John and Mary Waspe had Samuel, Sarah and John baptised at Saxlingham between 1722 and 1727. [413, 414] Sarah was baptised on 29 March 1725. [413]"
    ],
    "life": [
+    {
+     "when": "1722",
+     "what": "Married at St Helen, Norwich.",
+     "src": [
+      496
+     ]
+    },
     {
      "when": "1725",
      "what": "Daughter Sarah baptised at Saxlingham.",
@@ -10223,19 +10385,18 @@
      ]
     }
    ],
-   "leads": [
-    "The Norfolk Record Office lists a marriage bond of 23 July 1722 for John Waspe of Mulbarton and Mary Capon of Saxlingham. They may be this couple."
-   ]
+   "leads": []
   },
   "907": {
    "id": "907",
-   "name": "Mary Waspe · maiden name not known",
-   "dates": "Named 1722 to 1727",
+   "name": "Mary Capon",
+   "dates": "m. 1722 · Saxlingham",
    "status": "Likely",
    "facts": [],
    "src": [
     "413",
-    "414"
+    "414",
+    "496"
    ],
    "partner": "906",
    "parents": [],
@@ -10250,12 +10411,21 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Married": "23 July 1722, St Helen, Norwich",
     "Home": "Saxlingham, Norfolk"
    },
    "story": [
+    "Mary Capon of Saxlingham married John Waspe of Mulbarton at St Helen, Norwich, on 23 July 1722. [496]",
     "Mary and John Waspe had Samuel, Sarah and John baptised at Saxlingham between 1722 and 1727. [413, 414] Sarah was baptised on 29 March 1725. [413]"
    ],
    "life": [
+    {
+     "when": "1722",
+     "what": "Married at St Helen, Norwich.",
+     "src": [
+      496
+     ]
+    },
     {
      "when": "1725",
      "what": "Daughter Sarah baptised at Saxlingham.",
@@ -10265,7 +10435,7 @@
     }
    ],
    "leads": [
-    "The Norfolk Record Office lists a marriage bond of 23 July 1722 for John Waspe of Mulbarton and Mary Capon of Saxlingham. They may be this couple."
+    "Her parents have not been found."
    ]
   },
   "73": {
@@ -10596,6 +10766,88 @@
    ],
    "leads": [
     "Her maiden name is not known."
+   ]
+  },
+  "450": {
+   "id": "450",
+   "name": "Daniel Sayer",
+   "dates": "Named in 1761 · Saxlingham",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "494",
+    "493"
+   ],
+   "partner": "451",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "451"
+    ],
+    "Child links": [
+     "225"
+    ]
+   },
+   "job": "Husbandman, 1761.",
+   "vitals": {
+    "Work": "Husbandman",
+    "Home": "Saxlingham Nethergate, Norfolk"
+   },
+   "story": [
+    "In September 1761 the parish officers of Saxlingham Nethergate gave Daniel Sayer, a husbandman, a certificate for Tasburgh. It says that he, his wife Elizabeth and their daughter Alice, under five, belonged to Saxlingham. [493]"
+   ],
+   "life": [
+    {
+     "when": "1761",
+     "what": "Given a certificate for Tasburgh with Elizabeth and Alice.",
+     "src": [
+      493
+     ]
+    }
+   ],
+   "leads": [
+    "A Daniel Sayer was buried at Saxlingham on 12 July 1785. The register gives no age."
+   ]
+  },
+  "451": {
+   "id": "451",
+   "name": "Elizabeth Sayer",
+   "dates": "Named in 1761 · Saxlingham",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "493"
+   ],
+   "partner": "450",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "450"
+    ],
+    "Child links": [
+     "225"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Saxlingham Nethergate, Norfolk"
+   },
+   "story": [
+    "Elizabeth was the wife of Daniel Sayer, a husbandman. In September 1761 the parish officers of Saxlingham Nethergate certified that the couple and their daughter Alice, under five, belonged to that parish. [493]"
+   ],
+   "life": [
+    {
+     "when": "1761",
+     "what": "Named with Daniel and Alice in a certificate for Tasburgh.",
+     "src": [
+      493
+     ]
+    }
+   ],
+   "leads": [
+    "Her maiden name is not known. A Daniel Sayer was licensed to marry an Elizabeth Rogers in June 1733."
    ]
   }
  },
@@ -11091,7 +11343,25 @@
   "April to June 1861 · Isaac Fulcher, 75 · death index, Bosmere, volume 4a page 349 · General Register Office",
   "January to March 1872 · Charlotte Foster, 67 · death index, Woodbridge, volume 4a page 432 · General Register Office",
   "April to June 1879 · Mary Goodwin, 67 · death index, Bosmere, volume 4a page 400 · General Register Office",
-  "July to September 1839 · John Mann, mother’s maiden name Turner · birth index, Woodbridge, volume 12 page 462 · General Register Office"
+  "July to September 1839 · John Mann, mother’s maiden name Turner · birth index, Woodbridge, volume 12 page 462 · General Register Office",
+  "14 September 1761 · Daniel Sayer, husbandman, Elizabeth his wife and Alice their daughter, under five · settlement certificate, Saxlingham Nethergate to Tasburgh, Norfolk, page read · FamilySearch S3HY-DYZS-9SB",
+  "12 July 1785 · Daniel Sayer · burial, Saxlingham, Norfolk, register page read · FamilySearch S3HT-65C9-J4Q",
+  "April 1786 · Benjamin Warnes, and Ann and Elizabeth his daughters · settlement certificate, Kirby Bedon to Framingham Pigot, Norfolk, page read · FamilySearch S3HY-XSS9-SQ",
+  "23 July 1722 · John Waspe of Mulbarton and Mary Capon of Saxlingham, both single · marriage, St Helen, Norwich · FamilySearch VNNT-Z9K",
+  "1883 · George Mann, shopkeeper and postmaster, Sutton · Kelly’s directory of Suffolk · machine-read text, archive.org",
+  "1865 · Robert Skipper, postmaster, Sutton · Post Office directory of Suffolk · machine-read text, archive.org",
+  "1853 · Isaac Page, one of two farmers listed at Brandiston · Post Office directory of Norfolk · machine-read text, archive.org",
+  "1864 · Isaac Page, Lodge, Bawburgh · White’s directory of Norfolk · machine-read text, archive.org",
+  "1865 · Isaac Page, farmer, Lodge Farm, Bawburgh · Post Office directory of Norfolk · machine-read text, archive.org",
+  "8 July 1795 · William Cockerill, innkeeper of Hempnall, freeholder at Saxlingham · poll for a coroner of Norfolk · machine-read text, archive.org",
+  "1864 · William Rudd, hairdresser, Reepham · White’s directory of Norfolk · machine-read text, archive.org",
+  "1865 and 1875 · William Rudd, hairdresser, Reepham · Post Office directories of Norfolk · machine-read text, archive.org",
+  "January 1835 · William Page of Brandiston · poll for East Norfolk · machine-read text, archive.org",
+  "December 1822 · “Case of Complicated and Preternatural Labour”, by William Dacier Baxter · London Medical Repository, volume 18, pages 471 to 473 · machine-read text, archive.org",
+  "1842 and 1845 · William Baxter, surgeon, 2 Middlesex Place · Robson’s London directory and the London Medical Directory · machine-read text, archive.org",
+  "1870 · William Dacier Baxter, Albuera Cottage, Cheltenham, qualified 1819 · Medical Directory · machine-read text, archive.org",
+  "19 December 1874 · W. Dacier Baxter of Cheltenham, 80 · deaths, The Lancet · machine-read text, archive.org",
+  "1842 · J. C. Schild, tailor and hosier, 2 Charlotte Street, Fitzroy Square · Robson’s London directory · machine-read text, archive.org"
  ],
  "S": {
   "F": [
@@ -12008,6 +12278,27 @@
    "Mary Ann Cage baptised",
    "The daughter of William and Charlotte Cage.",
    "73 146 147"
+  ],
+  [
+   "14 Sept 1761",
+   "Saxlingham Nethergate, Norfolk",
+   "Alice Sayer, under five",
+   "A parish certificate names her with her parents, Daniel and Elizabeth.",
+   "225 450 451"
+  ],
+  [
+   "23 July 1722",
+   "Norwich",
+   "John Waspe marries Mary Capon",
+   "He came from Mulbarton and she from Saxlingham.",
+   "906 907"
+  ],
+  [
+   "Dec 1822",
+   "London",
+   "Dr Baxter in print",
+   "A medical journal published his account of a difficult birth.",
+   "222"
   ]
  ],
  "chapters": [],
@@ -13973,6 +14264,24 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read once and not double-checked",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -15595,7 +15904,9 @@
   "465": "Surlingham burials. Robert Gray was buried on 1 November 1756. Barbary, the wife of Robert Gray, was buried on 26 April. Her entry is squeezed in between those of 1759 and 1760, so the year is not certain.",
   "478": "Booton, copy of the register from Easter 1779 to Easter 1780. William Vout, single man, of Salle, and Mary Graver, spinster, of Booton, were married by banns on 2 December 1779. John Vout and Mary Bircham were the witnesses.",
   "479": "Settlement certificate, 11 January 1780. The parish officers of Booton tell those of Salle that William Voutt and Mary his wife are legally settled at Booton. The last figure of the year has been written over.",
-  "480": "Salle, copy of the register, April 1845. Eliza, daughter of Sophia Allen of Salle, was baptised. No father is named."
+  "480": "Salle, copy of the register, April 1845. Eliza, daughter of Sophia Allen of Salle, was baptised. No father is named.",
+  "493": "Settlement certificate, 14 September 1761. The parish officers of Saxlingham Nethergate tell those of Tasburgh that Daniel Sayer, husbandman, his wife Elizabeth and their daughter Alice, under the age of five, are legally settled at Saxlingham.",
+  "495": "Settlement certificate, April 1786. The parish officers of Kirby Bedon tell those of Framingham Pigot that Benjamin Warnes and his daughters Ann and Elizabeth are legally settled at Kirby Bedon. Benjamin made his mark as a witness. No wife is named."
  },
  "kids": [
   {
