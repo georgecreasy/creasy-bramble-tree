@@ -4895,7 +4895,8 @@
     "70",
     "84",
     "270",
-    "379"
+    "379",
+    "629"
    ],
    "partner": "225",
    "parents": [],
@@ -4917,7 +4918,7 @@
     "Buried": "6 December 1830, Saxlingham Nethergate, aged 84"
    },
    "story": [
-    "Isaac married Alice Sayer at Newton Flotman on 24 February 1775. [70] Their children were baptised at Saxlingham Nethergate between 1777 and 1797. [84] He was a farmer at Cawston when he made his will on 8 March 1827, with a mark in place of a signature. [379] It names his wife Alice, his sons William and Samuel, and the children of his late daughter Frances Pitts. [379] He died on 26 November 1830, aged 84, and his gravestone there says he was late of Cawston. [270] He was buried on 6 December. [84]"
+    "Isaac married Alice Sayer at Newton Flotman on 24 February 1775. [70] Their children were baptised at Saxlingham Nethergate between 1777 and 1797. [84] In June 1783 he was a tenant of Roger Kerrison at Saxlingham, on land rated at £13 10s. [629] He was a farmer at Cawston when he made his will on 8 March 1827, with a mark in place of a signature. [379] It names his wife Alice, his sons William and Samuel, and the children of his late daughter Frances Pitts. [379] He died on 26 November 1830, aged 84, and his gravestone there says he was late of Cawston. [270] He was buried on 6 December. [84]"
    ],
    "life": [
     {
@@ -4932,6 +4933,13 @@
      "what": "Children baptised at Saxlingham Nethergate.",
      "src": [
       84
+     ]
+    },
+    {
+     "when": "1783",
+     "what": "A tenant of Roger Kerrison at Saxlingham.",
+     "src": [
+      629
      ]
     },
     {
@@ -4957,7 +4965,7 @@
     }
    ],
    "leads": [
-    "His parents and baptism have not been found.",
+    "His parents have not been proved. A possible baptism is on the Leads tab.",
     "His gravestone says he died on 26 November 1830. The probate note on his will says 28 November."
    ]
   },
@@ -6026,7 +6034,8 @@
     "382",
     "419",
     "420",
-    "421"
+    "421",
+    "625"
    ],
    "partner": "114",
    "parents": [],
@@ -6045,7 +6054,7 @@
     "Married": "John Rust, 23 November 1827, Norwich"
    },
    "story": [
-    "Banns for John Rust and Ann Stibbens were read at St James, Norwich, in October and November 1827. [419] They married in Norwich on 23 November. [420] Ann is named as Sarah’s mother in the Buxton register of 1828. [82] She was living in April 1867, when John’s will named her. [382] In 1871 she was 70 and living with Sarah and Isaac Page at East Tuddenham. [110]"
+    "Banns for John Rust and Ann Stibbens were read at St James, Norwich, in October and November 1827. [419] They married in Norwich on 23 November. [420] Christian Stibbens was a witness. [625] Ann is named as Sarah’s mother in the Buxton register of 1828. [82] She was living in April 1867, when John’s will named her. [382] In 1871 she was 70 and living with Sarah and Isaac Page at East Tuddenham. [110]"
    ],
    "life": [
     {
@@ -6985,7 +6994,8 @@
     "238",
     "239",
     "240",
-    "568"
+    "568",
+    "621"
    ],
    "partner": "17",
    "parents": [
@@ -7014,7 +7024,7 @@
    },
    "story": [
     "The 2009 tree gives George’s birthday as 21 February 1863. [59] His birth was registered as George Creacy, with no mother’s maiden name. [130] In 1881 he was George Durrant, 18, at Framsden with Caleb and Emily Durrant. [240]",
-    "His marriage to Jane Thurlow was registered in Bosmere district in early 1885, under the name Creasy. [568] In 1891 he was a farm labourer at Winston with Jane and three sons. [239] In 1901 he was entered as George Creasey-Durrant, with six children. [237] In June 1907 he came home for dinner and found Jane dead in the kitchen. [133]",
+    "His marriage to Jane Thurlow was registered in Bosmere district in early 1885, under the name Creasy. [568] In 1891 he was a farm labourer at Winston with Jane and three sons. [239] In September 1895 a meeting in the schoolroom at Winston elected a parish council. [621] George Creasy-Durrant, a labourer, was elected with 13 votes. [621] In 1901 he was entered as George Creasey-Durrant, with six children. [237] In June 1907 he came home for dinner and found Jane dead in the kitchen. [133]",
     "In 1911 he was a widower and a farmer at Keethes Farm, Mickfield. [238] He died in the Sudbury district in early 1953, aged 89. [131]"
    ],
    "life": [
@@ -7044,6 +7054,13 @@
      "what": "Agricultural labourer at Winston, with Jane and three sons.",
      "src": [
       239
+     ]
+    },
+    {
+     "when": "1895",
+     "what": "Elected to Winston parish council.",
+     "src": [
+      621
      ]
     },
     {
@@ -8817,7 +8834,9 @@
    "status": "Likely",
    "facts": [],
    "src": [
-    "300"
+    "300",
+    "624",
+    "447"
    ],
    "partner": "241",
    "parents": [],
@@ -8848,7 +8867,10 @@
    ],
    "leads": [
     "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found.",
-    "Another couple, John and Frances Chapman, late Gibson, had children baptised at West Acre in the same years."
+    "Another couple, John and Frances Chapman, late Gibson, had children baptised at West Acre in the same years.",
+    "No marriage or burial of a Maria Gipson has been found. The register may have written Maria for Frances.",
+    "A John Chapman of 53 was buried at West Acre in January 1822. He may be this man.",
+    "A Sarah, daughter of John and Maria Chapman, was baptised at West Acre in September 1801. John Chapman and Maria Plummer had married at Anmer in 1800, so she may be theirs."
    ]
   },
   "241": {
@@ -8889,7 +8911,8 @@
    ],
    "leads": [
     "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found.",
-    "Another couple, John and Frances Chapman, late Gibson, had children baptised at West Acre in the same years."
+    "Another couple, John and Frances Chapman, late Gibson, had children baptised at West Acre in the same years.",
+    "No marriage or burial of a Maria Gipson has been found. The register may have written Maria for Frances."
    ]
   },
   "242": {
@@ -9077,7 +9100,9 @@
     "309",
     "530",
     "531",
-    "533"
+    "533",
+    "622",
+    "623"
    ],
    "partner": "441",
    "parents": [
@@ -9106,7 +9131,7 @@
    "story": [
     "Johann Christoph Schild was baptised in Frankfurt am Main on 21 July 1768, the son of Johann Conrad and Sara. [309]",
     "John Christopf Schild married Charlotte Brooks at St Martin in the Fields on 17 April 1796. [310] John Christopher Schild and Charlotte had their son John Conrad baptised there on 14 August 1803. [311]",
-    "A gravestone at St Anne, Soho, named two daughters of John Christopher and Charlotte who died young: Charlotte Augusta in February 1813, aged three, and Rosina Luisa in February 1815, aged four months. [530] It also named his brother, John Gerhard, who died on 6 March 1813, aged 39. [530] The burial register in Frankfurt has Johann Gerhard Schild, a master tailor of 39, on 12 March 1813. [531]"
+    "A gravestone at St Anne, Soho, named two daughters of John Christopher and Charlotte who died young, Charlotte Augusta and Rosina Luisa. [530] They were three years and four months old, and were buried together on 19 February 1813. [622] The stone also named his brother, John Gerhard, who died on 6 March 1813, aged 39. [530] The Soho register has him as Gerrard Schild of Lisle Street, buried on 12 March. [623] The Frankfurt register has Johann Gerhard Schild, a master tailor of 39, on the same date. [531]"
    ],
    "life": [
     {
@@ -9132,16 +9157,10 @@
     },
     {
      "when": "1813",
-     "what": "Lost his daughter Charlotte Augusta in February and his brother John Gerhard in March.",
+     "what": "Two daughters buried on the same day in February, and his brother in March.",
      "src": [
-      530
-     ]
-    },
-    {
-     "when": "1815",
-     "what": "His daughter Rosina Luisa died in February, aged four months.",
-     "src": [
-      530
+      622,
+      623
      ]
     },
     {
@@ -9167,9 +9186,10 @@
       530,
       531,
       309,
-      533
+      533,
+      623
      ],
-     "says": "A Soho gravestone names John Christopher’s brother John Gerhard, who died on 6 March 1813 aged 39. Frankfurt buried Johann Gerhard Schild, 39, on 12 March 1813, the son of this couple. They also had a Johann Christoph, baptised in 1768."
+     "says": "A Soho gravestone names John Christopher’s brother John Gerhard, who died on 6 March 1813 aged 39. The Soho burial was on 12 March 1813. The Frankfurt register gives the same date and age for Johann Gerhard Schild, the son of this couple. They also had a Johann Christoph, baptised in 1768."
     }
    ],
    "rival": "No London record gives John Christopher’s birthplace or parents. The brother is on a stone in Soho and in a burial register in Frankfurt."
@@ -9184,7 +9204,8 @@
     "310",
     "311",
     "367",
-    "530"
+    "530",
+    "622"
    ],
    "partner": "440",
    "parents": [],
@@ -9204,7 +9225,7 @@
    },
    "story": [
     "Charlotte Brooks married John Christopf Schild at St Martin in the Fields on 17 April 1796. [310] She is named as John Conrad’s mother in August 1803. [311] The family chart gives her birth as 1770. [367]",
-    "Two of her daughters are on a gravestone at St Anne, Soho: Charlotte Augusta, who died in February 1813 aged three, and Rosina Luisa, who died in February 1815 aged four months. [530] The stone gives Charlotte’s own age as 67. [530]"
+    "Two of her daughters are on a gravestone at St Anne, Soho, Charlotte Augusta and Rosina Luisa. [530] They were three years and four months old, and were buried together on 19 February 1813. [622] The stone gives Charlotte’s own age as 67. [530]"
    ],
    "life": [
     {
@@ -9223,16 +9244,9 @@
     },
     {
      "when": "1813",
-     "what": "Daughter Charlotte Augusta died, aged three.",
+     "what": "Two daughters buried on the same day, 19 February.",
      "src": [
-      530
-     ]
-    },
-    {
-     "when": "1815",
-     "what": "Daughter Rosina Luisa died, aged four months.",
-     "src": [
-      530
+      622
      ]
     }
    ],
@@ -11911,7 +11925,8 @@
     "535",
     "545",
     "536",
-    "585"
+    "585",
+    "620"
    ],
    "partner": "3521",
    "parents": [
@@ -12054,7 +12069,7 @@
   "3521": {
    "id": "3521",
    "name": "Maria Margaretha Stupplin",
-   "dates": "Feb 1675 – after 1713 · Frankfurt",
+   "dates": "Feb 1675 – June 1747 · Frankfurt",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -12062,7 +12077,8 @@
     "545",
     "585",
     "591",
-    "592"
+    "592",
+    "619"
    ],
    "partner": "3520",
    "parents": [
@@ -12085,10 +12101,11 @@
    "vitals": {
     "Baptised": "14 February 1675, Frankfurt",
     "Married": "20 April 1696, Frankfurt",
-    "Home": "Frankfurt am Main, Germany"
+    "Home": "Frankfurt am Main, Germany",
+    "Buried": "5 June 1747, Frankfurt"
    },
    "story": [
-    "Maria Margaretha was baptised in Frankfurt am Main on 14 February 1675, the daughter of Johann Martin and Susanna Stupplin. [591] She married Johann Conrad Schild there on 20 April 1696. [585] They had Johann Martin baptised there on 7 April 1698. [536] Five more children of Johann Conrad and Maria Margaretha Schild were baptised there between 1700 and 1713. [545]"
+    "Maria Margaretha was baptised in Frankfurt am Main on 14 February 1675, the daughter of Johann Martin and Susanna Stupplin. [591] She married Johann Conrad Schild there on 20 April 1696. [585] They had Johann Martin baptised there on 7 April 1698. [536] Five more children of Johann Conrad and Maria Margaretha Schild were baptised there between 1700 and 1713. [545] She was buried on 5 June 1747, and the entry gives her name at birth as Stupplin. [619]"
    ],
    "life": [
     {
@@ -12118,6 +12135,13 @@
      "src": [
       545
      ]
+    },
+    {
+     "when": "1747",
+     "what": "Buried in Frankfurt on 5 June.",
+     "src": [
+      619
+     ]
     }
    ],
    "leads": [
@@ -12131,7 +12155,8 @@
      ],
      "src": [
       585,
-      591
+      591,
+      619
      ],
      "says": "The marriage entry and the baptism both name her father."
     },
@@ -12141,7 +12166,8 @@
      ],
      "src": [
       591,
-      592
+      592,
+      619
      ],
      "says": "The baptism names her mother as Susanna, and Johann Martin had married Susanna Haussner three years before."
     }
@@ -14557,7 +14583,18 @@
   "4 April 1792 · William, base-born child of Elizabeth Hudson · birth and private baptism on 7 April, Hackford with Whitwell, Norfolk, copy of the register read · FamilySearch 939X-DT7P-5",
   "20 June 1814 · William, son of William Hudson, husbandman, and Mary · baptism, Whitwell, Norfolk, register page read · FamilySearch S3HY-6LM3-9JQ",
   "1851 · William Hudson, 59, gardener, born at Whitwell, with grandchildren Mary Chapman, 19, and Henry Chapman, 1 · census, Whitwell, Norfolk · FamilySearch SGXH-SH1",
-  "21 January 1861 · William Hudson · burial, Whitwell, Norfolk · FamilySearch J862-P4X"
+  "21 January 1861 · William Hudson · burial, Whitwell, Norfolk · FamilySearch J862-P4X",
+  "5 June 1747 · Maria Margareta Schild, born Stupplin, wife of Johann Conrad Schild · burial, Frankfurt am Main · FamilySearch QPF4-89WC",
+  "30 November 1747 · Johann Conrad Schild · burial, Frankfurt am Main · FamilySearch QPF4-DTCY",
+  "6 September 1895 · Parish council elected at the Schoolroom, Winston, on 2 September. George Creasy-Durrant, labourer, 13 votes · Suffolk Mercury, page 3, and East Anglian Daily Times, 4 September, page 7 · British Newspaper Archive search previews",
+  "19 February 1813 · Charlotte Augusta Schild, 3 years, and Rosina Louisa Schild, 4 months, of Lisle Street · burials 66 and 67, St Anne, Soho, register page read · FamilySearch 33S7-9YW2-5YX",
+  "12 March 1813 · Gerrard Schild, 39, of Lisle Street · burial 107, St Anne, Soho, register page read · FamilySearch 33S7-9YW2-5L5",
+  "January 1822 · John Chapman, 53 · burial 59, West Acre, Norfolk, register page read · FamilySearch S3HY-65WS-QD3",
+  "23 November 1827 · John Rust and Ann Stibbens, witnesses Thomas Buston and Christian Stibbens · marriage, St James, Norwich, handwritten copy read · FamilySearch 3Q9M-CSJ9-MKHF",
+  "28 May 1739 · Isaac Page of Brooke and Elizabeth Briggs of Howe · marriage, Howe, Norfolk, copy of the register read · FamilySearch 939F-RX93-Y5",
+  "May 1748 · Isaac, son of Isaac and Elizabeth Page · baptism, Howe, Norfolk, copy of the register read · FamilySearch 939X-DYZZ-X",
+  "1793 · Isaac Page · burial, Brooke, Norfolk · FamilySearch J8MD-CW1",
+  "June 1783 · Isaac Page, tenant of Roger Kerrison Esq., rental £13 10s · land tax, Saxlingham Nethergate, Norfolk, page read · FamilySearch S3HT-69HS-ZBN"
  ],
  "S": {
   "F": [
@@ -15442,6 +15479,13 @@
    "The twins",
    "Russel and Beatrice Page, two months old, were buried.",
    "28 29"
+  ],
+  [
+   "2 Sep 1895",
+   "Winston, Suffolk",
+   "George joins the parish council",
+   "A meeting in the schoolroom elected George Creasy-Durrant, a labourer, with 13 votes.",
+   "16"
   ],
   [
    "1896 Q3",
@@ -17696,7 +17740,18 @@
   "Original page, read twice independently",
   "Original page, read twice independently",
   "Index or transcript",
-  "Index or transcript"
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Original page, read twice independently"
  ],
  "leads": [
   {
@@ -19289,6 +19344,64 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Isaac and Elizabeth Page of Howe",
+   "why": "They had a son Isaac baptised at Howe in May 1748. He is the only Isaac Page found baptised in the district in those years. The gravestone of Isaac Page of Cawston puts his birth about 1746, two years earlier, and no record joins him to Howe.",
+   "proof": "A settlement paper, will or other record joining Isaac Page of Saxlingham to Howe or Brooke.",
+   "people": [
+    {
+     "id": "448",
+     "name": "Isaac Page",
+     "dates": "m. 1739 – 1793 · Brooke",
+     "would": "Father of Isaac Page",
+     "life": [
+      {
+       "when": "1739",
+       "what": "Married Elizabeth Briggs at Howe.",
+       "src": [
+        626
+       ]
+      },
+      {
+       "when": "1748",
+       "what": "Son Isaac baptised at Howe.",
+       "src": [
+        627
+       ]
+      },
+      {
+       "when": "1793",
+       "what": "An Isaac Page buried at Brooke.",
+       "src": [
+        628
+       ]
+      }
+     ]
+    },
+    {
+     "id": "449",
+     "name": "Elizabeth Briggs",
+     "dates": "m. 1739 · Howe",
+     "would": "Mother of Isaac Page",
+     "life": [
+      {
+       "when": "1739",
+       "what": "Married Isaac Page at Howe.",
+       "src": [
+        626
+       ]
+      },
+      {
+       "when": "1748",
+       "what": "Son Isaac baptised at Howe.",
+       "src": [
+        627
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "pages": {
@@ -20090,13 +20203,6 @@
     "241"
    ],
    "list": [
-    [
-     "Sarah",
-     "baptised 7 September 1801",
-     [
-      447
-     ]
-    ],
     [
      "Henry",
      "baptised 28 September 1806",
@@ -20974,14 +21080,15 @@
      "Charlotte Augusta",
      "died 13 February 1813, aged three",
      [
-      530
+      530,
+      622
      ]
     ],
     [
      "Rosina Luisa",
-     "died 14 February 1815, aged four months",
+     "buried 19 February 1813, aged four months",
      [
-      530
+      622
      ]
     ]
    ]
