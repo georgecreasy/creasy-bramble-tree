@@ -1174,7 +1174,7 @@
   "14": {
    "id": "14",
    "name": "Isaac George Page",
-   "dates": "10 Dec 1887 – 1952",
+   "dates": "10 Dec 1887 – 21 Apr 1952",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -1195,7 +1195,8 @@
     "365",
     "371",
     "372",
-    "41"
+    "41",
+    "646"
    ],
    "partner": "15",
    "parents": [
@@ -1224,11 +1225,11 @@
     "Baptised": "19 March 1888, Hardley",
     "Married": "Late 1919, Yarmouth district",
     "Work": "Militia, then Army",
-    "Died": "Spring 1952, Norwich, aged 64"
+    "Died": "21 April 1952, Norwich, aged 64"
    },
    "story": [
     "Isaac was born on 10 December 1887 and baptised at Hardley the next March, the son of Isaac John Rust Page and Amelia. [78, 149] In 1906 he joined the 4th Battalion of the Norfolk Regiment, a militia unit. [112] The battalion was disbanded in 1908. [150] The 1921 census index lists him in the Army. [371]",
-    "He married Minnie Chapman in the Yarmouth district in late 1919. [24] The family chart names him as Beryl’s father. [365] In 1939 he and Minnie were at the same Norwich address. [372] He died in Norwich in spring 1952, aged 64. [31]"
+    "He married Minnie Chapman in the Yarmouth district in late 1919. [24] The family chart names him as Beryl’s father. [365] In 1939 he and Minnie were at the same Norwich address. [372] He died in Norwich in spring 1952, aged 64. [31] A cemetery index gives the date as 21 April and his burial place as Earlham Cemetery. [646]"
    ],
    "life": [
     {
@@ -1266,10 +1267,17 @@
      "src": [
       31
      ]
+    },
+    {
+     "when": "1952",
+     "what": "Buried at Earlham Cemetery, Norwich.",
+     "src": [
+      646
+     ]
     }
    ],
    "leads": [
-    "What he did in the First World War is not known."
+    "A medal card for an Isaac G. Page, a private in the Corps of Hussars in the First World War, is listed at the National Archives. The entry gives no birthplace. He may be this man."
    ],
    "proof": [
     {
@@ -1303,7 +1311,8 @@
     "40",
     "42",
     "154",
-    "365"
+    "365",
+    "648"
    ],
    "partner": "14",
    "parents": [
@@ -1331,7 +1340,7 @@
     "Died": "Early 1958, Norwich area, aged 60"
    },
    "story": [
-    "Minnie was privately baptised at Hackford on 16 April 1897, the daughter of William, a labourer. [154] Her birth entry gives Rudd as her mother’s maiden name. [42] She married Isaac Page in the Yarmouth district in late 1919. [24] The family chart names her as Beryl’s mother. [365] She died in early 1958, aged 60. [32]"
+    "Minnie was privately baptised at Hackford on 16 April 1897, the daughter of William, a labourer. [154] Her birth entry gives Rudd as her mother’s maiden name. [42] In 1901 she was four, at Hackford with William and Edith Chapman. [648] She married Isaac Page in the Yarmouth district in late 1919. [24] The family chart names her as Beryl’s mother. [365] She died in early 1958, aged 60. [32]"
    ],
    "life": [
     {
@@ -1340,6 +1349,13 @@
      "src": [
       154,
       42
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "Aged four, at Hackford with William and Edith.",
+     "src": [
+      648
      ]
     },
     {
@@ -1444,7 +1460,9 @@
      ]
     }
    ],
-   "leads": [],
+   "leads": [
+    "A Charles Cage of 69 had his death registered in Deben district, which took in the Woodbridge area, in late 1938. He may be this man."
+   ],
    "proof": [
     {
      "who": [
@@ -1514,7 +1532,8 @@
     }
    ],
    "leads": [
-    "A contributed tree gives her birthday as 2 June 1874. No record of it has been seen."
+    "A contributed tree gives her birthday as 2 June 1874. No record of it has been seen.",
+    "An Eliza A. Cage of 83 had her death registered in Norwich Outer district in late 1957. She may be this Eliza."
    ],
    "proof": [
     {
@@ -1655,7 +1674,7 @@
   "37": {
    "id": "37",
    "name": "Lucy Foster",
-   "dates": "c. 1840 – after 1885",
+   "dates": "c. 1840 – Dec 1919",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -1667,7 +1686,10 @@
     "280",
     "282",
     "437",
-    "569"
+    "569",
+    "631",
+    "632",
+    "633"
    ],
    "partner": "36",
    "parents": [
@@ -1690,11 +1712,12 @@
    "job": "Unknown.",
    "vitals": {
     "Born": "About 1840, Sutton, Suffolk",
-    "Married": "Charles Cage, spring 1858, Woodbridge district"
+    "Married": "Charles Cage, spring 1858, Woodbridge district",
+    "Died": "December 1919, Tattingstone Infirmary, aged 81"
    },
    "story": [
     "In 1841 Lucy was one, at Sutton with Joseph and Charlotte Foster. [279] In 1851 she was 11, living with her widowed mother. [280] Her marriage to Charles Cage was registered at Woodbridge in the spring of 1858. [569] In 1861 and 1871 she was at Sutton with Charles Cage. [105, 282]",
-    "In 1881 she was a widow and a charwoman at Sutton, with four children. [437] In 1885 Lucy Cage was among the people George Knappett was charged with assaulting at Sutton on 30 April. [136]"
+    "In 1881 she was a widow and a charwoman at Sutton, with four children. [437] In 1885 Lucy Cage was among the people George Knappett was charged with assaulting at Sutton on 30 April. [136] In 1901 Lucy Cage, a widow born at Sutton, was housekeeper to Samuel Last at Eyke. [631] She was still in his house in 1911. [632] In December 1919 an inquest was held on Lucy Cage of Sutton, a widow of 81, who had died in Tattingstone Infirmary after breaking her thigh. [633]"
    ],
    "life": [
     {
@@ -1745,10 +1768,31 @@
      "src": [
       136
      ]
+    },
+    {
+     "when": "1901",
+     "what": "Housekeeper at Eyke.",
+     "src": [
+      631
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "Aged 73, still at Eyke.",
+     "src": [
+      632
+     ]
+    },
+    {
+     "when": "1919",
+     "what": "Died in Tattingstone Infirmary.",
+     "src": [
+      633
+     ]
     }
    ],
    "leads": [
-    "A Lucy Cage of Sutton, a widow of 81, died in Tattingstone Infirmary in December 1919 after a fall. She may be this Lucy, though the age is about two years too high."
+    "Her ages do not agree. She was one in 1841, but 73 in 1911 and 81 in 1919, which is about two years too old. The 1901 census makes her 53, which is too young."
    ],
    "proof": [
     {
@@ -2251,7 +2295,8 @@
     "120",
     "121",
     "286",
-    "367"
+    "367",
+    "647"
    ],
    "partner": "27",
    "parents": [
@@ -2279,7 +2324,7 @@
     "Died": "1946, according to the family chart"
    },
    "story": [
-    "James was baptised at Rickmansworth on 26 August 1877, the son of Samuel and Sophia. [286] In 1881 he was three, living there with his widowed mother. [121] He married Emma Hawkes at Chelsea in late 1900. [56] In 1911 he was a fuelman in a railway locomotive department, living in Kentish Town with Emma, their daughters and his mother-in-law. [120] The family chart gives his death as 1946. [367]"
+    "James was baptised at Rickmansworth on 26 August 1877, the son of Samuel and Sophia. [286] In 1881 he was three, living there with his widowed mother. [121] He married Emma Hawkes at Chelsea in late 1900. [56] In 1901 James and Emma Smith were living in St Pancras. [647] In 1911 he was a fuelman in a railway locomotive department, living in Kentish Town with Emma, their daughters and his mother-in-law. [120] The family chart gives his death as 1946. [367]"
    ],
    "life": [
     {
@@ -2301,6 +2346,13 @@
      "what": "Married Emma Jane Hawkes, Chelsea.",
      "src": [
       56
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "In St Pancras with Emma.",
+     "src": [
+      647
      ]
     },
     {
@@ -2342,7 +2394,8 @@
     "56",
     "120",
     "320",
-    "321"
+    "321",
+    "647"
    ],
    "partner": "26",
    "parents": [
@@ -2368,7 +2421,7 @@
     "Married": "Late 1900, Chelsea"
    },
    "story": [
-    "In 1881 Emma was three, in the Hammersmith house of William Hawkes, a carpenter. [320] In 1891 she was 12 and living in Islington with William, a baker, and Emma. [321] She married James Smith at Chelsea in late 1900. [56] In 1911 she was 33, in Kentish Town with James, their two daughters and her mother, Emma Crozier. [120]"
+    "In 1881 Emma was three, in the Hammersmith house of William Hawkes, a carpenter. [320] In 1891 she was 12 and living in Islington with William, a baker, and Emma. [321] She married James Smith at Chelsea in late 1900. [56] In 1901 James and Emma were living in St Pancras. [647] In 1911 she was 33, in Kentish Town with James, their two daughters and her mother, Emma Crozier. [120]"
    ],
    "life": [
     {
@@ -2390,6 +2443,13 @@
      "what": "Married, Chelsea.",
      "src": [
       56
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "In St Pancras with James.",
+     "src": [
+      647
      ]
     },
     {
@@ -2418,7 +2478,7 @@
   "28": {
    "id": "28",
    "name": "Isaac John Rust Page",
-   "dates": "c. 1863 – 1946",
+   "dates": "c. 1863 – early 1946",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -2432,7 +2492,9 @@
     "151",
     "153",
     "190",
-    "365"
+    "365",
+    "637",
+    "650"
    ],
    "partner": "29",
    "parents": [
@@ -2459,11 +2521,11 @@
     "Baptised": "23 November 1884, Hardley, as an adult",
     "Married": "13 August 1882, Rockland St Mary",
     "Work": "Labourer and brick maker",
-    "Died": "1946, according to the family chart"
+    "Died": "Early 1946, Norwich Outer district, aged 84"
    },
    "story": [
     "Isaac married Amelia Rudd at Rockland St Mary on 13 August 1882. [77, 153] The register calls him a labourer and his father, also Isaac, a farmer. [77] He was baptised as an adult at Hardley on 23 November 1884, on the same day as his daughter Kate Ellen. [79]",
-    "His children’s baptisms call him a brick maker in 1884 and 1886 and a labourer in 1883, 1888 and 1895. [78] The twins Russel and Beatrice, two months old, were buried at Claxton in April 1895. [151] He was a brick maker at Claxton in 1891 and 1901. [111] The family chart gives his death as 1946. [365]"
+    "His children’s baptisms call him a brick maker in 1884 and 1886 and a labourer in 1883, 1888 and 1895. [78] The twins Russel and Beatrice, two months old, were buried at Claxton in April 1895. [151] He was a brick maker at Claxton in 1891 and 1901. [111] In 1911 he was a brickmaker there, with his son Edward, and gave his birthplace as Bawburgh. [650] His death was registered in Norwich Outer district in early 1946, aged 84. [637]"
    ],
    "life": [
     {
@@ -2501,11 +2563,26 @@
      "src": [
       151
      ]
+    },
+    {
+     "when": "1911",
+     "what": "Brickmaker at Claxton.",
+     "src": [
+      650
+     ]
+    },
+    {
+     "when": "1946",
+     "what": "Died, aged 84.",
+     "src": [
+      637
+     ]
     }
    ],
    "leads": [
     "The chart gives his birth as 1853. Four censuses point to about 1863.",
-    "A Charles Rust Page, eight months old, was buried at Claxton in May 1898. He may have been their son."
+    "A Charles Rust Page, eight months old, was buried at Claxton in May 1898. He may have been their son.",
+    "He gave his birthplace as Brandiston in 1881 and Bawburgh in 1911."
    ],
    "proof": [
     {
@@ -2524,7 +2601,7 @@
   "29": {
    "id": "29",
    "name": "Amelia Rudd",
-   "dates": "1858 – 1943",
+   "dates": "1858 – early 1943",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -2537,7 +2614,9 @@
     "153",
     "179",
     "365",
-    "77"
+    "77",
+    "638",
+    "651"
    ],
    "partner": "28",
    "parents": [
@@ -2563,10 +2642,10 @@
     "Born": "1858, according to the family chart",
     "Baptised": "4 November 1860, Rockland St Mary",
     "Married": "13 August 1882, Rockland St Mary",
-    "Died": "1943, according to the family chart"
+    "Died": "Early 1943, Norwich Outer district, aged 85"
    },
    "story": [
-    "Amelia was baptised at Rockland St Mary on 4 November 1860, the daughter of Edward and Maria Rudd. [67] Her brother Henry was baptised there as well. [179] She married Isaac Page there on 13 August 1882, with George Clarke as a witness. [153] Their twins Russel and Beatrice were buried in April 1895. [151] The family chart gives her death as 1943. [365]"
+    "Amelia was baptised at Rockland St Mary on 4 November 1860, the daughter of Edward and Maria Rudd. [67] Her brother Henry was baptised there as well. [179] She married Isaac Page there on 13 August 1882, with George Clarke as a witness. [153] Their twins Russel and Beatrice were buried in April 1895. [151] On census night in 1911 she was a visitor in Albert Bracey’s house at Great Yarmouth. [651] Her death was registered in Norwich Outer district in early 1943, aged 85. [638]"
    ],
    "life": [
     {
@@ -2589,6 +2668,20 @@
      "what": "Twins Russel and Beatrice buried.",
      "src": [
       151
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "A visitor at Great Yarmouth.",
+     "src": [
+      651
+     ]
+    },
+    {
+     "when": "1943",
+     "what": "Died, aged 85.",
+     "src": [
+      638
      ]
     }
    ],
@@ -2624,7 +2717,9 @@
     "119",
     "154",
     "155",
-    "365"
+    "365",
+    "640",
+    "648"
    ],
    "partner": "31",
    "parents": [
@@ -2649,11 +2744,11 @@
     "Baptised": "11 June 1877, Hackford, Norfolk",
     "Married": "Summer 1896, Aylsham district",
     "Work": "Labourer, then teamman on a farm",
-    "Died": "1943, according to the family chart"
+    "Died": "Summer 1943, Fakenham district, aged 66"
    },
    "story": [
-    "William was baptised at Hackford on 11 June 1877, the son of Robert and Eliza. [76] He was entered in the register again in 1880, aged two. [155] He married Edith Rudd in the Aylsham district in summer 1896. [48] In 1897 he was a labourer at Hackford. [154]",
-    "In 1911 he was a teamman on a farm at Hindolveston, with Edith and six children. [119] The family chart gives his death as 1943. [365]"
+    "William was baptised at Hackford on 11 June 1877, the son of Robert and Eliza. [76] He was entered in the register again in 1880, aged two. [155] He married Edith Rudd in the Aylsham district in summer 1896. [48] In 1897 he was a labourer at Hackford. [154] In 1901 he was a stock keeper on a farm at Hackford, with Edith, two daughters and his brothers Harry and Herbert. [648]",
+    "In 1911 he was a teamman on a farm at Hindolveston, with Edith and six children. [119] The death of a William J. Chapman, 66, was registered in Fakenham district in summer 1943, the year the family chart gives. [640, 365]"
    ],
    "life": [
     {
@@ -2685,10 +2780,24 @@
      ]
     },
     {
+     "when": "1901",
+     "what": "Stock keeper on a farm at Hackford.",
+     "src": [
+      648
+     ]
+    },
+    {
      "when": "1911",
      "what": "Teamman at Hindolveston.",
      "src": [
       119
+     ]
+    },
+    {
+     "when": "1943",
+     "what": "Died, aged 66.",
+     "src": [
+      640
      ]
     }
    ],
@@ -2722,7 +2831,8 @@
     "48",
     "68",
     "119",
-    "365"
+    "365",
+    "641"
    ],
    "partner": "30",
    "parents": [
@@ -2747,10 +2857,10 @@
     "Baptised": "23 July 1876, Hackford, Norfolk",
     "Married": "Summer 1896, Aylsham district",
     "Children": "Ethel, Minnie, Willie, Cecil, Stanley, Elsie and Kathleen",
-    "Died": "1958, according to the family chart"
+    "Died": "Summer 1958, North Walsham district, aged 82"
    },
    "story": [
-    "Edith Elizabeth was baptised at Hackford on 23 July 1876, the daughter of Walter Rudd, a labourer, and Sarah. [68] She married William Chapman in summer 1896. [48] The family chart names seven children. [365] In 1911 she was at Hindolveston with William and six of them. [119] The chart gives her death as 1958. [365]"
+    "Edith Elizabeth was baptised at Hackford on 23 July 1876, the daughter of Walter Rudd, a labourer, and Sarah. [68] She married William Chapman in summer 1896. [48] The family chart names seven children. [365] In 1911 she was at Hindolveston with William and six of them. [119] The death of an Edith E. Chapman, 82, was registered in North Walsham district in summer 1958, the year the family chart gives. [641, 365]"
    ],
    "life": [
     {
@@ -2773,11 +2883,16 @@
      "src": [
       119
      ]
+    },
+    {
+     "when": "1958",
+     "what": "Died, aged 82.",
+     "src": [
+      641
+     ]
     }
    ],
-   "leads": [
-    "Her death has not been found in an official index."
-   ],
+   "leads": [],
    "proof": [
     {
      "who": [
@@ -3135,7 +3250,7 @@
   "55": {
    "id": "55",
    "name": "Emma Jane Schild",
-   "dates": "b. 1855",
+   "dates": "c. 1855 – late 1937",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -3146,7 +3261,9 @@
     "320",
     "321",
     "367",
-    "571"
+    "571",
+    "642",
+    "643"
    ],
    "partner": "54",
    "parents": [
@@ -3170,10 +3287,11 @@
    "vitals": {
     "Born": "About 1855, Clapham",
     "Baptised": "May 1875, Kensington",
-    "Married": "William Hawkes, early 1877, Kensington; later a Mr Crozier"
+    "Married": "William Hawkes, early 1877, Kensington; later a Mr Crozier",
+    "Died": "Late 1937, Hampstead, aged 82"
    },
    "story": [
-    "In 1871 Emma was 16 and living in Kensington. [123] Her marriage to William Hawkes was registered at Kensington in early 1877. [571] In 1881 she was in her father-in-law’s house at Hammersmith with her daughter Emma. [320] In 1891 she was in Islington with William. [321] In 1911, as Emma Crozier, she was in Kentish Town with her daughter’s family. [120]"
+    "In 1871 Emma was 16 and living in Kensington. [123] Her marriage to William Hawkes was registered at Kensington in early 1877. [571] In 1881 she was in her father-in-law’s house at Hammersmith with her daughter Emma. [320] In 1891 she was in Islington with William. [321] The marriage of an Emma Jane M. Hawkes was registered at Chelsea in summer 1898. [642] In 1911, as Emma Crozier, she was in Kentish Town with her daughter’s family. [120] The death of Emma J. M. Crozier, 82, was registered in Hampstead in late 1937. [643]"
    ],
    "life": [
     {
@@ -3205,15 +3323,29 @@
      ]
     },
     {
+     "when": "1898",
+     "what": "Marriage registered at Chelsea.",
+     "src": [
+      642
+     ]
+    },
+    {
      "when": "1911",
      "what": "Emma Crozier, in Kentish Town.",
      "src": [
       120
      ]
+    },
+    {
+     "when": "1937",
+     "what": "Died, aged 82.",
+     "src": [
+      643
+     ]
     }
    ],
    "leads": [
-    "Her second marriage, to a Mr Crozier, has not been found."
+    "Ernest Crosier is on the same page of the 1898 marriage index as Emma. The index does not say who married whom."
    ],
    "proof": [
     {
@@ -3231,7 +3363,7 @@
   "56": {
    "id": "56",
    "name": "Isaac Page",
-   "dates": "1826 – after 1881",
+   "dates": "1826 – Jan 1898",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -3253,7 +3385,9 @@
     "380",
     "499",
     "500",
-    "501"
+    "501",
+    "644",
+    "645"
    ],
    "partner": "57",
    "parents": [
@@ -3278,13 +3412,15 @@
     "Baptised": "22 January 1826, Saxlingham Nethergate, Norfolk",
     "Married": "10 November 1848, Haveringland",
     "Children": "Marianne, Emma, Georgiana, Eliza Caroline, Sarah Alice and Isaac",
-    "Work": "Farmer; farm bailiff in 1874"
+    "Work": "Farmer; farm bailiff in 1874",
+    "Buried": "24 January 1898, Claxton, Norfolk"
    },
    "story": [
     "Isaac was baptised at Saxlingham Nethergate on 22 January 1826, the son of William Page, a farmer, and Mary. [66, 377] He married Sarah Rust at Haveringland on 10 November 1848. [80] He was one of the surveyors of the parish of Brandiston in 1853. [185] His farm stock there, including 25 horses and colts, was auctioned in September 1863. [186]",
     "A directory of 1853 lists him as one of two farmers at Brandiston. [499] In 1864 and 1865 an Isaac Page was farming at Lodge Farm, Bawburgh. [500, 501]",
     "In 1871 he was a farmer at East Tuddenham. [110] On 28 February 1874 he was declared bankrupt, by then a farm bailiff at Costessey. [190] The court described him as formerly a farmer at Tuddenham. [191] In 1881 he was a farmer at Rockland St Mary. [110]",
-    "In October 1856 the manor court at Trowse named him and Eliza Pegg as the only two children of William Page of Saxlingham. [381] His father’s will, proved in April 1858, left him property at Saxlingham. [380]"
+    "In October 1856 the manor court at Trowse named him and Eliza Pegg as the only two children of William Page of Saxlingham. [381] His father’s will, proved in April 1858, left him property at Saxlingham. [380]",
+    "In 1891 Isaac and Sarah were at Claxton, where he was a farm labourer. [644] Isaac Page and Sarah Page were buried there on the same day, 24 January 1898. [645]"
    ],
    "life": [
     {
@@ -3373,11 +3509,25 @@
      "src": [
       110
      ]
+    },
+    {
+     "when": "1891",
+     "what": "Farm labourer at Claxton.",
+     "src": [
+      644
+     ]
+    },
+    {
+     "when": "1898",
+     "what": "Isaac and Sarah buried at Claxton on the same day.",
+     "src": [
+      645
+     ]
     }
    ],
    "leads": [
     "A Mr Isaac Page was at Belaugh Hall in 1866, and an Isaac Page held a farm sale at Belaugh in 1870. Both may be him.",
-    "An Isaac Page, 78, and a Sarah Page, 75, were buried at Claxton on 24 January 1898. The draft chart gives his death as 1898, but both ages are about six years too high."
+    "The burial register gives their ages as 78 and 75, about six years too high. The 1891 census gives Isaac’s age as 55, about ten years too low."
    ],
    "proof": [
     {
@@ -3406,7 +3556,7 @@
   "57": {
    "id": "57",
    "name": "Sarah Rust",
-   "dates": "1828 – after 1871",
+   "dates": "1828 – Jan 1898",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -3419,7 +3569,9 @@
     "184",
     "193",
     "382",
-    "82"
+    "82",
+    "644",
+    "645"
    ],
    "partner": "56",
    "parents": [
@@ -3443,11 +3595,13 @@
    "vitals": {
     "Born": "18 April 1828, Buxton, Norfolk",
     "Married": "10 November 1848, Haveringland",
-    "Work": "Servant before marriage"
+    "Work": "Servant before marriage",
+    "Buried": "24 January 1898, Claxton, Norfolk"
    },
    "story": [
     "Sarah was born on 18 April 1828, and her birth was entered in the register of Buxton Baptist Chapel. [193] She married Isaac Page at Haveringland on 10 November 1848. [80] The register calls her a servant and the daughter of John Rust, an innkeeper, and says she signed her name. [80] Five daughters were baptised at Brandiston between 1849 and 1856. [184] In 1871 she was at East Tuddenham with Isaac and her mother Ann. [110]",
-    "Her father’s will of April 1867 names her as his daughter and as Isaac Page’s wife. [382] She proved it at Norwich that June. [382]"
+    "Her father’s will of April 1867 names her as his daughter and as Isaac Page’s wife. [382] She proved it at Norwich that June. [382]",
+    "In 1891 Isaac and Sarah were at Claxton, where he was a farm labourer. [644] Isaac Page and Sarah Page were buried there on the same day, 24 January 1898. [645]"
    ],
    "life": [
     {
@@ -3485,10 +3639,24 @@
      "src": [
       110
      ]
+    },
+    {
+     "when": "1891",
+     "what": "At Claxton.",
+     "src": [
+      644
+     ]
+    },
+    {
+     "when": "1898",
+     "what": "Isaac and Sarah buried at Claxton on the same day.",
+     "src": [
+      645
+     ]
     }
    ],
    "leads": [
-    "The family chart gives her death as 1896. A Sarah Page, 75, was buried at Claxton in January 1898 on the same day as an Isaac Page."
+    "The burial register gives her age as 75, about six years too high. The family chart gives her death as 1896."
    ],
    "proof": [
     {
@@ -3518,7 +3686,7 @@
   "60": {
    "id": "60",
    "name": "Robert Chapman",
-   "dates": "Baptised 24 Jan 1836",
+   "dates": "Jan 1836 – after 1911",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -3530,7 +3698,8 @@
     "118",
     "156",
     "157",
-    "159"
+    "159",
+    "649"
    ],
    "partner": "61",
    "parents": [
@@ -3562,7 +3731,7 @@
    },
    "story": [
     "Robert was baptised at Whitwell on 24 January 1836, the son of Henry Chapman, a tailor, and Ann. [74] He was a brick maker when he married Eliza Allen at Reepham on 19 September 1866. [75] Eight or more children were baptised between 1867 and 1887, and those entries call him a labourer. [76] In 1881 he was a farm labourer at Hackford. [118]",
-    "Eliza was buried on 22 December 1897. [156] In March 1898 a Robert Chapman, labourer, of The Vale, Reepham, advertised for a housekeeper. [157]"
+    "Eliza was buried on 22 December 1897. [156] In March 1898 a Robert Chapman, labourer, of The Vale, Reepham, advertised for a housekeeper. [157] In 1911 he was a widower of 74, still a farm labourer, living at Hackford with his son Harry. [649]"
    ],
    "life": [
     {
@@ -3600,10 +3769,18 @@
      "src": [
       157
      ]
+    },
+    {
+     "when": "1911",
+     "what": "Farm labourer of 74, at Hackford with his son Harry.",
+     "src": [
+      649
+     ]
     }
    ],
    "leads": [
-    "In 1875 Thomas Eglington was fined for assaulting a Robert Chapman of Kerdiston. He may be this Robert."
+    "In 1875 Thomas Eglington was fined for assaulting a Robert Chapman of Kerdiston. He may be this Robert.",
+    "A Robert Chapman of 76 had his death registered in St Faiths district in summer 1912. He may be this Robert."
    ],
    "proof": [
     {
@@ -4308,7 +4485,8 @@
     "300",
     "518",
     "519",
-    "520"
+    "520",
+    "659"
    ],
    "partner": "121",
    "parents": [
@@ -4338,7 +4516,7 @@
    },
    "story": [
     "Henry was baptised at West Acre on 28 September 1806, the son of John Chapman and Maria Gipson. [518]",
-    "Henry married Ann Hudson at Whitwell on 24 November 1831. [61, 375] Six children were baptised between 1832 and 1843, and each entry calls him a tailor. [74] In 1841 the family was at Three Corners, Whitwell. [117] In 1851 he was a tailor at Castle Acre with Ann, and gave his birthplace as West Acre. [298] In 1861 he was there with Hannah. [299]",
+    "Henry married Ann Hudson at Whitwell on 24 November 1831. [61, 375] Six children were baptised between 1832 and 1843, and each entry calls him a tailor. [74] In 1841 the family was at Three Corners, Whitwell. [117] In 1851 he was a tailor at Castle Acre with Ann, and gave his birthplace as West Acre. [298] Banns for Henry, a widower, and Hannah Berry were read at Southburgh in February 1858. [659] In 1861 he was at Castle Acre with Hannah. [299]",
     "In 1871 he was still a tailor at Castle Acre, with Hannah. [519] In 1881 he was a widower of 74 at Suffield, near Aylsham, and still a tailor. [520]"
    ],
    "life": [
@@ -4378,6 +4556,13 @@
      ]
     },
     {
+     "when": "1858",
+     "what": "Banns read with Hannah Berry at Southburgh.",
+     "src": [
+      659
+     ]
+    },
+    {
      "when": "1861",
      "what": "Tailor at Castle Acre with a second wife, Hannah.",
      "src": [
@@ -4401,7 +4586,8 @@
    ],
    "leads": [
     "The baptism used for his parents, at West Acre in September 1806, is the only one found there that fits. His census ages put his birth between 1807 and 1809.",
-    "A Henry Chapman’s death was registered in the Erpingham district, which covers Suffield, in 1884."
+    "A Henry Chapman’s death was registered in the Erpingham district, which covers Suffield, in 1884.",
+    "His 1858 marriage certificate should name his father. It has not been ordered."
    ],
    "proof": [
     {
@@ -4528,7 +4714,8 @@
     "313",
     "314",
     "510",
-    "541"
+    "541",
+    "653"
    ],
    "partner": "221",
    "parents": [
@@ -4557,7 +4744,7 @@
     "Died": "19 March 1858, Wandsworth Road, aged 54"
    },
    "story": [
-    "John Conrad was born on 10 June 1803 and baptised at St Martin in the Fields on 14 August, the son of John Christopher Schild and Charlotte. [311] He married Mary Paddy at Farnborough, Kent, on 3 November 1825, and the entry calls him of St Anne, Soho. [205] In 1842 he was a tailor at 2 Charlotte Street, Fitzroy Square, and Mrs Mary Schild was a hosier and glover at the same address. [541] In 1851 he was at Kennington with Mary. [123] He died at Milton Terrace, Wandsworth Road, on 19 March 1858, leaving under £300. [313] He was buried on 24 March, aged 54. [314]"
+    "John Conrad was born on 10 June 1803 and baptised at St Martin in the Fields on 14 August, the son of John Christopher Schild and Charlotte. [311] He married Mary Paddy at Farnborough, Kent, on 3 November 1825, and the entry calls him of St Anne, Soho. [205] In September 1836 he and John Blatchford, tailors at 50 Greek Street, Soho, ended their partnership by mutual consent. [653] In 1842 he was a tailor at 2 Charlotte Street, Fitzroy Square, and Mrs Mary Schild was a hosier and glover at the same address. [541] In 1851 he was at Kennington with Mary. [123] He died at Milton Terrace, Wandsworth Road, on 19 March 1858, leaving under £300. [313] He was buried on 24 March, aged 54. [314]"
    ],
    "life": [
     {
@@ -4572,6 +4759,13 @@
      "what": "Married Mary Paddy.",
      "src": [
       205
+     ]
+    },
+    {
+     "when": "1836",
+     "what": "Ended a tailoring partnership at 50 Greek Street, Soho.",
+     "src": [
+      653
      ]
     },
     {
@@ -4598,8 +4792,8 @@
     }
    ],
    "leads": [
-    "J. C. Schild, a tailor of Greek Street, Soho, was declared bankrupt in 1836. The initials fit both this man and his father, and no record says which it was, or that either lived there.",
-    "The family chart appears to give his marriage as 1832."
+    "The family chart appears to give his marriage as 1832.",
+    "A John Schild was an overseer of the poor in Soho in 1829 and 1830. He may be this man or his father."
    ],
    "proof": [
     {
@@ -5750,7 +5944,7 @@
   "62": {
    "id": "62",
    "name": "Walter Rudd",
-   "dates": "c. 1852 – 1921",
+   "dates": "c. 1852 – late 1921",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -5763,7 +5957,8 @@
     "160",
     "161",
     "163",
-    "366"
+    "366",
+    "639"
    ],
    "partner": "63",
    "parents": [
@@ -5789,10 +5984,10 @@
     "Baptised": "16 May 1857, Whitwell",
     "Married": "12 October 1875, Booton",
     "Work": "Farm labourer",
-    "Died": "1921, according to the family chart"
+    "Died": "Late 1921, Aylsham district, aged 68"
    },
    "story": [
-    "Walter was baptised at Whitwell on 16 May 1857, the son of Alfred Rudd, a labourer, and Mary Ann. [71] He married Sarah Coe at Booton on 12 October 1875. [91] Three of his daughters were baptised together on 20 April 1884. [160] In 1901 and 1911 he was a farm labourer at Whitwell. [115] His father Alfred was living with him in 1901. [115] The family chart gives his death as 1921. [366]"
+    "Walter was baptised at Whitwell on 16 May 1857, the son of Alfred Rudd, a labourer, and Mary Ann. [71] He married Sarah Coe at Booton on 12 October 1875. [91] Three of his daughters were baptised together on 20 April 1884. [160] In 1901 and 1911 he was a farm labourer at Whitwell. [115] His father Alfred was living with him in 1901. [115] His death was registered in Aylsham district in late 1921, aged 68. [639]"
    ],
    "life": [
     {
@@ -5830,6 +6025,13 @@
      "src": [
       115
      ]
+    },
+    {
+     "when": "1921",
+     "what": "Died, aged 68.",
+     "src": [
+      639
+     ]
     }
    ],
    "leads": [
@@ -5852,7 +6054,7 @@
   "63": {
    "id": "63",
    "name": "Sarah Coe",
-   "dates": "1853 – after 1901",
+   "dates": "1853 – after 1911",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -5863,7 +6065,8 @@
     "95",
     "115",
     "161",
-    "162"
+    "162",
+    "652"
    ],
    "partner": "62",
    "parents": [
@@ -5889,7 +6092,7 @@
     "Married": "12 October 1875, Booton"
    },
    "story": [
-    "Sarah was baptised at Booton on 7 August 1853, the daughter of Benjamin Coe, a labourer, and Marianne. [95] She married Walter Rudd there on 12 October 1875. [91] In May 1892 Sarah Rudd and Mary Scaman of Whitwell summoned each other for assault. [162] In 1901 she was 47, at Whitwell with Walter. [115]"
+    "Sarah was baptised at Booton on 7 August 1853, the daughter of Benjamin Coe, a labourer, and Marianne. [95] She married Walter Rudd there on 12 October 1875. [91] In May 1892 Sarah Rudd and Mary Scaman of Whitwell summoned each other for assault. [162] In 1901 she was 47, at Whitwell with Walter. [115] In 1911 she was 56, at Whitwell with Walter, and they had been married 36 years. [652]"
    ],
    "life": [
     {
@@ -5918,6 +6121,13 @@
      "what": "At Whitwell, aged 47.",
      "src": [
       115
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "Aged 56, at Whitwell with Walter.",
+     "src": [
+      652
      ]
     }
    ],
@@ -6995,7 +7205,8 @@
     "239",
     "240",
     "568",
-    "621"
+    "621",
+    "634"
    ],
    "partner": "17",
    "parents": [
@@ -7095,7 +7306,8 @@
    ],
    "leads": [
     "His father is not known. Caleb Durrant and George Reynolds of Swilland are both possible.",
-    "The 1881 census says he was born at Barham. Later ones say Framsden."
+    "The 1881 census says he was born at Barham. Later ones say Framsden.",
+    "A G. C. Durrant was elected to Winston parish council again in March 1899. He may be George. Only the initials are given."
    ],
    "proof": [
     {
@@ -7317,7 +7529,8 @@
    ],
    "leads": [
     "In September 1863 an Emily Creasy of Witnesham had a court order against George Reynolds of Swilland to support a child. He disputed it. She may be this Emily.",
-    "The marriage entry has not been seen."
+    "The marriage entry has not been seen.",
+    "An Emily Durrant of 76 had her death registered in Bosmere district in late 1920. She may be this Emily, though the age is about three years too low."
    ],
    "proof": [
     {
@@ -7697,14 +7910,15 @@
   "35": {
    "id": "35",
    "name": "Sarah Goodwin",
-   "dates": "1843 – after 1911",
+   "dates": "1843 – 5 Sep 1916",
    "status": "Census",
    "facts": [],
    "src": [
     "250",
     "252",
     "258",
-    "260"
+    "260",
+    "630"
    ],
    "partner": "34",
    "parents": [
@@ -7727,10 +7941,11 @@
    "job": "Unknown.",
    "vitals": {
     "Baptised": "5 January 1843, Framsden, Suffolk",
-    "Married": "Emanuel Thurlow, 1863"
+    "Married": "Emanuel Thurlow, 1863",
+    "Died": "5 September 1916, Framsden, aged 74"
    },
    "story": [
-    "Sarah was baptised at Framsden on 5 January 1843, the daughter of Julius and Mary Goodwin. [258] In 1851 she was eight, living with her parents. [260] In 1871 she was at Framsden with Emanuel Thurlow and four children. [250] In 1911 she was 68, still at Framsden. [252]"
+    "Sarah was baptised at Framsden on 5 January 1843, the daughter of Julius and Mary Goodwin. [258] In 1851 she was eight, living with her parents. [260] In 1871 she was at Framsden with Emanuel Thurlow and four children. [250] In 1911 she was 68, still at Framsden. [252] She died there on 5 September 1916, aged 74, the widow of Emanuel. [630]"
    ],
    "life": [
     {
@@ -7759,6 +7974,13 @@
      "what": "Aged 68, at Framsden.",
      "src": [
       252
+     ]
+    },
+    {
+     "when": "1916",
+     "what": "Died at Framsden on 5 September.",
+     "src": [
+      630
      ]
     }
    ],
@@ -8836,7 +9058,9 @@
    "src": [
     "300",
     "624",
-    "447"
+    "447",
+    "657",
+    "658"
    ],
    "partner": "241",
    "parents": [],
@@ -8867,10 +9091,9 @@
    ],
    "leads": [
     "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found.",
-    "Another couple, John and Frances Chapman, late Gibson, had children baptised at West Acre in the same years.",
-    "No marriage or burial of a Maria Gipson has been found. The register may have written Maria for Frances.",
     "A John Chapman of 53 was buried at West Acre in January 1822. He may be this man.",
-    "A Sarah, daughter of John and Maria Chapman, was baptised at West Acre in September 1801. John Chapman and Maria Plummer had married at Anmer in 1800, so she may be theirs."
+    "A Sarah, daughter of John and Maria Chapman, was baptised at West Acre in September 1801. John Chapman and Maria Plummer had married at Anmer in 1800, so she may be theirs.",
+    "The name of Henry’s mother is uncertain. The yearly copy of the register also says Maria, late Gipson. But no other record of a Maria Gipson has been found. The clerk may have mixed up Frances Gibson, who married a John Chapman there in 1789, or Maria Plummer, who married one at Anmer in 1800."
    ]
   },
   "241": {
@@ -8880,7 +9103,9 @@
    "status": "Likely",
    "facts": [],
    "src": [
-    "300"
+    "300",
+    "657",
+    "658"
    ],
    "partner": "240",
    "parents": [],
@@ -8911,8 +9136,7 @@
    ],
    "leads": [
     "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found.",
-    "Another couple, John and Frances Chapman, late Gibson, had children baptised at West Acre in the same years.",
-    "No marriage or burial of a Maria Gipson has been found. The register may have written Maria for Frances."
+    "The name of Henry’s mother is uncertain. The yearly copy of the register also says Maria, late Gipson. But no other record of a Maria Gipson has been found. The clerk may have mixed up Frances Gibson, who married a John Chapman there in 1789, or Maria Plummer, who married one at Anmer in 1800."
    ]
   },
   "242": {
@@ -9090,7 +9314,7 @@
   "440": {
    "id": "440",
    "name": "John Christopher Schild",
-   "dates": "b. July 1768 · Frankfurt, then Soho",
+   "dates": "July 1768 – Feb 1847 · Frankfurt, then London",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -9102,7 +9326,10 @@
     "531",
     "533",
     "622",
-    "623"
+    "623",
+    "654",
+    "655",
+    "656"
    ],
    "partner": "441",
    "parents": [
@@ -9126,12 +9353,14 @@
    "vitals": {
     "Baptised": "21 July 1768, Frankfurt am Main, Germany",
     "Married": "17 April 1796, St Martin in the Fields, Westminster",
-    "Home": "Soho, London"
+    "Home": "Soho, London",
+    "Died": "About February 1847"
    },
    "story": [
     "Johann Christoph Schild was baptised in Frankfurt am Main on 21 July 1768, the son of Johann Conrad and Sara. [309]",
     "John Christopf Schild married Charlotte Brooks at St Martin in the Fields on 17 April 1796. [310] John Christopher Schild and Charlotte had their son John Conrad baptised there on 14 August 1803. [311]",
-    "A gravestone at St Anne, Soho, named two daughters of John Christopher and Charlotte who died young, Charlotte Augusta and Rosina Luisa. [530] They were three years and four months old, and were buried together on 19 February 1813. [622] The stone also named his brother, John Gerhard, who died on 6 March 1813, aged 39. [530] The Soho register has him as Gerrard Schild of Lisle Street, buried on 12 March. [623] The Frankfurt register has Johann Gerhard Schild, a master tailor of 39, on the same date. [531]"
+    "A gravestone at St Anne, Soho, named two daughters of John Christopher and Charlotte who died young, Charlotte Augusta and Rosina Luisa. [530] They were three years and four months old, and were buried together on 19 February 1813. [622] The stone also named his brother, John Gerhard, who died on 6 March 1813, aged 39. [530] The Soho register has him as Gerrard Schild of Lisle Street, buried on 12 March. [623] The Frankfurt register has Johann Gerhard Schild, a master tailor of 39, on the same date. [531]",
+    "In August 1825 a newspaper reported the marriage of Maria, only daughter of J. C. Schild of Greek Street, Soho. [655] His wife Charlotte died in March 1837, when the notice gave his address as Greek Street. [656] A court notice of 1858 calls him a gentleman, late of Shepherd’s Bush, who died about February 1847. [654] Christopher Schild was buried at St Anne, Soho, on 28 February that year. [428]"
    ],
    "life": [
     {
@@ -9164,17 +9393,32 @@
      ]
     },
     {
-     "when": "1847",
-     "what": "A Christopher Schild, 81, buried at St Anne, Soho. May be him.",
+     "when": "1825",
+     "what": "Daughter Maria married.",
      "src": [
+      655
+     ]
+    },
+    {
+     "when": "1837",
+     "what": "His wife Charlotte died.",
+     "src": [
+      656
+     ]
+    },
+    {
+     "when": "1847",
+     "what": "Died about February; buried at St Anne, Soho.",
+     "src": [
+      654,
       428
      ]
     }
    ],
    "leads": [
-    "A J. C. Schild was a tailor in Greek Street, Soho, and was declared bankrupt in 1836. He may be this man or his son.",
-    "A John Christopher Schild’s death was registered in Southwark in early 1847. A Christopher Schild of 81, brought from Newington, was buried at St Anne, Soho, that February. He may be this man.",
-    "The Christopher Schild buried in 1847 was said to be 81. The Frankfurt baptism would make him 78."
+    "The burial fee book gives his age as 81. The Frankfurt baptism would make him 78.",
+    "A John Schild was an overseer of the poor in Soho in 1829 and 1830. He may be this man or his son. The records give no middle name.",
+    "The death was registered in Southwark in early 1847, and the body was brought from Newington. The court notice gives his last address as Shepherd’s Bush, on the other side of London."
    ],
    "proof": [
     {
@@ -9197,7 +9441,7 @@
   "441": {
    "id": "441",
    "name": "Charlotte Brooks",
-   "dates": "Married 1796",
+   "dates": "c. 1770 – 19 Mar 1837",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -9205,7 +9449,8 @@
     "311",
     "367",
     "530",
-    "622"
+    "622",
+    "656"
    ],
    "partner": "440",
    "parents": [],
@@ -9221,11 +9466,12 @@
    "job": "Unknown.",
    "vitals": {
     "Born": "1770, according to the family chart",
-    "Married": "17 April 1796, St Martin in the Fields, Westminster"
+    "Married": "17 April 1796, St Martin in the Fields, Westminster",
+    "Died": "19 March 1837, Acre Lane, Brixton, aged 67"
    },
    "story": [
     "Charlotte Brooks married John Christopf Schild at St Martin in the Fields on 17 April 1796. [310] She is named as John Conrad’s mother in August 1803. [311] The family chart gives her birth as 1770. [367]",
-    "Two of her daughters are on a gravestone at St Anne, Soho, Charlotte Augusta and Rosina Luisa. [530] They were three years and four months old, and were buried together on 19 February 1813. [622] The stone gives Charlotte’s own age as 67. [530]"
+    "Two of her daughters are on a gravestone at St Anne, Soho, Charlotte Augusta and Rosina Luisa. [530] They were three years and four months old, and were buried together on 19 February 1813. [622] She died at Acre Lane, Brixton, on 19 March 1837, aged 67. [656] The stone gives Charlotte’s own age as 67. [530]"
    ],
    "life": [
     {
@@ -9248,10 +9494,16 @@
      "src": [
       622
      ]
+    },
+    {
+     "when": "1837",
+     "what": "Died at Brixton on 19 March.",
+     "src": [
+      656
+     ]
     }
    ],
    "leads": [
-    "Charlotte, wife of J. C. Schild of Greek Street, Soho, died in March 1837, aged 67. She may be this Charlotte.",
     "A Sarah Fisher Schild of 24 died in Greek Street in December 1824. She may have been a daughter."
    ]
   },
@@ -14171,7 +14423,7 @@
   "1823 · 24 June · John, only son of John Mann Esq. of Harleyford Place, Kennington, dies aged 21 · London Packet, 27 June, p. 1 · British Newspaper Archive, free search preview",
   "1838 · December · John Mann Esq. · death at Denmark Hill, Camberwell · Surrey & Middlesex Standard, 29 December, p. 8 · British Newspaper Archive, free search preview",
   "1825 · 3 November · John Conrad Schild of St Anne, Soho, and Mary Paddy · marriage entry 27, Farnborough, Kent · John Paddy a witness · FreeREG transcript",
-  "1836 · September · J. C. Schild and J. Blatchford, tailors, Greek Street, Soho, bankrupt · Sun (London) 21 September p. 4, Birmingham Journal 24 September p. 4 · British Newspaper Archive, free search preview",
+  "1836 · September · J. C. Schild and J. Blatchford, tailors, Greek Street, Soho, listed in the newspapers. The London Gazette shows it was a partnership ending, not a bankruptcy · Sun (London) 21 September p. 4, Birmingham Journal 24 September p. 4 · British Newspaper Archive, free search preview",
   "1837 · March · Charlotte, wife of J. C. Schild of Greek Street, Soho, dies aged 67 · St James’s Chronicle, 21 March, p. 3 · British Newspaper Archive, free search preview",
   "1824 · 6 December · Sarah Fisher Schild, 24, dies at her father’s house in Greek Street, Soho · Sun (London), 11 December, p. 4 · British Newspaper Archive, free search preview",
   "The Family of Simon Baxter and Prudence Fox · biography with cited land, court and Loyalist papers · tfcg.ca/baxter-fox",
@@ -14586,7 +14838,7 @@
   "21 January 1861 · William Hudson · burial, Whitwell, Norfolk · FamilySearch J862-P4X",
   "5 June 1747 · Maria Margareta Schild, born Stupplin, wife of Johann Conrad Schild · burial, Frankfurt am Main · FamilySearch QPF4-89WC",
   "30 November 1747 · Johann Conrad Schild · burial, Frankfurt am Main · FamilySearch QPF4-DTCY",
-  "6 September 1895 · Parish council elected at the Schoolroom, Winston, on 2 September. George Creasy-Durrant, labourer, 13 votes · Suffolk Mercury, page 3, and East Anglian Daily Times, 4 September, page 7 · British Newspaper Archive search previews",
+  "6 September 1895 · Parish council elected at the Schoolroom, Winston, on 2 September. George Creasy-Durrant, labourer, 13 votes · Suffolk Mercury, page 3 · British Newspaper Archive search preview",
   "19 February 1813 · Charlotte Augusta Schild, 3 years, and Rosina Louisa Schild, 4 months, of Lisle Street · burials 66 and 67, St Anne, Soho, register page read · FamilySearch 33S7-9YW2-5YX",
   "12 March 1813 · Gerrard Schild, 39, of Lisle Street · burial 107, St Anne, Soho, register page read · FamilySearch 33S7-9YW2-5L5",
   "January 1822 · John Chapman, 53 · burial 59, West Acre, Norfolk, register page read · FamilySearch S3HY-65WS-QD3",
@@ -14594,7 +14846,39 @@
   "28 May 1739 · Isaac Page of Brooke and Elizabeth Briggs of Howe · marriage, Howe, Norfolk, copy of the register read · FamilySearch 939F-RX93-Y5",
   "May 1748 · Isaac, son of Isaac and Elizabeth Page · baptism, Howe, Norfolk, copy of the register read · FamilySearch 939X-DYZZ-X",
   "1793 · Isaac Page · burial, Brooke, Norfolk · FamilySearch J8MD-CW1",
-  "June 1783 · Isaac Page, tenant of Roger Kerrison Esq., rental £13 10s · land tax, Saxlingham Nethergate, Norfolk, page read · FamilySearch S3HT-69HS-ZBN"
+  "June 1783 · Isaac Page, tenant of Roger Kerrison Esq., rental £13 10s · land tax, Saxlingham Nethergate, Norfolk, page read · FamilySearch S3HT-69HS-ZBN",
+  "18 September 1916 · Death of Sarah Thurlow at Framsden on 5 September, widow of Emanuel, aged 74 · East Anglian Daily Times, page 8, and Suffolk Chronicle, 22 September, page 8 · British Newspaper Archive search previews",
+  "1901 · Lucy Cage, widow, born at Sutton, housekeeper to Samuel Last · census, Eyke, Suffolk · FamilySearch XSV8-M7R",
+  "1911 · Lucy Cage, 73, born at Sutton, with Samuel Last · census, Eyke, Suffolk · FamilySearch X7GR-XQ5",
+  "12 December 1919 · Inquest on Lucy Cage of Sutton, widow, 81, who died in Tattingstone Infirmary · Suffolk Chronicle, page 5 · British Newspaper Archive search preview",
+  "17 March 1899 · G. C. Durrant among those elected to Winston parish council · Suffolk Mercury, page 8 · British Newspaper Archive search preview",
+  "15 October 1910 · Sydney Arthur Creasy, 23, son of George William Creasy, and Ellen Maud Holmes · marriage, Coventry · FamilySearch Q2CG-JWWC",
+  "1911 · Sydney Creasy, 23, flour miller silksman, born at Framsden · census, Hull · FamilySearch X7TM-QHD",
+  "January to March 1946 · Isaac J. R. Page, 84 · death index, Norwich Outer 4b 146 · FreeBMD",
+  "January to March 1943 · Amelia Page, 85 · death index, Norwich Outer 4b 134 · FreeBMD",
+  "October to December 1921 · Walter Rudd, 68 · death index, Aylsham 4b 90 · FreeBMD",
+  "July to September 1943 · William J. Chapman, 66 · death index, Fakenham 4b 209 · FreeBMD",
+  "July to September 1958 · Edith E. Chapman, 82 · death index, North Walsham 4b 449 · FreeBMD",
+  "July to September 1898 · Emma Jane M. Hawkes · marriage index, Chelsea 1a 897 · FreeBMD",
+  "October to December 1937 · Emma J. M. Crozier, 82 · death index, Hampstead 1a 695 · FreeBMD",
+  "1891 · Isaac Page, farm labourer, and Sarah, 62 · census, Claxton, Norfolk · FamilySearch 4WF7-YZM",
+  "24 January 1898 · Isaac Page and Sarah Page · burials, Claxton, Norfolk · FamilySearch J8L5-Z4M and J8L5-Z49",
+  "21 April 1952 · Isaac George Page · Earlham Cemetery, Norwich · Find a Grave index, FamilySearch X4ZB-P7QD",
+  "1901 · James Smith, 23, born Rickmansworth, and Emma J., 22, born Bethnal Green · census, St Pancras, London · FamilySearch X9ZL-28M",
+  "1901 · William Chapman, stock keeper on a farm, with Edith, Ethel, Minnie and his brothers Harry and Herbert · census, Hackford, Norfolk · FamilySearch XSFJ-945",
+  "1911 · Robert Chapman, 74, widower and farm labourer, with Harry · census, Hackford, Norfolk · FamilySearch X75G-MKQ",
+  "1911 · Isaac Page, 48, brickmaker, born Bawburgh, with his son Edward · census, Claxton, Norfolk · FamilySearch X751-ML5",
+  "1911 · Amelia Page, 53, visitor in the house of Albert Ernest Bracey · census, Great Yarmouth · FamilySearch X75V-5YW",
+  "1911 · Sarah Rudd, 56, with Walter, married 36 years · census, Whitwell, Norfolk · FamilySearch X75G-9SQ",
+  "20 September 1836 · John Conrad Schild and John Blatchford, tailors, 50 Greek Street, Soho, partnership dissolved by mutual consent on 17 September · London Gazette 19421, page 1640, page read",
+  "9 November 1858 · Weldon against Aldridge, creditors of John Christopher Schild, gentleman, late of Piriera Place, Shepherd’s Bush, who died about February 1847 · London Gazette 22198, page 4767, page read",
+  "27 August 1825 · Marriage of T. Weldon and Maria, only daughter of J. C. Schild of Greek Street, at St George, Hanover Square, on 20 August · Berkshire Chronicle, page 3 · British Newspaper Archive search preview",
+  "March 1837 · Charlotte, wife of John Christopher Schild of Greek Street, died at Acre Lane, Brixton, on 19 March, aged 67 · London Evening Standard and True Sun, 21 March, and another London paper · British Newspaper Archive search previews",
+  "28 September 1806 · Henry, son of John Chapman and Maria, late Gipson · baptism, West Acre, copy of the register read · FamilySearch S3HT-63JS-67Z",
+  "9 June 1789 · John Chapman and Frances Gibson · marriage, West Acre, register page read · FamilySearch S3HY-65WS-391",
+  "14, 21 and 28 February 1858 · Henry Chapman, widower, of Castle Acre, and Hannah Berry · banns, Southburgh, Norfolk, page read · FamilySearch S3HT-D493-FHW",
+  "8 March 1761 · Isaac Page · burial, Brooke, Norfolk, no age given, register page read · FamilySearch S3HT-DTM7-W7Q",
+  "12 May 1755 · Elizabeth, wife of Isaac Page · burial, Brooke, Norfolk, register page read · FamilySearch S3HT-DTM7-8D7"
  ],
  "S": {
   "F": [
@@ -15292,6 +15576,20 @@
    "36 73"
   ],
   [
+   "17 Sep 1836",
+   "Soho, London",
+   "A tailoring partnership ends",
+   "John Conrad Schild and John Blatchford, of 50 Greek Street, parted by mutual consent.",
+   "220"
+  ],
+  [
+   "19 Mar 1837",
+   "Brixton, Surrey",
+   "Charlotte Schild dies",
+   "She was the wife of John Christopher Schild of Greek Street, Soho.",
+   "441 440"
+  ],
+  [
    "22 Apr 1840",
    "Booton, Norfolk",
    "A week’s relief",
@@ -15502,6 +15800,13 @@
    "15 30 31"
   ],
   [
+   "24 Jan 1898",
+   "Claxton, Norfolk",
+   "Isaac and Sarah Page are buried",
+   "Both were buried on the same day.",
+   "56 57"
+  ],
+  [
    "1900 Q4",
    "Chelsea, London",
    "Smith and Hawkes",
@@ -15556,6 +15861,13 @@
    "George Mann’s smallholding",
    "The late George Mann’s smallholding was put up for auction.",
    "38"
+  ],
+  [
+   "5 Sep 1916",
+   "Framsden, Suffolk",
+   "Sarah Thurlow dies",
+   "The notice called her the widow of Emanuel Thurlow, aged 74.",
+   "35"
   ],
   [
    "1924 Q4",
@@ -17751,6 +18063,38 @@
   "Original page, read twice independently",
   "Original page, read twice independently",
   "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
   "Original page, read twice independently"
  ],
  "leads": [
@@ -19347,8 +19691,8 @@
   },
   {
    "title": "Isaac and Elizabeth Page of Howe",
-   "why": "They had a son Isaac baptised at Howe in May 1748. He is the only Isaac Page found baptised in the district in those years. The gravestone of Isaac Page of Cawston puts his birth about 1746, two years earlier, and no record joins him to Howe.",
-   "proof": "A settlement paper, will or other record joining Isaac Page of Saxlingham to Howe or Brooke.",
+   "why": "They had a son Isaac baptised at Howe in May 1748. No other baptism of an Isaac Page has been found in the district in those years, but some registers have gaps. The gravestone of Isaac Page of Cawston puts his birth about 1746, two years earlier. An Isaac Page was buried at Brooke in March 1761, and the register gives no age. If he was this boy, the link is wrong.",
+   "proof": "A record joining Isaac Page of Saxlingham to Howe or Brooke, or another copy of the 1761 burial that gives an age.",
    "people": [
     {
      "id": "448",
@@ -19368,6 +19712,20 @@
        "what": "Son Isaac baptised at Howe.",
        "src": [
         627
+       ]
+      },
+      {
+       "when": "1755",
+       "what": "Elizabeth, wife of an Isaac Page, buried at Brooke.",
+       "src": [
+        661
+       ]
+      },
+      {
+       "when": "1761",
+       "what": "An Isaac Page buried at Brooke. He may be the son.",
+       "src": [
+        660
        ]
       },
       {
@@ -19397,6 +19755,13 @@
        "what": "Son Isaac baptised at Howe.",
        "src": [
         627
+       ]
+      },
+      {
+       "when": "1755",
+       "what": "Elizabeth, wife of an Isaac Page, buried at Brooke.",
+       "src": [
+        661
        ]
       }
      ]
@@ -21077,6 +21442,13 @@
      "220"
     ],
     [
+     "Maria",
+     "married T. Weldon on 20 August 1825",
+     [
+      655
+     ]
+    ],
+    [
      "Charlotte Augusta",
      "died 13 February 1813, aged three",
      [
@@ -21513,6 +21885,30 @@
       595
      ],
      "14086"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "16",
+    "17"
+   ],
+   "list": [
+    [
+     "Sydney Arthur",
+     "married at Coventry in 1910; a flour mill worker at Hull in 1911",
+     [
+      635,
+      636
+     ]
+    ],
+    [
+     "Frederick James",
+     "born 10 June 1899",
+     [
+      237
+     ],
+     "8"
     ]
    ]
   }
