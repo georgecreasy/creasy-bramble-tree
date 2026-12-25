@@ -1487,7 +1487,9 @@
     "n",
     "105",
     "106",
-    "134"
+    "134",
+    "695",
+    "697"
    ],
    "partner": "18",
    "parents": [
@@ -1513,7 +1515,7 @@
     "Married": "14 May 1894, All Saints, Sutton"
    },
    "story": [
-    "In 1891 Eliza Ann was living at Sutton with her parents, George and Mary Ann Mann. [106] She married Charles Cage at All Saints on 14 May 1894. [134] The notice calls her George Mann’s only daughter. [134] In 1911 she was at Sutton with Charles and Nellie. [105]"
+    "In 1891 Eliza Ann was living at Sutton with her parents, George and Mary Ann Mann. [106] She married Charles Cage at All Saints on 14 May 1894. [134] The notice calls her George Mann’s only daughter. [134] A sister, Lilly Maryann, had died in 1878, aged nine. [695, 697] In 1911 she was at Sutton with Charles and Nellie. [105]"
    ],
    "life": [
     {
@@ -1689,7 +1691,8 @@
     "569",
     "631",
     "632",
-    "633"
+    "633",
+    "693"
    ],
    "partner": "36",
    "parents": [
@@ -1717,7 +1720,7 @@
    },
    "story": [
     "In 1841 Lucy was one, at Sutton with Joseph and Charlotte Foster. [279] In 1851 she was 11, living with her widowed mother. [280] Her marriage to Charles Cage was registered at Woodbridge in the spring of 1858. [569] In 1861 and 1871 she was at Sutton with Charles Cage. [105, 282]",
-    "In 1881 she was a widow and a charwoman at Sutton, with four children. [437] In 1885 Lucy Cage was among the people George Knappett was charged with assaulting at Sutton on 30 April. [136] In 1901 Lucy Cage, a widow born at Sutton, was housekeeper to Samuel Last at Eyke. [631] She was still in his house in 1911. [632] In December 1919 an inquest was held on Lucy Cage of Sutton, a widow of 81, who had died in Tattingstone Infirmary after breaking her thigh. [633]"
+    "In 1881 she was a widow and a charwoman at Sutton, with five children. [437, 693] In 1885 Lucy Cage was among the people George Knappett was charged with assaulting at Sutton on 30 April. [136] In 1901 Lucy Cage, a widow born at Sutton, was housekeeper to Samuel Last at Eyke. [631] She was still in his house in 1911. [632] In December 1919 an inquest was held on Lucy Cage of Sutton, a widow of 81, who had died in Tattingstone Infirmary after breaking her thigh. [633]"
    ],
    "life": [
     {
@@ -2385,7 +2388,7 @@
   "27": {
    "id": "27",
    "name": "Emma Jane Hawkes",
-   "dates": "b. 1877",
+   "dates": "b. 1878",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -2395,7 +2398,8 @@
     "120",
     "320",
     "321",
-    "647"
+    "647",
+    "671"
    ],
    "partner": "26",
    "parents": [
@@ -2417,13 +2421,20 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1877, Bethnal Green, London",
+    "Born": "Summer 1878, Bethnal Green, London",
     "Married": "Late 1900, Chelsea"
    },
    "story": [
-    "In 1881 Emma was three, in the Hammersmith house of William Hawkes, a carpenter. [320] In 1891 she was 12 and living in Islington with William, a baker, and Emma. [321] She married James Smith at Chelsea in late 1900. [56] In 1901 James and Emma were living in St Pancras. [647] In 1911 she was 33, in Kentish Town with James, their two daughters and her mother, Emma Crozier. [120]"
+    "Emma Jane’s birth was registered at Bethnal Green in summer 1878. [671] In 1881 Emma was three, in the Hammersmith house of William Hawkes, a carpenter. [320] In 1891 she was 12 and living in Islington with William, a baker, and Emma. [321] She married James Smith at Chelsea in late 1900. [56] In 1901 James and Emma were living in St Pancras. [647] In 1911 she was 33, in Kentish Town with James, their two daughters and her mother, Emma Crozier. [120]"
    ],
    "life": [
+    {
+     "when": "1878",
+     "what": "Birth registered at Bethnal Green.",
+     "src": [
+      671
+     ]
+    },
     {
      "when": "1881",
      "what": "Aged 3, in her grandfather’s house at Hammersmith.",
@@ -2719,7 +2730,9 @@
     "155",
     "365",
     "640",
-    "648"
+    "648",
+    "681",
+    "682"
    ],
    "partner": "31",
    "parents": [
@@ -2802,7 +2815,7 @@
     }
    ],
    "leads": [
-    "An Eliza Chapman of 16 was buried at Hackford on 29 July 1896. She may have been his sister."
+    "William’s brother Harry had a wife Harriet, born at Whitwell. She may be Edith’s sister Harriet Rudd. A Henry Chapman and a Harriet Rudd are on the same page of the 1906 marriage index."
    ],
    "proof": [
     {
@@ -2832,7 +2845,9 @@
     "68",
     "119",
     "365",
-    "641"
+    "641",
+    "681",
+    "682"
    ],
    "partner": "30",
    "parents": [
@@ -2892,7 +2907,9 @@
      ]
     }
    ],
-   "leads": [],
+   "leads": [
+    "William’s brother Harry had a wife Harriet, born at Whitwell. She may be Edith’s sister Harriet Rudd. A Henry Chapman and a Harriet Rudd are on the same page of the 1906 marriage index."
+   ],
    "proof": [
     {
      "who": [
@@ -2909,7 +2926,7 @@
   "52": {
    "id": "52",
    "name": "Samuel Smith",
-   "dates": "Jan 1833 – by 1881",
+   "dates": "Jan 1833 – late 1879",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -2920,7 +2937,8 @@
     "287",
     "288",
     "526",
-    "527"
+    "527",
+    "669"
    ],
    "partner": "53",
    "parents": [
@@ -2945,11 +2963,11 @@
     "Born": "Baptised 20 January 1833, Rickmansworth, Hertfordshire",
     "Married": "Sophia Gibbard, 27 June 1858, Rickmansworth",
     "Work": "Agricultural labourer",
-    "Died": "By 1881"
+    "Died": "Late 1879, Watford district, aged 46"
    },
    "story": [
     "Samuel was baptised at Rickmansworth on 20 January 1833, the son of Thomas and Sarah Smith. [527] He married Sophia Gibbard there on 27 June 1858. [526]",
-    "In 1861 Samuel was a farm labourer of 28 at Scotts Bridge, Rickmansworth, with his wife Sophia. [287] He was still there with her in 1871. [121] Their son James was baptised at Rickmansworth in August 1877. [286] Sophia was a widow by the 1881 census. [121]"
+    "In 1861 Samuel was a farm labourer of 28 at Scotts Bridge, Rickmansworth, with his wife Sophia. [287] He was still there with her in 1871. [121] Their son James was baptised at Rickmansworth in August 1877. [286] Samuel’s death was registered in Watford district in late 1879, aged 46. [669] Sophia was a widow by the 1881 census. [121]"
    ],
    "life": [
     {
@@ -2985,6 +3003,13 @@
      "what": "Son James baptised at Rickmansworth.",
      "src": [
       286
+     ]
+    },
+    {
+     "when": "1879",
+     "what": "Died, aged 46.",
+     "src": [
+      669
      ]
     },
     {
@@ -3038,7 +3063,8 @@
     "289",
     "291",
     "432",
-    "526"
+    "526",
+    "670"
    ],
    "partner": "52",
    "parents": [
@@ -3065,7 +3091,7 @@
     "Work": "Needlewoman"
    },
    "story": [
-    "In 1841 Sophia was eight, at Chalfont St Giles with James Gibbard and five other children. [290] In 1851 she was unmarried and living at Rickmansworth. [121] She married Samuel Smith there on 27 June 1858, and the entry names her father as James. [526] In 1861 she was there with her husband Samuel Smith. [287] In 1881 she was a widow and a needlewoman with a son, James. [121] By 1891 she was married to John Howard. [121]"
+    "In 1841 Sophia was eight, at Chalfont St Giles with James Gibbard and five other children. [290] In 1851 she was unmarried and living at Rickmansworth. [121] She married Samuel Smith there on 27 June 1858, and the entry names her father as James. [526] In 1861 she was there with her husband Samuel Smith. [287] In 1881 she was a widow and a needlewoman with two sons, Charles, a railway porter, and James. [121, 670] By 1891 she was married to John Howard. [121]"
    ],
    "life": [
     {
@@ -5090,7 +5116,8 @@
     "84",
     "270",
     "379",
-    "629"
+    "629",
+    "663"
    ],
    "partner": "225",
    "parents": [],
@@ -5112,7 +5139,7 @@
     "Buried": "6 December 1830, Saxlingham Nethergate, aged 84"
    },
    "story": [
-    "Isaac married Alice Sayer at Newton Flotman on 24 February 1775. [70] Their children were baptised at Saxlingham Nethergate between 1777 and 1797. [84] In June 1783 he was a tenant of Roger Kerrison at Saxlingham, on land rated at £13 10s. [629] He was a farmer at Cawston when he made his will on 8 March 1827, with a mark in place of a signature. [379] It names his wife Alice, his sons William and Samuel, and the children of his late daughter Frances Pitts. [379] He died on 26 November 1830, aged 84, and his gravestone there says he was late of Cawston. [270] He was buried on 6 December. [84]"
+    "On 20 February 1775 Isaac, a single man of Saxlingham, applied for a licence to marry Alice Sayer. He swore he was twenty-five or older, and signed with a cross. [663] He married Alice Sayer at Newton Flotman on 24 February 1775. [70] Their children were baptised at Saxlingham Nethergate between 1777 and 1797. [84] In June 1783 he was a tenant of Roger Kerrison at Saxlingham, on land rated at £13 10s. [629] He was a farmer at Cawston when he made his will on 8 March 1827, with a mark in place of a signature. [379] It names his wife Alice, his sons William and Samuel, and the children of his late daughter Frances Pitts. [379] He died on 26 November 1830, aged 84, and his gravestone there says he was late of Cawston. [270] He was buried on 6 December. [84]"
    ],
    "life": [
     {
@@ -5120,6 +5147,13 @@
      "what": "Married Alice Sayer.",
      "src": [
       70
+     ]
+    },
+    {
+     "when": "1775",
+     "what": "Licence to marry; swore he was twenty-five or older.",
+     "src": [
+      663
      ]
     },
     {
@@ -5175,7 +5209,8 @@
     "84",
     "270",
     "379",
-    "493"
+    "493",
+    "663"
    ],
    "partner": "224",
    "parents": [
@@ -5204,7 +5239,7 @@
    },
    "story": [
     "In September 1761 Alice, under five, was named with her parents, Daniel and Elizabeth Sayer, in a certificate from Saxlingham Nethergate to Tasburgh. [493]",
-    "Alice Sayer married Isaac Page at Newton Flotman on 24 February 1775. [70] The baptisms at Saxlingham Nethergate from 1777 to 1797 name her as the mother. [84] Isaac’s will of 1827 calls her his wife and provides for her. [379] She died on 3 February 1837, aged 81, and is on Isaac’s gravestone. [270] She was buried on 9 February. [84]"
+    "In February 1775 Alice was a single woman of Newton Flotman, sworn to be eighteen or older. Her father Daniel gave his consent to the marriage. [663] She married Isaac Page at Newton Flotman on 24 February 1775. [70] The baptisms at Saxlingham Nethergate from 1777 to 1797 name her as the mother. [84] Isaac’s will of 1827 calls her his wife and provides for her. [379] She died on 3 February 1837, aged 81, and is on Isaac’s gravestone. [270] She was buried on 9 February. [84]"
    ],
    "life": [
     {
@@ -5219,6 +5254,13 @@
      "what": "Married Isaac Page.",
      "src": [
       70
+     ]
+    },
+    {
+     "when": "1775",
+     "what": "Licence to marry, with her father’s consent.",
+     "src": [
+      663
      ]
     },
     {
@@ -5249,17 +5291,25 @@
    "proof": [
     {
      "who": [
-      "450",
+      "450"
+     ],
+     "src": [
+      663,
+      493
+     ],
+     "says": "Daniel swore in 1775 that he was Alice’s natural and lawful father. The certificate of 1761 also names her as his daughter."
+    },
+    {
+     "who": [
       "451"
      ],
      "src": [
-      493,
-      84
+      493
      ],
-     "says": "The certificate names Alice as their daughter. Alice Sayer raised her children in the same parish."
+     "says": "The certificate of 1761 names Alice as the daughter of Daniel and his wife Elizabeth."
     }
    ],
-   "rival": "The certificate says Alice was under five in September 1761. The age given at her death would make her at least five and a half. No other Alice Sayer who fits was found in the Norfolk index."
+   "rival": "The certificate says Alice was under five in September 1761. The age given at her death would make her at least five and a half. The licence of 1775 says eighteen or older, which fits the certificate."
   },
   "6J": {
    "id": "6J",
@@ -9060,7 +9110,10 @@
     "624",
     "447",
     "657",
-    "658"
+    "658",
+    "666",
+    "667",
+    "668"
    ],
    "partner": "241",
    "parents": [],
@@ -9091,9 +9144,9 @@
    ],
    "leads": [
     "The match to Henry the tailor rests on his birthplace. No other Henry Chapman baptised at West Acre at the right time has been found.",
-    "A John Chapman of 53 was buried at West Acre in January 1822. He may be this man.",
     "A Sarah, daughter of John and Maria Chapman, was baptised at West Acre in September 1801. John Chapman and Maria Plummer had married at Anmer in 1800, so she may be theirs.",
-    "The name of Henry’s mother is uncertain. The yearly copy of the register also says Maria, late Gipson. But no other record of a Maria Gipson has been found. The clerk may have mixed up Frances Gibson, who married a John Chapman there in 1789, or Maria Plummer, who married one at Anmer in 1800."
+    "The name of Henry’s mother is uncertain. The yearly copy of the register also says Maria, late Gipson. But no other record of a Maria Gipson has been found. The clerk may have mixed up Frances Gibson, who married a John Chapman there in 1789, or Maria Plummer, who married one at Anmer in 1800.",
+    "A Frances Chapman was buried at West Acre in November 1818. A John Chapman of West Acre, a widower, married again at Castle Acre in August 1820, and a John Chapman of 53 was buried at West Acre in January 1822. He may have been Frances’s husband. Nothing shows whether he was Henry’s father."
    ]
   },
   "241": {
@@ -9329,7 +9382,9 @@
     "623",
     "654",
     "655",
-    "656"
+    "656",
+    "208",
+    "662"
    ],
    "partner": "441",
    "parents": [
@@ -9418,7 +9473,9 @@
    "leads": [
     "The burial fee book gives his age as 81. The Frankfurt baptism would make him 78.",
     "A John Schild was an overseer of the poor in Soho in 1829 and 1830. He may be this man or his son. The records give no middle name.",
-    "The death was registered in Southwark in early 1847, and the body was brought from Newington. The court notice gives his last address as Shepherd’s Bush, on the other side of London."
+    "The death was registered in Southwark in early 1847, and the body was brought from Newington. The court notice gives his last address as Shepherd’s Bush, on the other side of London.",
+    "Sarah Fisher Schild, 24, died in December 1824 at her father’s house in Greek Street. No other Schild household has been found there, so she may have been their daughter. No baptism has been found.",
+    "A Thomas Weldon, tailor, lived at Pereira Place, Shepherd’s Bush, in 1843. That is John Christopher’s last address. He may be the T. Weldon who married Maria."
    ],
    "proof": [
     {
@@ -9450,7 +9507,8 @@
     "367",
     "530",
     "622",
-    "656"
+    "656",
+    "208"
    ],
    "partner": "440",
    "parents": [],
@@ -9504,7 +9562,7 @@
     }
    ],
    "leads": [
-    "A Sarah Fisher Schild of 24 died in Greek Street in December 1824. She may have been a daughter."
+    "Sarah Fisher Schild, 24, died in December 1824 at her father’s house in Greek Street. No other Schild household has been found there, so she may have been their daughter. No baptism has been found."
    ]
   },
   "442": {
@@ -11534,12 +11592,13 @@
   "450": {
    "id": "450",
    "name": "Daniel Sayer",
-   "dates": "Named in 1761 · Saxlingham",
+   "dates": "Living 1761 – 1775 · Saxlingham, then Newton Flotman",
    "status": "Likely",
    "facts": [],
    "src": [
     "494",
-    "493"
+    "493",
+    "663"
    ],
    "partner": "451",
    "parents": [],
@@ -11558,7 +11617,8 @@
     "Home": "Saxlingham Nethergate, Norfolk"
    },
    "story": [
-    "In September 1761 the parish officers of Saxlingham Nethergate gave Daniel Sayer, a husbandman, a certificate for Tasburgh. It says that he, his wife Elizabeth and their daughter Alice, under five, belonged to Saxlingham. [493]"
+    "In September 1761 the parish officers of Saxlingham Nethergate gave Daniel Sayer, a husbandman, a certificate for Tasburgh. It says that he, his wife Elizabeth and their daughter Alice, under five, belonged to Saxlingham. [493]",
+    "In February 1775 he was a husbandman of Newton Flotman. He swore he was Alice’s natural and lawful father, consented to her marriage and signed his name. [663]"
    ],
    "life": [
     {
@@ -11566,6 +11626,13 @@
      "what": "Given a certificate for Tasburgh with Elizabeth and Alice.",
      "src": [
       493
+     ]
+    },
+    {
+     "when": "1775",
+     "what": "Swore he was Alice’s father and consented to her marriage.",
+     "src": [
+      663
      ]
     }
    ],
@@ -14878,7 +14945,45 @@
   "9 June 1789 · John Chapman and Frances Gibson · marriage, West Acre, register page read · FamilySearch S3HY-65WS-391",
   "14, 21 and 28 February 1858 · Henry Chapman, widower, of Castle Acre, and Hannah Berry · banns, Southburgh, Norfolk, page read · FamilySearch S3HT-D493-FHW",
   "8 March 1761 · Isaac Page · burial, Brooke, Norfolk, no age given, register page read · FamilySearch S3HT-DTM7-W7Q",
-  "12 May 1755 · Elizabeth, wife of Isaac Page · burial, Brooke, Norfolk, register page read · FamilySearch S3HT-DTM7-8D7"
+  "12 May 1755 · Elizabeth, wife of Isaac Page · burial, Brooke, Norfolk, register page read · FamilySearch S3HT-DTM7-8D7",
+  "5 September 1843 · Thomas Weldon, tailor, of 1 Pereira Place, Shepherd’s Bush, and 20 Holles Street, asks the Court of Bankruptcy for protection · London Gazette 20258, page 2977, page read",
+  "20 February 1775 · Isaac Page of Saxlingham, twenty-five and upwards, and Alice Sayer of Newton Flotman, eighteen and upwards · marriage licence bond and sworn statement; Daniel Sayer, husbandman, swears he is her father and consents · pages read · FamilySearch S3HY-DYH3-DJ4 and S3HY-DYH3-RZN",
+  "21 September 1794 · John, son of Isaac Page and Alice, late Sayer, baptised, and their daughter Alice received into the church · Saxlingham Nethergate, register page read · FamilySearch S3HT-65C9-JJH",
+  "3 November 1705 · Will of John Legood of Brooke, yeoman, naming his daughter Mary, wife of Isaac Page · page read · FamilySearch S3HT-6LJH-SMK",
+  "22 November 1818 · Frances Chapman · burial, West Acre, Norfolk, page read · FamilySearch 939F-R69Q-LQ",
+  "23 August 1820 · John Chapman of West Acre, widower, and Elizabeth Winkfield · marriage, Castle Acre, Norfolk, page read · FamilySearch 939F-RXQS-P",
+  "January 1822 · John Chapman, 53 · burial, West Acre, Norfolk, page read · FamilySearch S3HY-65WS-QD3",
+  "October to December 1879 · Samuel Smith, 46 · death index, Watford 3a 273 · FreeBMD",
+  "1881 · Sophia Smith, widow, needlewoman, with Charles, 17, railway porter · census, Rickmansworth · FamilySearch Q27Z-53KL",
+  "July to September 1878 · Emma Jane Hawkes · birth index, Bethnal Green 1c 187 · FreeBMD",
+  "1859 to 1875 · Sarah, Ann, Charles, Stephen, William, Jane and Charlotte Jane, children of Samuel and Sophia Smith · baptisms, Rickmansworth · FamilySearch NK2Z-459, JSGN-BZW, N8P2-72G, J94V-C9Q, N8P2-QBV, JQFS-5BB and NYWW-19Z",
+  "1867, 1873 and 1876 · Stephen Smith, under one, Jane Smith, under one, and Charlotte Jane Smith, 1 · death index, Watford 3a 223, 3a 270 and 3a 255 · FreeBMD",
+  "1901 · Isaac Page with Rosetta, 15, George, 13, Eliza, 10, Edward, 8, and Patricia, newborn · census, Claxton, Norfolk · FamilySearch XSF2-TB4",
+  "1906, 1924 and 1975 · Patricia Audrey Page, 5, Loddon 4b 135; Kate Page, 41, Yarmouth 4b 14; Rosetta Rudd Page, born 10 July 1885, Norwich 10 1664 · death index · FreeBMD",
+  "1911 · William and Edith Chapman with Ethel, 15, Willie, 9, Cecil, 7, Stanley, 6, Elsie, 4, and Kathleen, 2 · census, Hindolveston, Norfolk · FamilySearch X75L-BGB",
+  "1969 and 1981 · Cecil Robert Chapman, born 23 June 1903, Fakenham 4b 1250; Stanley Edward Chapman, born 17 May 1905, Norwich 10 1977 · death index · FreeBMD",
+  "1929 to 1957 · Elsie M. Chapman married Hudson, Walsingham 4b 463, and died in 1933, 26, Walsingham 4b 395; Kathleen E. Chapman married Nobes, Walsingham 4b 833, and died in 1957, 48, King’s Lynn 4b 411 · marriage and death index · FreeBMD",
+  "1867 to 1887 · Robert, Elizabeth Maria, Henry John, Mary Anne, Eliza, Herbert and Ethel Kate, children of Robert and Eliza Chapman · baptisms, Reepham and Hackford, Norfolk · FamilySearch NTFR-X76, NNSX-H4F, NXL1-9MQ, J72H-KHP, JQ31-S98, NNSX-XJT and JQ31-SX4",
+  "July to September 1896 · Eliza Chapman, 16 · death index, Aylsham 4b 54 · FreeBMD",
+  "1911 · Harry Chapman, farm labourer, with Harriet, 32, born Whitwell, and his father Robert · census, Hackford, Norfolk · FamilySearch X75G-MK9",
+  "October to December 1906 · Henry Chapman and Harriet Rudd, on the same page · marriage index, Aylsham 4b 247 · FreeBMD",
+  "1901 · Walter and Sarah Rudd with Harriet, 22, Walter, 10, and Maudie, 7 · census, Whitwell, Norfolk · FamilySearch XSFJ-SBN",
+  "1913 to 1981 · Maud L. Rudd married Bobbins, Aylsham 4b 163; Walter Edward Rudd, born 9 August 1889, died late 1974, North Walsham 10 1522; Maud Lily Bobbins died 1981, Norwich 10 1658 · marriage and death index · FreeBMD",
+  "1901 · George and Jane Creasey-Durrant with William, 15, Sidney, 13, Harry, 11, Emily, 9, and George, 4 · census, Winston, Suffolk · FamilySearch XSV6-21C",
+  "1948, 1960 and 1967 · Russell H. Creasy, 58, Sudbury 4b 828; Emily J. Stammers, 68, Gipping 4b 805; Sydney A. Creasy, 79, Hull 2a 158 · death index · FreeBMD",
+  "1911 · Emily Stammers, 19, born Winston, with her husband George · census, Framsden, Suffolk · FamilySearch X7G2-84C",
+  "1911 · William George Creasy, 25, born Framsden, boarder, mill worker · census, Loughborough, Leicestershire · FamilySearch X75W-H1G",
+  "1901 · Charles and Eliza Ann Cage with twins George and Charles, 3, and Emma, 1 · census, Sutton, Suffolk · FamilySearch XSVW-V9P",
+  "1911 · Charles and Eliza Ann Cage with George and Charles, 13, Emma, 11, Nellie, 8, William, 6, and Mary, under one · census, Sutton, Suffolk · FamilySearch X7G5-B6K",
+  "1971 and 2005 · Charles George Cage, born 4 May 1897, Deben 4b 2364, FreeBMD; Mary Ann Cage, August 2005, Waveney, FamilySearch QV4H-31BT · death index",
+  "1871 · Charles and Lucy Cage with Kezia, 9, George, 7, James, 5, and Charles, 1 · census, Sutton, Suffolk · FamilySearch VFN6-XR1",
+  "1881 and 1891 · William H. Cage, 6, then 16, son of Lucy · census, Sutton, Suffolk · FamilySearch Q27D-TCCV and 4FXL-FN2",
+  "1901 · Keziah Clover, 39, born Sutton, with her husband Robert · census, Hackney, London · FamilySearch X9Z1-FVG; died 1943, 81, Deben 4a 1467 · FreeBMD",
+  "1871 · George and Mary Ann Mann with George, 9, John, 7, and Lilly Maryann, 2 · census, Sutton, Suffolk · FamilySearch VFND-F96",
+  "1881 · George and Mary Ann Mann with George, 19, John, 17, Charles, 9, Eliza, 6, and William, 4 · census, Sutton, Suffolk · FamilySearch Q27D-T8M9",
+  "April to June 1878 · Lilly Mary A. Mann, 9 · death index, Woodbridge 4a 435 · FreeBMD",
+  "1871, 1881 and 1891 · Emanuel and Sarah Thurlow with William, Jane, Emma, Frederic, Ada, James, Frederick, Edward and Alice · census, Framsden, Suffolk · FamilySearch VFNC-14J, Q27D-GB5X and 4FDV-T3Z",
+  "1901 and 1911 · Emma, wife of Frederick Britton, with her sister Alice M. Thurlow in the house in 1901 · census, Ipswich, Suffolk · FamilySearch XSVC-T98 and X7GP-W81"
  ],
  "S": {
   "F": [
@@ -15399,6 +15504,13 @@
    "A Frankfurt wedding",
    "Johann Conrad Schild married Sara Fischer, the daughter of David Fischer.",
    "880 881 1762"
+  ],
+  [
+   "20 Feb 1775",
+   "Norwich",
+   "A licence to marry",
+   "Daniel Sayer swore that Alice was his daughter and agreed to her marriage to Isaac Page.",
+   "224 225 450"
   ],
   [
    "24 Feb 1775",
@@ -18095,7 +18207,45 @@
   "Original page, read twice independently",
   "Original page, read twice independently",
   "Original page, read twice independently",
-  "Original page, read twice independently"
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript"
  ],
  "leads": [
   {
@@ -19691,7 +19841,7 @@
   },
   {
    "title": "Isaac and Elizabeth Page of Howe",
-   "why": "They had a son Isaac baptised at Howe in May 1748. No other baptism of an Isaac Page has been found in the district in those years, but some registers have gaps. The gravestone of Isaac Page of Cawston puts his birth about 1746, two years earlier. An Isaac Page was buried at Brooke in March 1761, and the register gives no age. If he was this boy, the link is wrong.",
+   "why": "They had a son Isaac baptised at Howe in May 1748. No other baptism of an Isaac Page has been found in the district in those years, but some registers have gaps. The gravestone of Isaac Page of Cawston puts his birth about 1746, two years earlier. An Isaac Page was buried at Brooke in March 1761, and the register gives no age. If he was this boy, the link is wrong. He could instead be an older Isaac Page, who was married by 1705.",
    "proof": "A record joining Isaac Page of Saxlingham to Howe or Brooke, or another copy of the 1761 burial that gives an age.",
    "people": [
     {
@@ -19700,6 +19850,13 @@
      "dates": "m. 1739 – 1793 · Brooke",
      "would": "Father of Isaac Page",
      "life": [
+      {
+       "when": "1705",
+       "what": "An older Isaac Page was son-in-law to John Legood of Brooke.",
+       "src": [
+        665
+       ]
+      },
       {
        "when": "1739",
        "what": "Married Elizabeth Briggs at Howe.",
@@ -20420,6 +20577,13 @@
      ]
     ],
     [
+     "Alice",
+     "received into the church on 21 September 1794",
+     [
+      664
+     ]
+    ],
+    [
      "John",
      "baptised 21 September 1794",
      [
@@ -21039,43 +21203,6 @@
      "baptised 7 January 1793",
      [
       440
-     ]
-    ]
-   ]
-  },
-  {
-   "of": [
-    "36",
-    "37"
-   ],
-   "list": [
-    [
-     "George",
-     "17 in 1881",
-     [
-      437
-     ]
-    ],
-    [
-     "James",
-     "13 in 1881",
-     [
-      437
-     ]
-    ],
-    [
-     "Charles",
-     "10 in 1881",
-     [
-      437
-     ],
-     "18"
-    ],
-    [
-     "Sarah Ann",
-     "8 in 1881",
-     [
-      437
      ]
     ]
    ]
@@ -21890,16 +22017,373 @@
   },
   {
    "of": [
+    "52",
+    "53"
+   ],
+   "list": [
+    [
+     "Sarah",
+     "baptised 18 December 1859",
+     [
+      672
+     ]
+    ],
+    [
+     "Ann",
+     "baptised 4 October 1862",
+     [
+      672
+     ]
+    ],
+    [
+     "Charles",
+     "baptised 4 December 1864; a railway porter in 1881",
+     [
+      672,
+      670
+     ]
+    ],
+    [
+     "Stephen",
+     "baptised 8 September 1867; died that year",
+     [
+      672,
+      673
+     ]
+    ],
+    [
+     "William",
+     "baptised 16 May 1869",
+     [
+      672
+     ]
+    ],
+    [
+     "Jane",
+     "baptised 7 July 1872; died in early 1873",
+     [
+      672,
+      673
+     ]
+    ],
+    [
+     "Charlotte Jane",
+     "baptised 11 April 1875; died in 1876, aged one",
+     [
+      672,
+      673
+     ]
+    ],
+    [
+     "James",
+     "baptised 26 August 1877",
+     [
+      286
+     ],
+     "26"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "28",
+    "29"
+   ],
+   "list": [
+    [
+     "Kate Ellen",
+     "baptised 23 November 1884; died at Yarmouth in late 1924, aged 41",
+     [
+      79,
+      675
+     ]
+    ],
+    [
+     "Rosetta Rudd",
+     "born 10 July 1885; died in Norwich in 1975, aged 90",
+     [
+      674,
+      675
+     ]
+    ],
+    [
+     "Isaac George",
+     "baptised 19 March 1888",
+     [
+      78
+     ],
+     "14"
+    ],
+    [
+     "Eliza",
+     "aged 10 in 1901",
+     [
+      674
+     ]
+    ],
+    [
+     "Edward",
+     "aged 8 in 1901; at home in 1911",
+     [
+      674,
+      650
+     ]
+    ],
+    [
+     "Russel",
+     "a twin; buried in April 1895, aged two months",
+     [
+      151
+     ]
+    ],
+    [
+     "Beatrice",
+     "a twin; buried in April 1895, aged two months",
+     [
+      151
+     ]
+    ],
+    [
+     "Patricia Audrey",
+     "newborn at the 1901 census; died in 1906, aged five",
+     [
+      674,
+      675
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "30",
+    "31"
+   ],
+   "list": [
+    [
+     "Ethel",
+     "aged 15 in 1911",
+     [
+      676
+     ]
+    ],
+    [
+     "Minnie Sarah",
+     "baptised 16 April 1897",
+     [
+      154
+     ],
+     "15"
+    ],
+    [
+     "Willie",
+     "aged 9 in 1911",
+     [
+      676
+     ]
+    ],
+    [
+     "Cecil Robert",
+     "born 23 June 1903; died in 1969",
+     [
+      676,
+      677
+     ]
+    ],
+    [
+     "Stanley Edward",
+     "born 17 May 1905; died in 1981",
+     [
+      676,
+      677
+     ]
+    ],
+    [
+     "Elsie Maud",
+     "married a Mr Hudson in 1929; died in 1933, aged 26",
+     [
+      676,
+      678
+     ]
+    ],
+    [
+     "Kathleen Emma",
+     "married a Mr Nobes in 1934; died in 1957, aged 48",
+     [
+      676,
+      678
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "60",
+    "61"
+   ],
+   "list": [
+    [
+     "Robert",
+     "baptised 18 August 1867",
+     [
+      679
+     ]
+    ],
+    [
+     "Elizabeth Maria",
+     "baptised 31 January 1869",
+     [
+      679
+     ]
+    ],
+    [
+     "Henry John, or Harry",
+     "baptised in 1871; a farm labourer in 1911",
+     [
+      679,
+      681
+     ]
+    ],
+    [
+     "Mary Anne",
+     "baptised 24 October 1875",
+     [
+      679
+     ]
+    ],
+    [
+     "William",
+     "baptised 11 June 1877",
+     [
+      76
+     ],
+     "30"
+    ],
+    [
+     "Eliza",
+     "baptised 4 April 1880; died in 1896, aged 16",
+     [
+      679,
+      680
+     ]
+    ],
+    [
+     "Herbert",
+     "baptised 4 March 1883; with William and Edith in 1911",
+     [
+      679,
+      676
+     ]
+    ],
+    [
+     "Ethel Kate",
+     "baptised 26 June 1887",
+     [
+      679
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "62",
+    "63"
+   ],
+   "list": [
+    [
+     "Edith Elizabeth",
+     "baptised 23 July 1876",
+     [
+      68
+     ],
+     "31"
+    ],
+    [
+     "Harriet Jane",
+     "baptised 20 April 1884; aged 22 in 1901",
+     [
+      160,
+      683
+     ]
+    ],
+    [
+     "Polly",
+     "baptised 20 April 1884",
+     [
+      160
+     ]
+    ],
+    [
+     "Emma Maria",
+     "baptised 20 April 1884",
+     [
+      160
+     ]
+    ],
+    [
+     "Walter Edward",
+     "born 9 August 1889; died in 1974",
+     [
+      683,
+      684
+     ]
+    ],
+    [
+     "Maud Lily",
+     "aged 7 in 1901; married a Mr Bobbins in 1913; died in 1981",
+     [
+      683,
+      684
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
     "16",
     "17"
    ],
    "list": [
     [
-     "Sydney Arthur",
-     "married at Coventry in 1910; a flour mill worker at Hull in 1911",
+     "William George",
+     "a mill worker boarding at Loughborough in 1911",
      [
+      685,
+      688
+     ]
+    ],
+    [
+     "Sydney Arthur",
+     "married at Coventry in 1910; a flour mill worker at Hull in 1911; died in 1967, aged 79",
+     [
+      685,
+      686,
       635,
       636
+     ]
+    ],
+    [
+     "Russell Harry",
+     "with his father at Mickfield in 1911; died in 1948, aged 58",
+     [
+      685,
+      238,
+      686
+     ]
+    ],
+    [
+     "Emily Jane",
+     "married to George Stammers by 1911; died in 1960, aged 68",
+     [
+      685,
+      687,
+      686
+     ]
+    ],
+    [
+     "George",
+     "aged 4 in 1901",
+     [
+      685
      ]
     ],
     [
@@ -21909,6 +22393,253 @@
       237
      ],
      "8"
+    ],
+    [
+     "Alice",
+     "aged 9 in 1911, with her father at Mickfield",
+     [
+      238
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "18",
+    "19"
+   ],
+   "list": [
+    [
+     "George Charles",
+     "a twin; aged 13 in 1911",
+     [
+      689,
+      690
+     ]
+    ],
+    [
+     "Charles George",
+     "a twin, born 4 May 1897; died in 1971",
+     [
+      689,
+      690,
+      691
+     ]
+    ],
+    [
+     "Emma",
+     "aged 11 in 1911",
+     [
+      689,
+      690
+     ]
+    ],
+    [
+     "Nellie Florence",
+     "born 17 August 1902",
+     [
+      690,
+      15
+     ],
+     "9"
+    ],
+    [
+     "William",
+     "aged 6 in 1911",
+     [
+      690
+     ]
+    ],
+    [
+     "Mary Ann",
+     "under one in 1911; died in 2005",
+     [
+      690,
+      691
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "36",
+    "37"
+   ],
+   "list": [
+    [
+     "Keziah",
+     "aged 9 in 1871; married Robert Clover; died in 1943, aged 81",
+     [
+      692,
+      694
+     ]
+    ],
+    [
+     "George",
+     "17 in 1881",
+     [
+      692,
+      437
+     ]
+    ],
+    [
+     "James",
+     "13 in 1881",
+     [
+      692,
+      437
+     ]
+    ],
+    [
+     "Charles",
+     "10 in 1881",
+     [
+      692,
+      437
+     ],
+     "18"
+    ],
+    [
+     "Sarah Ann",
+     "8 in 1881",
+     [
+      437
+     ]
+    ],
+    [
+     "William Henry",
+     "6 in 1881; 16 in 1891",
+     [
+      693
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "38",
+    "39"
+   ],
+   "list": [
+    [
+     "George",
+     "aged 9 in 1871",
+     [
+      695,
+      696
+     ]
+    ],
+    [
+     "John",
+     "aged 7 in 1871",
+     [
+      695,
+      696
+     ]
+    ],
+    [
+     "Lilly Maryann",
+     "aged 2 in 1871; died in 1878, aged nine",
+     [
+      695,
+      697
+     ]
+    ],
+    [
+     "Charles",
+     "aged 9 in 1881",
+     [
+      696
+     ]
+    ],
+    [
+     "Eliza Ann",
+     "aged 6 in 1881",
+     [
+      696
+     ],
+     "19"
+    ],
+    [
+     "William",
+     "aged 4 in 1881",
+     [
+      696
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "34",
+    "35"
+   ],
+   "list": [
+    [
+     "William",
+     "aged 7 in 1871",
+     [
+      698
+     ]
+    ],
+    [
+     "Jane",
+     "aged 5 in 1871",
+     [
+      698
+     ],
+     "17"
+    ],
+    [
+     "Emma",
+     "aged 3 in 1871; married Frederick Britton of Ipswich",
+     [
+      698,
+      699
+     ]
+    ],
+    [
+     "Frederic",
+     "under one in 1871",
+     [
+      698
+     ]
+    ],
+    [
+     "Ada",
+     "aged 6 in 1881",
+     [
+      698
+     ]
+    ],
+    [
+     "James",
+     "aged 4 in 1881",
+     [
+      698
+     ]
+    ],
+    [
+     "Frederick",
+     "aged 2 in 1881",
+     [
+      698
+     ]
+    ],
+    [
+     "Edward",
+     "aged 9 in 1891",
+     [
+      698
+     ]
+    ],
+    [
+     "Alice",
+     "aged 5 in 1891; a housemaid at the Brittons’ in 1901",
+     [
+      698,
+      699
+     ]
     ]
    ]
   }
