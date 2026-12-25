@@ -3636,7 +3636,8 @@
     "156",
     "159",
     "480",
-    "559"
+    "559",
+    "578"
    ],
    "partner": "60",
    "parents": [
@@ -3663,7 +3664,7 @@
     "Buried": "22 December 1897, Hackford, aged 54"
    },
    "story": [
-    "Eliza, the daughter of Sophia Allen, was baptised at Salle in April 1845. [480] In 1861 she was a nursemaid of 16 at Dunkirk, Salle. [559] Eliza married Robert Chapman at Reepham on 19 September 1866. [75, 159] Eight or more children were baptised between 1867 and 1887. [76] In 1881 she was at Hackford with Robert. [118] She was buried at Hackford on 22 December 1897, aged 54. [156]"
+    "Eliza, the daughter of Sophia Allen, was baptised at Salle in April 1845. [480] In 1851 Elizabeth Allen, five, was with her grandmother Elizabeth Allen, a widow, at Salle. [578] In 1861 she was a nursemaid of 16 at Dunkirk, Salle. [559] Eliza married Robert Chapman at Reepham on 19 September 1866. [75, 159] Eight or more children were baptised between 1867 and 1887. [76] In 1881 she was at Hackford with Robert. [118] She was buried at Hackford on 22 December 1897, aged 54. [156]"
    ],
    "life": [
     {
@@ -3671,6 +3672,13 @@
      "what": "Baptised at Salle.",
      "src": [
       480
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "With her grandmother Elizabeth at Salle, aged five.",
+     "src": [
+      578
      ]
     },
     {
@@ -3715,7 +3723,8 @@
      "src": [
       480,
       559,
-      75
+      75,
+      578
      ],
      "says": "Sophia’s Eliza was baptised at Salle with no father named. Eliza’s marriage entry gives a father who was not an Allen. She is the only Eliza Allen born at Salle that the search showed."
     }
@@ -6067,7 +6076,8 @@
     "391",
     "392",
     "394",
-    "477"
+    "477",
+    "584"
    ],
    "partner": "233",
    "parents": [
@@ -6099,7 +6109,7 @@
    "story": [
     "Joseph Rudd and Elizabeth Rogers, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married at Wymondham on 29 August. [87] Their son Thomas Rogers Rudd was baptised there on 24 April 1780. [86]",
     "Six more children were baptised at Surlingham between 1781 and 1793. [394] In October 1809 he bought more than eight acres at Kirby Bedon for £440. [477] In May 1810 he was a farmer at Surlingham, and the manor court admitted him to land left to him by his uncle John Gray. [390] He was a gentleman of Arminghall when he made his will on 8 March 1828. [383] It names three sons, Thomas Rogers, Joseph and William, and three daughters, Rebecca, Alice and the late Mary Elizabeth. [383]",
-    "He died a widower on 21 May 1835, aged 82, and was buried at Bramerton on 26 May. [392]"
+    "Elizabeth died on 12 November 1824. [584] He died a widower on 21 May 1835, aged 82, and was buried at Bramerton on 26 May. [392]"
    ],
    "life": [
     {
@@ -6138,6 +6148,13 @@
      ]
     },
     {
+     "when": "1824",
+     "what": "His wife Elizabeth died on 12 November.",
+     "src": [
+      584
+     ]
+    },
+    {
      "when": "1828",
      "what": "Made his will at Arminghall.",
      "src": [
@@ -6173,14 +6190,15 @@
   "233": {
    "id": "233",
    "name": "Elizabeth Rogers",
-   "dates": "Married 1779 · Wymondham, then Surlingham",
+   "dates": "c. 1752 – 12 Nov 1824",
    "status": "Likely",
    "facts": [],
    "src": [
     "86",
     "87",
     "340",
-    "393"
+    "393",
+    "584"
    ],
    "partner": "232",
    "parents": [],
@@ -6195,10 +6213,12 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Married": "29 August 1779, Wymondham, Norfolk"
+    "Married": "29 August 1779, Wymondham, Norfolk",
+    "Died": "12 November 1824, in her 73rd year",
+    "Buried": "Bramerton, Norfolk"
    },
    "story": [
-    "Elizabeth Rogers and Joseph Rudd, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married on 29 August. [87] Their son Thomas Rogers Rudd was baptised on 24 April 1780. [86] The Surlingham register of 1790 calls her late Elizabeth Rogers when her son Joseph was baptised. [393]"
+    "Elizabeth Rogers and Joseph Rudd, both of Wymondham, were granted a marriage licence on 7 August 1779. [340] They married on 29 August. [87] Their son Thomas Rogers Rudd was baptised on 24 April 1780. [86] The Surlingham register of 1790 calls her late Elizabeth Rogers when her son Joseph was baptised. [393] Her gravestone at Bramerton said she died on 12 November 1824, in her 73rd year. [584]"
    ],
    "life": [
     {
@@ -6228,11 +6248,17 @@
      "src": [
       393
      ]
+    },
+    {
+     "when": "1824",
+     "what": "Died on 12 November. Her gravestone is at Bramerton.",
+     "src": [
+      584
+     ]
     }
    ],
    "leads": [
-    "Her baptism, parents and burial have not been found.",
-    "An Elizabeth Rudd, 72, was buried at Rockland St Mary in October 1834. She may be this Elizabeth."
+    "Her baptism and parents have not been found."
    ]
   },
   "119": {
@@ -12297,7 +12323,8 @@
     "562",
     "480",
     "560",
-    "561"
+    "561",
+    "578"
    ],
    "partner": null,
    "parents": [
@@ -12356,9 +12383,10 @@
      ],
      "src": [
       561,
-      560
+      560,
+      578
      ],
-     "says": "Her baptism names both. In 1841 she was in their house."
+     "says": "Her baptism names both. In 1841 she was in their house. In 1851 a granddaughter of five was living with Sophia’s mother."
     }
    ]
   },
@@ -12458,19 +12486,28 @@
   "247": {
    "id": "247",
    "name": "Elizabeth Wright",
-   "dates": "m. 1820 · Salle",
+   "dates": "June 1785 – after 1851 · Oulton, then Salle",
    "status": "Likely",
    "facts": [],
    "src": [
     "560",
     "561",
     "563",
-    "564"
+    "564",
+    "578",
+    "579"
    ],
    "partner": "246",
-   "parents": [],
+   "parents": [
+    "494",
+    "495"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "494",
+     "495"
+    ],
     "Partner link": [
      "246"
     ],
@@ -12480,13 +12517,21 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Baptised": "29 June 1785, Oulton, Norfolk",
     "Married": "26 March 1820, Salle, Norfolk",
     "Home": "The Street, Salle"
    },
    "story": [
-    "Elizabeth Wright married William Allen at Salle on 26 March 1820. [563] Their children Maria, Sophia and William were baptised there between 1823 and 1830. [564, 561] In 1841 she was in The Street, Salle, with William. [560]"
+    "Elizabeth was baptised at Oulton on 29 June 1785, the daughter of Absalom and Lydia Wright. [579] She married William Allen at Salle on 26 March 1820. [563] Their children Maria, Sophia and William were baptised there between 1823 and 1830. [564, 561] In 1841 she was in The Street, Salle, with William. [560] In 1851 she was a widow of 66 at Salle, with her son William, 21, and her granddaughter Elizabeth, five. [578]"
    ],
    "life": [
+    {
+     "when": "1785",
+     "what": "Baptised at Oulton.",
+     "src": [
+      579
+     ]
+    },
     {
      "when": "1820",
      "what": "Married William Allen at Salle.",
@@ -12507,26 +12552,56 @@
      "src": [
       560
      ]
+    },
+    {
+     "when": "1851",
+     "what": "A widow at Salle, with her granddaughter Elizabeth, five.",
+     "src": [
+      578
+     ]
     }
    ],
-   "leads": [
-    "The 1841 census gives her age as 57, which would make her 14 years older than William."
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "494",
+      "495"
+     ],
+     "src": [
+      579,
+      578
+     ],
+     "says": "Her baptism names both. In 1851 she was 66 and gave her birthplace as Oulton, and this is the only Elizabeth Wright the search showed baptised there in those years."
+    }
    ]
   },
   "492": {
    "id": "492",
    "name": "Thomas Allen",
-   "dates": "m. 1786 · Salle",
+   "dates": "Feb 1764 – after 1841 · Briston, then Salle",
    "status": "Likely",
    "facts": [],
    "src": [
     "565",
-    "567"
+    "567",
+    "573",
+    "574",
+    "575",
+    "576",
+    "577"
    ],
    "partner": "493",
-   "parents": [],
+   "parents": [
+    "984",
+    "985"
+   ],
    "gen": 9,
    "links": {
+    "Parent links": [
+     "984",
+     "985"
+    ],
     "Partner link": [
      "493"
     ],
@@ -12536,13 +12611,21 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Born": "27 February 1764, Briston, Norfolk",
     "Married": "2 October 1786, Briston, Norfolk",
     "Home": "Salle, Norfolk"
    },
    "story": [
-    "Thomas Allen married Anne Spooner at Briston on 2 October 1786. [567] Their son William was born on 29 September 1797 and baptised at Salle. [565]"
+    "Thomas was born on 27 February 1764 and baptised at Briston on 4 March, the son of Thomas Allen. [573] He married Anne Spooner there on 2 October 1786. [575] Both were of the parish, and both made a mark. [575] Their son William was baptised at Salle in October 1797. [565] In 1841 a Thomas Allen of 77 was living on the Common at Salle with three others. [576]"
    ],
    "life": [
+    {
+     "when": "1764",
+     "what": "Baptised at Briston.",
+     "src": [
+      573
+     ]
+    },
     {
      "when": "1786",
      "what": "Married Anne Spooner at Briston.",
@@ -12556,11 +12639,39 @@
      "src": [
       565
      ]
+    },
+    {
+     "when": "1841",
+     "what": "Living on the Common, Salle, aged 77.",
+     "src": [
+      576
+     ]
     }
    ],
-   "leads": [
-    "A Thomas Allen born about 1762 was at Salle in 1841. He may be this man."
-   ]
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "984"
+     ],
+     "src": [
+      573,
+      576
+     ],
+     "says": "The baptism at Briston names his father. Thomas was 77 at Salle in 1841, which fits the baptism."
+    },
+    {
+     "who": [
+      "985"
+     ],
+     "src": [
+      574,
+      577
+     ],
+     "says": "The baptism does not name a mother. Thomas Allen had married Elizabeth Hendrey at Briston 19 months before."
+    }
+   ],
+   "rival": "The register showed only one Thomas Allen family at Briston in those years."
   },
   "493": {
    "id": "493",
@@ -12570,7 +12681,8 @@
    "facts": [],
    "src": [
     "565",
-    "567"
+    "567",
+    "575"
    ],
    "partner": "492",
    "parents": [],
@@ -12589,7 +12701,7 @@
     "Home": "Salle, Norfolk"
    },
    "story": [
-    "Ann Spooner married Thomas Allen at Briston on 2 October 1786. [567] The baptism of their son William at Salle in October 1797 gives her former name as Spooner. [565]"
+    "Anne Spooner married Thomas Allen at Briston on 2 October 1786. [575] She was single and of the parish, and she made a mark. [575] The baptism of their son William at Salle in October 1797 gives her former name as Spooner. [565]"
    ],
    "life": [
     {
@@ -12604,6 +12716,233 @@
      "what": "Son William baptised at Salle.",
      "src": [
       565
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "984": {
+   "id": "984",
+   "name": "Thomas Allen",
+   "dates": "m. 1762 · Briston",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "573",
+    "574",
+    "577"
+   ],
+   "partner": "985",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "985"
+    ],
+    "Child links": [
+     "492"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "1 August 1762, Briston, Norfolk",
+    "Home": "Briston, Norfolk"
+   },
+   "story": [
+    "Thomas Allen married Elizabeth Hendrey at Briston on 1 August 1762. [574] His son Thomas was born on 27 February 1764 and baptised there on 4 March. [573] A daughter Elizabeth was born on 1 August 1767. [577]"
+   ],
+   "life": [
+    {
+     "when": "1762",
+     "what": "Married Elizabeth Hendrey at Briston.",
+     "src": [
+      574
+     ]
+    },
+    {
+     "when": "1764",
+     "what": "Son Thomas baptised at Briston.",
+     "src": [
+      573
+     ]
+    },
+    {
+     "when": "1767",
+     "what": "Daughter Elizabeth born.",
+     "src": [
+      577
+     ]
+    }
+   ],
+   "leads": [
+    "A Thomas Allen, 63, a married man and a pauper, was buried at Briston on 9 August 1793. He may be this man."
+   ]
+  },
+  "985": {
+   "id": "985",
+   "name": "Elizabeth Hendrey",
+   "dates": "m. 1762 · Briston",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "573",
+    "574",
+    "577"
+   ],
+   "partner": "984",
+   "parents": [],
+   "gen": 10,
+   "links": {
+    "Partner link": [
+     "984"
+    ],
+    "Child links": [
+     "492"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "1 August 1762, Briston, Norfolk",
+    "Home": "Briston, Norfolk"
+   },
+   "story": [
+    "Elizabeth Hendrey married Thomas Allen at Briston on 1 August 1762. [574] Their daughter Elizabeth was born there on 1 August 1767. [577]"
+   ],
+   "life": [
+    {
+     "when": "1762",
+     "what": "Married Thomas Allen at Briston.",
+     "src": [
+      574
+     ]
+    },
+    {
+     "when": "1764",
+     "what": "Son Thomas baptised at Briston.",
+     "src": [
+      573
+     ]
+    },
+    {
+     "when": "1767",
+     "what": "Daughter Elizabeth born.",
+     "src": [
+      577
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "494": {
+   "id": "494",
+   "name": "Absalom Wright",
+   "dates": "m. 1782 – Nov 1811 · Oulton",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "583",
+    "579",
+    "580",
+    "581",
+    "582"
+   ],
+   "partner": "495",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "495"
+    ],
+    "Child links": [
+     "247"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "8 April 1782, Oulton, Norfolk",
+    "Home": "Oulton, Norfolk",
+    "Buried": "7 November 1811, Oulton"
+   },
+   "story": [
+    "Absalom Wright married Lydia Smith at Oulton on 8 April 1782. [580] Their children Elizabeth, Thomas and Absalom were baptised there between 1785 and 1790. [579, 582] He was buried at Oulton on 7 November 1811. [581]"
+   ],
+   "life": [
+    {
+     "when": "1782",
+     "what": "Married Lydia Smith at Oulton.",
+     "src": [
+      580
+     ]
+    },
+    {
+     "when": "1785",
+     "what": "Daughter Elizabeth baptised.",
+     "src": [
+      579
+     ]
+    },
+    {
+     "when": "1811",
+     "what": "Buried at Oulton on 7 November.",
+     "src": [
+      581
+     ]
+    }
+   ],
+   "leads": [
+    "An Absalom Wright married Ann Overton at Oulton in 1791 and Ann Neal in 1803. They may be his second and third wives."
+   ]
+  },
+  "495": {
+   "id": "495",
+   "name": "Lydia Smith",
+   "dates": "m. 1782 · Oulton",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "579",
+    "580",
+    "582"
+   ],
+   "partner": "494",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "494"
+    ],
+    "Child links": [
+     "247"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "8 April 1782, Oulton, Norfolk",
+    "Home": "Oulton, Norfolk"
+   },
+   "story": [
+    "Lydia Smith married Absalom Wright at Oulton on 8 April 1782. [580] Their children Elizabeth, Thomas and Absalom were baptised there between 1785 and 1790. [579, 582]"
+   ],
+   "life": [
+    {
+     "when": "1782",
+     "what": "Married Absalom Wright at Oulton.",
+     "src": [
+      580
+     ]
+    },
+    {
+     "when": "1785",
+     "what": "Daughter Elizabeth baptised.",
+     "src": [
+      579
+     ]
+    },
+    {
+     "when": "1790",
+     "what": "Son Absalom baptised.",
+     "src": [
+      582
      ]
     }
    ],
@@ -13182,7 +13521,19 @@
   "April to June 1858 · Charles Cage and Lucy Foster · marriage index, Woodbridge, volume 4a page 949 · FreeBMD",
   "October to December 1861 · George Mann and Mary Ann Gooch · marriage index, Woodbridge, volume 4a page 1269 · FreeBMD",
   "January to March 1877 · William Hawkes and Emma Jane M. Schild · marriage index, Kensington, volume 1a page 66 · FreeBMD",
-  "October to December 1840 · William Thurlow and Eliza Fulcher · marriage index, Bosmere, volume 12 page 615 · FreeBMD"
+  "October to December 1840 · William Thurlow and Eliza Fulcher · marriage index, Bosmere, volume 12 page 615 · FreeBMD",
+  "4 March 1764 · Thomas, born 27 February, son of Thomas Allen · baptism, Briston, Norfolk, register page read · FamilySearch S3HT-XS9S-D74",
+  "1 August 1762 · Thomas Allen and Elizabeth Hendrey · marriage, Briston, Norfolk, register page read · FamilySearch S3HT-XS9S-6LM",
+  "2 October 1786 · Thomas Allen, bachelor, and Anne Spooner, spinster, both of Briston · marriage 79, Briston, Norfolk, register page read · FamilySearch S3HT-XS9S-DMJ",
+  "1841 · Thomas Allen, 77, Thomas, 36, John, 17, and Mary “Smisson”, 40 · census, The Common, Salle, Norfolk · FamilySearch M79V-V75",
+  "1 August 1767 · Elizabeth, daughter of Thomas and Elizabeth Allen · birth in the baptism register, Briston, Norfolk · FamilySearch S3HT-XS9S-6DP, machine transcript",
+  "1851 · Elizabeth Allen, 66, widow, born at Oulton, with William, 21, and granddaughter Elizabeth, 5 · census, Salle, Norfolk · FamilySearch SGXH-95Q",
+  "29 June 1785 · Elizabeth, daughter of Absalom and Lydia Wright · baptism, Oulton, Norfolk · FamilySearch NXR3-Y4X",
+  "8 April 1782 · Absalom Wright and Lydia Smith · marriage, Oulton, Norfolk · FamilySearch NF91-TTG",
+  "7 November 1811 · Absalom Wright · burial, Oulton, Norfolk · FamilySearch JD4W-ZL7",
+  "4 November 1787 and 4 February 1790 · Thomas and Absalom, sons of Absalom and Lydia Wright · baptisms, Oulton, Norfolk · FamilySearch index",
+  "27 June 1791 and 15 November 1803 · Absalom Wright to Ann Overton and to Ann Neal · marriages, Oulton, Norfolk · FamilySearch index",
+  "12 November 1824 · Elizabeth, wife of Joseph Rudd, in her 73rd year · gravestone 83, Bramerton, Norfolk, typed transcription read · FamilySearch 939X-33T2-1"
  ],
  "S": {
   "F": [
@@ -14198,6 +14549,13 @@
    "George Creasy marries Jane Thurlow",
    "The marriage was registered in the first quarter of the year.",
    "16 17"
+  ],
+  [
+   "1 Aug 1762",
+   "Briston, Norfolk",
+   "Allen and Hendrey",
+   "Thomas Allen married Elizabeth Hendrey.",
+   "984 985"
   ]
  ],
  "chapters": [],
@@ -14977,6 +15335,15 @@
    "lon": 1.466,
    "match": [
     "Hemblington"
+   ]
+  },
+  {
+   "name": "Briston",
+   "map": "n",
+   "lat": 52.8569,
+   "lon": 1.0626,
+   "match": [
+    "Briston"
    ]
   }
  ],
@@ -16237,6 +16604,18 @@
   "Index or transcript",
   "Index or transcript",
   "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
@@ -19758,6 +20137,59 @@
      "baptised 30 May 1830",
      [
       564
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "984",
+    "985"
+   ],
+   "list": [
+    [
+     "Thomas",
+     "born 27 February 1764",
+     [
+      573
+     ],
+     "492"
+    ],
+    [
+     "Elizabeth",
+     "born 1 August 1767",
+     [
+      577
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "494",
+    "495"
+   ],
+   "list": [
+    [
+     "Elizabeth",
+     "baptised 29 June 1785",
+     [
+      579
+     ],
+     "247"
+    ],
+    [
+     "Thomas",
+     "baptised 4 November 1787",
+     [
+      582
+     ]
+    ],
+    [
+     "Absalom",
+     "baptised 4 February 1790",
+     [
+      582
      ]
     ]
    ]
