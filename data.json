@@ -2765,7 +2765,7 @@
   "52": {
    "id": "52",
    "name": "Samuel Smith",
-   "dates": "c. 1833 – by 1881",
+   "dates": "Jan 1833 – by 1881",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -2773,12 +2773,22 @@
     "fscen",
     "121",
     "286",
-    "287"
+    "287",
+    "288",
+    "526",
+    "527"
    ],
    "partner": "53",
-   "parents": [],
+   "parents": [
+    "104",
+    "105"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "104",
+     "105"
+    ],
     "Partner link": [
      "53"
     ],
@@ -2788,15 +2798,30 @@
    },
    "job": "Agricultural labourer at Rickmansworth, 1861.",
    "vitals": {
-    "Born": "About 1833, Rickmansworth, Hertfordshire",
-    "Married": "Sophia Gibbard, by 1861",
+    "Born": "Baptised 20 January 1833, Rickmansworth, Hertfordshire",
+    "Married": "Sophia Gibbard, 27 June 1858, Rickmansworth",
     "Work": "Agricultural labourer",
     "Died": "By 1881"
    },
    "story": [
+    "Samuel was baptised at Rickmansworth on 20 January 1833, the son of Thomas and Sarah Smith. [527] He married Sophia Gibbard there on 27 June 1858. [526]",
     "In 1861 Samuel was a farm labourer of 28 at Scotts Bridge, Rickmansworth, with his wife Sophia. [287] He was still there with her in 1871. [121] Their son James was baptised at Rickmansworth in August 1877. [286] Sophia was a widow by the 1881 census. [121]"
    ],
    "life": [
+    {
+     "when": "1833",
+     "what": "Baptised at Rickmansworth.",
+     "src": [
+      527
+     ]
+    },
+    {
+     "when": "1858",
+     "what": "Married Sophia Gibbard at Rickmansworth.",
+     "src": [
+      526
+     ]
+    },
     {
      "when": "1861–71",
      "what": "Samuel Smith, labourer, with Sophia at Rickmansworth.",
@@ -2827,9 +2852,32 @@
     }
    ],
    "leads": [
-    "The family chart calls Sophia’s husband James Smith, born 1820. The baptism and two censuses say Samuel.",
-    "In 1851 a Samuel Smith of 17 was at Rickmansworth with Thomas, a brewer, and Sarah. They may be his parents."
-   ]
+    "The family chart calls Sophia’s husband James Smith, born 1820. The baptism and two censuses say Samuel."
+   ],
+   "proof": [
+    {
+     "who": [
+      "104"
+     ],
+     "src": [
+      526,
+      527,
+      288
+     ],
+     "says": "Samuel’s marriage entry names his father as Thomas Smith."
+    },
+    {
+     "who": [
+      "105"
+     ],
+     "src": [
+      527,
+      288
+     ],
+     "says": "The baptism names Sarah as the mother. In 1851 Samuel was living with Thomas and Sarah as their son."
+    }
+   ],
+   "rival": "The name is common. This is the Samuel of the right age at Rickmansworth, and the father’s name agrees."
   },
   "53": {
    "id": "53",
@@ -2845,7 +2893,8 @@
     "290",
     "289",
     "291",
-    "432"
+    "432",
+    "526"
    ],
    "partner": "52",
    "parents": [
@@ -2868,10 +2917,11 @@
    "job": "Needlewoman at Rickmansworth, recorded in 1881.",
    "vitals": {
     "Born": "About 1833, Chalfont, Buckinghamshire",
+    "Married": "Samuel Smith, 27 June 1858, Rickmansworth; John Howard, by 1891",
     "Work": "Needlewoman"
    },
    "story": [
-    "In 1841 Sophia was eight, at Chalfont St Giles with James Gibbard and five other children. [290] In 1851 she was unmarried and living at Rickmansworth. [121] In 1861 she was there with her husband Samuel Smith. [287] In 1881 she was a widow and a needlewoman with a son, James. [121] By 1891 she was married to John Howard. [121]"
+    "In 1841 Sophia was eight, at Chalfont St Giles with James Gibbard and five other children. [290] In 1851 she was unmarried and living at Rickmansworth. [121] She married Samuel Smith there on 27 June 1858, and the entry names her father as James. [526] In 1861 she was there with her husband Samuel Smith. [287] In 1881 she was a widow and a needlewoman with a son, James. [121] By 1891 she was married to John Howard. [121]"
    ],
    "life": [
     {
@@ -2886,6 +2936,13 @@
      "what": "At Rickmansworth, unmarried.",
      "src": [
       121
+     ]
+    },
+    {
+     "when": "1858",
+     "what": "Married Samuel Smith at Rickmansworth.",
+     "src": [
+      526
      ]
     },
     {
@@ -2911,7 +2968,7 @@
     }
    ],
    "leads": [
-    "Her marriage to Samuel has not been found."
+    "The index of her marriage spells her Gilberd and her father Gilbert."
    ],
    "proof": [
     {
@@ -2919,10 +2976,10 @@
       "106"
      ],
      "src": [
-      290
+      290,
+      526
      ],
-     "says": "The 1841 census has her at eight in his house. That census does not state relationships.",
-     "fits": true
+     "says": "Her marriage entry names her father as James. The 1841 census has her at eight in his house."
     },
     {
      "who": [
@@ -3587,7 +3644,7 @@
   "106": {
    "id": "106",
    "name": "James Gibbard",
-   "dates": "c. 1802 – after 1841",
+   "dates": "c. 1802 – Aug 1869",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -3595,7 +3652,9 @@
     "fscen",
     "289",
     "290",
-    "291"
+    "291",
+    "528",
+    "529"
    ],
    "partner": "107",
    "parents": [],
@@ -3608,14 +3667,17 @@
      "53"
     ]
    },
-   "job": "Unknown.",
+   "job": "Farm labourer, 1851.",
    "vitals": {
     "Born": "About 1802",
     "Married": "3 November 1827, Chalfont St Giles",
-    "Home": "Chalfont St Giles, Buckinghamshire"
+    "Work": "Farm labourer",
+    "Home": "Chalfont St Giles, Buckinghamshire",
+    "Buried": "7 August 1869, Chalfont St Giles, aged 67"
    },
    "story": [
-    "James married Ann Holliman at Chalfont St Giles on 3 November 1827. [289] Ann was buried there on 11 March 1841. [291] That summer’s census has James at Chalfont St Giles with six children, including Sophia, eight. [290]"
+    "James married Ann Holliman at Chalfont St Giles on 3 November 1827. [289] Ann was buried there on 11 March 1841. [291] That summer’s census has James at Chalfont St Giles with six children, including Sophia, eight. [290]",
+    "In 1851 he was a farm labourer in the same village with a second wife, Mary, and six children. [528] He was buried there on 7 August 1869, aged 67. [529]"
    ],
    "life": [
     {
@@ -3631,11 +3693,26 @@
      "src": [
       290
      ]
+    },
+    {
+     "when": "1851",
+     "what": "Farm labourer at Chalfont St Giles, with his wife Mary.",
+     "src": [
+      528
+     ]
+    },
+    {
+     "when": "1869",
+     "what": "Buried at Chalfont St Giles, aged 67.",
+     "src": [
+      529
+     ]
     }
    ],
    "leads": [
-    "More than one James Gibbard lived at Chalfont St Giles. A James, labourer, and his wife Ann had a son John baptised there in August 1827, before this marriage.",
-    "The family chart gives his birth as 1790."
+    "His age in 1851 was given as 44, which would make him younger than the burial does.",
+    "The family chart gives his birth as 1790.",
+    "A James, labourer, and his wife Ann had a son John baptised there in August 1827, before this marriage."
    ]
   },
   "107": {
@@ -3701,7 +3778,9 @@
     "fscen",
     "123",
     "124",
-    "367"
+    "367",
+    "538",
+    "539"
    ],
    "partner": "111",
    "parents": [
@@ -3721,7 +3800,7 @@
      "55"
     ]
    },
-   "job": "Warehouseman in Kensington and Chelsea, recorded in 1871 and 1881.",
+   "job": "Carman, 1861; warehouseman in Kensington and Chelsea, recorded in 1871 and 1881.",
    "vitals": {
     "Born": "About 1831, St Anne, Soho",
     "Married": "29 October 1850, Kennington",
@@ -3729,9 +3808,17 @@
     "Died": "1890, according to the family chart"
    },
    "story": [
-    "Edwin married Anne Isabella Baxter at Kennington on 29 October 1850, and the entry names his father as John. [124] In 1851 he was 20. [123] In 1871 and 1881 he was a warehouseman, in Kensington and then Chelsea. [123] The family chart gives his death as 1890. [367]"
+    "In 1841 Edwin, eight, was at Farnborough, Kent, in the house of John and Mary Paddy. [538]",
+    "Edwin married Anne Isabella Baxter at Kennington on 29 October 1850, and the entry names his father as John. [124] In 1851 he was 20. [123] In 1861 he was a carman at Newington. [539] In 1871 and 1881 he was a warehouseman, in Kensington and then Chelsea. [123] The family chart gives his death as 1890. [367]"
    ],
    "life": [
+    {
+     "when": "1841",
+     "what": "At Farnborough with John and Mary Paddy, aged eight.",
+     "src": [
+      538
+     ]
+    },
     {
      "when": "1850",
      "what": "Married Anne Isabella Baxter.",
@@ -3744,6 +3831,13 @@
      "what": "Aged 20, with no occupation.",
      "src": [
       123
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "A carman at Newington.",
+     "src": [
+      539
      ]
     },
     {
@@ -3777,9 +3871,10 @@
       "221"
      ],
      "src": [
-      367
+      367,
+      538
      ],
-     "says": "Only the family chart names her as his mother."
+     "says": "In 1841 Edwin, eight, was living with her parents, John and Mary Paddy, at Farnborough. The family chart names her as his mother."
     }
    ]
   },
@@ -4340,7 +4435,8 @@
     "311",
     "313",
     "314",
-    "510"
+    "510",
+    "541"
    ],
    "partner": "221",
    "parents": [
@@ -4360,15 +4456,16 @@
      "110"
     ]
    },
-   "job": "Unknown.",
+   "job": "Tailor, 1842.",
    "vitals": {
     "Born": "10 June 1803; baptised 14 August, St Martin in the Fields",
     "Married": "3 November 1825, Farnborough, Kent",
+    "Work": "Tailor",
     "Home": "Soho, Kennington, then Wandsworth Road",
     "Died": "19 March 1858, Wandsworth Road, aged 54"
    },
    "story": [
-    "John Conrad was born on 10 June 1803 and baptised at St Martin in the Fields on 14 August, the son of John Christopher Schild and Charlotte. [311] He married Mary Paddy at Farnborough, Kent, on 3 November 1825, and the entry calls him of St Anne, Soho. [205] In 1851 he was at Kennington with Mary. [123] He died at Milton Terrace, Wandsworth Road, on 19 March 1858, leaving under £300. [313] He was buried on 24 March, aged 54. [314]"
+    "John Conrad was born on 10 June 1803 and baptised at St Martin in the Fields on 14 August, the son of John Christopher Schild and Charlotte. [311] He married Mary Paddy at Farnborough, Kent, on 3 November 1825, and the entry calls him of St Anne, Soho. [205] In 1842 he was a tailor at 2 Charlotte Street, Fitzroy Square, and Mrs Mary Schild was a hosier and glover at the same address. [541] In 1851 he was at Kennington with Mary. [123] He died at Milton Terrace, Wandsworth Road, on 19 March 1858, leaving under £300. [313] He was buried on 24 March, aged 54. [314]"
    ],
    "life": [
     {
@@ -4383,6 +4480,13 @@
      "what": "Married Mary Paddy.",
      "src": [
       205
+     ]
+    },
+    {
+     "when": "1842",
+     "what": "Tailor at 2 Charlotte Street, Fitzroy Square.",
+     "src": [
+      541
      ]
     },
     {
@@ -4403,8 +4507,7 @@
    ],
    "leads": [
     "J. C. Schild, a tailor of Greek Street, Soho, was declared bankrupt in 1836. The initials fit both this man and his father, and no record says which it was, or that either lived there.",
-    "The family chart appears to give his marriage as 1832.",
-    "A J. C. Schild was a tailor and hosier at 2 Charlotte Street, Fitzroy Square, in 1842. That could be this man or his father."
+    "The family chart appears to give his marriage as 1832."
    ],
    "proof": [
     {
@@ -4431,7 +4534,8 @@
     "123",
     "205",
     "315",
-    "430"
+    "430",
+    "541"
    ],
    "partner": "220",
    "parents": [
@@ -4451,13 +4555,14 @@
      "110"
     ]
    },
-   "job": "Unknown.",
+   "job": "Hosier and glover, 1842.",
    "vitals": {
     "Born": "Baptised 1 March 1801, Farnborough, Kent",
-    "Married": "3 November 1825, Farnborough, Kent"
+    "Married": "3 November 1825, Farnborough, Kent",
+    "Work": "Hosier and glover"
    },
    "story": [
-    "Mary was baptised at Farnborough, Kent, on 1 March 1801, the daughter of John and Mary Paddy. [315] She married John Conrad Schild there on 3 November 1825, with John Paddy as a witness. [205] In 1851 she was at Kennington with him. [123]"
+    "Mary was baptised at Farnborough, Kent, on 1 March 1801, the daughter of John and Mary Paddy. [315] She married John Conrad Schild there on 3 November 1825, with John Paddy as a witness. [205] In 1842 she was a hosier and glover at 2 Charlotte Street, Fitzroy Square. [541] In 1851 she was at Kennington with him. [123]"
    ],
    "life": [
     {
@@ -4472,6 +4577,13 @@
      "what": "Married John Conrad Schild.",
      "src": [
       205
+     ]
+    },
+    {
+     "when": "1842",
+     "what": "Hosier and glover at 2 Charlotte Street.",
+     "src": [
+      541
      ]
     },
     {
@@ -6667,26 +6779,18 @@
   "253": {
    "id": "253",
    "name": "Mary Rudd",
-   "dates": "b. 1 Feb 1805",
+   "dates": "m. 1823 · Great Witchingham",
    "status": "Likely",
    "facts": [],
    "src": [
     "97",
     "171",
-    "297",
     "374"
    ],
    "partner": "252",
-   "parents": [
-    "506",
-    "507"
-   ],
+   "parents": [],
    "gen": 8,
    "links": {
-    "Parent links": [
-     "506",
-     "507"
-    ],
     "Partner link": [
      "252"
     ],
@@ -6696,20 +6800,12 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "1 February 1805, Reepham, Norfolk",
     "Married": "3 November 1823, Great Witchingham, Norfolk"
    },
    "story": [
-    "Mary was baptised at Reepham on 3 February 1805, the daughter of Henry Rudd and Mary, late Frost. [297] She married Benjamin Coe at Great Witchingham on 3 November 1823, with the consent of Henry Rudd. [171, 374] Their son Benjamin was baptised at Reepham on 15 December 1826. [97]"
+    "Mary Rudd married Benjamin Coe at Great Witchingham on 3 November 1823, with the consent of Henry Rudd. [374] Both were of the parish, and both made a mark. [374] Henry Rudd and Jemima Pummel were the witnesses. [374] Their son Benjamin was baptised at Reepham on 15 December 1826. [97]"
    ],
    "life": [
-    {
-     "when": "1805",
-     "what": "Baptised at Reepham on 3 February.",
-     "src": [
-      297
-     ]
-    },
     {
      "when": "1823",
      "what": "Married Benjamin Coe.",
@@ -6726,30 +6822,9 @@
     }
    ],
    "leads": [
-    "A Mary Coe, 47, was buried at Booton on 14 March 1849. She may be this Mary."
-   ],
-   "proof": [
-    {
-     "who": [
-      "506"
-     ],
-     "src": [
-      297,
-      374
-     ],
-     "says": "The baptism register names Henry. He gave his consent to her marriage."
-    },
-    {
-     "who": [
-      "507"
-     ],
-     "src": [
-      297
-     ],
-     "says": "The baptism register names her, late Frost."
-    }
-   ],
-   "rival": "Another Mary Rudd was baptised at Thelveton in 1805, the daughter of William. Henry’s consent rules her out."
+    "Her parents are not proven. Two girls fit: Marianne, born at Great Witchingham in 1802, and a Mary baptised at Reepham in 1805.",
+    "A Mary Coe, 47, was buried at Booton on 14 March 1849. She may be this Mary, and the age fits Marianne."
+   ]
   },
   "16": {
    "id": "16",
@@ -8533,132 +8608,6 @@
     "Her baptism and parents have not been found."
    ]
   },
-  "506": {
-   "id": "506",
-   "name": "Henry Rudd",
-   "dates": "Named 1805 and 1823",
-   "status": "Likely",
-   "facts": [],
-   "src": [
-    "171",
-    "297",
-    "351",
-    "374",
-    "409",
-    "411"
-   ],
-   "partner": "507",
-   "parents": [],
-   "gen": 9,
-   "links": {
-    "Partner link": [
-     "507"
-    ],
-    "Child links": [
-     "253"
-    ]
-   },
-   "job": "Unknown.",
-   "vitals": {
-    "Married": "12 November 1805, Reepham",
-    "Home": "Reepham, Norfolk"
-   },
-   "story": [
-    "Henry married Mary Frost at Reepham on 12 November 1805. [409] Their daughter Mary had been baptised there on 3 February 1805. [297] Another daughter, Susan, was baptised in August 1811. [351] A Henry Rudd gave consent when Mary married in 1823, and made his mark as a witness. [171, 374]"
-   ],
-   "life": [
-    {
-     "when": "1805",
-     "what": "Daughter Mary baptised at Reepham.",
-     "src": [
-      297
-     ]
-    },
-    {
-     "when": "1805",
-     "what": "Married Mary Frost on 12 November.",
-     "src": [
-      409
-     ]
-    },
-    {
-     "when": "1851",
-     "what": "A Henry Rudd, 73, Chelsea Pensioner, at Whitwell. May be him.",
-     "src": [
-      411
-     ]
-    }
-   ],
-   "leads": [
-    "In 1851 a Henry Rudd of 73, a Chelsea Pensioner born at Whitwell, was living there with Mary, 69, born at Reepham. They may be this couple."
-   ]
-  },
-  "507": {
-   "id": "507",
-   "name": "Mary Frost",
-   "dates": "Named 1803 to 1811",
-   "status": "Likely",
-   "facts": [],
-   "src": [
-    "297",
-    "344",
-    "351",
-    "409"
-   ],
-   "partner": "506",
-   "parents": [],
-   "gen": 9,
-   "links": {
-    "Partner link": [
-     "506"
-    ],
-    "Child links": [
-     "253"
-    ]
-   },
-   "job": "Unknown.",
-   "vitals": {
-    "Married": "12 November 1805, Reepham",
-    "Home": "Reepham, Norfolk"
-   },
-   "story": [
-    "Mary Frost’s son Henry Rudd was baptised at Reepham on 13 April 1803. [344] When Henry Rudd’s daughter Mary was baptised in February 1805, the entry calls the mother Mary, late Frost. [297] Susan’s baptism in August 1811 does the same. [351]",
-    "She and Henry married at Reepham on 12 November 1805. [409]"
-   ],
-   "life": [
-    {
-     "when": "1803",
-     "what": "Son Henry Rudd Frost baptised at Reepham.",
-     "src": [
-      344
-     ]
-    },
-    {
-     "when": "1805",
-     "what": "Daughter Mary baptised at Reepham.",
-     "src": [
-      297
-     ]
-    },
-    {
-     "when": "1805",
-     "what": "Married Henry Rudd on 12 November.",
-     "src": [
-      409
-     ]
-    },
-    {
-     "when": "1811",
-     "what": "Daughter Susan baptised at Reepham.",
-     "src": [
-      351
-     ]
-    }
-   ],
-   "leads": [
-    "A Mary, daughter of Susanna Frost, was baptised at Reepham in June 1785. She may be this Mary."
-   ]
-  },
   "240": {
    "id": "240",
    "name": "John Chapman",
@@ -8871,18 +8820,29 @@
   "440": {
    "id": "440",
    "name": "John Christopher Schild",
-   "dates": "Married 1796",
+   "dates": "b. July 1768 · Frankfurt, then Soho",
    "status": "Likely",
    "facts": [],
    "src": [
     "310",
     "311",
-    "428"
+    "428",
+    "309",
+    "530",
+    "531",
+    "533"
    ],
    "partner": "441",
-   "parents": [],
+   "parents": [
+    "880",
+    "881"
+   ],
    "gen": 9,
    "links": {
+    "Parent links": [
+     "880",
+     "881"
+    ],
     "Partner link": [
      "441"
     ],
@@ -8892,12 +8852,23 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Married": "17 April 1796, St Martin in the Fields, Westminster"
+    "Baptised": "21 July 1768, Frankfurt am Main, Germany",
+    "Married": "17 April 1796, St Martin in the Fields, Westminster",
+    "Home": "Soho, London"
    },
    "story": [
-    "John Christopf Schild married Charlotte Brooks at St Martin in the Fields on 17 April 1796. [310] John Christopher Schild and Charlotte had their son John Conrad baptised there on 14 August 1803. [311]"
+    "Johann Christoph Schild was baptised in Frankfurt am Main on 21 July 1768, the son of Johann Conrad and Sara. [309]",
+    "John Christopf Schild married Charlotte Brooks at St Martin in the Fields on 17 April 1796. [310] John Christopher Schild and Charlotte had their son John Conrad baptised there on 14 August 1803. [311]",
+    "A gravestone at St Anne, Soho, named two daughters of John Christopher and Charlotte who died young: Charlotte Augusta in February 1813, aged three, and Rosina Luisa in February 1815, aged four months. [530] It also named his brother, John Gerhard, who died on 6 March 1813, aged 39. [530] The burial register in Frankfurt has Johann Gerhard Schild, a master tailor of 39, on 12 March 1813. [531]"
    ],
    "life": [
+    {
+     "when": "1768",
+     "what": "Baptised in Frankfurt am Main.",
+     "src": [
+      309
+     ]
+    },
     {
      "when": "1796",
      "what": "Married Charlotte Brooks at St Martin in the Fields.",
@@ -8913,6 +8884,20 @@
      ]
     },
     {
+     "when": "1813",
+     "what": "Lost his daughter Charlotte Augusta in February and his brother John Gerhard in March.",
+     "src": [
+      530
+     ]
+    },
+    {
+     "when": "1815",
+     "what": "His daughter Rosina Luisa died in February, aged four months.",
+     "src": [
+      530
+     ]
+    },
+    {
      "when": "1847",
      "what": "A Christopher Schild, 81, buried at St Anne, Soho. May be him.",
      "src": [
@@ -8921,10 +8906,26 @@
     }
    ],
    "leads": [
-    "A Johann Christoph, son of Johann Conrad Schild and Sara Fischer, was baptised in Frankfurt am Main in July 1768. The family chart has a Johann Schild and a Sarah Fisher who married in 1763. No record says that the Frankfurt boy is this man.",
     "A J. C. Schild was a tailor in Greek Street, Soho, and was declared bankrupt in 1836. He may be this man or his son.",
-    "A John Christopher Schild’s death was registered in Southwark in early 1847. A Christopher Schild of 81, brought from Newington, was buried at St Anne, Soho, that February. He may be this man."
-   ]
+    "A John Christopher Schild’s death was registered in Southwark in early 1847. A Christopher Schild of 81, brought from Newington, was buried at St Anne, Soho, that February. He may be this man.",
+    "The Christopher Schild buried in 1847 was said to be 81. The Frankfurt baptism would make him 78."
+   ],
+   "proof": [
+    {
+     "who": [
+      "880",
+      "881"
+     ],
+     "src": [
+      530,
+      531,
+      309,
+      533
+     ],
+     "says": "A Soho gravestone names John Christopher’s brother John Gerhard, who died on 6 March 1813 aged 39. Frankfurt buried Johann Gerhard Schild, 39, on 12 March 1813, the son of this couple. They also had a Johann Christoph, baptised in 1768."
+    }
+   ],
+   "rival": "No London record gives John Christopher’s birthplace or parents. The brother is on a stone in Soho and in a burial register in Frankfurt."
   },
   "441": {
    "id": "441",
@@ -8935,7 +8936,8 @@
    "src": [
     "310",
     "311",
-    "367"
+    "367",
+    "530"
    ],
    "partner": "440",
    "parents": [],
@@ -8954,7 +8956,8 @@
     "Married": "17 April 1796, St Martin in the Fields, Westminster"
    },
    "story": [
-    "Charlotte Brooks married John Christopf Schild at St Martin in the Fields on 17 April 1796. [310] She is named as John Conrad’s mother in August 1803. [311] The family chart gives her birth as 1770. [367]"
+    "Charlotte Brooks married John Christopf Schild at St Martin in the Fields on 17 April 1796. [310] She is named as John Conrad’s mother in August 1803. [311] The family chart gives her birth as 1770. [367]",
+    "Two of her daughters are on a gravestone at St Anne, Soho: Charlotte Augusta, who died in February 1813 aged three, and Rosina Luisa, who died in February 1815 aged four months. [530] The stone gives Charlotte’s own age as 67. [530]"
    ],
    "life": [
     {
@@ -8969,6 +8972,20 @@
      "what": "Son John Conrad baptised.",
      "src": [
       311
+     ]
+    },
+    {
+     "when": "1813",
+     "what": "Daughter Charlotte Augusta died, aged three.",
+     "src": [
+      530
+     ]
+    },
+    {
+     "when": "1815",
+     "what": "Daughter Rosina Luisa died, aged four months.",
+     "src": [
+      530
      ]
     }
    ],
@@ -8986,7 +9003,9 @@
    "src": [
     "205",
     "315",
-    "316"
+    "316",
+    "538",
+    "540"
    ],
    "partner": "443",
    "parents": [],
@@ -8999,14 +9018,15 @@
      "221"
     ]
    },
-   "job": "Unknown.",
+   "job": "Baker at Farnborough, 1822.",
    "vitals": {
     "Born": "About 1775",
+    "Work": "Baker",
     "Home": "Farnborough, Kent",
     "Buried": "12 March 1843, Farnborough, aged 68"
    },
    "story": [
-    "John and Mary Paddy had their daughter Mary baptised at Farnborough, Kent, on 1 March 1801. [315] A John Paddy was a witness when she married in 1825. [205] John Paddy, 68, was buried at Farnborough on 12 March 1843. [316]"
+    "John and Mary Paddy had their daughter Mary baptised at Farnborough, Kent, on 1 March 1801. [315] A John Paddy was a witness when she married in 1825. [205] He was overseer of the poor at Orpington in 1816, and at Farnborough in 1822, when he was a baker. [540] In 1841 he was 66, at Farnborough with Mary, two grown children and Edwin, eight. [538] John Paddy, 68, was buried at Farnborough on 12 March 1843. [316]"
    ],
    "life": [
     {
@@ -9014,6 +9034,27 @@
      "what": "Daughter Mary baptised at Farnborough.",
      "src": [
       315
+     ]
+    },
+    {
+     "when": "1816",
+     "what": "Overseer of the poor at Orpington.",
+     "src": [
+      540
+     ]
+    },
+    {
+     "when": "1822",
+     "what": "A baker, and overseer of the poor at Farnborough.",
+     "src": [
+      540
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Farnborough, with his grandson Edwin in the house.",
+     "src": [
+      538
      ]
     },
     {
@@ -9034,7 +9075,8 @@
    "facts": [],
    "src": [
     "315",
-    "317"
+    "317",
+    "538"
    ],
    "partner": "442",
    "parents": [],
@@ -9070,10 +9112,18 @@
      "src": [
       317
      ]
+    },
+    {
+     "when": "1841",
+     "what": "At Farnborough, aged 64, two months before she was buried.",
+     "src": [
+      538
+     ]
     }
    ],
    "leads": [
-    "Her maiden name has not been found."
+    "Her maiden name has not been found.",
+    "A son was baptised Henry Haydon Paddy in 1817. Haydon may be a family name."
    ]
   },
   "108": {
@@ -10955,6 +11005,547 @@
    "leads": [
     "Her maiden name is not known. A Daniel Sayer was licensed to marry an Elizabeth Rogers in June 1733."
    ]
+  },
+  "104": {
+   "id": "104",
+   "name": "Thomas Smith",
+   "dates": "c. 1802 – after 1861 · Rickmansworth",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "288",
+    "324",
+    "526",
+    "527"
+   ],
+   "partner": "105",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "105"
+    ],
+    "Child links": [
+     "52"
+    ]
+   },
+   "job": "Brewer at Rickmansworth, 1851; brewer’s labourer, 1861.",
+   "vitals": {
+    "Born": "About 1802",
+    "Work": "Brewer, then brewer’s labourer",
+    "Home": "Rickmansworth, Hertfordshire"
+   },
+   "story": [
+    "Thomas and Sarah Smith had their son Samuel baptised at Rickmansworth on 20 January 1833. [527] In 1851 Thomas was 49, a brewer at Rickmansworth, with Sarah and Samuel. [288] When Samuel married in 1858, the entry named his father as Thomas Smith. [526] In 1861 Thomas was a brewer’s labourer in the High Street, aged 57. [324]"
+   ],
+   "life": [
+    {
+     "when": "1833",
+     "what": "Son Samuel baptised at Rickmansworth.",
+     "src": [
+      527
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Brewer at Rickmansworth, aged 49.",
+     "src": [
+      288
+     ]
+    },
+    {
+     "when": "1858",
+     "what": "Named as father when Samuel married.",
+     "src": [
+      526
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Brewer’s labourer in the High Street.",
+     "src": [
+      324
+     ]
+    }
+   ],
+   "leads": [
+    "His parents and his marriage have not been found."
+   ]
+  },
+  "105": {
+   "id": "105",
+   "name": "Sarah Smith",
+   "dates": "c. 1805 – after 1861 · Rickmansworth",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "325",
+    "288",
+    "324",
+    "527"
+   ],
+   "partner": "104",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "104"
+    ],
+    "Child links": [
+     "52"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1805, Kings Langley, Hertfordshire",
+    "Home": "Rickmansworth, Hertfordshire"
+   },
+   "story": [
+    "Sarah and Thomas Smith had their son Samuel baptised at Rickmansworth on 20 January 1833. [527] She was there with Thomas and Samuel in 1851. [288] In 1861 she was 56 and gave her birthplace as Kings Langley. [324]"
+   ],
+   "life": [
+    {
+     "when": "1833",
+     "what": "Son Samuel baptised at Rickmansworth.",
+     "src": [
+      527
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Rickmansworth with Thomas and Samuel.",
+     "src": [
+      288
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "At Rickmansworth, aged 56.",
+     "src": [
+      324
+     ]
+    }
+   ],
+   "leads": [
+    "Her maiden name is not known. A bride in banns read at Bushey in 1823 may be her."
+   ]
+  },
+  "880": {
+   "id": "880",
+   "name": "Johann Conrad Schild",
+   "dates": "b. Dec 1735 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "309",
+    "532",
+    "533",
+    "534",
+    "535"
+   ],
+   "partner": "881",
+   "parents": [
+    "1760",
+    "1761"
+   ],
+   "gen": 10,
+   "links": {
+    "Parent links": [
+     "1760",
+     "1761"
+    ],
+    "Partner link": [
+     "881"
+    ],
+    "Child links": [
+     "440"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "1 December 1735, Frankfurt am Main, Germany",
+    "Married": "24 October 1763, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Johann Conrad was baptised in Frankfurt am Main on 1 December 1735, the son of Johann Martin and Anna Rosina Schild. [534] He married Sara Fischer there on 24 October 1763. [533] Their son Johann Christoph was baptised on 21 July 1768 and Johann Gerhard on 12 August 1773. [309, 532]"
+   ],
+   "life": [
+    {
+     "when": "1735",
+     "what": "Baptised in Frankfurt.",
+     "src": [
+      534
+     ]
+    },
+    {
+     "when": "1763",
+     "what": "Married Sara Fischer.",
+     "src": [
+      533
+     ]
+    },
+    {
+     "when": "1768",
+     "what": "Son Johann Christoph baptised.",
+     "src": [
+      309
+     ]
+    },
+    {
+     "when": "1773",
+     "what": "Son Johann Gerhard baptised.",
+     "src": [
+      532
+     ]
+    }
+   ],
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "1760"
+     ],
+     "src": [
+      534,
+      533
+     ],
+     "says": "His baptism and his marriage both name his father."
+    },
+    {
+     "who": [
+      "1761"
+     ],
+     "src": [
+      534,
+      535
+     ],
+     "says": "His baptism names Anna Rosina, who had married Johann Martin in 1731."
+    }
+   ]
+  },
+  "881": {
+   "id": "881",
+   "name": "Sara Fischer",
+   "dates": "m. 1763 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "309",
+    "532",
+    "533"
+   ],
+   "partner": "880",
+   "parents": [
+    "1762"
+   ],
+   "gen": 10,
+   "links": {
+    "Parent links": [
+     "1762"
+    ],
+    "Partner link": [
+     "880"
+    ],
+    "Child links": [
+     "440"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "24 October 1763, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Sara Fischer, the daughter of David Fischer, married Johann Conrad Schild in Frankfurt am Main on 24 October 1763. [533] Their son Johann Christoph was baptised on 21 July 1768 and Johann Gerhard on 12 August 1773. [309, 532]"
+   ],
+   "life": [
+    {
+     "when": "1763",
+     "what": "Married Johann Conrad Schild.",
+     "src": [
+      533
+     ]
+    },
+    {
+     "when": "1768",
+     "what": "Son Johann Christoph baptised.",
+     "src": [
+      309
+     ]
+    },
+    {
+     "when": "1773",
+     "what": "Son Johann Gerhard baptised.",
+     "src": [
+      532
+     ]
+    }
+   ],
+   "leads": [
+    "Her baptism and her mother have not been found."
+   ],
+   "proof": [
+    {
+     "who": [
+      "1762"
+     ],
+     "src": [
+      533
+     ],
+     "says": "Her marriage entry names her father."
+    }
+   ]
+  },
+  "1760": {
+   "id": "1760",
+   "name": "Johann Martin Schild",
+   "dates": "b. Apr 1698 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "533",
+    "534",
+    "535",
+    "536"
+   ],
+   "partner": "1761",
+   "parents": [
+    "3520"
+   ],
+   "gen": 11,
+   "links": {
+    "Parent links": [
+     "3520"
+    ],
+    "Partner link": [
+     "1761"
+    ],
+    "Child links": [
+     "880"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Baptised": "7 April 1698, Frankfurt am Main, Germany",
+    "Married": "31 January 1731, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Johann Martin was baptised in Frankfurt am Main on 7 April 1698. [536] He married Anna Rosina Härdter there on 31 January 1731, and the entry names his father as Johann Conrad Schild. [535] Their son Johann Conrad was baptised on 1 December 1735. [534]"
+   ],
+   "life": [
+    {
+     "when": "1698",
+     "what": "Baptised in Frankfurt.",
+     "src": [
+      536
+     ]
+    },
+    {
+     "when": "1731",
+     "what": "Married Anna Rosina Härdter.",
+     "src": [
+      535
+     ]
+    },
+    {
+     "when": "1735",
+     "what": "Son Johann Conrad baptised.",
+     "src": [
+      534
+     ]
+    },
+    {
+     "when": "1763",
+     "what": "Named as father when Johann Conrad married.",
+     "src": [
+      533
+     ]
+    }
+   ],
+   "leads": [
+    "The baptism calls his father Johannes, and the marriage calls him Johann Conrad. The date of birth in the marriage papers is the same as in the baptism."
+   ],
+   "proof": [
+    {
+     "who": [
+      "3520"
+     ],
+     "src": [
+      535
+     ],
+     "says": "His marriage entry names his father."
+    }
+   ]
+  },
+  "1761": {
+   "id": "1761",
+   "name": "Anna Rosina Härdter",
+   "dates": "m. 1731 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "534",
+    "535"
+   ],
+   "partner": "1760",
+   "parents": [
+    "3522"
+   ],
+   "gen": 11,
+   "links": {
+    "Parent links": [
+     "3522"
+    ],
+    "Partner link": [
+     "1760"
+    ],
+    "Child links": [
+     "880"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "31 January 1731, Frankfurt",
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Anna Rosina, the daughter of Martin Härdter, married Johann Martin Schild in Frankfurt am Main on 31 January 1731. [535] Their son Johann Conrad was baptised there on 1 December 1735. [534]"
+   ],
+   "life": [
+    {
+     "when": "1731",
+     "what": "Married Johann Martin Schild.",
+     "src": [
+      535
+     ]
+    },
+    {
+     "when": "1735",
+     "what": "Son Johann Conrad baptised.",
+     "src": [
+      534
+     ]
+    }
+   ],
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "3522"
+     ],
+     "src": [
+      535
+     ],
+     "says": "Her marriage entry names her father."
+    }
+   ]
+  },
+  "1762": {
+   "id": "1762",
+   "name": "David Fischer",
+   "dates": "Named in 1763 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "533"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 11,
+   "links": {
+    "Child links": [
+     "881"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "David Fischer is named as the bride’s father in the entry for Sara Fischer’s marriage in Frankfurt am Main on 24 October 1763. [533]"
+   ],
+   "life": [
+    {
+     "when": "1763",
+     "what": "Named as Sara’s father when she married.",
+     "src": [
+      533
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "3520": {
+   "id": "3520",
+   "name": "Johann Conrad Schild",
+   "dates": "Named in 1731 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "535"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 12,
+   "links": {
+    "Child links": [
+     "1760"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Johann Conrad Schild is named as the groom’s father in the entry for Johann Martin Schild’s marriage in Frankfurt am Main on 31 January 1731. [535]"
+   ],
+   "life": [
+    {
+     "when": "1731",
+     "what": "Named as father when Johann Martin married.",
+     "src": [
+      535
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "3522": {
+   "id": "3522",
+   "name": "Martin Härdter",
+   "dates": "Named in 1731 · Frankfurt",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "535"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 12,
+   "links": {
+    "Child links": [
+     "1761"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Frankfurt am Main, Germany"
+   },
+   "story": [
+    "Martin Härdter is named as the bride’s father in the entry for Anna Rosina’s marriage in Frankfurt am Main on 31 January 1731. [535]"
+   ],
+   "life": [
+    {
+     "when": "1731",
+     "what": "Named as father when Anna Rosina married.",
+     "src": [
+      535
+     ]
+    }
+   ],
+   "leads": []
   }
  },
  "R": [
@@ -11479,7 +12070,27 @@
   "1871 · Henry Chapman, 61, tailor, born West Acre, with Hannah · census, Castle Acre, Norfolk · FamilySearch VFXZ-GF1",
   "1881 · Henry Chapman, 74, widower, tailor, born West Acre · census, Suffield, Norfolk · FamilySearch Q278-ST3R",
   "7 June 1683 · William Heath, 18, son of William Heath, gentleman, of Blofield, born at Hemblington · Biographical History of Gonville and Caius College, volume 1, page 474 · machine-read text, archive.org",
-  "5 March 1723 · Elizabeth, wife of Thomas Wood of Bracon Ash and daughter of Edward Heath of Hemblington, 31 · Farrer, Church Heraldry of Norfolk, volume 1 · machine-read text, archive.org"
+  "5 March 1723 · Elizabeth, wife of Thomas Wood of Bracon Ash and daughter of Edward Heath of Hemblington, 31 · Farrer, Church Heraldry of Norfolk, volume 1 · machine-read text, archive.org",
+  "28 November 1794 · Jemima, daughter of Henry Rudd and Jemima, late Smith · baptism, Booton, Norfolk, register copy read · FamilySearch 939X-DTBP-B",
+  "7 February 1802 · Marianne, born 14 January, daughter of Henry Rudd and Jemima, late Smyth · baptism, Great Witchingham, Norfolk, register copy read · FamilySearch 939X-DY94-X4",
+  "10 October 1814 and 1820 · Jemima Rudd and George Fickling; Jemima Fickling and Thomas Pummell · marriages, Great Witchingham, Norfolk · FamilySearch index",
+  "27 June 1858 · Samuel Smith, son of Thomas Smith, and Sophia “Gilberd”, daughter of James “Gilbert” · marriage, Rickmansworth, Hertfordshire · FamilySearch NVHL-QS8",
+  "20 January 1833 · Samuel, son of Thomas and Sarah Smith · baptism, Rickmansworth, Hertfordshire · FamilySearch N8P2-QBY",
+  "1851 · James “Gibberd”, 44, farm labourer, with Mary, Daniel, Jane, Sarah, James, Thomas and William · census, Chalfont St Giles, Buckinghamshire · FamilySearch SGV5-8L7",
+  "7 August 1869 · James Gibbard, 67 · burial, Chalfont St Giles, Buckinghamshire · FamilySearch 685W-C844",
+  "Before 1906 · gravestone of the family of John Christopher and Charlotte Schild, with his brother John Gerhard, died 6 March 1813, 39 · St Anne, Soho · Miscellanea Genealogica et Heraldica, page 245 · machine-read text, archive.org",
+  "12 March 1813 · Johann Gerhard Schild, 39, master tailor, born 11 August 1773, son of Johann Conrad Schild and Sara Fischer · burial, Frankfurt am Main · FamilySearch J44H-341",
+  "12 August 1773 · Johann Gerhard, son of Johann Conrad and Sara Schild · baptism, Frankfurt am Main · FamilySearch QP2Q-M5GV",
+  "24 October 1763 · Johann Conrad, son of Johann Martin Schild, and Sara, daughter of David Fischer · marriage, Frankfurt am Main · FamilySearch QPFH-41HR",
+  "1 December 1735 · Johann Conrad, son of Johann Martin and Anna Rosina Schild · baptism, Frankfurt am Main · FamilySearch QP2S-RPJ3",
+  "31 January 1731 · Johann Martin, son of Johann Conrad Schild, and Anna Rosina, daughter of Martin Härdter · marriage, Frankfurt am Main · FamilySearch QPFH-S821 and QP23-DWWX",
+  "7 April 1698 · Johann Martin, son of Johannes and Maria Margaretha Schild · baptism, Frankfurt am Main · FamilySearch QP23-XJSR",
+  "13 August 1695 · Martin, son of Leonhard Härter, and Susanna Catharina, daughter of Christoff Heuser · marriage, Frankfurt am Main · FamilySearch QP2S-BK2K",
+  "1841 · John Paddy, 66, Mary, 64, Henry, 24, Susannah, 26, and Edwin “Shield”, 8 · census, Farnborough, Kent · FamilySearch MQ24-P7X",
+  "1861 · Edwin G. Schild, carman · census, Swan Street, Newington, London · FamilySearch Q2MG-SLSS",
+  "1816 and 1822 · John Paddy, overseer of the poor · Orpington, and as a baker at Farnborough, Kent, pages read · FamilySearch 3QHV-V3D4-W3CR and 3QHV-V3D4-WQ47",
+  "1842 · John Conrad Schild, tailor, and Mrs Mary Schild, hosier and glover, 2 Charlotte Street, Fitzroy Square · commercial directory of London, page read · FamilySearch 33SQ-GYWL-TGT",
+  "5 January 1839 · will of John Mann, gentleman, 2 Harleyford Place, Kennington Common · PROB 11/1905/357 · National Archives catalogue"
  ],
  "S": {
   "F": [
@@ -12438,6 +13049,27 @@
    "Young William Heath goes to Cambridge",
    "He was 18, the brother of Edward Heath.",
    "3724 1862"
+  ],
+  [
+   "24 Oct 1763",
+   "Frankfurt am Main",
+   "A Frankfurt wedding",
+   "Johann Conrad Schild married Sara Fischer, the daughter of David Fischer.",
+   "880 881 1762"
+  ],
+  [
+   "31 Jan 1731",
+   "Frankfurt am Main",
+   "Schild and Härdter",
+   "Johann Martin Schild married Anna Rosina Härdter. The entry names both fathers.",
+   "1760 1761 3520 3522"
+  ],
+  [
+   "27 June 1858",
+   "Rickmansworth, Hertfordshire",
+   "Samuel Smith marries Sophia Gibbard",
+   "The entry names their fathers, Thomas and James.",
+   "52 53 104 106"
   ]
  ],
  "chapters": [],
@@ -14433,7 +15065,27 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
-  "Index or transcript"
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Catalogue entry"
  ],
  "leads": [
   {
@@ -15171,43 +15823,6 @@
    ]
   },
   {
-   "title": "The Schilds of Frankfurt",
-   "why": "The family chart has a Johann Schild and a Sarah Fisher, married in 1763. Frankfurt’s registers have Johann Conrad Schild and Sara Fischer, who baptised a Johann Christoph in 1768. No record says he is the John Christopf Schild who married in London in 1796.",
-   "proof": "A London record giving John Christopher’s birthplace or parents.",
-   "people": [
-    {
-     "id": "880",
-     "name": "Johann Conrad Schild",
-     "dates": "b. 1735, according to the family chart",
-     "would": "Father of John Christopher Schild",
-     "life": [
-      {
-       "when": "1768",
-       "what": "Son Johann Christoph baptised in Frankfurt am Main.",
-       "src": [
-        309
-       ]
-      }
-     ]
-    },
-    {
-     "id": "881",
-     "name": "Sara Fischer",
-     "dates": "b. 1739, according to the family chart",
-     "would": "Mother of John Christopher Schild",
-     "life": [
-      {
-       "when": "1768",
-       "what": "Son Johann Christoph baptised in Frankfurt am Main.",
-       "src": [
-        309
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "The Loyalist Baxters",
    "why": "The family chart makes Dr William Dacier Baxter a grandson of Simon Baxter, a Loyalist in the American Revolution. Simon was real, but nothing found connects him to the English doctor. A published list of William Baxter’s children does not include him.",
    "proof": "A record naming Dr Baxter’s father or birthplace.",
@@ -15391,6 +16006,13 @@
         204,
         323
        ]
+      },
+      {
+       "when": "1839",
+       "what": "The will of a John Mann, gentleman, of Harleyford Place, Kennington, was proved in January. Not yet read.",
+       "src": [
+        542
+       ]
       }
      ]
     },
@@ -15550,64 +16172,6 @@
    ]
   },
   {
-   "title": "Thomas and Sarah Smith",
-   "why": "A Samuel Smith of 17 was their son at Rickmansworth in 1851. The name is common and the match is by age and place.",
-   "proof": "Samuel and Sophia’s marriage entry.",
-   "people": [
-    {
-     "id": "104",
-     "name": "Thomas Smith",
-     "dates": "c. 1802 · Rickmansworth",
-     "would": "Father of Samuel Smith",
-     "life": [
-      {
-       "when": "1851",
-       "what": "Brewer at Rickmansworth, aged 49.",
-       "src": [
-        288
-       ]
-      },
-      {
-       "when": "1861",
-       "what": "Brewer’s labourer, High Street, Rickmansworth, aged 57.",
-       "src": [
-        324
-       ]
-      }
-     ]
-    },
-    {
-     "id": "105",
-     "name": "Sarah Smith",
-     "dates": "c. 1805 – after 1861",
-     "would": "Mother of Samuel Smith",
-     "life": [
-      {
-       "when": "1823",
-       "what": "Possibly the bride in banns read at Bushey.",
-       "src": [
-        325
-       ]
-      },
-      {
-       "when": "1851",
-       "what": "At Rickmansworth with Thomas and Samuel.",
-       "src": [
-        288
-       ]
-      },
-      {
-       "when": "1861",
-       "what": "At Rickmansworth, aged 56.",
-       "src": [
-        324
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "Aaron and Jane Holliman",
    "why": "They had a baby called Ann Gibbert with them in 1841, three months after Ann Gibbard was buried in the same village.",
    "proof": "Ann Holliman’s baptism.",
@@ -15709,28 +16273,6 @@
        "what": "Daughter Bridget baptised at Woodbridge.",
        "src": [
         330
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Susanna Frost",
-   "why": "She baptised a Mary at Reepham in 1785. Nothing shows she is the Mary Frost who married Henry Rudd.",
-   "proof": "Henry and Mary’s marriage entry.",
-   "people": [
-    {
-     "id": "1015",
-     "name": "Susanna Frost",
-     "dates": "Named in 1785",
-     "would": "Mother of Mary Frost",
-     "life": [
-      {
-       "when": "1785",
-       "what": "Daughter Mary baptised at Reepham.",
-       "src": [
-        345
        ]
       }
      ]
@@ -16021,6 +16563,138 @@
      ]
     }
    ]
+  },
+  {
+   "title": "Henry and Jemima Rudd",
+   "why": "The other witness at Mary’s wedding was Jemima Pummel, who was born Jemima Rudd, the daughter of this couple. They lived in the parish where Mary married, and had a daughter Marianne there in 1802. The site used to show Henry Rudd and Mary Frost of Reepham as Mary’s parents. They had a Mary baptised in 1805 and cannot be ruled out.",
+   "proof": "Mary Coe’s death certificate of 1849, or a record naming her father.",
+   "people": [
+    {
+     "id": "506",
+     "name": "Henry Rudd",
+     "dates": "c. 1772 · Great Witchingham",
+     "would": "Father of Mary Rudd",
+     "life": [
+      {
+       "when": "1794",
+       "what": "Daughter Jemima baptised at Booton.",
+       "src": [
+        523
+       ]
+      },
+      {
+       "when": "1802",
+       "what": "Daughter Marianne baptised at Great Witchingham.",
+       "src": [
+        524
+       ]
+      },
+      {
+       "when": "1823",
+       "what": "A Henry Rudd gave consent to Mary’s marriage, and was a witness.",
+       "src": [
+        374
+       ]
+      }
+     ]
+    },
+    {
+     "id": "507",
+     "name": "Jemima Smith",
+     "dates": "Named in 1794 and 1802",
+     "would": "Mother of Mary Rudd",
+     "life": [
+      {
+       "when": "1794",
+       "what": "Daughter Jemima baptised at Booton.",
+       "src": [
+        523
+       ]
+      },
+      {
+       "when": "1802",
+       "what": "Daughter Marianne baptised at Great Witchingham.",
+       "src": [
+        524
+       ]
+      },
+      {
+       "when": "1814",
+       "what": "Her daughter Jemima’s first marriage. She became Jemima Pummell in 1820.",
+       "src": [
+        525
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Further back in Frankfurt",
+   "why": "A Martin Härter married Susanna Catharina Heuser in Frankfurt in 1695. He is the right age to be Anna Rosina’s father, but her baptism has not been checked. Maria Margaretha is named as mother in Johann Martin Schild’s baptism, where the father is Johannes and not Johann Conrad.",
+   "proof": "Anna Rosina’s baptism, and the marriage of Johann Conrad Schild.",
+   "people": [
+    {
+     "id": "3521",
+     "name": "Maria Margaretha Schild",
+     "dates": "Named in 1698 · Frankfurt",
+     "would": "Mother of Johann Martin Schild",
+     "life": [
+      {
+       "when": "1698",
+       "what": "Son Johann Martin baptised.",
+       "src": [
+        536
+       ]
+      }
+     ]
+    },
+    {
+     "id": "3523",
+     "name": "Susanna Catharina Heuser",
+     "dates": "m. 1695 · Frankfurt",
+     "would": "Mother of Anna Rosina Härdter",
+     "life": [
+      {
+       "when": "1695",
+       "what": "Married Martin Härter.",
+       "src": [
+        537
+       ]
+      }
+     ]
+    },
+    {
+     "id": "7044",
+     "name": "Leonhard Härter",
+     "dates": "Named in 1695 · Frankfurt",
+     "would": "Father of Martin Härdter",
+     "life": [
+      {
+       "when": "1695",
+       "what": "Named as father when Martin married.",
+       "src": [
+        537
+       ]
+      }
+     ]
+    },
+    {
+     "id": "7046",
+     "name": "Christoff Heuser",
+     "dates": "Named in 1695 · Frankfurt",
+     "would": "Father of Susanna Catharina Heuser",
+     "life": [
+      {
+       "when": "1695",
+       "what": "Named as father when Susanna Catharina married.",
+       "src": [
+        537
+       ]
+      }
+     ]
+    }
+   ]
   }
  ],
  "pages": {
@@ -16063,7 +16737,9 @@
   "515": "Salle burials, copy of the register. Elizabeth, widow of Thomas Fuller, aged 65, was buried on 4 January 1807.",
   "516": "Aylsham Union, relief list for Reepham with Kerdiston, summer 1836. No. 1 is James Rudd, husbandman, seeking relief for old age, with a wife. He was allowed 3s 6d a week from 14 June. No. 2 is Hannah Rudd, a spinster with a disability, born about 1785, allowed 1s 6d. Her mother and father are given as her relations.",
   "517": "Printed voters’ list, Hundred of Eynsford. James Rudd of Hackford next Reepham has the vote for a freehold house in the Market Place.",
-  "518": "West Acre baptisms, 1806. Henry, son of John Chapman and Maria his wife, late Maria Gipson, spinster, was baptised on 28 September."
+  "518": "West Acre baptisms, 1806. Henry, son of John Chapman and Maria his wife, late Maria Gipson, spinster, was baptised on 28 September.",
+  "523": "Booton, copy of the register, 1794 to 1795. Jemima, daughter of Henry Rudd and Jemima his wife, late Smith, was born on 28 November 1794 and baptised the next day.",
+  "524": "Great Witchingham, copy of the register, 1801 to 1802. Marianne, daughter of Henry Rudd and Jemima his wife, late Smyth, was born on 14 January 1802 and baptised on 7 February."
  },
  "kids": [
   {
@@ -16502,64 +17178,6 @@
      "baptised 1796",
      [
       408
-     ]
-    ]
-   ]
-  },
-  {
-   "of": [
-    "506",
-    "507"
-   ],
-   "list": [
-    [
-     "Henry",
-     "baptised 13 April 1803",
-     [
-      344
-     ]
-    ],
-    [
-     "Mary",
-     "baptised 3 February 1805",
-     [
-      297
-     ],
-     "253"
-    ],
-    [
-     "John",
-     "baptised 1807",
-     [
-      410
-     ]
-    ],
-    [
-     "Henry",
-     "baptised 1808",
-     [
-      410
-     ]
-    ],
-    [
-     "Anne",
-     "baptised 1809",
-     [
-      410
-     ]
-    ],
-    [
-     "Susan",
-     "baptised 1811",
-     [
-      410
-     ]
-    ],
-    [
-     "Martha",
-     "baptised 1815",
-     [
-      410
      ]
     ]
    ]
@@ -17730,6 +18348,60 @@
      "baptised 27 December 1821; the copy calls his father Edmund",
      [
       514
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "440",
+    "441"
+   ],
+   "list": [
+    [
+     "John Conrad",
+     "born 10 June 1803",
+     [
+      311
+     ],
+     "220"
+    ],
+    [
+     "Charlotte Augusta",
+     "died 13 February 1813, aged three",
+     [
+      530
+     ]
+    ],
+    [
+     "Rosina Luisa",
+     "died 14 February 1815, aged four months",
+     [
+      530
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "880",
+    "881"
+   ],
+   "list": [
+    [
+     "Johann Christoph",
+     "baptised 21 July 1768",
+     [
+      309
+     ],
+     "440"
+    ],
+    [
+     "Johann Gerhard",
+     "born 11 August 1773; master tailor; died March 1813",
+     [
+      532,
+      531
      ]
     ]
    ]

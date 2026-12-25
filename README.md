@@ -1,8 +1,8 @@
 # Creasy & Bramble · Family archive
 
 An interactive family history for the Creasy, Howard, Bramble, Page and Chapman
-lines of Norfolk and East Anglia. Twelve generations and 138 people. Every sentence in a
-profile cites a record. Another 60 unproven names are kept apart, on the Leads tab.
+lines of Norfolk and East Anglia. Twelve generations and 145 people. Every sentence in a
+profile cites a record. Another 61 unproven names are kept apart, on the Leads tab.
 The “Show possible ancestors” switch draws them, dashed, on the Fan and Tree. It is off by default.
 
 **Live site:** see the repository's Pages URL.
@@ -92,7 +92,7 @@ Each person can also carry a profile:
 ## Strict clean-up, 23 December 2026
 
 The stories used to include guesses and commentary. They were cut back to cited sentences, and everyone marked Possible,
-plus the Frankfurt couple, moved out of the tree into `leads`. The earlier text, notes and open questions are in the
+plus the Frankfurt couple, moved out of the tree into `leads`. The Frankfurt couple went back in on 25 December, once a Soho gravestone and a Frankfurt burial named the same brother. The earlier text, notes and open questions are in the
 history: `git show 150e6e5:data.json` and `git show 150e6e5:README.md`. Do not copy that text back without a source.
 
 ## A note on living people
