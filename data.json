@@ -15579,7 +15579,8 @@
     }
    ],
    "leads": [
-    "His marriage and baptism have not been found. No Lancaster wedding is in the Brandeston register between 1702 and 1734."
+    "His marriage and baptism have not been found. The original registers of Brandeston, Easton, Letheringham and Kettleburgh were read for the years just before 1705, when his first known child was baptised.",
+    "A William and Margaret Lancaster were having children at Easton, a nearby village, between 1671 and 1685. They may be his parents. The Leads page has the details."
    ]
   },
   "1075": {
@@ -16432,7 +16433,13 @@
   "9 June 1795 to 4 October 1803 · Jos Creasey signs as a regular witness · marriages, Framsden, Suffolk, page read · Ancestry",
   "26 September 1801 · James Creasy, no age or job given · burial, Framsden, Suffolk, page read · Ancestry",
   "21 January 1774 · Sarah Creasy, no age given · burial, Framsden, Suffolk, page read · Ancestry",
-  "2 August 1700 · William Cressey of Framsden and Marthe, her surname hard to read · marriage, Dallinghoo, Suffolk, page read · Ancestry"
+  "2 August 1700 · William Cressey of Framsden and Marthe, her surname hard to read · marriage, Dallinghoo, Suffolk, page read · Ancestry",
+  "14 October 1671 and 2 November 1673 · Joseph and Sarah, children of William and Margaret Lancaster · baptisms, Easton, Suffolk, page read · Ancestry",
+  "26 January 1685 · Robert, son of William and Margaret Lankester · baptism, Easton, Suffolk, page read · Ancestry",
+  "14 March 1698 · William Lankester · burial, Easton, Suffolk · Ancestry",
+  "1704, day not given · Joseph Lancaster · burial, Easton, Suffolk, page read · Ancestry",
+  "2 November 1698 · William Lancaster and Mary Scutt · marriage, Brandeston, Suffolk, page read · Ancestry",
+  "10 September 1698 and 16 January 1698 · William Lancaster, cordwainer, removal order from Brandeston to Letheringham, and settlement certificate from Letheringham · catalogue entries, Suffolk Archives FC105/G2/1/10 and 13"
  ],
  "S": {
   "F": [
@@ -19969,7 +19976,13 @@
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
-  "Original page, read once and not double-checked"
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript"
  ],
  "leads": [
   {
@@ -22131,6 +22144,93 @@
        "what": "An Ann Bramble buried at Boldre.",
        "src": [
         770
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Lancasters of Easton",
+   "why": "William and Margaret Lancaster were having children at Easton, a nearby village, from 1671 to 1685. Thomas Lancaster of Brandeston named his first son Joseph and his fourth Robert, and William and Margaret had sons with both names. No baptism of a Thomas was found at Easton, but its registers have a gap from 1674 to 1676. The names and the place are the only links so far. Another Lancaster, William, married Mary Scutt at Brandeston in November 1698. A William Lancaster, a cordwainer, was the subject of a removal order from Brandeston to Letheringham two months earlier. How he was related to Thomas is not known.",
+   "proof": "A baptism, will or settlement paper that names Thomas’s father. The two settlement papers for William Lancaster, at Suffolk Archives, have not been read.",
+   "people": [
+    {
+     "id": "f11",
+     "name": "William Lancaster",
+     "dates": "Buried 1698 · Easton",
+     "would": "Father of Thomas Lancaster",
+     "life": [
+      {
+       "when": "1671",
+       "what": "Son Joseph baptised at Easton.",
+       "src": [
+        792
+       ]
+      },
+      {
+       "when": "1673",
+       "what": "Daughter Sarah baptised at Easton.",
+       "src": [
+        792
+       ]
+      },
+      {
+       "when": "1685",
+       "what": "Son Robert baptised at Easton.",
+       "src": [
+        793
+       ]
+      },
+      {
+       "when": "1698",
+       "what": "A William Lankester was buried at Easton.",
+       "src": [
+        794
+       ]
+      },
+      {
+       "when": "1698",
+       "what": "Another William Lancaster married Mary Scutt at Brandeston. He may be a relative.",
+       "src": [
+        796,
+        797
+       ]
+      },
+      {
+       "when": "1704",
+       "what": "A Joseph Lancaster was buried at Easton.",
+       "src": [
+        795
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f12",
+     "name": "Margaret, William Lancaster’s wife",
+     "dates": "Recorded 1671 to 1685 · Easton",
+     "would": "Mother of Thomas Lancaster",
+     "life": [
+      {
+       "when": "1671",
+       "what": "Son Joseph baptised at Easton.",
+       "src": [
+        792
+       ]
+      },
+      {
+       "when": "1673",
+       "what": "Daughter Sarah baptised at Easton.",
+       "src": [
+        792
+       ]
+      },
+      {
+       "when": "1685",
+       "what": "Son Robert baptised at Easton.",
+       "src": [
+        793
        ]
       }
      ]
@@ -25496,22 +25596,43 @@
   {
    "kind": "Searched and not found",
    "ids": [
-    "1074",
-    "1075"
-   ],
-   "what": "The marriage of Thomas and Sarah Lancaster",
-   "where": "Brandeston marriages, 1702 to 1734",
-   "result": "Not there. No Lancaster wedding was seen.",
-   "when": "26 December 2026"
-  },
-  {
-   "kind": "Searched and not found",
-   "ids": [
     "537"
    ],
    "what": "A marriage of James and Mary, the other Charsfield couple",
    "where": "Charsfield marriages index, 1755 to 1759",
    "result": "None found under Creasy or Lancaster.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "1074",
+    "1075"
+   ],
+   "what": "The marriage of Thomas and Sarah Lancaster",
+   "where": "Original registers: Brandeston 1697 to 1734, Easton 1690 to 1705, Letheringham 1671 to 1708, Kettleburgh October 1698 to September 1705",
+   "result": "Not there. Some faint lines at Easton could not be read.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "1074",
+    "1075"
+   ],
+   "what": "The marriage of Thomas and Sarah Lancaster, anywhere in Suffolk",
+   "where": "Ancestry index of Suffolk marriages, 1698 to 1705, every Thomas who married a Sarah",
+   "result": "No Lancaster, and no surname that looks like a misreading of it. The index misses some entries. No Cretingham weddings are indexed for 1701 to 1705.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "1074"
+   ],
+   "what": "The baptism of Thomas Lancaster",
+   "where": "Original registers: Easton 1677 to 1689 and Letheringham 1671 to 1693. Ancestry index of Suffolk baptisms, 1667 to 1687",
+   "result": "Not in the registers. The index has only one, at Bury St Edmunds in January 1670, son of Thomas and Margaret, with nothing to link him to Brandeston. The Easton books have a gap from 1674 to 1676.",
    "when": "26 December 2026"
   }
  ]
