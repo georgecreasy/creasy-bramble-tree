@@ -16439,7 +16439,9 @@
   "14 March 1698 · William Lankester · burial, Easton, Suffolk · Ancestry",
   "1704, day not given · Joseph Lancaster · burial, Easton, Suffolk, page read · Ancestry",
   "2 November 1698 · William Lancaster and Mary Scutt · marriage, Brandeston, Suffolk, page read · Ancestry",
-  "10 September 1698 and 16 January 1698 · William Lancaster, cordwainer, removal order from Brandeston to Letheringham, and settlement certificate from Letheringham · catalogue entries, Suffolk Archives FC105/G2/1/10 and 13"
+  "10 September 1698 and 16 January 1698 · William Lancaster, cordwainer, removal order from Brandeston to Letheringham, and settlement certificate from Letheringham · catalogue entries, Suffolk Archives FC105/G2/1/10 and 13",
+  "26 March 1640 · Thos. Cressy, 11s 3d, and Lionel Creasy, 4s, pence lost · ship money, Framsden, Suffolk · printed return, Ship-Money Returns for the County of Suffolk 1639–40 (1904), pages 122 and 123, page read · Internet Archive",
+  "1674 · Widow Creesy, four hearths; William Cresie, certified, two hearths shared with Andrew Stannard · hearth tax, Framsden, Suffolk · printed return, Suffolk in 1674 (1905), page 115, page read · Internet Archive"
  ],
  "S": {
   "F": [
@@ -18459,8 +18461,8 @@
    },
    {
     "kind": "Names",
-    "title": "Six ways to spell Creasy",
-    "text": "Suffolk records have the name six ways. It is Creasie in a burial of 1624 [756], Creasye in a will of 1625 [753], Creasey in a marriage of 1663 [760], Cressy in a marriage of 1706 [737], Creasy in a marriage of 1782 [714] and Creacy in a birth index of 1863 [130].",
+    "title": "Nine ways to spell Creasy",
+    "text": "Suffolk records have the name nine ways. It is Creasie in a burial of 1624 [756], Creasye in a will of 1625 [753], Creasey in a marriage of 1663 [760], Cressey in a marriage of 1700 [791], Cressy in a marriage of 1706 [737], Creasy in a marriage of 1782 [714] and Creacy in a birth index of 1863 [130]. The printed tax list for Framsden in 1674 has both Creesy and Cresie [799].",
     "ids": [
      "268",
      "16"
@@ -19982,6 +19984,8 @@
   "Index or transcript",
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -21593,8 +21597,8 @@
   },
   {
    "title": "The Framsden Creasys, back to 1595",
-   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet. No burial of this James as a child was seen at Framsden, so he may be the James buried there in September 1801.",
-   "proof": "A record that ties the James of Charsfield to the 1715 baptism.",
+   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet. Two printed tax lists show the family still at Framsden. Thomas Cressy and Lionel Creasy were charged ship money there in 1640. In the hearth tax of 1674 a William Cresie was on the list of people excused from paying, and a Widow Creesy had four hearths. Lionel’s wife Elizabeth had been buried in 1667, so the widow is not her. The lists do not say how these people were related, so the three links stay open. No burial of this James as a child was seen at Framsden, so he may be the James buried there in September 1801.",
+   "proof": "A record that ties the James of Charsfield to the 1715 baptism. The printed tax lists of 1524 and 1568, which could show the family before 1595, have not been read.",
    "people": [
     {
      "id": "f1",
@@ -21689,6 +21693,13 @@
        ]
       },
       {
+       "when": "1674",
+       "what": "A William Cresie was on the list of people at Framsden excused from the hearth tax.",
+       "src": [
+        799
+       ]
+      },
+      {
        "when": "1717",
        "what": "Elizabeth Read’s will names her brothers William, Lyonel and John Creasy.",
        "src": [
@@ -21752,6 +21763,13 @@
        "what": "Named in his mother’s will.",
        "src": [
         753
+       ]
+      },
+      {
+       "when": "1640",
+       "what": "A Lionel Creasy was charged 4 shillings ship money at Framsden.",
+       "src": [
+        798
        ]
       },
       {
@@ -21875,6 +21893,13 @@
        "what": "Son James baptised.",
        "src": [
         774
+       ]
+      },
+      {
+       "when": "1640",
+       "what": "A Thomas Cressy was charged 11 shillings and 3 pence ship money at Framsden.",
+       "src": [
+        798
        ]
       }
      ]
@@ -25633,6 +25658,16 @@
    "what": "The baptism of Thomas Lancaster",
    "where": "Original registers: Easton 1677 to 1689 and Letheringham 1671 to 1693. Ancestry index of Suffolk baptisms, 1667 to 1687",
    "result": "Not in the registers. The index has only one, at Bury St Edmunds in January 1670, son of Thomas and Margaret, with nothing to link him to Brandeston. The Easton books have a gap from 1674 to 1676.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "The baptism of the Joseph Bramble who married in 1748",
+   "where": "Original registers: Ringwood November 1710 to March 1732, Brockenhurst January 1717 to July 1731, Ellingham February 1715 to May 1728",
+   "result": "Not there. Ringwood has baptisms for children of John and William Bramble, but no Joseph. Some faint lines at Ellingham, mostly in 1720 and 1721, could not be read.",
    "when": "26 December 2026"
   }
  ]
