@@ -14626,7 +14626,8 @@
     "844",
     "850",
     "851",
-    "852"
+    "852",
+    "853"
    ],
    "partner": "21",
    "parents": [
@@ -14656,7 +14657,8 @@
    "story": [
     "Thomas Charles Howard’s marriage to Ada Eliza Skeet was registered in Norwich in early 1909. [451] In June 1921 he was 37, a labourer for Norwich Corporation, living at 78 Northumberland Street, Norwich, with Ada and their children. [702]",
     "He was born at Norwich between July and September 1884, the son of Thomas Richard Howard and Eliza Wigger, and the birth index gives his mother’s maiden name as Skeet for his own son and Wigger for himself. [450, 453] In 1891 he was six, at home with his parents, his sister Rachael and his brothers William and Charles. [843] In 1901 he was sixteen, at 22 Stacy Road, Norwich, with the same family. [844]",
-    "He died on 9 March 1935 and the death was registered at Norwich that quarter, his age given as 50. [452, 850]"
+    "He died on 9 March 1935 and the death was registered at Norwich that quarter, his age given as 50. [452, 850]",
+    "In 1911 he was 28, living at 14 Branford Road, Norwich, with Ada and their three daughters. [853]"
    ],
    "life": [
     {
@@ -14664,6 +14666,13 @@
      "what": "Married Ada Eliza Skeet in Norwich.",
      "src": [
       451
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "At 14 Branford Road, Norwich, with Ada and three daughters.",
+     "src": [
+      853
      ]
     },
     {
@@ -14700,12 +14709,19 @@
   "21": {
    "id": "21",
    "name": "Ada Eliza Skeet",
-   "dates": "c. 1889 – after June 1921",
+   "dates": "c. 1890 – after June 1921",
    "status": "Likely",
    "facts": [],
    "src": [
     "451",
-    "702"
+    "702",
+    "856",
+    "450",
+    "852",
+    "853",
+    "854",
+    "855",
+    "857"
    ],
    "partner": "20",
    "parents": [],
@@ -14720,11 +14736,14 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1889, Norwich",
-    "Married": "Thomas Charles Howard, early 1909, Norwich"
+    "Born": "About 1890, St Martin’s parish, Norwich",
+    "Married": "Thomas Charles Howard, early 1909, Norwich",
+    "Home": "14 Branford Road, then 78 Northumberland Street, Norwich"
    },
    "story": [
-    "Ada’s marriage to Thomas Charles Howard was registered in Norwich in early 1909. [451] In June 1921 she was 31, living at 78 Northumberland Street, Norwich, with Thomas and their children. [702]"
+    "Ada’s marriage to Thomas Charles Howard was registered in Norwich in early 1909. [451] In 1911 she was 21 and had been married two years, living at 14 Branford Road, Norwich, with Thomas and their three small daughters. That return gives her birthplace: the parish of St Martin, in Norwich. [853]",
+    "In June 1921 she was 31, living at 78 Northumberland Street, Norwich, with Thomas and their children. [702] Her two eldest daughters, Emma and Ada, were born before the wedding, which both censuses show. [853, 702]",
+    "Who her parents were is not known. No birth, baptism or census entry for an Ada Skeet of her age has been found anywhere, under the surname exactly or by sound, though she gave the name Skeet at her wedding and it stands as her maiden name on each of her children’s birth entries. [854, 855, 450] Her marriage was not in any Norfolk church, which the registers confirm from her surname and from his, so no register entry names her father. [852, 857]"
    ],
    "life": [
     {
@@ -14735,6 +14754,13 @@
      ]
     },
     {
+     "when": "1911",
+     "what": "Aged 21 at 14 Branford Road, Norwich, married two years; born in St Martin’s.",
+     "src": [
+      853
+     ]
+    },
+    {
      "when": "1921",
      "what": "Aged 31, at 78 Northumberland Street.",
      "src": [
@@ -14742,7 +14768,11 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [
+    "No record of her birth or baptism has been found under the name Skeet. She may have been registered under another surname.",
+    "The only Ada Eliza born in the Norwich district between 1887 and 1893 was a Tungate, and the 1901 census shows that girl living with her own Tungate parents.",
+    "Her marriage was not in a church, so no register entry names her father. The certificate of 1909 would."
+   ]
   },
   "23": {
    "id": "23",
@@ -17120,7 +17150,12 @@
   "2 April 1871 · Charles Wigger, 40, weaver, Sarah, 38, and their children William, 17, journeyman baker, Charles, 15, shoe rivetter, Eliza, 13, Sarah, 11, Louisa, 9, Ellen, 7, and a baby of eleven months · census, Church Lane, St Clement, Norwich, RG 10/1808 folio 143 page 23 schedule 125, both pages read · Ancestry image NFKRG10_1808_1810-0278",
   "January to March 1935 · Thomas C Howard, aged 50 · death index, Norwich, volume 4b page 146 · General Register Office",
   "1884 to 1885 · the three births of a Thomas Howard registered in the Norwich district: Thomas Charles in July to September 1884, and two more in April to June and October to December 1885 · birth index · General Register Office",
-  "1754 to 1938 · every Skeet marriage in the Norfolk church registers; the nearest to 1909 are at East Walton in December 1909 and Great Yarmouth in December 1910 · index entry only · Ancestry"
+  "1754 to 1938 · every Skeet marriage in the Norfolk church registers; the nearest to 1909 are at East Walton in December 1909 and Great Yarmouth in December 1910 · index entry only · Ancestry",
+  "2 April 1911 · Thomas Howard, 28, Ada, 21, born in St Martin’s, Norwich, married two years, and their daughters Emma, 3, Ada, 1, and Maud, eight months · census, 14 Branford Road, Norwich, East Wymer, piece 11285 enumeration district 31 · Ancestry",
+  "1886 to 1894 · every Skeet birth registered in England and Wales and every Skeet baptism in the Norfolk registers, searched for an Ada under the surname exactly and by sound · index entry only · General Register Office and Ancestry",
+  "1891 and 1901 · every Skeet in the censuses of those years, and the Skeet households of Norwich, which stood in the parish of St Paul · index entry only · Ancestry",
+  "July to September 1890 · Ada Eliza Tungate, the only Ada Eliza whose birth was registered in the Norwich district between 1887 and 1893; the 1901 census gives her living parents, Frederick and Maria W Tungate of Norwich · birth index and census · General Register Office and Ancestry",
+  "1908 to 1910 · every Howard marriage in the Norfolk church registers, which holds no Thomas Howard marrying an Ada · index entry only · Ancestry"
  ],
  "S": {
   "F": [
@@ -20757,6 +20792,11 @@
   "Original page, read twice independently",
   "Original page, read twice independently",
   "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript"
@@ -25886,44 +25926,6 @@
   },
   {
    "of": [
-    "20",
-    "21"
-   ],
-   "list": [
-    [
-     "Emma",
-     "aged 14 in 1921",
-     [
-      702
-     ]
-    ],
-    [
-     "Ada",
-     "aged 12 in 1921",
-     [
-      702
-     ]
-    ],
-    [
-     "Maud",
-     "aged 10 in 1921",
-     [
-      702
-     ]
-    ],
-    [
-     "Thomas Charles",
-     "born 9 January 1912",
-     [
-      700,
-      450
-     ],
-     "10"
-    ]
-   ]
-  },
-  {
-   "of": [
     "23"
    ],
    "list": [
@@ -26430,6 +26432,47 @@
      [
       849
      ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "20",
+    "21"
+   ],
+   "list": [
+    [
+     "Emma",
+     "aged 3 in 1911 and 14 in 1921",
+     [
+      853,
+      702
+     ]
+    ],
+    [
+     "Ada",
+     "aged 1 in 1911 and 12 in 1921",
+     [
+      853,
+      702
+     ]
+    ],
+    [
+     "Maud",
+     "eight months old in 1911",
+     [
+      853,
+      702
+     ]
+    ],
+    [
+     "Thomas Charles",
+     "born 9 January 1912",
+     [
+      700,
+      450
+     ],
+     "10"
     ]
    ]
   }
@@ -26943,6 +26986,16 @@
    "what": "A church register entry for the 1909 marriage of Thomas Charles Howard and Ada Eliza Skeet",
    "where": "Every Skeet marriage in the Norfolk church registers, 1754 to 1938",
    "result": "Not there. The nearest Skeet marriages are at East Walton in December 1909 and Great Yarmouth in December 1910, neither of them this couple. The marriage was registered at Norwich in the first quarter of 1909, so it was almost certainly made before a registrar rather than in church. That matters, because a church entry would have named both fathers, and nothing else found does.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "21"
+   ],
+   "what": "The parents of Ada Eliza Skeet",
+   "where": "Every Skeet birth registered in England and Wales and every Skeet baptism in the Norfolk registers from 1886 to 1894; the Skeet entries in the censuses of 1891 and 1901; the Norfolk church marriage registers from both surnames; and every Ada Eliza born in the Norwich district between 1887 and 1893",
+   "result": "Not found, and the shape of the failure is worth recording. She gave her name as Skeet when she married in 1909, and Skeet stands as the maiden name on her children’s birth entries, yet there is no Skeet birth, no Skeet baptism and no Skeet census entry for a girl of her age anywhere, by that spelling or by sound. The 1911 census says she was born in St Martin’s parish, Norwich, about 1890. The only Ada Eliza whose birth was registered in that district in those years was a Tungate, and the 1901 census shows that girl at home with her own Tungate parents, so she is someone else. The Skeet households of Norwich in 1891 all stood in St Paul’s parish and none held a child of this name. Her 1909 marriage was not in any Norfolk church, checked from the Skeet side and again from the Howard side, so no register entry names her father. The likeliest reading is that she was registered at birth under a different surname. Her marriage certificate of 1909 would name her father and settle it.",
    "when": "26 December 2026"
   }
  ]
