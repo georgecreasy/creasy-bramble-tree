@@ -7881,7 +7881,13 @@
     "360",
     "711",
     "712",
-    "713"
+    "713",
+    "807",
+    "808",
+    "809",
+    "810",
+    "811",
+    "812"
    ],
    "partner": "135",
    "parents": [
@@ -7911,7 +7917,8 @@
    },
    "story": [
     "Samuel was baptised at Framsden on 31 August 1794, the son of Joseph and Ann Creasy. [711] He married Maria Garrod at Framsden on 13 December 1818 and signed his name. [713] Their children were baptised there between 1819 and 1837. [249] In 1851 he was a sawyer of 58 at Framsden, with Maria and four children. [248] He was buried at Framsden on 24 July 1869, aged 76. [712]",
-    "His son Jeremiah was tried for armed night poaching in 1870 and found not guilty. [308]"
+    "His son Jeremiah was tried for armed night poaching in 1870 and found not guilty. [308]",
+    "The Ipswich gaol receiving books enter a Samuel Creasy of Framsden in February 1844 [807], an Arthur Creasy of Framsden in June 1847 [808], a William Creasy of Framsden in November 1857 [809] and a Jeremiah Creasy of Framsden on six dates between 1857 and 1870. [810] A coroner held an inquest on a Caroline Creasy of Framsden in 1867 [811], and a Sophia Creasy died at the Suffolk District Asylum in 1907; none of these catalogue entries gives an age or a parent. [812]"
    ],
    "life": [
     {
@@ -16441,7 +16448,20 @@
   "2 November 1698 · William Lancaster and Mary Scutt · marriage, Brandeston, Suffolk, page read · Ancestry",
   "10 September 1698 and 16 January 1698 · William Lancaster, cordwainer, removal order from Brandeston to Letheringham, and settlement certificate from Letheringham · catalogue entries, Suffolk Archives FC105/G2/1/10 and 13",
   "26 March 1640 · Thos. Cressy, 11s 3d, and Lionel Creasy, 4s, pence lost · ship money, Framsden, Suffolk · printed return, Ship-Money Returns for the County of Suffolk 1639–40 (1904), pages 122 and 123, page read · Internet Archive",
-  "1674 · Widow Creesy, four hearths; William Cresie, certified, two hearths shared with Andrew Stannard · hearth tax, Framsden, Suffolk · printed return, Suffolk in 1674 (1905), page 115, page read · Internet Archive"
+  "1674 · Widow Creesy, four hearths; William Cresie, certified, two hearths shared with Andrew Stannard · hearth tax, Framsden, Suffolk · printed return, Suffolk in 1674 (1905), page 115, page read · Internet Archive",
+  "Between 1558 and 1579 · Dandie v Cressey; Thomas Dandie against Thomas Cressey over property in Ashfield, Earl Soham and Monk Soham, Suffolk · Chancery pleadings C 3/51/29 · The National Archives, catalogue entry only",
+  "1589 · will of Thomas Creasey of Earl Soham, yeoman · Archdeaconry of Suffolk original wills, IC/AA1/30/280 · Suffolk Archives online catalogue, catalogue entry only",
+  "1626 · will of William Cressey of Earl Soham, yeoman · Archdeaconry of Suffolk original wills, IC/AA1/62/134 · Suffolk Archives online catalogue, catalogue entry only",
+  "1660 · will of Thomas Creasey of Framsden, yeoman · Archdeaconry of Suffolk original wills, IC/AA1/90/36 · Suffolk Archives online catalogue, catalogue entry only",
+  "8 August 1770 · removal order for John Creasy, labourer, from Kettleburgh to Framsden · Kettleburgh parish overseers, FC109/G/3/2 · Suffolk Archives online catalogue, catalogue entry only",
+  "1806 · Samuel Cressey, born Framsden, Suffolk, enlisted aged 18 · description book of soldiers joining the Royal Horse Artillery, folio 39 line 6, WO 69/2/613 · The National Archives, catalogue entry only",
+  "1806–1818 · Samuel Cressy, born Framsden, Suffolk, Royal Horse Artillery, discharged aged 30 · soldier’s discharge papers WO 97/1222/15 · The National Archives, catalogue entry only",
+  "12–13 February 1844 · Samuel Creasy of Framsden · Ipswich gaol receiving book E, pages 160 and 161, A609/3/105 · Suffolk Archives online catalogue, catalogue entry only",
+  "30 June 1847 · Arthur Creasy of Framsden · Ipswich gaol receiving book H, pages 418 and 419, A609/6/235 · Suffolk Archives online catalogue, catalogue entry only",
+  "16 November 1857 · William Creasy of Framsden · Ipswich gaol receiving book, pages 52 and 53, A609/18/51 · Suffolk Archives online catalogue, catalogue entry only",
+  "1857, 1861, 1863, 1866, 1868 and 1870 · Jeremiah Creasy of Framsden, six entries · Ipswich gaol receiving books A609/18/75, A609/20/212, A609/22/173, A609/25/167, A609/27/209 and A609/30/73 · Suffolk Archives online catalogue, catalogue entry only",
+  "1867 · coroner’s inquest for Caroline Creasy of Framsden · coroners’ papers for the Liberty of St Etheldreda, EC5/10/44 · Suffolk Archives online catalogue, catalogue entry only",
+  "1907 · notice of death for Sophia Creasy · Suffolk District Asylum, St Audry’s, A342/12/74 · Suffolk Archives online catalogue, catalogue entry only"
  ],
  "S": {
   "F": [
@@ -18690,6 +18710,16 @@
      "135"
     ],
     "note": "From newspaper previews."
+   },
+   {
+    "kind": "Work",
+    "title": "Yeomen, then labourers",
+    "text": "The probate catalogue calls every early Creasy of the district a yeoman: Thomas of Earl Soham in 1589 [801], Thomas the elder of Framsden in 1624 [771], William of Earl Soham in 1626 [802] and Thomas of Framsden in 1660 [803]. A yeoman held his own land. By 1770 a John Creasy was being removed from Kettleburgh back to Framsden as a labourer [804], and in 1851 Samuel was a sawyer there. [248]",
+    "ids": [
+     "134",
+     "536"
+    ],
+    "note": "The men of 1589 to 1660 are not proven ancestors."
    }
   ],
   "jobs": [
@@ -19984,6 +20014,19 @@
   "Index or transcript",
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript"
@@ -21503,7 +21546,7 @@
   {
    "title": "Thomas Creasy and Anne Easter",
    "why": "A James Creasy was baptised at Framsden in June 1714, the son of Thomas and Anne. He is the better fit for the James who married Sarah Lancaster in 1742. The parish clerk buried in April 1802 was 87, which matches June 1714 exactly and misses the other James by a year. James and Sarah also named two daughters Esther, close to Anne’s surname, Easter. That is not proof. Ages at burial were often wrong by a year or more, and no record names the father of the James who married Sarah. Thomas’s own link to the boy baptised in 1682 rests on the name and place alone.",
-   "proof": "A will, settlement paper or burial that ties the James of Charsfield to one of the two baptisms. Suffolk Archives has wills for two men called Thomas Creasy of Framsden, 1660 and 1707, which have not been read yet.",
+   "proof": "A will, settlement paper or burial that ties the James of Charsfield to one of the two baptisms. Suffolk Archives has wills for two men called Thomas Creasy of Framsden. The 1660 will is open to readers and describes him as a yeoman. The 1707 will is closed, and the archive offers only a paid copy.",
    "people": [
     {
      "id": "1072",
@@ -21597,8 +21640,8 @@
   },
   {
    "title": "The Framsden Creasys, back to 1595",
-   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet. Two printed tax lists show the family still at Framsden. Thomas Cressy and Lionel Creasy were charged ship money there in 1640. In the hearth tax of 1674 a William Cresie was on the list of people excused from paying, and a Widow Creesy had four hearths. Lionel’s wife Elizabeth had been buried in 1667, so the widow is not her. The lists do not say how these people were related, so the three links stay open. No burial of this James as a child was seen at Framsden, so he may be the James buried there in September 1801.",
-   "proof": "A record that ties the James of Charsfield to the 1715 baptism. The printed tax lists of 1524 and 1568, which could show the family before 1595, have not been read.",
+   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet. Two printed tax lists show the family still at Framsden. Thomas Cressy and Lionel Creasy were charged ship money there in 1640. In the hearth tax of 1674 a William Cresie was on the list of people excused from paying, and a Widow Creesy had four hearths. Lionel’s wife Elizabeth had been buried in 1667, so the widow is not her. The lists do not say how these people were related, so the three links stay open. The name is older in the district than the Framsden registers show. A Thomas Cressey was sued in Chancery between 1558 and 1579 over property in Ashfield, Earl Soham and Monk Soham, all within five miles of Framsden, and a Thomas Creasey of Earl Soham left a will as a yeoman in 1589. Neither record names a son. No burial of this James as a child was seen at Framsden, so he may be the James buried there in September 1801.",
+   "proof": "A record that ties the James of Charsfield to the 1715 baptism. The wills of Thomas Creasey of Earl Soham, 1589, and Thomas Creasey of Framsden, 1660, are both open at Suffolk Archives and have not been read.",
    "people": [
     {
      "id": "f1",
@@ -21770,6 +21813,13 @@
        "what": "A Lionel Creasy was charged 4 shillings ship money at Framsden.",
        "src": [
         798
+       ]
+      },
+      {
+       "when": "1660",
+       "what": "A Thomas Creasey of Framsden left a will as a yeoman.",
+       "src": [
+        803
        ]
       },
       {
@@ -22256,6 +22306,87 @@
        "what": "Son Robert baptised at Easton.",
        "src": [
         793
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Earl Soham Cresseys",
+   "why": "Earl Soham lies four miles north of Framsden. Three records put the name there before the Framsden registers begin to help. A Thomas Cressey was the defendant in a Chancery suit brought by Thomas Dandie between 1558 and 1579 over property in Ashfield, Earl Soham and Monk Soham. A Thomas Creasey of Earl Soham left a will as a yeoman in 1589. A William Cressey of Earl Soham left a will as a yeoman in 1626, the same years as the Framsden wills of 1624 and 1625. None of the three catalogue entries names a wife or a child, so nothing yet joins them to each other or to Framsden.",
+   "proof": "The wills themselves. Both the 1589 and the 1626 will are open at Suffolk Archives and would name the family.",
+   "people": [
+    {
+     "id": "e1",
+     "name": "Thomas Cressey",
+     "dates": "Of Earl Soham, Ashfield and Monk Soham",
+     "would": "the earliest man of the name in the district",
+     "life": [
+      {
+       "when": "1558",
+       "what": "Sued in Chancery by Thomas Dandie over property in Ashfield, Earl Soham and Monk Soham.",
+       "src": [
+        800
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e2",
+     "name": "Thomas Creasey",
+     "dates": "Will 1589 · Earl Soham",
+     "would": "a yeoman of Earl Soham in the reign of Elizabeth",
+     "life": [
+      {
+       "when": "1589",
+       "what": "Left a will as a yeoman of Earl Soham.",
+       "src": [
+        801
+       ]
+      }
+     ]
+    },
+    {
+     "id": "e3",
+     "name": "William Cressey",
+     "dates": "Will 1626 · Earl Soham",
+     "would": "a yeoman of Earl Soham",
+     "life": [
+      {
+       "when": "1626",
+       "what": "Left a will as a yeoman of Earl Soham.",
+       "src": [
+        802
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Samuel Cressey, gunner, born Framsden",
+   "why": "The Royal Horse Artillery description book records Samuel Cressey, born Framsden, enlisting in 1806 aged 18, which points to a birth about 1788. His discharge papers give his age at discharge as 30. Samuel Creasy the sawyer was baptised at Framsden in 1794 and was eleven in 1806, so the soldier is a different man. Joseph Creasy and Anne Hunt married at Framsden in 1782, twelve years before Samuel the sawyer was baptised, and the register of their earlier children has not been searched.",
+   "proof": "A Framsden baptism of about 1788 for a Samuel, son of Joseph and Anne, or an army record naming the soldier’s parish of settlement.",
+   "people": [
+    {
+     "id": "g1",
+     "name": "Samuel Cressey",
+     "dates": "Born about 1788 · Framsden",
+     "would": "an elder brother of Samuel the sawyer",
+     "life": [
+      {
+       "when": "1806",
+       "what": "Enlisted in the Royal Horse Artillery aged 18, born Framsden.",
+       "src": [
+        805
+       ]
+      },
+      {
+       "when": "1818",
+       "what": "Discharged from the Royal Horse Artillery aged 30.",
+       "src": [
+        806
        ]
       }
      ]
@@ -25698,6 +25829,46 @@
    "what": "Manor court rolls and parish accounts for Framsden",
    "where": "Suffolk Archives online catalogue",
    "result": "Framsden’s overseers’ accounts begin in 1807, too late to help. No court rolls for the manor survive in the catalogue except a copy of one roll of 1769, kept with the Ashfield parish records.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "A Creasy will proved in the Prerogative Court of Canterbury before 1604",
+   "where": "A calendar of wills relating to the county of Suffolk, proved in the Prerogative Court of Canterbury between 1383 and 1604 (1913), whole volume searched",
+   "result": "Not one, under any spelling. The only name close to it in the volume is Cressener, a gentry family of Hinckford in Essex.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "Suffolk Creasy wills in the Prerogative Court of Canterbury down to 1800",
+   "where": "The National Archives catalogue, every spelling of the name",
+   "result": "Only one: Robert Creasey, yeoman of Bacton, proved 21 February 1658. The other Creasy wills of those years are from Kent, Surrey, Sussex, Norfolk, Hertfordshire and Lincolnshire.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "The printed Suffolk subsidy returns of 1524 and 1568",
+   "where": "The Internet Archive",
+   "result": "Neither volume of the Suffolk Green Books is there. The 1674 hearth tax volume is, and has already been read.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "A Bramble will from the New Forest",
+   "where": "The National Archives catalogue, wills proved in the Prerogative Court of Canterbury",
+   "result": "None. Every Hampshire Bramble will of the period is from Portsmouth, Portsea, Milton or the Isle of Wight, none from the forest parishes.",
    "when": "26 December 2026"
   }
  ]
