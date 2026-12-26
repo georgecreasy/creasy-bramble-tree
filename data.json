@@ -15389,7 +15389,9 @@
     "787",
     "788",
     "789",
-    "830"
+    "830",
+    "831",
+    "832"
    ],
    "partner": "537",
    "parents": [],
@@ -15409,7 +15411,9 @@
    },
    "story": [
     "James, of Charsfield, married Sarah Lancaster at Brandeston on 18 November 1742. [729] Their son Joseph was baptised at Charsfield on 7 October 1753. [730] Their daughter Pleasant was baptised at Framsden on 1 July 1759. [733]",
-    "In the whole of the Suffolk bishops’ transcripts only two burials of a James Creasy stand in the deanery that covers Framsden, in September 1801 and April 1802. [830]"
+    "In the whole of the Suffolk bishops’ transcripts only two burials of a James Creasy stand in the deanery that covers Framsden, in September 1801 and April 1802. [830]",
+    "Their eldest child was William, baptised at Charsfield on 4 September 1743, nine and a half months after the wedding, and the bishop’s copy of the register spells the surname Crece. [831]",
+    "The bishop’s copies for Charsfield carry nine Creasy entries between 1743 and 1762, and not one of them is a burial of James or of Sarah. [832]"
    ],
    "life": [
     {
@@ -15457,7 +15461,8 @@
     "778",
     "779",
     "780",
-    "821"
+    "821",
+    "831"
    ],
    "partner": "536",
    "parents": [
@@ -15486,7 +15491,8 @@
    },
    "story": [
     "Sarah was baptised at Brandeston on 9 October 1715, the daughter of Thomas and Sarah Lancaster. [777] She married James Creasy there on 18 November 1742. [729] Their son Joseph was baptised at Charsfield on 7 October 1753. [730] Their daughter Pleasant was baptised at Framsden on 1 July 1759. [733]",
-    "A Sarah Creasie was buried at Framsden on 21 January 1774, and the entry gives no age and names no husband. [821]"
+    "A Sarah Creasie was buried at Framsden on 21 January 1774, and the entry gives no age and names no husband. [821]",
+    "Her first child was William, baptised at Charsfield on 4 September 1743. [831]"
    ],
    "life": [
     {
@@ -16488,7 +16494,9 @@
   "1715 to 1722 · Lionel Creasy married Elizabeth Harrison at Framsden on 14 June 1715, and his daughters Mary, Anne and Mary were buried there on 20 May 1715, 23 November 1721 and 21 January 1722 · index entry only · Ancestry index to the Suffolk bishops’ transcripts",
   "1736 and 1737 · Anne Creassy, daughter of William and Elisabeth, baptised at Framsden on 8 October 1736, and Priscilla Creassy, daughter of John and Mary, on 16 March 1737 · index entry only · Ancestry index to the Suffolk bishops’ transcripts",
   "13 January 1784 · Joseph Creasey, son of Joseph and Anna · baptism, Framsden, Suffolk · index entry only · Ancestry index to the Suffolk bishops’ transcripts",
-  "1560 to 1853 · every indexed Framsden entry in the Suffolk bishops’ transcripts searched, 675 under one spelling of the village and 113 surnames beginning Cre- under the other, together with every James Creasy in the whole collection · index entry only · Ancestry index to the Suffolk bishops’ transcripts"
+  "1560 to 1853 · every indexed Framsden entry in the Suffolk bishops’ transcripts searched, 675 under one spelling of the village and 113 surnames beginning Cre- under the other, together with every James Creasy in the whole collection · index entry only · Ancestry index to the Suffolk bishops’ transcripts",
+  "4 September 1743 · “William the Son of James & Sarah Crece was baptized September 4th” · baptism, Charsfield, Suffolk; the bishop’s copy, written out separately for the diocese, page read · Ancestry image 62751_73022001099_3990-00004",
+  "1743 to 1762 · every Charsfield entry under a surname beginning Cre- in the Suffolk bishops’ transcripts, nine records in all, and the alternative spelling Charsfeild, which returns nothing · index entry only · Ancestry index to the Suffolk bishops’ transcripts"
  ],
  "S": {
   "F": [
@@ -18508,8 +18516,8 @@
    },
    {
     "kind": "Names",
-    "title": "Nine ways to spell Creasy",
-    "text": "Suffolk records have the name nine ways. It is Creasie in a burial of 1624 [756], Creasye in a will of 1625 [753], Creasey in a marriage of 1663 [760], Cressey in a marriage of 1700 [791], Cressy in a marriage of 1706 [737], Creasy in a marriage of 1782 [714] and Creacy in a birth index of 1863 [130]. The printed tax list for Framsden in 1674 has both Creesy and Cresie [799].",
+    "title": "Eleven ways to spell Creasy",
+    "text": "Suffolk records have the name nine ways. It is Creasie in a burial of 1624 [756], Creasye in a will of 1625 [753], Creasey in a marriage of 1663 [760], Cressey in a marriage of 1700 [791], Cressy in a marriage of 1706 [737], Creasy in a marriage of 1782 [714] and Creacy in a birth index of 1863 [130]. The printed tax list for Framsden in 1674 has both Creesy and Cresie [799]. The bishop’s copies add two more: Creassy, for two Framsden children in 1736 and 1737 [828], and Crece, for the Charsfield baptism of William, son of James and Sarah, in 1743. [831]",
     "ids": [
      "268",
      "16"
@@ -20084,6 +20092,8 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
   "Index or transcript"
  ],
  "leads": [
@@ -25433,6 +25443,13 @@
    ],
    "list": [
     [
+     "William",
+     "baptised 4 September 1743",
+     [
+      831
+     ]
+    ],
+    [
      "Sarah",
      "baptised 1 October 1744, buried January 1745",
      [
@@ -25995,6 +26012,17 @@
    "what": "Any further burial of a James Creasy near Framsden",
    "where": "Every James Creasy in the Suffolk bishops’ transcripts, and every Framsden entry under both spellings of the village",
    "result": "Only the two burials of September 1801 and April 1802. Neither of the boys baptised in 1714 and 1715 died young, so far as the surviving transcripts show, which is why the question cannot be settled by elimination.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536",
+    "537"
+   ],
+   "what": "A burial of James Creasy or Sarah his wife at Charsfield",
+   "where": "Every Charsfield entry under a surname beginning Cre- in the Suffolk bishops’ transcripts",
+   "result": "None. The nine Charsfield records are eight baptisms and two burials, of a Sarah in January 1745 and of Absalom in July 1756, both of them children. The copies for 1753, 1755 and 1759 carry no Creasy entry at all, so the second copy is not complete for this parish.",
    "when": "26 December 2026"
   }
  ]
