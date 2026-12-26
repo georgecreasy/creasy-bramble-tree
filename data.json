@@ -16234,7 +16234,7 @@
   "160": {
    "id": "160",
    "name": "Charles Howard",
-   "dates": "c. 1794 – after March 1851 · Norwich",
+   "dates": "25 March 1794 – after March 1851 · Norwich",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -16243,29 +16243,48 @@
     "859",
     "860",
     "861",
-    "862"
+    "862",
+    "865",
+    "866",
+    "868",
+    "869"
    ],
    "partner": "161",
-   "parents": [],
+   "parents": [
+    "320",
+    "321"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "320",
+     "321"
+    ],
     "Child links": [
      "80"
     ]
    },
    "job": "Bricklayer, at Norwich.",
    "vitals": {
-    "Born": "About 1794, Norwich",
+    "Born": "25 March 1794, St Helen’s parish, Norwich",
     "Married": "Esther Artleton, 13 July 1814, St Michael at Plea, Norwich",
     "Work": "Bricklayer",
     "Home": "St Helen’s parish, Norwich"
    },
    "story": [
+    "Charles was born on 25 March 1794 and baptised privately five days later at St Helen, Norwich, the son of Thomas and Ann Howard. The entry names his mother’s maiden name, Spaden, and marks the family a pauper, as it marks every other entry on the page. [865]",
     "Charles Howard married Esther Artleton at St Michael at Plea, Norwich, on 13 July 1814. Both were of that parish, the marriage was after banns, and neither could write: each made a mark instead of a signature. [859, 860]",
     "Eleven of their children were baptised at St Helen, Norwich, between 1814 and 1834. The first, Mary, was baptised two days after the wedding. [862]",
     "He is named as a bricklayer in his son Thomas’s marriage entry of 1843. [847] In 1851 he was still in St Helen’s parish, aged 57, a bricklayer born in Norwich, with Esther at 53 entered as a bricklayer’s wife and a son of twelve already apprenticed to the trade. [861]"
    ],
    "life": [
+    {
+     "when": "1794",
+     "what": "Born 25 March and baptised privately on 30 March at St Helen, Norwich.",
+     "src": [
+      865
+     ]
+    },
     {
      "when": "1814",
      "what": "Married Esther Artleton at St Michael at Plea, and made his mark.",
@@ -16299,6 +16318,22 @@
    "leads": [
     "The Nathaniel of twelve in the 1851 house cannot be the Nathaniel Edward Knight baptised in December 1830, who would have been twenty. Either a second son was given the name, or the age is wrong.",
     "Charles was born in Norwich about 1794. His own baptism has not been looked for; Howard is a common name there and it will need the parish registers rather than an index."
+   ],
+   "proof": [
+    {
+     "who": [
+      "320",
+      "321"
+     ],
+     "src": [
+      865,
+      868,
+      866,
+      869,
+      861
+     ],
+     "says": "The baptism of 30 March 1794 at St Helen, Norwich, names Charles as the son of Thomas and Ann Howard, and of every Charles Howard baptised anywhere in Norfolk between 1784 and 1804 he is the only one in the city. The 1851 census gives his age as 57 and his birthplace as Norwich, which fits a birth in March 1794 exactly, and he spent his whole life in St Helen’s parish, where all eleven of his own children were baptised. His parents married in that same church in 1784, and a daughter of his was given the name Spaden, his mother’s maiden name."
+    }
    ]
   },
   "162": {
@@ -16408,6 +16443,118 @@
    ],
    "leads": [
     "Artleton is a rare name and no Artleton at all appears in the Norfolk bishops’ transcripts, by that spelling or by sound, so it is probably a clerk’s rendering of something else. Her baptism would name her parents."
+   ]
+  },
+  "320": {
+   "id": "320",
+   "name": "Thomas Howard",
+   "dates": "Married 1784 – after December 1801 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "865",
+    "866",
+    "867"
+   ],
+   "partner": "321",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "321"
+    ],
+    "Child links": [
+     "160"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Ann Spaden, 31 May 1784, St Helen, Norwich",
+    "Home": "St Helen’s parish, Norwich"
+   },
+   "story": [
+    "Thomas Howard married Ann Spaden at St Helen, Norwich, on 31 May 1784. Both were single and of that parish, the marriage was after banns, and both made their marks. [866]",
+    "Seven of their children were baptised at St Helen over the next seventeen years, the first of them eleven weeks after the wedding. [867]",
+    "When his son Charles was baptised there in March 1794 the register entered the family as paupers. [865]"
+   ],
+   "life": [
+    {
+     "when": "1784",
+     "what": "Married Ann Spaden at St Helen, Norwich, and made his mark.",
+     "src": [
+      866
+     ]
+    },
+    {
+     "when": "1784 to 1801",
+     "what": "Seven children baptised at St Helen.",
+     "src": [
+      867
+     ]
+    },
+    {
+     "when": "1794",
+     "what": "Entered as a pauper at his son Charles’s baptism.",
+     "src": [
+      865
+     ]
+    }
+   ],
+   "leads": [
+    "Nothing found yet gives his age, his birthplace or his trade. He was single and of St Helen’s parish in 1784, so his own baptism is probably in one of the Norwich registers of the 1750s or 1760s, but Thomas Howard is a common name there and it will need the registers read rather than an index searched."
+   ]
+  },
+  "321": {
+   "id": "321",
+   "name": "Ann Spaden",
+   "dates": "Married 1784 – after December 1801 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "865",
+    "866",
+    "867",
+    "869"
+   ],
+   "partner": "320",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "320"
+    ],
+    "Child links": [
+     "160"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Thomas Howard, 31 May 1784, St Helen, Norwich",
+    "Home": "St Helen’s parish, Norwich"
+   },
+   "story": [
+    "Ann Spaden married Thomas Howard at St Helen, Norwich, on 31 May 1784, a singlewoman of that parish. Like her husband she made a mark rather than a signature. [866]",
+    "Her maiden name is written out again ten years later, in the baptism entry of her son Charles, which calls her “late Ann Spaden Spinster”. [865]",
+    "It survived her by two generations: a granddaughter baptised at the same church in 1832 was entered as Alice Spaden Howard. [869]"
+   ],
+   "life": [
+    {
+     "when": "1784",
+     "what": "Married Thomas Howard at St Helen, Norwich, and made her mark.",
+     "src": [
+      866
+     ]
+    },
+    {
+     "when": "1784 to 1801",
+     "what": "Seven children baptised at St Helen.",
+     "src": [
+      867
+     ]
+    }
+   ],
+   "leads": [
+    "Spaden is an uncommon name. Her baptism, at Norwich or nearby in the 1750s or 1760s, would name her parents."
    ]
   }
  },
@@ -17275,7 +17422,12 @@
   "30 March 1851 · Charles Howard, 57, bricklayer, born Norwich, Esther, 53, entered as a bricklayer’s wife, and in the house Ellis, 18, William, 16, an apprentice to a carpenter, Nathaniel, 12, an apprentice to a bricklayer, and Samuel, 7 · census, Norwich St Helen, HO 107/1813 folio 249 page 10 schedule 43, page read · Ancestry image NFKHO107_1813_1814-0165",
   "1814 to 1834 · the eleven children of Charles and Esther Howard baptised at St Helen, Norwich: Mary in July 1814, Elizabeth in June 1816, James in August 1817, a son in November 1819, John in October 1821, Thomas in March 1823, Everett in January 1827, Esther in February 1829, Nathaniel Edward Knight in December 1830, Alice in September 1832 and William Frederick in May 1834 · index entry only · Ancestry",
   "1819 to 1826 · every Thomas Howard baptised in the Norfolk registers; of the eleven, only two have a father called Charles, and only one of those is at Norwich · index entry only · Ancestry",
-  "1579 to 1935 · every Artleton in the Norfolk bishops’ transcripts, searched by that spelling and by sound · index entry only · Ancestry"
+  "1579 to 1935 · every Artleton in the Norfolk bishops’ transcripts, searched by that spelling and by sound · index entry only · Ancestry",
+  "30 March 1794 · “Charles son of Thomas and Ann Howard, late Ann Spaden Spinster, born march 25. Private Bapt march 30. a Pauper” · baptism, St Helen, Norwich, page read; the same page marks every entry around it a private baptism of a pauper · Ancestry image 4033342_00028",
+  "31 May 1784 · entry 126, “Thomas Howard of this Parish Singleman and Ann Spaden of this Parish Singlewoman were Married in this Church by Banns”, by Thomas Wigg Hancock; both made their marks; witnesses Thomas Gaebold, who also made a mark, and Stephen Stangroome; duty paid three shillings · marriage, St Helen, Norwich, page read · Ancestry image 4033342_00199",
+  "1784 to 1801 · the children of Thomas and Ann Howard baptised at St Helen, Norwich: Thomas in August 1784, John in March 1787, Ann in April 1788, a second John in May 1791, Charles in March 1794, James in July 1797 and Elizabeth in December 1801 · index entry only · Ancestry",
+  "1784 to 1804 · every Charles Howard baptised in the Norfolk registers; of the eight, seven are in country parishes or at Thetford and Great Yarmouth, and only one is in the city of Norwich · index entry only · Ancestry",
+  "19 September 1832 · the daughter of Charles and Esther Howard baptised at St Helen is entered as Alice Spaden Howard, carrying her grandmother’s maiden name as a middle name · index entry only · Ancestry"
  ],
  "S": {
   "F": [
@@ -19569,6 +19721,8 @@
    {
     "kind": "Records",
     "ids": [
+     "320",
+     "321",
      "160",
      "161",
      "80",
@@ -19576,8 +19730,8 @@
      "40",
      "41"
     ],
-    "title": "Three weddings, and a family learning to write",
-    "text": "At St Michael at Plea in 1814 neither Charles Howard nor Esther Artleton could sign the register, and each made a mark instead. [859] At Thorpe Episcopi in 1843 their son Thomas made his mark too, but his bride Rachel Sheedy signed her own name. [847] At St Peter Mancroft in 1882 their grandson Thomas Richard Howard and his bride Eliza Wigger both signed. [842] Three weddings, three generations, and the marks give way to signatures."
+    "title": "Four weddings, and a family learning to write",
+    "text": "At St Helen in 1784 neither Thomas Howard nor Ann Spaden could sign the register, and nor could one of their witnesses; each made a mark. [866] At St Michael at Plea in 1814 their son Charles and his bride Esther Artleton made marks too. [859] At Thorpe Episcopi in 1843 Charles’s son Thomas made his mark, but his bride Rachel Sheedy signed her own name. [847] At St Peter Mancroft in 1882 their son Thomas Richard Howard and his bride Eliza Wigger both signed. [842] Four weddings, four generations, and the marks give way to signatures."
    }
   ],
   "jobs": [
@@ -20935,6 +21089,11 @@
   "Index or transcript",
   "Original page, read twice independently",
   "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Original page, read twice independently",
   "Original page, read twice independently",
   "Index or transcript",
@@ -26706,6 +26865,65 @@
      "aged seven in the house in 1851",
      [
       861
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "320",
+    "321"
+   ],
+   "list": [
+    [
+     "Thomas",
+     "baptised 15 August 1784, eleven weeks after his parents’ wedding",
+     [
+      867
+     ]
+    ],
+    [
+     "John",
+     "baptised 4 March 1787",
+     [
+      867
+     ]
+    ],
+    [
+     "Ann",
+     "baptised 20 April 1788",
+     [
+      867
+     ]
+    ],
+    [
+     "John",
+     "baptised 22 May 1791, the second of the name",
+     [
+      867
+     ]
+    ],
+    [
+     "Charles",
+     "born 25 March and baptised 30 March 1794",
+     [
+      865,
+      867
+     ],
+     "160"
+    ],
+    [
+     "James",
+     "baptised 16 July 1797",
+     [
+      867
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 5 December 1801",
+     [
+      867
      ]
     ]
    ]
