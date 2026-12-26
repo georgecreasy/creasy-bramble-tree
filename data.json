@@ -15783,7 +15783,7 @@
   "1916 · 6 July · smallholding of the late George Mann, Post Office Lane, Sutton · auction notice · East Anglian Daily Times, 10 June to 6 July, p. 2 · British Newspaper Archive, free search preview",
   "1909 · 29 August · Mary Ann Mann · death at the Post Office, Sutton, aged 69 · Suffolk Chronicle, 17 September, p. 8 · British Newspaper Archive, free search preview",
   "1919 · December · Lucy Cage, widow, of Sutton, 81 · inquest after a fall, Tattingstone Infirmary · East Anglian Daily Times 10 December p. 3, Suffolk Chronicle 12 December p. 5 · British Newspaper Archive, free search preview",
-  "Second World War · S. A. Bramble, born 6 May 1903, no. 1421098 · army service file WO 423/1131247 · The National Archives, catalogue entry only",
+  "Second World War · S. A. Bramble, born 6 May 1903, no. 1421098 · army service file WO 423/1131247, open to the public, held at Kew · The National Archives, catalogue entry only",
   "Army numbers, 1920 scheme · the block 721,001 to 1,842,000 belonged to the Royal Artillery · North East Medals table",
   "1911 · 2 April · Robert Hayes, Faith Brooker, Gladys, Reginald and Winifred Hayes Brooker · census schedule 250, Northall Green, East Dereham · image published by Paul Brooker",
   "Paul Brooker, family history of the Brooker, Hayes and Baxter families, Act 12, and tree chart · paulbrooker.posthaven.com · a published account, not a record",
@@ -21930,8 +21930,8 @@
   },
   {
    "title": "Louisa Bramble and the Lulworth Castle family",
-   "why": "Someone else’s online tree names Louisa as Sydney’s mother but shows no record for it. In the birth index for 1837 to 1915 only three Brambles have the name Augustine: Sydney, Louisa’s father Edward, and an Arthur born at Christchurch in 1881. Edward’s brother George was living at Christchurch that year, so a daughter of his is not ruled out.",
-   "proof": "Sydney’s 1903 birth entry, which should name his mother.",
+   "why": "Someone else’s online tree names Louisa as Sydney’s mother but shows no record for it. In the birth index for 1837 to 1915 only three Brambles have the name Augustine: Sydney, Louisa’s father Edward, and an Arthur born at Christchurch in 1881. Edward’s brother George was living at Christchurch that year, so a daughter of his is not ruled out. Louisa’s pension record gives forty years’ service in the Post Office from 1894 to 1934 and records no break. Sydney’s birth entry gives no mother’s maiden surname, which the index does for a married couple’s child.",
+   "proof": "Sydney’s 1903 birth entry, which should name his mother. His army service file at Kew is open to the public and may name his next of kin.",
    "people": [
     {
      "id": "25",
@@ -25668,6 +25668,36 @@
    "what": "The baptism of the Joseph Bramble who married in 1748",
    "where": "Original registers: Ringwood November 1710 to March 1732, Brockenhurst January 1717 to July 1731, Ellingham February 1715 to May 1728",
    "result": "Not there. Ringwood has baptisms for children of John and William Bramble, but no Joseph. Some faint lines at Ellingham, mostly in 1720 and 1721, could not be read.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "A baptism for Sydney Bramble",
+   "where": "London baptism registers of the Church of England, 1903",
+   "result": "Not there. The only Bramble baptised in London that year was Daisy Rosetta, daughter of a married couple, Joseph and Daisy Julia, at St Pancras in April.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "Sydney Bramble or his mother in the Marylebone poor law records",
+   "where": "London workhouse admission and discharge records, 1764 to 1921, every Bramble",
+   "result": "No Bramble child was admitted around 1903, and no Bramble household appears at Marylebone in the 1901 census.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "Manor court rolls and parish accounts for Framsden",
+   "where": "Suffolk Archives online catalogue",
+   "result": "Framsden’s overseers’ accounts begin in 1807, too late to help. No court rolls for the manor survive in the catalogue except a copy of one roll of 1769, kept with the Ashfield parish records.",
    "when": "26 December 2026"
   }
  ]
