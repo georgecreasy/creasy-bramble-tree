@@ -887,18 +887,30 @@
   },
   "10": {
    "id": "10",
-   "name": "Thomas C Howard",
-   "dates": "Married 1933",
+   "name": "Thomas Charles Howard",
+   "dates": "b. 9 January 1912",
    "status": "Likely",
    "facts": [],
    "src": [
     "7",
-    "18"
+    "18",
+    "705",
+    "450",
+    "451",
+    "700",
+    "702"
    ],
    "partner": "11",
-   "parents": [],
+   "parents": [
+    "20",
+    "21"
+   ],
    "gen": 4,
    "links": {
+    "Parent links": [
+     "20",
+     "21"
+    ],
     "Partner link": [
      "11"
     ],
@@ -906,14 +918,32 @@
      "5"
     ]
    },
-   "job": "Unknown.",
+   "job": "Road pavior, 1939.",
    "vitals": {
-    "Married": "Early 1933, Norwich"
+    "Born": "9 January 1912, Norwich",
+    "Married": "Early 1933, Norwich",
+    "Work": "Road pavior"
    },
    "story": [
-    "Thomas C. Howard married Winifred H. Brooker in Norwich in early 1933. [18] A daughter, Sheila, was registered in Norwich in late 1937 with the mother’s maiden name Brooker. [7]"
+    "Thomas Charles’s birth was registered in Norwich in early 1912, with the mother’s maiden name Skeet. [450] In June 1921 he was nine, living at 78 Northumberland Street, Norwich, with his parents, Thomas and Ada. [702]",
+    "Thomas C. Howard married Winifred H. Brooker in Norwich in early 1933. [18] A daughter, Sheila, was registered in Norwich in late 1937 with the mother’s maiden name Brooker. [7] In 1939 he and Winifred lived at 9 Valentine Street, Norwich, and he was a road pavior. [700]"
    ],
    "life": [
+    {
+     "when": "1912",
+     "what": "Born on 9 January. Birth registered in Norwich.",
+     "src": [
+      700,
+      450
+     ]
+    },
+    {
+     "when": "1921",
+     "what": "Aged nine, with his parents.",
+     "src": [
+      702
+     ]
+    },
     {
      "when": "1933",
      "what": "Married Winifred H. Brooker in Norwich.",
@@ -927,16 +957,49 @@
      "src": [
       7
      ]
+    },
+    {
+     "when": "1939",
+     "what": "Road pavior, at 9 Valentine Street.",
+     "src": [
+      700
+     ]
     }
    ],
    "leads": [
-    "He may be Thomas Charles Howard, born in Norwich in early 1912, whose mother was a Skeet. He is the closest match found, but no record says so. The 1933 marriage certificate would name his father."
-   ]
+    "The death of a Thomas C. Howard, 56, was registered in Norwich in late 1968. The age fits, but the entry gives no birthday."
+   ],
+   "proof": [
+    {
+     "who": [
+      "20"
+     ],
+     "src": [
+      700,
+      702,
+      450,
+      705
+     ],
+     "says": "The 1939 Register gives Thomas’s birthday as 9 January 1912. The only Thomas C. Howard registered in Norwich around then was Thomas Charles, in early 1912. The 1921 census has him at nine years and five months, which fits exactly, as the son of Thomas."
+    },
+    {
+     "who": [
+      "21"
+     ],
+     "src": [
+      450,
+      451,
+      702
+     ],
+     "says": "His birth entry gives his mother’s maiden name as Skeet. Thomas Charles Howard married Ada Eliza Skeet in 1909, and Ada is with them in 1921."
+    }
+   ],
+   "rival": "The 1933 marriage certificate has not been seen. It would name his father."
   },
   "11": {
    "id": "11",
-   "name": "Winifred H Brooker",
-   "dates": "Married 1933",
+   "name": "Winifred Hayes Brooker",
+   "dates": "30 July 1910 – July 1988",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -945,12 +1008,22 @@
     "7",
     "18",
     "19",
-    "143"
+    "143",
+    "449",
+    "700",
+    "701",
+    "703",
+    "704"
    ],
    "partner": "10",
-   "parents": [],
+   "parents": [
+    "23"
+   ],
    "gen": 4,
    "links": {
+    "Parent links": [
+     "23"
+    ],
     "Partner link": [
      "10"
     ],
@@ -960,17 +1033,21 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Married": "Early 1933, Norwich"
+    "Born": "30 July 1910, East Dereham, Norfolk",
+    "Married": "Early 1933, Norwich",
+    "Died": "July 1988, Norwich"
    },
    "story": [
-    "Winifred H. Brooker married Thomas C. Howard in Norwich in early 1933. [18] Sheila’s birth entry in 1937 gives Brooker as her mother’s maiden name. [7]"
+    "Winifred Hayes Brooker’s birth was registered at Mitford, the Dereham district, in summer 1910, with the mother’s maiden name Baxter. [449] In April 1911 she was eight months old, at Northall Green, East Dereham. [143] In June 1921 she was ten, living at 8 Saw Mills Road, Norwich, with her mother Faith. [701]",
+    "Winifred H. Brooker married Thomas C. Howard in Norwich in early 1933. [18] Sheila’s birth entry in 1937 gives Brooker as her mother’s maiden name. [7] In 1939 she and Thomas lived at 9 Valentine Street, Norwich. [700] She died in Norwich in July 1988. [703]"
    ],
    "life": [
     {
      "when": "1910",
-     "what": "A Winifred H. Brooker registered at Mitford, the Dereham district.",
+     "what": "Born on 30 July.",
      "src": [
-      19
+      700,
+      449
      ]
     },
     {
@@ -981,16 +1058,53 @@
      ]
     },
     {
+     "when": "1921",
+     "what": "Aged ten, in Norwich with her mother.",
+     "src": [
+      701
+     ]
+    },
+    {
      "when": "1933",
      "what": "Married Thomas C. Howard in Norwich.",
      "src": [
       18
      ]
+    },
+    {
+     "when": "1939",
+     "what": "At 9 Valentine Street, Norwich.",
+     "src": [
+      700
+     ]
+    },
+    {
+     "when": "1988",
+     "what": "Died in Norwich in July.",
+     "src": [
+      703
+     ]
     }
    ],
    "leads": [
-    "She may be Winifred Hayes Brooker, eight months old at Northall Green, East Dereham, in 1911. She is the only Winifred H. Brooker in the birth indexes checked, and the only one found marrying. No record joins the two, so that branch stays on the Leads page."
-   ]
+    "Her father may be Robert Hayes, who headed the house at Northall Green in 1911. No record names her father, so he is on the Leads page."
+   ],
+   "proof": [
+    {
+     "who": [
+      "23"
+     ],
+     "src": [
+      700,
+      704,
+      449,
+      143,
+      701
+     ],
+     "says": "The 1939 Register gives Winifred’s birthday as 30 July 1910. The only Winifred H. Brooker registered around then was Winifred Hayes, at Dereham, whose mother was a Baxter. She is with Faith in 1911, and again in Norwich in 1921."
+    }
+   ],
+   "rival": "The 1933 marriage certificate has not been seen. The link rests on her birthday, her name and the family’s move to Norwich."
   },
   "12": {
    "id": "12",
@@ -4063,7 +4177,7 @@
   "110": {
    "id": "110",
    "name": "Edwin Gerald Schild",
-   "dates": "c. 1831 – 1890",
+   "dates": "16 June 1833 – 1890",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -4073,7 +4187,8 @@
     "124",
     "367",
     "538",
-    "539"
+    "539",
+    "709"
    ],
    "partner": "111",
    "parents": [
@@ -4095,16 +4210,25 @@
    },
    "job": "Carman, 1861; warehouseman in Kensington and Chelsea, recorded in 1871 and 1881.",
    "vitals": {
-    "Born": "About 1831, St Anne, Soho",
+    "Born": "16 June 1833",
+    "Baptised": "1 September 1833, St George, Hanover Square, London",
+    "Also known as": "Edwin Gerrard, at his baptism",
     "Married": "29 October 1850, Kennington",
     "Work": "Warehouseman",
     "Died": "1890, according to the family chart"
    },
    "story": [
-    "In 1841 Edwin, eight, was at Farnborough, Kent, in the house of John and Mary Paddy. [538]",
+    "Edwin Gerrard Schild was born on 16 June 1833 and baptised at St George, Hanover Square, on 1 September, the son of John Conrad and Mary. [709] John Conrad was a tailor of Greek Street. [709] In 1841 Edwin, eight, was at Farnborough, Kent, in the house of John and Mary Paddy. [538]",
     "Edwin married Anne Isabella Baxter at Kennington on 29 October 1850, and the entry names his father as John. [124] In 1851 he was 20. [123] In 1861 he was a carman at Newington. [539] In 1871 and 1881 he was a warehouseman, in Kensington and then Chelsea. [123] The family chart gives his death as 1890. [367]"
    ],
    "life": [
+    {
+     "when": "1833",
+     "what": "Born on 16 June. Baptised on 1 September.",
+     "src": [
+      709
+     ]
+    },
     {
      "when": "1841",
      "what": "At Farnborough with John and Mary Paddy, aged eight.",
@@ -4152,24 +4276,18 @@
    "proof": [
     {
      "who": [
-      "220"
-     ],
-     "src": [
-      124
-     ],
-     "says": "His marriage entry names his father as John."
-    },
-    {
-     "who": [
+      "220",
       "221"
      ],
      "src": [
-      367,
+      709,
+      124,
       538
      ],
-     "says": "In 1841 Edwin, eight, was living with her parents, John and Mary Paddy, at Farnborough. The family chart names her as his mother."
+     "says": "His baptism names both parents. His marriage entry names his father as John, and in 1841 he was living with Mary’s parents."
     }
-   ]
+   ],
+   "rival": "The censuses of 1841 and 1851 make him one to three years older than his baptism does. No other Edwin Schild of the time has been found."
   },
   "111": {
    "id": "111",
@@ -8224,12 +8342,18 @@
     "259",
     "260",
     "261",
-    "262"
+    "262",
+    "706"
    ],
    "partner": "71",
-   "parents": [],
+   "parents": [
+    "141"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "141"
+    ],
     "Partner link": [
      "71"
     ],
@@ -8240,14 +8364,23 @@
    "job": "Agricultural labourer at Framsden, 1851 to 1871.",
    "vitals": {
     "Born": "About 1806, Framsden, Suffolk",
+    "Baptised": "27 January 1807, Framsden",
+    "Also known as": "Gooding, at his baptism",
     "Married": "27 January 1835, Framsden",
     "Work": "Agricultural labourer",
     "Died": "1874, Bosmere district"
    },
    "story": [
-    "Julius Caesar Goodwin married Mary Last at Framsden on 27 January 1835. [259] In 1851 he was a farm labourer of 45 at Framsden, and the entry is written “Julas Ceasr”. [260] In 1871 he was still a farm labourer, aged 65. [261] His death was registered at Bosmere in 1874. [262]"
+    "Julius Caesar was baptised at Framsden on 27 January 1807, the natural son of Harriet Gooding. [706] Julius Caesar Goodwin married Mary Last at Framsden on 27 January 1835. [259] In 1851 he was a farm labourer of 45 at Framsden, and the entry is written “Julas Ceasr”. [260] In 1871 he was still a farm labourer, aged 65. [261] His death was registered at Bosmere in 1874. [262]"
    ],
    "life": [
+    {
+     "when": "1807",
+     "what": "Baptised, son of Harriet Gooding.",
+     "src": [
+      706
+     ]
+    },
     {
      "when": "1835",
      "what": "Married Mary Last.",
@@ -8285,8 +8418,22 @@
     }
    ],
    "leads": [
-    "His parents and baptism have not been found."
-   ]
+    "The baptism does not name his father."
+   ],
+   "proof": [
+    {
+     "who": [
+      "141"
+     ],
+     "src": [
+      706,
+      260,
+      261
+     ],
+     "says": "The baptism names her as his mother. He is the only Julius Caesar found at Framsden, and his census ages fit."
+    }
+   ],
+   "rival": "The baptism spells the surname Gooding. Later records spell it Goodwin."
   },
   "71": {
    "id": "71",
@@ -8298,7 +8445,8 @@
     "259",
     "260",
     "261",
-    "491"
+    "491",
+    "708"
    ],
    "partner": "70",
    "parents": [],
@@ -8351,7 +8499,7 @@
     }
    ],
    "leads": [
-    "Her parents are not known."
+    "A Mary, daughter of Thomas and Mary Last, was baptised at Gosbeck on 1 December 1811. The age and place fit. A second couple called Last had children there at the time, so this is not yet proven."
    ]
   },
   "138": {
@@ -8419,7 +8567,8 @@
     "255",
     "256",
     "273",
-    "274"
+    "274",
+    "707"
    ],
    "partner": "138",
    "parents": [],
@@ -8462,7 +8611,9 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [
+    "A Hannah, daughter of Thomas Manning and Mary, late Cullum, was baptised at Framsden on 25 April 1790. Her age fits, but other Hannah Mannings have not yet been ruled out."
+   ]
   },
   "226": {
    "id": "226",
@@ -10403,7 +10554,10 @@
     "476",
     "588",
     "588",
-    "606"
+    "606",
+    "471",
+    "472",
+    "473"
    ],
    "partner": "465",
    "parents": [],
@@ -10477,7 +10631,8 @@
    "leads": [
     "The marriage entry has not been found, only the bond.",
     "John Rudd of East Carleton, yeoman, signed the bond with him. Nothing says how they were related.",
-    "A typed list of the gravestones gives his death as 7 June 1806, aged 81. The register copy says 17 June and 87."
+    "A typed list of the gravestones gives his death as 7 June 1806, aged 81. The register copy says 17 June and 87.",
+    "An Edward Rudd, yeoman, married Ann Route in 1714 and was buried at East Carleton in 1738. How he was related is not known."
    ]
   },
   "465": {
@@ -14282,6 +14437,331 @@
    "leads": [
     "An Elizabeth Hudson had a base-born daughter Mary there in 1785. She may be the same woman."
    ]
+  },
+  "20": {
+   "id": "20",
+   "name": "Thomas Howard",
+   "dates": "c. 1883 – after June 1921",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "452",
+    "453",
+    "451",
+    "702"
+   ],
+   "partner": "21",
+   "parents": [],
+   "gen": 5,
+   "links": {
+    "Partner link": [
+     "21"
+    ],
+    "Child links": [
+     "10"
+    ]
+   },
+   "job": "Labourer for Norwich Corporation, 1921.",
+   "vitals": {
+    "Born": "About 1883, Norwich",
+    "Married": "Ada Eliza Skeet, early 1909, Norwich",
+    "Work": "Labourer for Norwich Corporation"
+   },
+   "story": [
+    "Thomas Charles Howard’s marriage to Ada Eliza Skeet was registered in Norwich in early 1909. [451] In June 1921 he was 37, a labourer for Norwich Corporation, living at 78 Northumberland Street, Norwich, with Ada and their children. [702]"
+   ],
+   "life": [
+    {
+     "when": "1909",
+     "what": "Married Ada Eliza Skeet in Norwich.",
+     "src": [
+      451
+     ]
+    },
+    {
+     "when": "1921",
+     "what": "Labourer for Norwich Corporation, aged 37.",
+     "src": [
+      702
+     ]
+    }
+   ],
+   "leads": [
+    "A Thomas Charles Howard, whose mother was a Wigger, was registered in Norwich in 1884. The 1921 census makes this Thomas about a year older, so the match is not certain.",
+    "A Thomas Charles Howard of Norwich died on 9 March 1935. He may be this man."
+   ]
+  },
+  "21": {
+   "id": "21",
+   "name": "Ada Eliza Skeet",
+   "dates": "c. 1889 – after June 1921",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "451",
+    "702"
+   ],
+   "partner": "20",
+   "parents": [],
+   "gen": 5,
+   "links": {
+    "Partner link": [
+     "20"
+    ],
+    "Child links": [
+     "10"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1889, Norwich",
+    "Married": "Thomas Charles Howard, early 1909, Norwich"
+   },
+   "story": [
+    "Ada’s marriage to Thomas Charles Howard was registered in Norwich in early 1909. [451] In June 1921 she was 31, living at 78 Northumberland Street, Norwich, with Thomas and their children. [702]"
+   ],
+   "life": [
+    {
+     "when": "1909",
+     "what": "Married Thomas Charles Howard in Norwich.",
+     "src": [
+      451
+     ]
+    },
+    {
+     "when": "1921",
+     "what": "Aged 31, at 78 Northumberland Street.",
+     "src": [
+      702
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "23": {
+   "id": "23",
+   "name": "Faith Eliza Baxter",
+   "dates": "c. 1885 – after June 1921",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "144",
+    "143",
+    "147",
+    "449",
+    "701"
+   ],
+   "partner": null,
+   "parents": [
+    "46",
+    "47"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "46",
+     "47"
+    ],
+    "Child links": [
+     "11"
+    ]
+   },
+   "job": "Housekeeper at Northall Green, East Dereham, 1911.",
+   "vitals": {
+    "Born": "About 1885, East Dereham, Norfolk",
+    "Work": "Housekeeper"
+   },
+   "story": [
+    "In April 1911 Faith Brooker was a married housekeeper of 26 at Northall Green, East Dereham, with Gladys, Reginald and Winifred. [143] In June 1921 she was 36, living at 8 Saw Mills Road, Norwich, and signed the census form Faith Eliza Brooker. [701]"
+   ],
+   "life": [
+    {
+     "when": "1911",
+     "what": "Housekeeper at Northall Green, aged 26.",
+     "src": [
+      143
+     ]
+    },
+    {
+     "when": "1921",
+     "what": "At 8 Saw Mills Road, Norwich, aged 36.",
+     "src": [
+      701
+     ]
+    }
+   ],
+   "leads": [
+    "Paul Brooker’s family history says she married John Henry Brooker, a soldier, in 1906. The marriage entry has not been seen."
+   ],
+   "proof": [
+    {
+     "who": [
+      "46",
+      "47"
+     ],
+     "src": [
+      449,
+      143,
+      147,
+      144
+     ],
+     "says": "Winifred’s birth entry gives Faith’s maiden name as Baxter. Her son Reginald, with her in 1911, was with William and Harriet Baxter in 1921 as their grandson. The published family history names them as her parents."
+    }
+   ],
+   "rival": "Faith’s own birth entry has not been seen."
+  },
+  "46": {
+   "id": "46",
+   "name": "William Bennett Baxter",
+   "dates": "c. 1846 – after June 1921",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "145",
+    "146",
+    "147"
+   ],
+   "partner": "47",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "47"
+    ],
+    "Child links": [
+     "23"
+    ]
+   },
+   "job": "Farm labourer, retired by 1921.",
+   "vitals": {
+    "Born": "About 1846",
+    "Married": "31 July 1866, Swanton Morley, Norfolk",
+    "Work": "Farm labourer"
+   },
+   "story": [
+    "In 1861 William was 15, in Robert Hudson’s house at Woodgate, Swanton Morley. [146] He married Harriet Barber at Swanton Morley on 31 July 1866 and signed with a cross. [145] In 1921 he was 75, a retired farm labourer at East Dereham, with Harriet and their grandson Reginald. [147]"
+   ],
+   "life": [
+    {
+     "when": "1861",
+     "what": "Aged 15, at Woodgate, Swanton Morley.",
+     "src": [
+      146
+     ]
+    },
+    {
+     "when": "1866",
+     "what": "Married Harriet Barber.",
+     "src": [
+      145
+     ]
+    },
+    {
+     "when": "1921",
+     "what": "Retired farm labourer, aged 75.",
+     "src": [
+      147
+     ]
+    }
+   ],
+   "leads": [
+    "His mother may be Eliza Baxter. She is on the Leads page."
+   ]
+  },
+  "47": {
+   "id": "47",
+   "name": "Harriet Barber",
+   "dates": "c. 1847 – after June 1921",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "145",
+    "147",
+    "359"
+   ],
+   "partner": "46",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "46"
+    ],
+    "Child links": [
+     "23"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1847, Gressenhall, Norfolk",
+    "Married": "31 July 1866, Swanton Morley, Norfolk"
+   },
+   "story": [
+    "In 1851 Harriet was four, born at Gressenhall, living with her grandparents James and Jemima Barber at Swanton Morley. [359] She married William Baxter there on 31 July 1866. [145] In 1921 she was 74, at East Dereham with William. [147]"
+   ],
+   "life": [
+    {
+     "when": "1851",
+     "what": "Aged four, with her grandparents.",
+     "src": [
+      359
+     ]
+    },
+    {
+     "when": "1866",
+     "what": "Married William Baxter.",
+     "src": [
+      145
+     ]
+    },
+    {
+     "when": "1921",
+     "what": "Aged 74, at East Dereham.",
+     "src": [
+      147
+     ]
+    }
+   ],
+   "leads": [
+    "The records do not name her mother. She is on the Leads page."
+   ]
+  },
+  "141": {
+   "id": "141",
+   "name": "Harriet Gooding",
+   "dates": "Living January 1807 · Framsden",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "706"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Child links": [
+     "70"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Children": "Julius Caesar, baptised 1807",
+    "Home": "Framsden, Suffolk"
+   },
+   "story": [
+    "Harriet’s son Julius Caesar was baptised at Framsden on 27 January 1807. [706] The entry calls him her natural son and names no father. [706]"
+   ],
+   "life": [
+    {
+     "when": "1807",
+     "what": "Son Julius Caesar baptised at Framsden.",
+     "src": [
+      706
+     ]
+    }
+   ],
+   "leads": [
+    "Her own baptism has not been found."
+   ]
   }
  },
  "R": [
@@ -14983,7 +15463,18 @@
   "1881 · George and Mary Ann Mann with George, 19, John, 17, Charles, 9, Eliza, 6, and William, 4 · census, Sutton, Suffolk · FamilySearch Q27D-T8M9",
   "April to June 1878 · Lilly Mary A. Mann, 9 · death index, Woodbridge 4a 435 · FreeBMD",
   "1871, 1881 and 1891 · Emanuel and Sarah Thurlow with William, Jane, Emma, Frederic, Ada, James, Frederick, Edward and Alice · census, Framsden, Suffolk · FamilySearch VFNC-14J, Q27D-GB5X and 4FDV-T3Z",
-  "1901 and 1911 · Emma, wife of Frederick Britton, with her sister Alice M. Thurlow in the house in 1901 · census, Ipswich, Suffolk · FamilySearch XSVC-T98 and X7GP-W81"
+  "1901 and 1911 · Emma, wife of Frederick Britton, with her sister Alice M. Thurlow in the house in 1901 · census, Ipswich, Suffolk · FamilySearch XSVC-T98 and X7GP-W81",
+  "1939 · Thomas C. Howard, born 9 January 1912, road pavior, and Winifred Howard, born 30 July 1910 · 1939 Register, 9 Valentine Street, Norwich, RG 101/6504F, page read · Ancestry image tna_r39_6504_6504f_014",
+  "19 June 1921 · Faith E. Brooker, 36, with Gladys, 15, and Winnie, 10, both born at East Dereham, and younger children; signed Faith Eliza Brooker · census, 8 Saw Mills Road, Norwich, RG 15/9699, page read · Ancestry record 14560580",
+  "19 June 1921 · Thomas Howard, 37, labourer for Norwich Corporation, and Ada, 31, with Emma, 14, Ada, 12, Maud, 10, Thomas, 9, and younger children · census, 78 Northumberland Street, Norwich, RG 15/9716, page read · Ancestry image 9716_0183",
+  "July 1988 · Winifred Howard, born 30 July 1910 · death index, Norwich · Ancestry",
+  "1909 to 1911 · every Winifred Brooker, 12 in all; the only Winifred H. was registered at Mitford in July to September 1910 · birth index · Ancestry",
+  "1911 to 1912 · every Thomas C. Howard, four in all; the only one in Norwich was registered in January to March 1912 · birth index · Ancestry",
+  "27 January 1807 · Julius Caesar, natural son of Harriet Gooding · baptism, Framsden, Suffolk, page read · Ancestry image 62751_48021001450_1829-00047",
+  "25 April 1790 · Hannah, daughter of Thomas Manning and Mary, late Cullum · baptism, Framsden, Suffolk, page read · Ancestry image 62751_48021001450_1829-00020",
+  "1 December 1811 · Mary, daughter of Thomas Last and Mary · baptism, Gosbeck, Suffolk, page read · Ancestry",
+  "1 September 1833 · Edwin Gerrard, son of John Conrad and Mary Schild, Greek Street, tailor, born 16 June 1833 · baptism, St George, Hanover Square, page read · Ancestry image 61865_314054001181_17959-00018",
+  "15 September 1720 · Joseph, son of Robert Rudd and Jane · baptism, East Carleton, Norfolk, page read · Ancestry"
  ],
  "S": {
   "F": [
@@ -15569,6 +16060,13 @@
    "510 511"
   ],
   [
+   "27 Jan 1807",
+   "Framsden",
+   "Julius Caesar baptised",
+   "He was the natural son of Harriet Gooding.",
+   "70 141"
+  ],
+  [
    "1 May 1810",
    "Surlingham, Norfolk",
    "Land from Uncle John",
@@ -15980,6 +16478,13 @@
    "Sarah Thurlow dies",
    "The notice called her the widow of Emanuel Thurlow, aged 74.",
    "35"
+  ],
+  [
+   "19 Jun 1921",
+   "Norwich",
+   "Two families in the census",
+   "Thomas Howard, nine, and Winifred Brooker, ten, were living in Norwich. They married there in 1933.",
+   "10 11 20 21 23"
   ],
   [
    "1924 Q4",
@@ -18245,743 +18750,20 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
-  "Index or transcript"
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked"
  ],
  "leads": [
-  {
-   "title": "Winifred Brooker and everyone behind her",
-   "why": "Sheila’s mother was Winifred H. Brooker, who married Thomas Howard in Norwich in 1933. Winifred Hayes Brooker, a baby at East Dereham in 1911, is the only Winifred H. Brooker in the birth indexes checked. That is a strong match, but no record joins them, and every name here depends on it.",
-   "proof": "The 1933 marriage certificate, which would give Winifred’s age and father.",
-   "people": [
-    {
-     "id": "22",
-     "name": "Robert Hayes",
-     "dates": "East Dereham · 1911",
-     "would": "Father of Winifred H Brooker",
-     "life": [
-      {
-       "when": "1901",
-       "what": "A builders’ carter at East Dereham, aged 16.",
-       "src": [
-        304
-       ]
-      },
-      {
-       "when": "1911",
-       "what": "Labourer on a farm, Northall Green.",
-       "src": [
-        143
-       ]
-      },
-      {
-       "when": "1924",
-       "what": "Reportedly married another woman at East Dereham.",
-       "src": [
-        144
-       ]
-      }
-     ]
-    },
-    {
-     "id": "23",
-     "name": "Faith Eliza Baxter",
-     "dates": "East Dereham · 1911",
-     "would": "Mother of Winifred H Brooker",
-     "life": [
-      {
-       "when": "1906",
-       "what": "Reported marriage to John Henry Brooker.",
-       "src": [
-        144
-       ]
-      },
-      {
-       "when": "1911",
-       "what": "Housekeeper at Northall Green.",
-       "src": [
-        143
-       ]
-      },
-      {
-       "when": "1921",
-       "what": "Her son Reginald living with her parents.",
-       "src": [
-        147
-       ]
-      }
-     ]
-    },
-    {
-     "id": "44",
-     "name": "Richard Edward Tilney Hayes",
-     "dates": "c. 1860 · Bramerton",
-     "would": "Father of Robert Hayes",
-     "life": [
-      {
-       "when": "1861",
-       "what": "Aged 1, with his grandfather Samuel Hayes.",
-       "src": [
-        306
-       ]
-      },
-      {
-       "when": "1879",
-       "what": "Married Pamela Bullmore at Surlingham.",
-       "src": [
-        305
-       ]
-      },
-      {
-       "when": "1881",
-       "what": "Farm labourer at Dilham, aged 21.",
-       "src": [
-        357
-       ]
-      },
-      {
-       "when": "1901",
-       "what": "At East Dereham with Robert, 16.",
-       "src": [
-        304
-       ]
-      }
-     ]
-    },
-    {
-     "id": "45",
-     "name": "Pamela Elizabeth Bullmore",
-     "dates": "c. 1860 · Dilham",
-     "would": "Mother of Robert Hayes",
-     "life": [
-      {
-       "when": "1871",
-       "what": "Aged 11, at Dilham.",
-       "src": [
-        358
-       ]
-      },
-      {
-       "when": "1879",
-       "what": "Married Richard Hayes at Surlingham.",
-       "src": [
-        305
-       ]
-      },
-      {
-       "when": "1881",
-       "what": "At Dilham with Richard and Samuel, 1.",
-       "src": [
-        357
-       ]
-      }
-     ]
-    },
-    {
-     "id": "46",
-     "name": "William Bennett Baxter",
-     "dates": "8 Jan 1846 · Gressenhall",
-     "would": "Father of Faith Eliza Baxter",
-     "life": [
-      {
-       "when": "1861",
-       "what": "Aged 15, in Robert Hudson’s household at Woodgate.",
-       "src": [
-        146
-       ]
-      },
-      {
-       "when": "1866",
-       "what": "Married Harriet Barber; made his mark.",
-       "src": [
-        145
-       ]
-      },
-      {
-       "when": "1921",
-       "what": "Retired farm labourer, 75.",
-       "src": [
-        147
-       ]
-      }
-     ]
-    },
-    {
-     "id": "47",
-     "name": "Harriet Barber",
-     "dates": "c. 1847 · Gressenhall",
-     "would": "Mother of Faith Eliza Baxter",
-     "life": [
-      {
-       "when": "1851",
-       "what": "Aged 4, with her grandparents at Swanton Morley.",
-       "src": [
-        359
-       ]
-      },
-      {
-       "when": "1866",
-       "what": "Married William Baxter.",
-       "src": [
-        145
-       ]
-      },
-      {
-       "when": "1921",
-       "what": "Aged 74, at East Dereham.",
-       "src": [
-        147
-       ]
-      }
-     ]
-    },
-    {
-     "id": "90",
-     "name": "William Bullimore",
-     "dates": "c. 1835 · Dilham",
-     "would": "Father of Pamela Elizabeth Bullmore",
-     "life": [
-      {
-       "when": "1871",
-       "what": "Gardener at Dilham, aged 36.",
-       "src": [
-        358
-       ]
-      }
-     ]
-    },
-    {
-     "id": "91",
-     "name": "Mary Bullimore",
-     "dates": "c. 1837 · Honing",
-     "would": "Mother of Pamela Elizabeth Bullmore",
-     "life": [
-      {
-       "when": "1871",
-       "what": "At Dilham, aged 34.",
-       "src": [
-        358
-       ]
-      }
-     ]
-    },
-    {
-     "id": "93",
-     "name": "Eliza Baxter",
-     "dates": "Gressenhall · 1846",
-     "would": "Mother of William Bennett Baxter",
-     "life": [
-      {
-       "when": "1824",
-       "what": "Probably baptised at Yaxham.",
-       "src": [
-        302
-       ]
-      },
-      {
-       "when": "1846",
-       "what": "Son William born at Gressenhall.",
-       "src": [
-        144
-       ]
-      },
-      {
-       "when": "1861",
-       "what": "Housekeeper to Robert Hudson.",
-       "src": [
-        146
-       ]
-      },
-      {
-       "when": "About 1861",
-       "what": "Banns read with John Hudson.",
-       "src": [
-        148
-       ]
-      }
-     ]
-    },
-    {
-     "id": "95",
-     "name": "Harriet Barber",
-     "dates": "Baptised 16 Jul 1826 · Swanton Morley",
-     "would": "Mother of Harriet Barber",
-     "life": [
-      {
-       "when": "1825",
-       "what": "Her parents married.",
-       "src": [
-        212
-       ]
-      }
-     ]
-    },
-    {
-     "id": "186",
-     "name": "James Baxter",
-     "dates": "c. 1800 – Jan 1874",
-     "would": "Father of Eliza Baxter",
-     "life": [
-      {
-       "when": "1822",
-       "what": "Married at Whinburgh on 11 June.",
-       "src": [
-        303
-       ]
-      },
-      {
-       "when": "1824",
-       "what": "Daughter Eliza baptised at Yaxham.",
-       "src": [
-        354
-       ]
-      },
-      {
-       "when": "1874",
-       "what": "Buried at Whinburgh, aged 74.",
-       "src": [
-        355
-       ]
-      }
-     ]
-    },
-    {
-     "id": "187",
-     "name": "Hannah Howard",
-     "dates": "c. 1800 – Oct 1866",
-     "would": "Mother of Eliza Baxter",
-     "life": [
-      {
-       "when": "1822",
-       "what": "Married at Whinburgh on 11 June.",
-       "src": [
-        303
-       ]
-      },
-      {
-       "when": "1822",
-       "what": "Son William baptised at Whinburgh on 24 March.",
-       "src": [
-        353
-       ]
-      },
-      {
-       "when": "1824",
-       "what": "Daughter Eliza baptised at Yaxham.",
-       "src": [
-        354
-       ]
-      },
-      {
-       "when": "1866",
-       "what": "Buried at Whinburgh.",
-       "src": [
-        356
-       ]
-      }
-     ]
-    },
-    {
-     "id": "190",
-     "name": "James Alderton Barber",
-     "dates": "1803 · Swanton Morley",
-     "would": "Father of Harriet Barber",
-     "life": [
-      {
-       "when": "1803",
-       "what": "Baptised at Swanton Morley.",
-       "src": [
-        211
-       ]
-      },
-      {
-       "when": "1825",
-       "what": "Married Jemima Harris.",
-       "src": [
-        212
-       ]
-      },
-      {
-       "when": "1851",
-       "what": "At Swanton Morley with their granddaughter Harriett, 4.",
-       "src": [
-        359
-       ]
-      },
-      {
-       "when": "1883",
-       "what": "Probably buried at Swanton Morley.",
-       "src": [
-        213
-       ]
-      }
-     ]
-    },
-    {
-     "id": "191",
-     "name": "Jemima Harris",
-     "dates": "20 Nov 1800 – Sep 1858",
-     "would": "Mother of Harriet Barber",
-     "life": [
-      {
-       "when": "1800",
-       "what": "Baptised, daughter of Elizabeth.",
-       "src": [
-        214
-       ]
-      },
-      {
-       "when": "1825",
-       "what": "Married James Barber.",
-       "src": [
-        212
-       ]
-      },
-      {
-       "when": "1851",
-       "what": "At Swanton Morley with their granddaughter Harriett, 4.",
-       "src": [
-        359
-       ]
-      },
-      {
-       "when": "1858",
-       "what": "Buried at Swanton Morley.",
-       "src": [
-        215
-       ]
-      }
-     ]
-    },
-    {
-     "id": "381",
-     "name": "Sarah Barber",
-     "dates": "Swanton Morley · 1803",
-     "would": "Mother of James Alderton Barber",
-     "life": [
-      {
-       "when": "1803",
-       "what": "Son James Alderton baptised.",
-       "src": [
-        211
-       ]
-      }
-     ]
-    },
-    {
-     "id": "383",
-     "name": "Elizabeth Harris",
-     "dates": "1768 – Jan 1847",
-     "would": "Mother of Jemima Harris",
-     "life": [
-      {
-       "when": "1768",
-       "what": "Baptised at Swanton Morley.",
-       "src": [
-        216
-       ]
-      },
-      {
-       "when": "1792–93",
-       "what": "Both parents buried as paupers.",
-       "src": [
-        220
-       ]
-      },
-      {
-       "when": "1800",
-       "what": "Daughter Jemima born.",
-       "src": [
-        214
-       ]
-      },
-      {
-       "when": "1847",
-       "what": "Buried on 29 January.",
-       "src": [
-        217
-       ]
-      }
-     ]
-    },
-    {
-     "id": "766",
-     "name": "Solomon Harris",
-     "dates": "1745? – Dec 1793",
-     "would": "Father of Elizabeth Harris",
-     "life": [
-      {
-       "when": "1745",
-       "what": "Probable baptism.",
-       "src": [
-        219
-       ]
-      },
-      {
-       "when": "1767",
-       "what": "Married Elizabeth Bradfield.",
-       "src": [
-        218
-       ]
-      },
-      {
-       "when": "1792–93",
-       "what": "Husband and wife buried as paupers.",
-       "src": [
-        220
-       ]
-      }
-     ]
-    },
-    {
-     "id": "767",
-     "name": "Elizabeth Bradfield",
-     "dates": "1745? – May 1792",
-     "would": "Mother of Elizabeth Harris",
-     "life": [
-      {
-       "when": "1745",
-       "what": "Probable baptism at East Dereham.",
-       "src": [
-        221
-       ]
-      },
-      {
-       "when": "1767",
-       "what": "Married Solomon Harris.",
-       "src": [
-        218
-       ]
-      },
-      {
-       "when": "1792",
-       "what": "Buried on 25 May.",
-       "src": [
-        220
-       ]
-      }
-     ]
-    },
-    {
-     "id": "1532",
-     "name": "Solomon Harris",
-     "dates": "Baptised 26 Jul 1702",
-     "would": "Father of Solomon Harris",
-     "life": [
-      {
-       "when": "1702",
-       "what": "Baptised, son of Francis and Thomasin.",
-       "src": [
-        222
-       ]
-      },
-      {
-       "when": "1724",
-       "what": "Married Mary Aires.",
-       "src": [
-        222
-       ]
-      },
-      {
-       "when": "1745",
-       "what": "Son Solomon baptised, mother Martha.",
-       "src": [
-        219
-       ]
-      }
-     ]
-    },
-    {
-     "id": "1533",
-     "name": "Martha Harris · maiden name unknown",
-     "dates": "Named 1745 – Aug 1774",
-     "would": "Mother of Solomon Harris",
-     "life": [
-      {
-       "when": "1745",
-       "what": "Son Solomon baptised.",
-       "src": [
-        219
-       ]
-      },
-      {
-       "when": "1774",
-       "what": "Buried on 17 August.",
-       "src": [
-        223
-       ]
-      }
-     ]
-    },
-    {
-     "id": "1534",
-     "name": "Allen Bradfield",
-     "dates": "Married 1737 – 1754?",
-     "would": "Father of Elizabeth Bradfield",
-     "life": [
-      {
-       "when": "1737",
-       "what": "Married Rachel Roshier.",
-       "src": [
-        224
-       ]
-      },
-      {
-       "when": "1745",
-       "what": "Daughter Elizabeth baptised.",
-       "src": [
-        221
-       ]
-      },
-      {
-       "when": "1754",
-       "what": "Probably buried on 28 February.",
-       "src": [
-        225
-       ]
-      }
-     ]
-    },
-    {
-     "id": "1535",
-     "name": "Rachel Roshier",
-     "dates": "Married 1737 – Jul 1746",
-     "would": "Mother of Elizabeth Bradfield",
-     "life": [
-      {
-       "when": "1737",
-       "what": "Married Allen Bradfield.",
-       "src": [
-        224
-       ]
-      },
-      {
-       "when": "1745",
-       "what": "Daughter Elizabeth baptised.",
-       "src": [
-        221
-       ]
-      },
-      {
-       "when": "1746",
-       "what": "Buried on 30 July.",
-       "src": [
-        225
-       ]
-      }
-     ]
-    },
-    {
-     "id": "3064",
-     "name": "Francis Harris",
-     "dates": "Married 1682? and 1702",
-     "would": "Father of Solomon Harris",
-     "life": [
-      {
-       "when": "1682–1700",
-       "what": "Probable first marriage.",
-       "src": [
-        226
-       ]
-      },
-      {
-       "when": "1702",
-       "what": "Married Thomasin Bull; son Solomon born.",
-       "src": [
-        226,
-        222
-       ]
-      }
-     ]
-    },
-    {
-     "id": "3065",
-     "name": "Thomasin Bull · maiden name unknown",
-     "dates": "Married 1702 – 1718?",
-     "would": "Mother of Solomon Harris",
-     "life": [
-      {
-       "when": "1702",
-       "what": "Married Francis Harris.",
-       "src": [
-        226
-       ]
-      },
-      {
-       "when": "1718",
-       "what": "Probably buried.",
-       "src": [
-        227
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "The Howards of Norwich",
-   "why": "Winifred married Thomas C. Howard in Norwich in 1933. A Thomas Charles Howard was born there in early 1912, and he is the closest match found. The groom could have come from somewhere else.",
-   "proof": "The 1933 marriage certificate, which would name Thomas’s father.",
-   "people": [
-    {
-     "id": "20",
-     "name": "Thomas Charles Howard",
-     "dates": "1884 – 9 Mar 1935",
-     "would": "Father of Thomas C Howard",
-     "life": [
-      {
-       "when": "1884",
-       "what": "Birth registered in Norwich.",
-       "src": [
-        453
-       ]
-      },
-      {
-       "when": "1909",
-       "what": "Marriage to Ada Skeet registered in Norwich.",
-       "src": [
-        451
-       ]
-      },
-      {
-       "when": "1912",
-       "what": "Son Thomas Charles’s birth registered.",
-       "src": [
-        450
-       ]
-      },
-      {
-       "when": "1935",
-       "what": "Died on 9 March.",
-       "src": [
-        452
-       ]
-      }
-     ]
-    },
-    {
-     "id": "21",
-     "name": "Ada Eliza Skeet",
-     "dates": "m. 1909 · Norwich",
-     "would": "Mother of Thomas C Howard",
-     "life": [
-      {
-       "when": "1909",
-       "what": "Marriage to Thomas Charles Howard registered in Norwich.",
-       "src": [
-        451
-       ]
-      },
-      {
-       "when": "1912",
-       "what": "Named as Skeet when Thomas Charles was registered.",
-       "src": [
-        450
-       ]
-      }
-     ]
-    }
-   ]
-  },
   {
    "title": "The Loyalist Baxters",
    "why": "The family chart makes Dr William Dacier Baxter a grandson of Simon Baxter, a Loyalist in the American Revolution. Simon was real, but nothing found connects him to the English doctor. A published list of William Baxter’s children does not include him.",
@@ -19608,64 +19390,6 @@
    ]
   },
   {
-   "title": "Edward and Ann Rudd",
-   "why": "Edward Rudd was a yeoman of East Carleton, as Joseph was, and married about six years before Joseph was born. Two other Rudd men lived in the parish, and no record names Joseph’s father.",
-   "proof": "Joseph’s baptism, or a will or manor court entry naming his father.",
-   "people": [
-    {
-     "id": "928",
-     "name": "Edward Rudd",
-     "dates": "m. 1714 – Oct 1738 · East Carleton",
-     "would": "Father of Joseph Rudd",
-     "life": [
-      {
-       "when": "1714",
-       "what": "Married Ann Route in Norwich.",
-       "src": [
-        471
-       ]
-      },
-      {
-       "when": "1738",
-       "what": "Buried at East Carleton on 8 October.",
-       "src": [
-        472
-       ]
-      },
-      {
-       "when": "1738",
-       "what": "His widow Ann dealt with his goods.",
-       "src": [
-        473
-       ]
-      }
-     ]
-    },
-    {
-     "id": "929",
-     "name": "Ann Route",
-     "dates": "m. 1714 · East Carleton",
-     "would": "Mother of Joseph Rudd",
-     "life": [
-      {
-       "when": "1714",
-       "what": "Married Edward Rudd in Norwich.",
-       "src": [
-        471
-       ]
-      },
-      {
-       "when": "1738",
-       "what": "Dealt with her husband’s goods.",
-       "src": [
-        473
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "Henry and Jemima Rudd",
    "why": "The other witness at Mary’s wedding was Jemima Pummel, who was born Jemima Rudd, the daughter of this couple. They lived in the parish where Mary married, and had a daughter Marianne there in 1802. The site used to show Henry Rudd and Mary Frost of Reepham as Mary’s parents. They had a Mary baptised in 1805 and cannot be ruled out.",
    "proof": "Mary Coe’s death certificate of 1849, or a record naming her father.",
@@ -19919,6 +19643,632 @@
        "what": "Elizabeth, wife of an Isaac Page, buried at Brooke.",
        "src": [
         661
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Robert Hayes and his family",
+   "why": "Robert headed the house at Northall Green in 1911. Winifred was eight months old there, and Hayes is her middle name. But her birth was registered as Brooker, and her mother was married to a Mr Brooker. The census form calls all three of Faith’s children “son” or “daughter”, so it does not show whose they were.",
+   "proof": "A record naming Winifred’s father, or a DNA match with the Hayes family.",
+   "people": [
+    {
+     "id": "22",
+     "name": "Robert Hayes",
+     "dates": "East Dereham · 1911",
+     "would": "Father of Winifred H Brooker",
+     "life": [
+      {
+       "when": "1901",
+       "what": "A builders’ carter at East Dereham, aged 16.",
+       "src": [
+        304
+       ]
+      },
+      {
+       "when": "1911",
+       "what": "Labourer on a farm, Northall Green.",
+       "src": [
+        143
+       ]
+      },
+      {
+       "when": "1924",
+       "what": "Reportedly married another woman at East Dereham.",
+       "src": [
+        144
+       ]
+      }
+     ]
+    },
+    {
+     "id": "44",
+     "name": "Richard Edward Tilney Hayes",
+     "dates": "c. 1860 · Bramerton",
+     "would": "Father of Robert Hayes",
+     "life": [
+      {
+       "when": "1861",
+       "what": "Aged 1, with his grandfather Samuel Hayes.",
+       "src": [
+        306
+       ]
+      },
+      {
+       "when": "1879",
+       "what": "Married Pamela Bullmore at Surlingham.",
+       "src": [
+        305
+       ]
+      },
+      {
+       "when": "1881",
+       "what": "Farm labourer at Dilham, aged 21.",
+       "src": [
+        357
+       ]
+      },
+      {
+       "when": "1901",
+       "what": "At East Dereham with Robert, 16.",
+       "src": [
+        304
+       ]
+      }
+     ]
+    },
+    {
+     "id": "45",
+     "name": "Pamela Elizabeth Bullmore",
+     "dates": "c. 1860 · Dilham",
+     "would": "Mother of Robert Hayes",
+     "life": [
+      {
+       "when": "1871",
+       "what": "Aged 11, at Dilham.",
+       "src": [
+        358
+       ]
+      },
+      {
+       "when": "1879",
+       "what": "Married Richard Hayes at Surlingham.",
+       "src": [
+        305
+       ]
+      },
+      {
+       "when": "1881",
+       "what": "At Dilham with Richard and Samuel, 1.",
+       "src": [
+        357
+       ]
+      }
+     ]
+    },
+    {
+     "id": "90",
+     "name": "William Bullimore",
+     "dates": "c. 1835 · Dilham",
+     "would": "Father of Pamela Elizabeth Bullmore",
+     "life": [
+      {
+       "when": "1871",
+       "what": "Gardener at Dilham, aged 36.",
+       "src": [
+        358
+       ]
+      }
+     ]
+    },
+    {
+     "id": "91",
+     "name": "Mary Bullimore",
+     "dates": "c. 1837 · Honing",
+     "would": "Mother of Pamela Elizabeth Bullmore",
+     "life": [
+      {
+       "when": "1871",
+       "what": "At Dilham, aged 34.",
+       "src": [
+        358
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Behind William Baxter and Harriet Barber",
+   "why": "William and Harriet are proven. Their mothers are named only in a published family history, and nobody further back can be added until those two links are proven.",
+   "proof": "William’s birth certificate of 1846 and Harriet’s of 1847.",
+   "people": [
+    {
+     "id": "93",
+     "name": "Eliza Baxter",
+     "dates": "Gressenhall · 1846",
+     "would": "Mother of William Bennett Baxter",
+     "life": [
+      {
+       "when": "1824",
+       "what": "Probably baptised at Yaxham.",
+       "src": [
+        302
+       ]
+      },
+      {
+       "when": "1846",
+       "what": "Son William born at Gressenhall.",
+       "src": [
+        144
+       ]
+      },
+      {
+       "when": "1861",
+       "what": "Housekeeper to Robert Hudson.",
+       "src": [
+        146
+       ]
+      },
+      {
+       "when": "About 1861",
+       "what": "Banns read with John Hudson.",
+       "src": [
+        148
+       ]
+      }
+     ]
+    },
+    {
+     "id": "95",
+     "name": "Harriet Barber",
+     "dates": "Baptised 16 Jul 1826 · Swanton Morley",
+     "would": "Mother of Harriet Barber",
+     "life": [
+      {
+       "when": "1825",
+       "what": "Her parents married.",
+       "src": [
+        212
+       ]
+      }
+     ]
+    },
+    {
+     "id": "186",
+     "name": "James Baxter",
+     "dates": "c. 1800 – Jan 1874",
+     "would": "Father of Eliza Baxter",
+     "life": [
+      {
+       "when": "1822",
+       "what": "Married at Whinburgh on 11 June.",
+       "src": [
+        303
+       ]
+      },
+      {
+       "when": "1824",
+       "what": "Daughter Eliza baptised at Yaxham.",
+       "src": [
+        354
+       ]
+      },
+      {
+       "when": "1874",
+       "what": "Buried at Whinburgh, aged 74.",
+       "src": [
+        355
+       ]
+      }
+     ]
+    },
+    {
+     "id": "187",
+     "name": "Hannah Howard",
+     "dates": "c. 1800 – Oct 1866",
+     "would": "Mother of Eliza Baxter",
+     "life": [
+      {
+       "when": "1822",
+       "what": "Married at Whinburgh on 11 June.",
+       "src": [
+        303
+       ]
+      },
+      {
+       "when": "1822",
+       "what": "Son William baptised at Whinburgh on 24 March.",
+       "src": [
+        353
+       ]
+      },
+      {
+       "when": "1824",
+       "what": "Daughter Eliza baptised at Yaxham.",
+       "src": [
+        354
+       ]
+      },
+      {
+       "when": "1866",
+       "what": "Buried at Whinburgh.",
+       "src": [
+        356
+       ]
+      }
+     ]
+    },
+    {
+     "id": "190",
+     "name": "James Alderton Barber",
+     "dates": "1803 · Swanton Morley",
+     "would": "Father of Harriet Barber",
+     "life": [
+      {
+       "when": "1803",
+       "what": "Baptised at Swanton Morley.",
+       "src": [
+        211
+       ]
+      },
+      {
+       "when": "1825",
+       "what": "Married Jemima Harris.",
+       "src": [
+        212
+       ]
+      },
+      {
+       "when": "1851",
+       "what": "At Swanton Morley with their granddaughter Harriett, 4.",
+       "src": [
+        359
+       ]
+      },
+      {
+       "when": "1883",
+       "what": "Probably buried at Swanton Morley.",
+       "src": [
+        213
+       ]
+      }
+     ]
+    },
+    {
+     "id": "191",
+     "name": "Jemima Harris",
+     "dates": "20 Nov 1800 – Sep 1858",
+     "would": "Mother of Harriet Barber",
+     "life": [
+      {
+       "when": "1800",
+       "what": "Baptised, daughter of Elizabeth.",
+       "src": [
+        214
+       ]
+      },
+      {
+       "when": "1825",
+       "what": "Married James Barber.",
+       "src": [
+        212
+       ]
+      },
+      {
+       "when": "1851",
+       "what": "At Swanton Morley with their granddaughter Harriett, 4.",
+       "src": [
+        359
+       ]
+      },
+      {
+       "when": "1858",
+       "what": "Buried at Swanton Morley.",
+       "src": [
+        215
+       ]
+      }
+     ]
+    },
+    {
+     "id": "381",
+     "name": "Sarah Barber",
+     "dates": "Swanton Morley · 1803",
+     "would": "Mother of James Alderton Barber",
+     "life": [
+      {
+       "when": "1803",
+       "what": "Son James Alderton baptised.",
+       "src": [
+        211
+       ]
+      }
+     ]
+    },
+    {
+     "id": "383",
+     "name": "Elizabeth Harris",
+     "dates": "1768 – Jan 1847",
+     "would": "Mother of Jemima Harris",
+     "life": [
+      {
+       "when": "1768",
+       "what": "Baptised at Swanton Morley.",
+       "src": [
+        216
+       ]
+      },
+      {
+       "when": "1792–93",
+       "what": "Both parents buried as paupers.",
+       "src": [
+        220
+       ]
+      },
+      {
+       "when": "1800",
+       "what": "Daughter Jemima born.",
+       "src": [
+        214
+       ]
+      },
+      {
+       "when": "1847",
+       "what": "Buried on 29 January.",
+       "src": [
+        217
+       ]
+      }
+     ]
+    },
+    {
+     "id": "766",
+     "name": "Solomon Harris",
+     "dates": "1745? – Dec 1793",
+     "would": "Father of Elizabeth Harris",
+     "life": [
+      {
+       "when": "1745",
+       "what": "Probable baptism.",
+       "src": [
+        219
+       ]
+      },
+      {
+       "when": "1767",
+       "what": "Married Elizabeth Bradfield.",
+       "src": [
+        218
+       ]
+      },
+      {
+       "when": "1792–93",
+       "what": "Husband and wife buried as paupers.",
+       "src": [
+        220
+       ]
+      }
+     ]
+    },
+    {
+     "id": "767",
+     "name": "Elizabeth Bradfield",
+     "dates": "1745? – May 1792",
+     "would": "Mother of Elizabeth Harris",
+     "life": [
+      {
+       "when": "1745",
+       "what": "Probable baptism at East Dereham.",
+       "src": [
+        221
+       ]
+      },
+      {
+       "when": "1767",
+       "what": "Married Solomon Harris.",
+       "src": [
+        218
+       ]
+      },
+      {
+       "when": "1792",
+       "what": "Buried on 25 May.",
+       "src": [
+        220
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1532",
+     "name": "Solomon Harris",
+     "dates": "Baptised 26 Jul 1702",
+     "would": "Father of Solomon Harris",
+     "life": [
+      {
+       "when": "1702",
+       "what": "Baptised, son of Francis and Thomasin.",
+       "src": [
+        222
+       ]
+      },
+      {
+       "when": "1724",
+       "what": "Married Mary Aires.",
+       "src": [
+        222
+       ]
+      },
+      {
+       "when": "1745",
+       "what": "Son Solomon baptised, mother Martha.",
+       "src": [
+        219
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1533",
+     "name": "Martha Harris · maiden name unknown",
+     "dates": "Named 1745 – Aug 1774",
+     "would": "Mother of Solomon Harris",
+     "life": [
+      {
+       "when": "1745",
+       "what": "Son Solomon baptised.",
+       "src": [
+        219
+       ]
+      },
+      {
+       "when": "1774",
+       "what": "Buried on 17 August.",
+       "src": [
+        223
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1534",
+     "name": "Allen Bradfield",
+     "dates": "Married 1737 – 1754?",
+     "would": "Father of Elizabeth Bradfield",
+     "life": [
+      {
+       "when": "1737",
+       "what": "Married Rachel Roshier.",
+       "src": [
+        224
+       ]
+      },
+      {
+       "when": "1745",
+       "what": "Daughter Elizabeth baptised.",
+       "src": [
+        221
+       ]
+      },
+      {
+       "when": "1754",
+       "what": "Probably buried on 28 February.",
+       "src": [
+        225
+       ]
+      }
+     ]
+    },
+    {
+     "id": "1535",
+     "name": "Rachel Roshier",
+     "dates": "Married 1737 – Jul 1746",
+     "would": "Mother of Elizabeth Bradfield",
+     "life": [
+      {
+       "when": "1737",
+       "what": "Married Allen Bradfield.",
+       "src": [
+        224
+       ]
+      },
+      {
+       "when": "1745",
+       "what": "Daughter Elizabeth baptised.",
+       "src": [
+        221
+       ]
+      },
+      {
+       "when": "1746",
+       "what": "Buried on 30 July.",
+       "src": [
+        225
+       ]
+      }
+     ]
+    },
+    {
+     "id": "3064",
+     "name": "Francis Harris",
+     "dates": "Married 1682? and 1702",
+     "would": "Father of Solomon Harris",
+     "life": [
+      {
+       "when": "1682–1700",
+       "what": "Probable first marriage.",
+       "src": [
+        226
+       ]
+      },
+      {
+       "when": "1702",
+       "what": "Married Thomasin Bull; son Solomon born.",
+       "src": [
+        226,
+        222
+       ]
+      }
+     ]
+    },
+    {
+     "id": "3065",
+     "name": "Thomasin Bull · maiden name unknown",
+     "dates": "Married 1702 – 1718?",
+     "would": "Mother of Solomon Harris",
+     "life": [
+      {
+       "when": "1702",
+       "what": "Married Francis Harris.",
+       "src": [
+        226
+       ]
+      },
+      {
+       "when": "1718",
+       "what": "Probably buried.",
+       "src": [
+        227
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Robert and Jane Rudd",
+   "why": "They had a son Joseph baptised at East Carleton in September 1720. His age at death points to a year or so earlier, so the match is close but not proven. The site used to suggest Edward and Ann Rudd. No Joseph has been found among their children.",
+   "proof": "A will or manor court entry naming Joseph’s father.",
+   "people": [
+    {
+     "id": "928",
+     "name": "Robert Rudd",
+     "dates": "Living 1720 · East Carleton",
+     "would": "Father of Joseph Rudd",
+     "life": [
+      {
+       "when": "1720",
+       "what": "Son Joseph baptised at East Carleton.",
+       "src": [
+        710
+       ]
+      }
+     ]
+    },
+    {
+     "id": "929",
+     "name": "Jane Rudd",
+     "dates": "Living 1720 · East Carleton",
+     "would": "Mother of Joseph Rudd",
+     "life": [
+      {
+       "when": "1720",
+       "what": "Son Joseph baptised at East Carleton.",
+       "src": [
+        710
        ]
       }
      ]
@@ -22642,6 +22992,76 @@
      ]
     ]
    ]
+  },
+  {
+   "of": [
+    "20",
+    "21"
+   ],
+   "list": [
+    [
+     "Emma",
+     "aged 14 in 1921",
+     [
+      702
+     ]
+    ],
+    [
+     "Ada",
+     "aged 12 in 1921",
+     [
+      702
+     ]
+    ],
+    [
+     "Maud",
+     "aged 10 in 1921",
+     [
+      702
+     ]
+    ],
+    [
+     "Thomas Charles",
+     "born 9 January 1912",
+     [
+      700,
+      450
+     ],
+     "10"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "23"
+   ],
+   "list": [
+    [
+     "Gladys",
+     "aged 15 in 1921",
+     [
+      143,
+      701
+     ]
+    ],
+    [
+     "Reginald",
+     "aged 2 in 1911; with his grandparents in 1921",
+     [
+      143,
+      147
+     ]
+    ],
+    [
+     "Winifred Hayes",
+     "born 30 July 1910",
+     [
+      700,
+      449
+     ],
+     "11"
+    ]
+   ]
   }
  ],
  "searched": [
@@ -22783,6 +23203,26 @@
    "what": "War graves for the Creasy and Cage brothers",
    "where": "The Commonwealth War Graves Commission",
    "result": "The site did not let our browser in.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "134"
+   ],
+   "what": "The baptism of Samuel Creasy, about 1793",
+   "where": "The Framsden register, 1790 to 1797",
+   "result": "It is not there. The register has no baptisms between June 1794 and February 1796.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "141"
+   ],
+   "what": "The baptism of Harriet Gooding",
+   "where": "The Framsden register, 1786 to 1797",
+   "result": "It is not there.",
    "when": "25 December 2026"
   }
  ]
