@@ -14983,7 +14983,7 @@
    },
    "story": [
     "Joseph was baptised at Charsfield on 7 October 1753, the son of James and Sarah Creasy. [730] He married Anne Hunt at Framsden on 16 December 1782 and signed his name. [714] Their son Samuel was baptised there on 31 August 1794. [711]",
-    "A Joseph Creasy of Framsden was buried on 26 February 1829, and the printed register gives his age as 78, which points to a birth about 1750 rather than 1753. [823] A John Creasy of Framsden, aged 54, had been buried a month before him, and a Henry Creasy of six months was buried that April. [824][825] A Joseph Creasey, son of Joseph and Anna, was baptised at Framsden on 13 January 1784. [829]"
+    "A Joseph Creasy of Framsden was buried on 26 February 1829, and the printed register gives his age as 78, which points to a birth about 1750 rather than 1753. [823] A John Creasy of Framsden, aged 54, had been buried a month before him, and a Henry Creasy of six months was buried that April. [824][825] His eldest son Joseph, baptised at Framsden on 13 January 1784, is entered in the bishop’s copy as well as in the parish register. [829]"
    ],
    "life": [
     {
@@ -15391,7 +15391,9 @@
     "789",
     "830",
     "831",
-    "832"
+    "832",
+    "833",
+    "834"
    ],
    "partner": "537",
    "parents": [],
@@ -15413,7 +15415,8 @@
     "James, of Charsfield, married Sarah Lancaster at Brandeston on 18 November 1742. [729] Their son Joseph was baptised at Charsfield on 7 October 1753. [730] Their daughter Pleasant was baptised at Framsden on 1 July 1759. [733]",
     "In the whole of the Suffolk bishops’ transcripts only two burials of a James Creasy stand in the deanery that covers Framsden, in September 1801 and April 1802. [830]",
     "Their eldest child was William, baptised at Charsfield on 4 September 1743, nine and a half months after the wedding, and the bishop’s copy of the register spells the surname Crece. [831]",
-    "The bishop’s copies for Charsfield carry nine Creasy entries between 1743 and 1762, and not one of them is a burial of James or of Sarah. [832]"
+    "The bishop’s copies for Charsfield carry nine Creasy entries between 1743 and 1762, and not one of them is a burial of James or of Sarah. [832]",
+    "The bishop’s copy of that marriage calls him a singleman and Sarah a singlewoman, so neither of them had been married before. [833] It is the only Creasy entry of any kind in the Brandeston copies, so he was neither baptised nor buried in his wife’s parish. [834]"
    ],
    "life": [
     {
@@ -15462,7 +15465,8 @@
     "779",
     "780",
     "821",
-    "831"
+    "831",
+    "833"
    ],
    "partner": "536",
    "parents": [
@@ -15492,7 +15496,8 @@
    "story": [
     "Sarah was baptised at Brandeston on 9 October 1715, the daughter of Thomas and Sarah Lancaster. [777] She married James Creasy there on 18 November 1742. [729] Their son Joseph was baptised at Charsfield on 7 October 1753. [730] Their daughter Pleasant was baptised at Framsden on 1 July 1759. [733]",
     "A Sarah Creasie was buried at Framsden on 21 January 1774, and the entry gives no age and names no husband. [821]",
-    "Her first child was William, baptised at Charsfield on 4 September 1743. [831]"
+    "Her first child was William, baptised at Charsfield on 4 September 1743. [831]",
+    "The bishop’s copy of the marriage calls her a singlewoman of Brandeston and James a singleman of Charsfield. [833]"
    ],
    "life": [
     {
@@ -16496,7 +16501,9 @@
   "13 January 1784 · Joseph Creasey, son of Joseph and Anna · baptism, Framsden, Suffolk · index entry only · Ancestry index to the Suffolk bishops’ transcripts",
   "1560 to 1853 · every indexed Framsden entry in the Suffolk bishops’ transcripts searched, 675 under one spelling of the village and 113 surnames beginning Cre- under the other, together with every James Creasy in the whole collection · index entry only · Ancestry index to the Suffolk bishops’ transcripts",
   "4 September 1743 · “William the Son of James & Sarah Crece was baptized September 4th” · baptism, Charsfield, Suffolk; the bishop’s copy, written out separately for the diocese, page read · Ancestry image 62751_73022001099_3990-00004",
-  "1743 to 1762 · every Charsfield entry under a surname beginning Cre- in the Suffolk bishops’ transcripts, nine records in all, and the alternative spelling Charsfeild, which returns nothing · index entry only · Ancestry index to the Suffolk bishops’ transcripts"
+  "1743 to 1762 · every Charsfield entry under a surname beginning Cre- in the Suffolk bishops’ transcripts, nine records in all, and the alternative spelling Charsfeild, which returns nothing · index entry only · Ancestry index to the Suffolk bishops’ transcripts",
+  "18 November 1742 · “James Creasy of Charsfeild Singleman & Sarah Lancaster of Brandeston Singlewoman were married november 18” · marriage, Brandeston, Suffolk; the bishop’s copy, written out separately for the diocese, page read · Ancestry image 62751_73022001099_3976-00002",
+  "1560 to 1853 · every Brandeston entry under a surname beginning Cre- or Lanc- in the Suffolk bishops’ transcripts: one Creasy record, the 1742 marriage, and seven Lancaster records, all of them already held from the parish register · index entry only · Ancestry index to the Suffolk bishops’ transcripts"
  ],
  "S": {
   "F": [
@@ -20092,6 +20099,8 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
   "Index or transcript",
   "Original page, read twice independently",
   "Index or transcript"
@@ -26023,6 +26032,19 @@
    "what": "A burial of James Creasy or Sarah his wife at Charsfield",
    "where": "Every Charsfield entry under a surname beginning Cre- in the Suffolk bishops’ transcripts",
    "result": "None. The nine Charsfield records are eight baptisms and two burials, of a Sarah in January 1745 and of Absalom in July 1756, both of them children. The copies for 1753, 1755 and 1759 carry no Creasy entry at all, so the second copy is not complete for this parish.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536",
+    "537",
+    "1074",
+    "1075"
+   ],
+   "what": "Anything new at Brandeston, where James and Sarah married",
+   "where": "Every Brandeston entry under a surname beginning Cre- or Lanc- in the Suffolk bishops’ transcripts",
+   "result": "Nothing new. The only Creasy record is the 1742 marriage, and all seven Lancaster records were already held from the parish register: the baptisms of Joseph in 1705, Sarah in 1715 and Mary in 1718, the burial of the infant Mary in 1719, and the burials of Thomas and Sarah Lancaster in 1751. The second copy of the marriage does add that both were single.",
    "when": "26 December 2026"
   }
  ]
