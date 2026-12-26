@@ -14612,20 +14612,33 @@
   },
   "20": {
    "id": "20",
-   "name": "Thomas Howard",
-   "dates": "c. 1883 – after June 1921",
+   "name": "Thomas Charles Howard",
+   "dates": "1884 – 9 March 1935",
    "status": "Likely",
    "facts": [],
    "src": [
     "452",
     "453",
     "451",
-    "702"
+    "702",
+    "450",
+    "843",
+    "844",
+    "850",
+    "851",
+    "852"
    ],
    "partner": "21",
-   "parents": [],
+   "parents": [
+    "40",
+    "41"
+   ],
    "gen": 5,
    "links": {
+    "Parent links": [
+     "40",
+     "41"
+    ],
     "Partner link": [
      "21"
     ],
@@ -14635,12 +14648,15 @@
    },
    "job": "Labourer for Norwich Corporation, 1921.",
    "vitals": {
-    "Born": "About 1883, Norwich",
+    "Born": "July to September 1884, Norwich",
     "Married": "Ada Eliza Skeet, early 1909, Norwich",
-    "Work": "Labourer for Norwich Corporation"
+    "Work": "Labourer for Norwich Corporation",
+    "Died": "9 March 1935, Norwich"
    },
    "story": [
-    "Thomas Charles Howard’s marriage to Ada Eliza Skeet was registered in Norwich in early 1909. [451] In June 1921 he was 37, a labourer for Norwich Corporation, living at 78 Northumberland Street, Norwich, with Ada and their children. [702]"
+    "Thomas Charles Howard’s marriage to Ada Eliza Skeet was registered in Norwich in early 1909. [451] In June 1921 he was 37, a labourer for Norwich Corporation, living at 78 Northumberland Street, Norwich, with Ada and their children. [702]",
+    "He was born at Norwich between July and September 1884, the son of Thomas Richard Howard and Eliza Wigger, and the birth index gives his mother’s maiden name as Skeet for his own son and Wigger for himself. [450, 453] In 1891 he was six, at home with his parents, his sister Rachael and his brothers William and Charles. [843] In 1901 he was sixteen, at 22 Stacy Road, Norwich, with the same family. [844]",
+    "He died on 9 March 1935 and the death was registered at Norwich that quarter, his age given as 50. [452, 850]"
    ],
    "life": [
     {
@@ -14661,7 +14677,25 @@
    "leads": [
     "A Thomas Charles Howard, whose mother was a Wigger, was registered in Norwich in 1884. The 1921 census makes this Thomas about a year older, so the match is not certain.",
     "A Thomas Charles Howard of Norwich died on 9 March 1935. He may be this man."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "40",
+      "41"
+     ],
+     "src": [
+      453,
+      850,
+      851,
+      843,
+      844,
+      852
+     ],
+     "says": "The birth index gives a Thomas Charles Howard registered at Norwich in 1884 with the mother’s maiden name Wigger, and the only Howard who married a Wigger at Norwich was Thomas Richard Howard in 1882. He died aged 50 in March 1935, so he was born between March 1884 and March 1885, and of the three Thomas Howards registered at Norwich in those two years only the 1884 one falls in that window. His own 1909 marriage was not in a Norfolk church, so no register entry names his father."
+    }
+   ],
+   "rival": "No record names his father outright. The 1909 marriage was not in a church, so no register entry gives it."
   },
   "21": {
    "id": "21",
@@ -15667,6 +15701,571 @@
    "leads": [
     "Her surname before marriage is not known."
    ]
+  },
+  "40": {
+   "id": "40",
+   "name": "Thomas Richard Howard",
+   "dates": "Dec 1859 – after 1901 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "842",
+    "843",
+    "844",
+    "845",
+    "846"
+   ],
+   "partner": "41",
+   "parents": [
+    "80",
+    "81"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "80",
+     "81"
+    ],
+    "Partner link": [
+     "41"
+    ],
+    "Child links": [
+     "20"
+    ]
+   },
+   "job": "Bricklayer at Norwich, 1882 to 1901.",
+   "vitals": {
+    "Born": "15 December 1859, Norwich",
+    "Baptised": "6 January 1860, St Helen, Norwich",
+    "Married": "Eliza Wigger, 20 February 1882, St Peter Mancroft, Norwich",
+    "Work": "Bricklayer",
+    "Home": "Norwich"
+   },
+   "story": [
+    "Thomas Richard was born on 15 December 1859 and baptised at St Helen, Norwich, on 6 January 1860 with his elder sister Emma Ruth, the children of Thomas and Rachel Howard; their father was a bricklayer. [845] He was one year old in his father’s house at Norwich St Paul in 1861. [846]",
+    "On 20 February 1882, aged 22, he married Eliza Wigger at St Peter Mancroft, Norwich, after banns. He was a bricklayer, as his father had been, and his father is entered as a builder. Both signed their own names. [842]",
+    "In 1891 he was 31, with Eliza and four children. [843] In 1901 he was 41 and still a bricklayer, at 22 Stacy Road with Eliza and six children. [844] The index to that census reads his name as Hermas; the page plainly reads Thomas R. [844]"
+   ],
+   "life": [
+    {
+     "when": "1859",
+     "what": "Born at Norwich.",
+     "src": [
+      845
+     ]
+    },
+    {
+     "when": "1860",
+     "what": "Baptised at St Helen with his sister Emma Ruth.",
+     "src": [
+      845
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "One year old in his father’s house.",
+     "src": [
+      846
+     ]
+    },
+    {
+     "when": "1882",
+     "what": "Married Eliza Wigger at St Peter Mancroft.",
+     "src": [
+      842
+     ]
+    },
+    {
+     "when": "1891",
+     "what": "At Norwich with Eliza and four children.",
+     "src": [
+      843
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "Bricklayer, 22 Stacy Road, Norwich.",
+     "src": [
+      844
+     ]
+    }
+   ],
+   "leads": [
+    "The censuses of 1891 and 1901 give his birthplace as St Paul’s, Norwich, though he was baptised in the neighbouring parish of St Helen."
+   ],
+   "proof": [
+    {
+     "who": [
+      "80",
+      "81"
+     ],
+     "src": [
+      845,
+      846
+     ],
+     "says": "His baptism names both, and the 1861 census has him in their house."
+    }
+   ]
+  },
+  "41": {
+   "id": "41",
+   "name": "Eliza Wigger",
+   "dates": "Dec 1859 – after 1901 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "842",
+    "843",
+    "844",
+    "848",
+    "849"
+   ],
+   "partner": "40",
+   "parents": [
+    "82",
+    "83"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "82",
+     "83"
+    ],
+    "Partner link": [
+     "40"
+    ],
+    "Child links": [
+     "20"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "9 December 1859, Norwich",
+    "Baptised": "5 June 1864, St George at Colegate, Norwich",
+    "Married": "Thomas Richard Howard, 20 February 1882",
+    "Home": "Norwich"
+   },
+   "story": [
+    "Eliza was born on 9 December 1859 and baptised at St George at Colegate, Norwich, on 5 June 1864, the daughter of Charles and Sarah Wigger; four of her brothers and sisters were baptised on the same day. [848] In 1871 she was at Church Lane, St Clement, with her parents and six brothers and sisters. [849]",
+    "She married Thomas Richard Howard at St Peter Mancroft on 20 February 1882, aged 22, and signed her own name. [842] She had at least six children, born at Norwich between about 1882 and 1898. [843, 844]"
+   ],
+   "life": [
+    {
+     "when": "1859",
+     "what": "Born at Norwich.",
+     "src": [
+      848
+     ]
+    },
+    {
+     "when": "1864",
+     "what": "Baptised at St George at Colegate with four of her brothers and sisters.",
+     "src": [
+      848
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "At Church Lane, St Clement, Norwich.",
+     "src": [
+      849
+     ]
+    },
+    {
+     "when": "1882",
+     "what": "Married Thomas Richard Howard.",
+     "src": [
+      842
+     ]
+    },
+    {
+     "when": "1891",
+     "what": "At Norwich with four children.",
+     "src": [
+      843
+     ]
+    },
+    {
+     "when": "1901",
+     "what": "At 22 Stacy Road, Norwich.",
+     "src": [
+      844
+     ]
+    }
+   ],
+   "leads": [
+    "The 1871 census gives her age as 13, which is two years more than her baptism entry allows."
+   ],
+   "proof": [
+    {
+     "who": [
+      "82",
+      "83"
+     ],
+     "src": [
+      848,
+      849,
+      842
+     ],
+     "says": "Her baptism names both, the 1871 census has her in their house, and her marriage entry names Charles Wigger."
+    }
+   ]
+  },
+  "80": {
+   "id": "80",
+   "name": "Thomas Howard",
+   "dates": "c. 1822 – after 1861 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "842",
+    "845",
+    "846",
+    "847"
+   ],
+   "partner": "81",
+   "parents": [
+    "160"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "160"
+    ],
+    "Partner link": [
+     "81"
+    ],
+    "Child links": [
+     "40"
+    ]
+   },
+   "job": "Bricklayer, later builder, at Norwich.",
+   "vitals": {
+    "Married": "Rachel Sheedy, 20 March 1843, Thorpe Episcopi, Norfolk",
+    "Work": "Bricklayer, later builder",
+    "Home": "Thorpe Hamlet, then Norwich St Paul"
+   },
+   "story": [
+    "Thomas was a bricklayer of Thorpe Hamlet when he married Rachel Sheedy at Thorpe Episcopi on 20 March 1843, after banns. He was of full age, a bachelor, and his father was Charles Howard, also a bricklayer. He could not write, and made his mark. [847]",
+    "He was a bricklayer still when his children Emma Ruth and Thomas Richard were baptised at St Helen, Norwich, in January 1860. [845] In 1861 he was 38, head of a house at Norwich St Paul with Rachel, five children and his wife’s mother. [846] By his son’s wedding in 1882 he is entered as a builder. [842]"
+   ],
+   "life": [
+    {
+     "when": "1843",
+     "what": "Married Rachel Sheedy at Thorpe Episcopi, and made his mark.",
+     "src": [
+      847
+     ]
+    },
+    {
+     "when": "1860",
+     "what": "Children baptised at St Helen; a bricklayer.",
+     "src": [
+      845
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Head of the house at Norwich St Paul, aged 38.",
+     "src": [
+      846
+     ]
+    },
+    {
+     "when": "1882",
+     "what": "Entered as a builder at his son’s wedding.",
+     "src": [
+      842
+     ]
+    }
+   ],
+   "leads": [
+    "He gave his age as of full age in 1843 and 38 in 1861, which do not quite agree."
+   ],
+   "proof": [
+    {
+     "who": [
+      "160"
+     ],
+     "src": [
+      847
+     ],
+     "says": "His marriage entry names his father."
+    }
+   ]
+  },
+  "81": {
+   "id": "81",
+   "name": "Rachel Sheedy",
+   "dates": "c. 1825 – after 1861 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "845",
+    "846",
+    "847"
+   ],
+   "partner": "80",
+   "parents": [
+    "162"
+   ],
+   "gen": 7,
+   "links": {
+    "Parent links": [
+     "162"
+    ],
+    "Partner link": [
+     "80"
+    ],
+    "Child links": [
+     "40"
+    ]
+   },
+   "job": "Dressmaker at Thorpe Hamlet, 1843.",
+   "vitals": {
+    "Married": "Thomas Howard, 20 March 1843, Thorpe Episcopi, Norfolk",
+    "Work": "Dressmaker, 1843",
+    "Home": "Thorpe Hamlet, then Norwich St Paul"
+   },
+   "story": [
+    "Rachel was a dressmaker of Thorpe Hamlet, and a spinster of full age, when she married Thomas Howard at Thorpe Episcopi on 20 March 1843. Her father was Roger Sheedy, a publican, already dead. She signed her own name, where her husband made his mark. [847]",
+    "In 1861 she was 36, at Norwich St Paul with Thomas and five of their children, and her own mother, Rachel Sheedy, aged 74, was living with them. [846] Her eldest daughter was named Susannah and her second, in 1857, Emma Ruth. [846]"
+   ],
+   "life": [
+    {
+     "when": "1843",
+     "what": "Married Thomas Howard at Thorpe Episcopi.",
+     "src": [
+      847
+     ]
+    },
+    {
+     "when": "1857",
+     "what": "Daughter Emma Ruth born.",
+     "src": [
+      845
+     ]
+    },
+    {
+     "when": "1859",
+     "what": "Son Thomas Richard born.",
+     "src": [
+      845
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "At Norwich St Paul with her mother in the house.",
+     "src": [
+      846
+     ]
+    }
+   ],
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "162"
+     ],
+     "src": [
+      847
+     ],
+     "says": "Her marriage entry names her father."
+    }
+   ]
+  },
+  "82": {
+   "id": "82",
+   "name": "Charles Wigger",
+   "dates": "c. 1831 – after 1882 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "842",
+    "848",
+    "849"
+   ],
+   "partner": "83",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "83"
+    ],
+    "Child links": [
+     "41"
+    ]
+   },
+   "job": "Weaver at Norwich, later a baker.",
+   "vitals": {
+    "Married": "Sarah, by about 1853",
+    "Work": "Weaver, later a baker",
+    "Home": "St George at Colegate, then St Clement, Norwich"
+   },
+   "story": [
+    "Charles was a weaver of St George’s Colegate, Norwich, when five of his children were baptised together there on 5 June 1864. [848] In 1871 he was 40, a weaver, at Church Lane in the parish of St Clement, with Sarah and seven children; his eldest son William, at 17, was already a journeyman baker. [849]",
+    "At his daughter Eliza’s wedding in 1882 he is entered as a baker. [842]"
+   ],
+   "life": [
+    {
+     "when": "1864",
+     "what": "Five children baptised together at St George at Colegate; a weaver.",
+     "src": [
+      848
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Weaver, Church Lane, St Clement, Norwich.",
+     "src": [
+      849
+     ]
+    },
+    {
+     "when": "1882",
+     "what": "Entered as a baker at his daughter’s wedding.",
+     "src": [
+      842
+     ]
+    }
+   ],
+   "leads": [
+    "His trade is given as weaver in 1864 and 1871 and as baker in 1882. His eldest son was a baker by 1871."
+   ]
+  },
+  "83": {
+   "id": "83",
+   "name": "Sarah Wigger",
+   "dates": "c. 1833 – after 1871 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "848",
+    "849"
+   ],
+   "partner": "82",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "82"
+    ],
+    "Child links": [
+     "41"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Charles Wigger, by about 1853",
+    "Home": "St George at Colegate, then St Clement, Norwich"
+   },
+   "story": [
+    "Sarah was the mother of the five Wigger children baptised together at St George at Colegate on 5 June 1864, and the register names her with Charles. [848] In 1871 she was 38, at Church Lane, St Clement, Norwich, with Charles and seven children, the youngest eleven months old. [849]"
+   ],
+   "life": [
+    {
+     "when": "1864",
+     "what": "Named with Charles at the baptism of five of their children.",
+     "src": [
+      848
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "At Church Lane, St Clement, Norwich, aged 38.",
+     "src": [
+      849
+     ]
+    }
+   ],
+   "leads": [
+    "Her maiden name has not been found. No marriage of Charles Wigger has been traced."
+   ]
+  },
+  "160": {
+   "id": "160",
+   "name": "Charles Howard",
+   "dates": "Bricklayer · by 1843",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "842",
+    "847"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Child links": [
+     "80"
+    ]
+   },
+   "job": "Bricklayer, by 1843.",
+   "vitals": {
+    "Work": "Bricklayer",
+    "Home": "Thorpe Hamlet, Norfolk, or nearby"
+   },
+   "story": [
+    "Charles Howard is named as the father of the bridegroom, and as a bricklayer, in the marriage entry of Thomas Howard and Rachel Sheedy at Thorpe Episcopi on 20 March 1843. [847] His son was a bricklayer at that wedding too, and a builder by 1882. [847, 842]"
+   ],
+   "life": [
+    {
+     "when": "1843",
+     "what": "Named as the bridegroom’s father, a bricklayer.",
+     "src": [
+      847
+     ]
+    }
+   ],
+   "leads": [
+    "Nothing else has been found for him. Whether he was alive in 1843 is not stated; the entry marks only the bride’s father as deceased."
+   ]
+  },
+  "162": {
+   "id": "162",
+   "name": "Roger Sheedy",
+   "dates": "Publican · died before 1843",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "846",
+    "847"
+   ],
+   "partner": null,
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Child links": [
+     "81"
+    ]
+   },
+   "job": "Publican, before 1843.",
+   "vitals": {
+    "Work": "Publican",
+    "Died": "Before 20 March 1843"
+   },
+   "story": [
+    "Roger Sheedy is named as the father of the bride, a publican, and already dead, in the marriage entry of Thomas Howard and Rachel Sheedy at Thorpe Episcopi on 20 March 1843. [847] His widow Rachel was 74 and living with the couple at Norwich in 1861. [846]"
+   ],
+   "life": [
+    {
+     "when": "before 1843",
+     "what": "Dead by his daughter’s wedding.",
+     "src": [
+      847
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "His widow Rachel, 74, was living with their daughter.",
+     "src": [
+      846
+     ]
+    }
+   ],
+   "leads": [
+    "A Rachel Sheedy married Joseph Vantrieght at Thorpe Episcopi in July 1840. Whether she is his widow or another Rachel Sheedy is not known."
+   ]
   }
  },
  "R": [
@@ -16510,7 +17109,18 @@
   "15 January 1789 · “Joseph Bramble”, with no age and no description · burial, Lymington, Hampshire; the bishop’s copy, headed “A true Copy of the Register of Burials in the Parish”, page read · Ancestry image 62421_314054000109_1815-00035",
   "11 June 1786 · Thomas Bramble · burial, Lymington, Hampshire · index entry only · Ancestry",
   "1536 to 1812 · every Lymington entry under a surname beginning Bram-, and the wider sweep under Bra-, in the Hampshire parish registers and the bishops’ copies · index entry only · Ancestry",
-  "1780 to 1812 · the only years of Boldre bishop’s transcripts published by Ancestry, which files them inside the Hampshire parish register collection under a browse type of its own rather than as a separate collection · Ancestry browse list for the collection"
+  "1780 to 1812 · the only years of Boldre bishop’s transcripts published by Ancestry, which files them inside the Hampshire parish register collection under a browse type of its own rather than as a separate collection · Ancestry browse list for the collection",
+  "20 February 1882 · “Thomas Richard Howard, 22, bachelor, bricklayer, S Peter Mancroft, father Thomas Howard, builder” and “Eliza Wigger, 22, spinster, S Peter Mancroft, father Charles Wigger, baker”, married after banns by Wm Fred Greeny, witnesses William and Esther Howard · marriage, St Peter Mancroft, Norwich, page 170 entry 340, page read · Ancestry image 4143514_01726",
+  "5 April 1891 · Thomas R Howard, 31, Eliza, 31, and their children Rachael, 8, Thomas Chas, 6, William Jas, 3, and Charles, one month · census, Norwich, East Wymer, RG 12/1521 folio 117, page read · Ancestry image 6598",
+  "31 March 1901 · Thomas R Howard, 41, bricklayer, Eliza, 42, Rachael, 19, silk winder, Thomas, 16, William, 13, Charles, 10, a daughter of 8 and Leah V, 3, all born in St Paul’s, Norwich · census, 22 Stacy Road, Norwich, RG 13/1836 folio 8 page 7 schedule 40, page read · Ancestry image NFKRG13_1835_1836-0302",
+  "6 January 1860 · Thomas Rich, born 15 December 1859, and his sister Emma Ruth, born 7 May 1857, children of Thomas and Rachel Howard of St Helen’s, the father a bricklayer · baptisms, St Helen, Norwich, entries 177 and 178, page read · Ancestry image 61043_b938267-00015",
+  "7 April 1861 · Thomas Howard, 38, Rachel, 36, their children Susannah R, 17, John E, 14, James, 10, Emma R, 3, and Thomas R, 1, and Rachel Sheedy, 74, mother-in-law · census, Norwich St Paul, East Wymer, RG 9/1212 folio 52 page 3 schedule 9 · Ancestry image 8767",
+  "20 March 1843 · “Thomas Howard, of full age, bachelor, bricklayer, Thorpe Hamlet, father Charles Howard, bricklayer” and “Rachel Sheedy, of full age, spinster, dressmaker, Thorpe Hamlet, father Roger Sheedy, publican, deceased”, married after banns by James Maxwell, rector; the groom made his mark and the bride signed her name · marriage, Thorpe Episcopi, Norfolk, page 133 entry 265, page read · Ancestry image 4143511_00935",
+  "5 June 1864 · William, Charles, Eliza and Sarah, and on the facing page Louisa, children of Charles and Sarah Wigger of St George’s Colegate, the father a weaver, baptised together; the margin gives Eliza’s birth as 9 December 1859 and Sarah’s as 20 August 1861 · baptisms, St George at Colegate, Norwich, entries 1706 to 1710, page read · Ancestry image 4006733_01239",
+  "2 April 1871 · Charles Wigger, 40, weaver, Sarah, 38, and their children William, 17, journeyman baker, Charles, 15, shoe rivetter, Eliza, 13, Sarah, 11, Louisa, 9, Ellen, 7, and a baby of eleven months · census, Church Lane, St Clement, Norwich, RG 10/1808 folio 143 page 23 schedule 125, both pages read · Ancestry image NFKRG10_1808_1810-0278",
+  "January to March 1935 · Thomas C Howard, aged 50 · death index, Norwich, volume 4b page 146 · General Register Office",
+  "1884 to 1885 · the three births of a Thomas Howard registered in the Norwich district: Thomas Charles in July to September 1884, and two more in April to June and October to December 1885 · birth index · General Register Office",
+  "1754 to 1938 · every Skeet marriage in the Norfolk church registers; the nearest to 1909 are at East Walton in December 1909 and Great Yarmouth in December 1910 · index entry only · Ancestry"
  ],
  "S": {
   "F": [
@@ -18779,6 +19389,27 @@
     ],
     "text": "Every parish in the diocese sent the bishop a fair copy of its register each year, so most Suffolk entries survive twice. [820] Where the Framsden register had gone too faint to read, the second copy was clear, and it named nobody called James Creasy in 1739, 1744 or 1754. [820] It also carried three Framsden burials the family had not seen: Elisabeth Creasy, widow, on 20 November 1738 [818], a William Creasy on 22 March 1739 [819], and Ann, wife of William Creasy, on 5 July 1753. [817] That last one matters, because a marriage licence of October 1754 calls William Creasy a widower and the parish clerk of Framsden, and the second copy records the wedding itself on 29 October. [816] Read right through, the same copies add five more Framsden Creasy burials, a William Creasie in 1698, a Thomas Creasy in 1727, a Samuel Cressy in 1760 and a John Creasey in 1775 [826], with a William Creasey in July 1774. [822] They show Lionel Creasy marrying Elizabeth Harrison in 1715 and burying three small daughters in the seven years after. [827] Two more children appear under a spelling nobody had looked for, Creassy. [828]",
     "note": "The index to the second copy reads the 1754 groom as “Geary”. The page itself plainly says Creasy."
+   },
+   {
+    "kind": "Work",
+    "ids": [
+     "160",
+     "80",
+     "40",
+     "20"
+    ],
+    "title": "Four deep in the building trade",
+    "text": "Charles Howard was a bricklayer, and so was his son Thomas, who made his mark instead of a signature when he married in 1843. [847] Thomas was a bricklayer still when his own children were baptised in 1860. [845] By 1882 he is entered as a builder, and his son Thomas Richard, marrying that year, was a bricklayer in his turn. [842] Thomas Richard was a bricklayer twenty years later, at 41. [844] His son Thomas Charles was a labourer for Norwich Corporation in 1921, and the next Thomas Charles was a road pavior in 1939. [702, 700] Four generations laid brick or stone, and the fifth laid roads."
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "81",
+     "162",
+     "80"
+    ],
+    "title": "The grandmother in the corner of the page",
+    "text": "The marriage of Thomas Howard and Rachel in Norwich could not be found, because nothing yet known gave her maiden name. [846] The 1861 census settled it from the last line of the household: after the five children came Rachel Sheedy, 74, mother-in-law. [846] With the surname in hand the wedding appeared at once, at Thorpe Episcopi in March 1843, and it named her father, Roger Sheedy, a publican already dead. [847] A woman listed in the corner of a page, with no occupation and no story of her own, carried the line back a generation."
    }
   ],
   "jobs": [
@@ -20113,6 +20744,17 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
   "Original page, read twice independently",
   "Original page, read twice independently",
   "Index or transcript",
@@ -25632,6 +26274,164 @@
      ]
     ]
    ]
+  },
+  {
+   "of": [
+    "40",
+    "41"
+   ],
+   "list": [
+    [
+     "Rachael",
+     "aged 8 in 1891; a silk winder at 19",
+     [
+      843,
+      844
+     ]
+    ],
+    [
+     "Thomas Charles",
+     "born July to September 1884",
+     [
+      843,
+      844,
+      453
+     ],
+     "20"
+    ],
+    [
+     "William James",
+     "aged 3 in 1891",
+     [
+      843,
+      844
+     ]
+    ],
+    [
+     "Charles",
+     "one month old in 1891",
+     [
+      843,
+      844
+     ]
+    ],
+    [
+     "A daughter",
+     "aged 8 in 1901; her name is hard to read",
+     [
+      844
+     ]
+    ],
+    [
+     "Leah V",
+     "aged 3 in 1901",
+     [
+      844
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "80",
+    "81"
+   ],
+   "list": [
+    [
+     "Susannah R",
+     "aged 17 in 1861",
+     [
+      846
+     ]
+    ],
+    [
+     "John E",
+     "aged 14 in 1861",
+     [
+      846
+     ]
+    ],
+    [
+     "James",
+     "aged 10 in 1861",
+     [
+      846
+     ]
+    ],
+    [
+     "Emma Ruth",
+     "born 7 May 1857",
+     [
+      845,
+      846
+     ]
+    ],
+    [
+     "Thomas Richard",
+     "born 15 December 1859",
+     [
+      845,
+      846
+     ],
+     "40"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "82",
+    "83"
+   ],
+   "list": [
+    [
+     "William",
+     "baptised 5 June 1864; a journeyman baker at 17",
+     [
+      848,
+      849
+     ]
+    ],
+    [
+     "Charles",
+     "baptised 5 June 1864; a shoe rivetter at 15",
+     [
+      848,
+      849
+     ]
+    ],
+    [
+     "Eliza",
+     "born 9 December 1859",
+     [
+      848,
+      849
+     ],
+     "41"
+    ],
+    [
+     "Sarah",
+     "born 20 August 1861",
+     [
+      848,
+      849
+     ]
+    ],
+    [
+     "Louisa",
+     "baptised 5 June 1864",
+     [
+      848,
+      849
+     ]
+    ],
+    [
+     "Ellen",
+     "aged 7 in 1871",
+     [
+      849
+     ]
+    ]
+   ]
   }
  ],
  "searched": [
@@ -26132,6 +26932,17 @@
    "what": "The baptism of the Joseph Bramble who married in 1748, at Lymington",
    "where": "Every Lymington entry under a surname beginning Bram-, and the wider sweep under Bra-, in the Hampshire parish registers and bishops’ copies",
    "result": "Not there. Lymington has no Bramble baptism of any date, only the burials of Thomas Bramble in 1786 and a Joseph Bramble in 1789. The Brambles reach Lymington later than Joseph’s birth, so his baptism is in neither of the two parishes the family can be placed in.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "20",
+    "21"
+   ],
+   "what": "A church register entry for the 1909 marriage of Thomas Charles Howard and Ada Eliza Skeet",
+   "where": "Every Skeet marriage in the Norfolk church registers, 1754 to 1938",
+   "result": "Not there. The nearest Skeet marriages are at East Walton in December 1909 and Great Yarmouth in December 1910, neither of them this couple. The marriage was registered at Norwich in the first quarter of 1909, so it was almost certainly made before a registrar rather than in church. That matters, because a church entry would have named both fathers, and nothing else found does.",
    "when": "26 December 2026"
   }
  ]
