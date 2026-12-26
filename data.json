@@ -14942,7 +14942,8 @@
     "729",
     "730",
     "733",
-    "734"
+    "734",
+    "788"
    ],
    "partner": "269",
    "parents": [
@@ -14996,7 +14997,8 @@
     }
    ],
    "leads": [
-    "A Joseph Creasy was buried at Framsden on 26 February 1829, born about 1751. He may be this man."
+    "A Joseph Creasy was buried at Framsden on 26 February 1829, born about 1751. He may be this man.",
+    "A Jos Creasey signed as a regular witness at Framsden weddings from 1795 to 1803. He may be this man."
    ],
    "proof": [
     {
@@ -15015,7 +15017,7 @@
      "says": "The baptism names James and Sarah, and he is the only Joseph Creasy in the Suffolk index for those years. James had married Sarah Lancaster in 1742. Joseph and Anne named a son Lancaster in 1785. The family had a daughter baptised at Framsden in 1759, and a James Creasey witnessed Joseph’s wedding there."
     }
    ],
-   "rival": "Another James Creasy was having children at Charsfield with a wife called Mary from 1757. The burial thought to be Joseph’s points to a birth about 1751, two years before the baptism."
+   "rival": "A James and Mary Creasy were also having children at Charsfield, from 1757. Joseph’s baptism names his mother as Sarah. The burial thought to be Joseph’s points to a birth about 1751, two years before the baptism."
   },
   "269": {
    "id": "269",
@@ -15370,7 +15372,11 @@
     "729",
     "730",
     "733",
-    "763"
+    "763",
+    "786",
+    "787",
+    "788",
+    "789"
    ],
    "partner": "537",
    "parents": [],
@@ -15415,26 +15421,40 @@
     }
    ],
    "leads": [
-    "A James Creasy, parish clerk, was buried at Framsden on 21 April 1802, aged 87. He may be this man.",
-    "Two boys called James Creasy were baptised at Framsden: in June 1714, son of Thomas and Anne, and in November 1715, son of William and Martha. He may be one of them. The clerk’s age fits the first, if the clerk is this man. The Leads page has both families."
+    "A James Creasy, parish clerk, was buried at Framsden on 21 April 1802, aged 87. He may be this man. A James Creasey was a regular witness at Framsden weddings from 1781 to 1794, including Joseph’s in 1782. From 1795 the regular witness was a Jos Creasey.",
+    "Another James Creasy was buried at Framsden on 26 September 1801. The register gives no age or job for him.",
+    "Two boys called James Creasy were baptised at Framsden: in June 1714, son of Thomas and Anne, and in November 1715, son of William and Martha. He may be one of them. The clerk’s age fits the first better, but ages at burial can be wrong by a year or more. The Leads page has both families."
    ]
   },
   "537": {
    "id": "537",
    "name": "Sarah Lancaster",
-   "dates": "Married 1742 · Brandeston",
+   "dates": "1715 – after 1759",
    "status": "Likely",
    "facts": [],
    "src": [
     "729",
     "730",
     "733",
-    "776"
+    "776",
+    "785",
+    "790",
+    "777",
+    "778",
+    "779",
+    "780"
    ],
    "partner": "536",
-   "parents": [],
+   "parents": [
+    "1074",
+    "1075"
+   ],
    "gen": 10,
    "links": {
+    "Parent links": [
+     "1074",
+     "1075"
+    ],
     "Partner link": [
      "536"
     ],
@@ -15444,13 +15464,22 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Born": "Brandeston, Suffolk",
+    "Baptised": "9 October 1715, Brandeston",
     "Married": "James Creasy, 18 November 1742, Brandeston",
     "Home": "Charsfield, then Framsden, Suffolk"
    },
    "story": [
-    "Sarah, of Brandeston, married James Creasy there on 18 November 1742. [729] Their son Joseph was baptised at Charsfield on 7 October 1753. [730] Their daughter Pleasant was baptised at Framsden on 1 July 1759. [733]"
+    "Sarah was baptised at Brandeston on 9 October 1715, the daughter of Thomas and Sarah Lancaster. [777] She married James Creasy there on 18 November 1742. [729] Their son Joseph was baptised at Charsfield on 7 October 1753. [730] Their daughter Pleasant was baptised at Framsden on 1 July 1759. [733]"
    ],
    "life": [
+    {
+     "when": "1715",
+     "what": "Baptised at Brandeston.",
+     "src": [
+      777
+     ]
+    },
     {
      "when": "1742",
      "what": "Married James Creasy at Brandeston.",
@@ -15474,8 +15503,141 @@
     }
    ],
    "leads": [
-    "Her baptism has not been looked for yet.",
-    "A Sarah Lancaster had a son James baptised at Framsden on 23 April 1737, with no father named. She may be this woman."
+    "A Sarah Lancaster had a son James baptised at Framsden on 23 April 1737, with no father named. She may be this woman. A James Lancaster of Charsfield married again at Framsden in 1780 with a James Creasey as witness, and he may be that son.",
+    "A Sarah Creasy was buried at Framsden on 21 January 1774. She may be this woman."
+   ],
+   "proof": [
+    {
+     "who": [
+      "1074",
+      "1075"
+     ],
+     "src": [
+      777,
+      778,
+      729,
+      779,
+      780
+     ],
+     "says": "The 1742 marriage says Sarah was of Brandeston. This is the only Sarah Lancaster found in the Brandeston baptisms of 1700 to 1721, and no burial of a young Sarah Lancaster was seen there before the wedding. Her parents were still living in the parish and were both buried there in 1751."
+    }
+   ],
+   "rival": "A Sarah Lancaster was baptised at Tuddenham St Martin in 1716, the daughter of James and Susanna. [781] Part of the Brandeston burial register for 1736 to 1741 is a copy of an imperfect account, so a burial could be missing."
+  },
+  "1074": {
+   "id": "1074",
+   "name": "Thomas Lancaster",
+   "dates": "Died 1751 · Brandeston",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "777",
+    "778",
+    "779"
+   ],
+   "partner": "1075",
+   "parents": [],
+   "gen": 11,
+   "links": {
+    "Partner link": [
+     "1075"
+    ],
+    "Child links": [
+     "537"
+    ]
+   },
+   "job": "Sexton at Brandeston, recorded in 1751.",
+   "vitals": {
+    "Work": "Sexton",
+    "Home": "Brandeston, Suffolk",
+    "Buried": "4 May 1751, Brandeston"
+   },
+   "story": [
+    "Thomas and his wife Sarah had seven children baptised at Brandeston between 1705 and 1721. [777] [778] He was buried there on 4 May 1751, and the register calls him sexton. [779]"
+   ],
+   "life": [
+    {
+     "when": "1705",
+     "what": "Son Joseph baptised at Brandeston.",
+     "src": [
+      778
+     ]
+    },
+    {
+     "when": "1715",
+     "what": "Daughter Sarah baptised at Brandeston.",
+     "src": [
+      777
+     ]
+    },
+    {
+     "when": "1751",
+     "what": "Buried at Brandeston.",
+     "src": [
+      779
+     ]
+    }
+   ],
+   "leads": [
+    "His marriage and baptism have not been found. No Lancaster wedding is in the Brandeston register between 1702 and 1734."
+   ]
+  },
+  "1075": {
+   "id": "1075",
+   "name": "Sarah, Thomas Lancaster’s wife",
+   "dates": "Died 1751 · Brandeston",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "777",
+    "778",
+    "779",
+    "780"
+   ],
+   "partner": "1074",
+   "parents": [],
+   "gen": 11,
+   "links": {
+    "Partner link": [
+     "1074"
+    ],
+    "Child links": [
+     "537"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Home": "Brandeston, Suffolk",
+    "Buried": "12 December 1751, Brandeston"
+   },
+   "story": [
+    "Sarah and her husband Thomas had seven children baptised at Brandeston between 1705 and 1721. [777] [778] She was buried there as a widow on 12 December 1751, seven months after Thomas. [780] [779]"
+   ],
+   "life": [
+    {
+     "when": "1705",
+     "what": "Son Joseph baptised at Brandeston.",
+     "src": [
+      778
+     ]
+    },
+    {
+     "when": "1715",
+     "what": "Daughter Sarah baptised at Brandeston.",
+     "src": [
+      777
+     ]
+    },
+    {
+     "when": "1751",
+     "what": "Buried at Brandeston.",
+     "src": [
+      780
+     ]
+    }
+   ],
+   "leads": [
+    "Her surname before marriage is not known."
    ]
   }
  },
@@ -16255,7 +16417,22 @@
   "10 May 1627 · Thomas Creasie and Margaret Sallowes of Stonham Aspal · marriage, Framsden, Suffolk, page read · Ancestry",
   "12 June 1628, 15 May 1631 and 26 August 1638 · Thomas, Elizabeth and James, children of Thomas and Margaret Creasie · baptisms, Framsden, Suffolk, page read · Ancestry",
   "30 November 1704 · William, son of William and Martha Creasy · baptism, Framsden, Suffolk, page read · Ancestry",
-  "23 April 1737 · James, son of Sarah Lancaster, no father named · baptism, Framsden, Suffolk, page read · Ancestry"
+  "23 April 1737 · James, son of Sarah Lancaster, no father named · baptism, Framsden, Suffolk, page read · Ancestry",
+  "9 October 1715 · Sarah, daughter of Thomas and Sarah Lancaster · baptism, Brandeston, Suffolk, page read · Ancestry",
+  "1705 to 1721 · Joseph, William, Jeremiah, Robert, Mary and Mary, children of Thomas and Sarah Lancaster · baptisms, Brandeston, Suffolk, page read · Ancestry",
+  "4 May 1751 · Thomas Lancaster, sexton · burial, Brandeston, Suffolk, page read · Ancestry",
+  "12 December 1751 · Sarah Lancaster, widow · burial, Brandeston, Suffolk, page read · Ancestry",
+  "21 May 1716 · Sarah, daughter of James and Susanna Lancaster · baptism, Tuddenham St Martin, Suffolk · Ancestry",
+  "18 July 1756 · Absalom, son of James Creasy · burial, Charsfield, Suffolk, page read · Ancestry",
+  "3 February 1760 and 7 November 1762 · Mary and Samuel, children of James and Mary Creasy · baptisms, Charsfield, Suffolk, page read · Ancestry",
+  "28 May 1780, 25 December 1781 and 24 October 1784 · James, Mary and Samuel Lancaster, all single · marriages, Charsfield, Suffolk, page read · Ancestry",
+  "23 October 1780 · James Lancaster of Charsfield, widower, and Sarah Orem, widow; witness James Creasey · marriage, Framsden, Suffolk, page read · Ancestry",
+  "29 May 1781 to 11 October 1791 · James Creasey signs as a regular witness · marriages, Framsden, Suffolk, page read · Ancestry",
+  "27 March 1792 to 15 September 1794 · James Creasy, a regular witness, makes his mark · marriages, Framsden, Suffolk, page read · Ancestry",
+  "9 June 1795 to 4 October 1803 · Jos Creasey signs as a regular witness · marriages, Framsden, Suffolk, page read · Ancestry",
+  "26 September 1801 · James Creasy, no age or job given · burial, Framsden, Suffolk, page read · Ancestry",
+  "21 January 1774 · Sarah Creasy, no age given · burial, Framsden, Suffolk, page read · Ancestry",
+  "2 August 1700 · William Cressey of Framsden and Marthe, her surname hard to read · marriage, Dallinghoo, Suffolk, page read · Ancestry"
  ],
  "S": {
   "F": [
@@ -16701,6 +16878,13 @@
    "3724 1862"
   ],
   [
+   "9 Oct 1715",
+   "Brandeston",
+   "Sarah Lancaster baptised",
+   "The register names her parents, Thomas and Sarah.",
+   "537 1074 1075"
+  ],
+  [
    "23 July 1722",
    "Norwich",
    "John Waspe marries Mary Capon",
@@ -16762,6 +16946,13 @@
    "A mariner’s marriage licence",
    "John Crisp, a mariner, signed a bond for his licence to marry Bridget Leeke.",
    "314 315"
+  ],
+  [
+   "4 May 1751",
+   "Brandeston",
+   "Thomas Lancaster buried",
+   "The register calls him sexton.",
+   "1074"
   ],
   [
    "7 Oct 1753",
@@ -18242,6 +18433,25 @@
   "stories": [
    {
     "kind": "Names",
+    "title": "The two Jameses",
+    "text": "Two boys called James Creasy were baptised in the same village, 17 months apart: one in June 1714, the son of Thomas and Anne [739], and one in November 1715, the son of William and Martha [763]. In 1742 a James Creasy married Sarah Lancaster, and the entry does not name his father. [729] Two men called James Creasy were then buried in that village within seven months, in September 1801 [789] and April 1802 [736]. The second was the parish clerk, aged 87, an age that fits the older boy.",
+    "ids": [
+     "536",
+     "537"
+    ],
+    "note": "Which James married Sarah is not proven. The older boy is the better fit."
+   },
+   {
+    "kind": "Names",
+    "title": "The other James at Charsfield",
+    "text": "A James and Mary Creasy baptised a James in 1757 [735] and a Mary and a Samuel in 1760 and 1762. [783] No later child of theirs was found under Creasy. Between 1780 and 1784 a James, a Mary and a Samuel married in the same church, all under the name Lancaster. [784] In 1737 Sarah Lancaster had baptised a son James with no father named. [776]",
+    "ids": [
+     "537"
+    ],
+    "note": "He may be Sarah’s son, using his stepfather’s name and then his mother’s. No record says so."
+   },
+   {
+    "kind": "Names",
     "title": "Six ways to spell Creasy",
     "text": "Suffolk records have the name six ways. It is Creasie in a burial of 1624 [756], Creasye in a will of 1625 [753], Creasey in a marriage of 1663 [760], Cressy in a marriage of 1706 [737], Creasy in a marriage of 1782 [714] and Creacy in a birth index of 1863 [130].",
     "ids": [
@@ -18546,6 +18756,12 @@
     "Doctor",
     [
      "222"
+    ]
+   ],
+   [
+    "Church work",
+    [
+     "1074"
     ]
    ]
   ],
@@ -19734,6 +19950,21 @@
   "Original page, read once and not double-checked",
   "Index or transcript",
   "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
@@ -21254,7 +21485,7 @@
   },
   {
    "title": "Thomas Creasy and Anne Easter",
-   "why": "A James Creasy was baptised at Framsden in June 1714, the son of Thomas and Anne. He fits the James who married Sarah Lancaster in 1742, and that couple named two daughters Esther. But another James was baptised at Framsden in 1715, and no record says which one married Sarah. Thomas’s own link to the boy baptised in 1682 rests on the name and place alone.",
+   "why": "A James Creasy was baptised at Framsden in June 1714, the son of Thomas and Anne. He is the better fit for the James who married Sarah Lancaster in 1742. The parish clerk buried in April 1802 was 87, which matches June 1714 exactly and misses the other James by a year. James and Sarah also named two daughters Esther, close to Anne’s surname, Easter. That is not proof. Ages at burial were often wrong by a year or more, and no record names the father of the James who married Sarah. Thomas’s own link to the boy baptised in 1682 rests on the name and place alone.",
    "proof": "A will, settlement paper or burial that ties the James of Charsfield to one of the two baptisms. Suffolk Archives has wills for two men called Thomas Creasy of Framsden, 1660 and 1707, which have not been read yet.",
    "people": [
     {
@@ -21349,15 +21580,22 @@
   },
   {
    "title": "The Framsden Creasys, back to 1595",
-   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet.",
+   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet. No burial of this James as a child was seen at Framsden, so he may be the James buried there in September 1801.",
    "proof": "A record that ties the James of Charsfield to the 1715 baptism.",
    "people": [
     {
      "id": "f1",
      "name": "William Creasy",
-     "dates": "A father by 1704 · Framsden",
+     "dates": "Married 1700 · Dallinghoo",
      "would": "Father of the James Creasy baptised in 1715",
      "life": [
+      {
+       "when": "1700",
+       "what": "A William Cressey of Framsden married Marthe at Dallinghoo.",
+       "src": [
+        791
+       ]
+      },
       {
        "when": "1704",
        "what": "Son William baptised.",
@@ -21384,9 +21622,16 @@
     {
      "id": "f2",
      "name": "Martha, William Creasy’s wife",
-     "dates": "Died 1719 · Framsden",
+     "dates": "Married 1700, died 1719",
      "would": "Mother of the James Creasy baptised in 1715",
      "life": [
+      {
+       "when": "1700",
+       "what": "A Marthe married William Cressey of Framsden at Dallinghoo.",
+       "src": [
+        791
+       ]
+      },
       {
        "when": "1704",
        "what": "Son William baptised.",
@@ -24921,9 +25166,10 @@
     ],
     [
      "Absalom",
-     "baptised 6 July 1755",
+     "baptised 6 July 1755, buried July 1756",
      [
-      732
+      732,
+      782
      ]
     ],
     [
@@ -24931,6 +25177,64 @@
      "baptised 1 July 1759",
      [
       733
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "1074",
+    "1075"
+   ],
+   "list": [
+    [
+     "Joseph",
+     "baptised 30 September 1705",
+     [
+      778
+     ]
+    ],
+    [
+     "William",
+     "baptised 5 October 1707",
+     [
+      778
+     ]
+    ],
+    [
+     "Jeremiah",
+     "baptised 2 October 1709",
+     [
+      778
+     ]
+    ],
+    [
+     "Robert",
+     "baptised 3 December 1710",
+     [
+      778
+     ]
+    ],
+    [
+     "Sarah",
+     "baptised 9 October 1715",
+     [
+      777
+     ],
+     "537"
+    ],
+    [
+     "Mary",
+     "baptised 4 May 1718, buried June 1719",
+     [
+      778
+     ]
+    ],
+    [
+     "Mary",
+     "baptised 8 January 1721",
+     [
+      778
      ]
     ]
    ]
@@ -25134,16 +25438,6 @@
    "ids": [
     "536"
    ],
-   "what": "The death as a child of either James Creasy",
-   "where": "Framsden burials, 1714 to 1740",
-   "result": "None seen in the pages read. A few faint lines could not be read.",
-   "when": "25 December 2026"
-  },
-  {
-   "kind": "Searched and not found",
-   "ids": [
-    "536"
-   ],
    "what": "The marriage of Thomas Creasy and Elizabeth",
    "where": "Framsden marriages, 1575 to 1604",
    "result": "Not there. No Creasy baptism was seen at Framsden before 1595.",
@@ -25164,16 +25458,6 @@
    "ids": [
     "536"
    ],
-   "what": "A burial, or a second wife, for either James Creasy",
-   "where": "Framsden baptisms and marriages to 1761, and burials 1742 to 1761",
-   "result": "None seen. One baptism line of November 1753 could not be read in full.",
-   "when": "26 December 2026"
-  },
-  {
-   "kind": "Searched and not found",
-   "ids": [
-    "536"
-   ],
    "what": "A paper naming the James Creasy of Charsfield",
    "where": "Suffolk Archives online catalogue",
    "result": "None listed.",
@@ -25187,6 +25471,47 @@
    "what": "The baptism of the Joseph Bramble who married in 1748",
    "where": "Milford baptisms 1707 to 1728 and Fawley baptisms 1725 to 1731, page by page, and the Beaulieu index",
    "result": "No Joseph. There were Bramble families in all three parishes, but nothing ties him to them.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "A burial of either James Creasy before 1801",
+   "where": "Framsden burials, 1714 to 1801, page by page",
+   "result": "None seen. A few faint lines, mostly in 1739, 1744 and 1754, could not be read.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "A second wife for either James Creasy",
+   "where": "Framsden baptisms and marriages to 1761",
+   "result": "None seen. One baptism line of November 1753 could not be read in full.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "1074",
+    "1075"
+   ],
+   "what": "The marriage of Thomas and Sarah Lancaster",
+   "where": "Brandeston marriages, 1702 to 1734",
+   "result": "Not there. No Lancaster wedding was seen.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "537"
+   ],
+   "what": "A marriage of James and Mary, the other Charsfield couple",
+   "where": "Charsfield marriages index, 1755 to 1759",
+   "result": "None found under Creasy or Lancaster.",
    "when": "26 December 2026"
   }
  ]
