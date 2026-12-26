@@ -16464,7 +16464,12 @@
   "1907 · notice of death for Sophia Creasy · Suffolk District Asylum, St Audry’s, A342/12/74 · Suffolk Archives online catalogue, catalogue entry only",
   "21 April 1802 · James Creasy, parish clerk, aged 87 · burial, Framsden, Suffolk; the bishop’s copy, written out separately for the diocese, page read · Ancestry image 62751_73022001099_4398-00011",
   "26 September 1801 · James Creasy, with no age and no description · burial, Framsden, Suffolk; the bishop’s copy, page read · Ancestry image 62751_48021001450_4149-00010",
-  "28 October 1754 · William Creasy, widower, parish clerk of Framsden, and Susan Martin · marriage licence bond, Archdeaconry of Suffolk, FAA/23/14/527 · Suffolk Archives online catalogue, catalogue entry only"
+  "28 October 1754 · William Creasy, widower, parish clerk of Framsden, and Susan Martin · marriage licence bond, Archdeaconry of Suffolk, FAA/23/14/527 · Suffolk Archives online catalogue, catalogue entry only",
+  "29 October 1754 · “William Creasy and Sarah Martin were married by License” · marriage, Framsden, Suffolk; the bishop’s copy, page read · Ancestry image 62751_73022001099_4071-00009",
+  "5 July 1753 · “Ann wife of William Creasy” · burial, Framsden, Suffolk; the bishop’s copy, written out separately for the diocese, page read · Ancestry image 62751_48021001450_3863-00001",
+  "20 November 1738 · “Elisabeth Creasy Widow” · burial, Framsden, Suffolk; the bishop’s copy, written out separately for the diocese, page read · Ancestry image 62751_73022001099_3928-00007",
+  "22 March 1738, now counted as 1739 · “William Creasy” · burial, Framsden, Suffolk; the bishop’s copy, written out separately for the diocese, page read · Ancestry image 62751_73022001099_3928-00007",
+  "1738 to 1755 · every Framsden burial in five yearly returns, for 1738–39, 1739–40, 1744–45, 1753–54 and 1754–55, read in full · the bishop’s copies of the Framsden register · Ancestry images 62751_73022001099_3928-00007, _4057-00009, _3999-00005, 62751_48021001450_3863-00001 and 62751_73022001099_4071-00009"
  ],
  "S": {
   "F": [
@@ -18466,7 +18471,7 @@
    {
     "kind": "Names",
     "title": "The two Jameses",
-    "text": "Two boys called James Creasy were baptised in the same village, 17 months apart: one in June 1714, the son of Thomas and Anne [739], and one in November 1715, the son of William and Martha [763]. In 1742 a James Creasy married Sarah Lancaster, and the entry does not name his father. [729] Two men called James Creasy were then buried in that village within seven months, in September 1801 [789] and April 1802. [736] The second was the parish clerk, aged 87, and the bishop’s copy of the register, written out separately, gives the same date, the same office and the same age. [813] The first has no age and no description in either copy. [814] In 1754 the parish clerk of Framsden had been a William Creasy, a widower, who married Susan Martin that October. [815]",
+    "text": "Two boys called James Creasy were baptised in the same village, 17 months apart: one in June 1714, the son of Thomas and Anne [739], and one in November 1715, the son of William and Martha [763]. In 1742 a James Creasy married Sarah Lancaster, and the entry does not name his father. [729] Two men called James Creasy were then buried in that village within seven months, in September 1801 [789] and April 1802. [736] The second was the parish clerk, aged 87, and the bishop’s copy of the register, written out separately, gives the same date, the same office and the same age. [813] The first has no age and no description in either copy. [814] In 1754 the parish clerk of Framsden had been a William Creasy, a widower, who married Susan Martin that October. [815] The faintest lines in the Framsden burial register, in 1739, 1744 and 1754, were read instead in the bishop’s copy, and no James Creasy is among them. [820]",
     "ids": [
      "536",
      "537"
@@ -18723,6 +18728,16 @@
      "536"
     ],
     "note": "The men of 1589 to 1660 are not proven ancestors."
+   },
+   {
+    "kind": "Records",
+    "title": "Reading the second copy",
+    "ids": [
+     "536",
+     "537"
+    ],
+    "text": "Every parish in the diocese sent the bishop a fair copy of its register each year, so most Suffolk entries survive twice. [820] Where the Framsden register had gone too faint to read, the second copy was clear, and it named nobody called James Creasy in 1739, 1744 or 1754. [820] It also carried three Framsden burials the family had not seen: Elisabeth Creasy, widow, on 20 November 1738 [818], a William Creasy on 22 March 1739 [819], and Ann, wife of William Creasy, on 5 July 1753. [817] That last one matters, because a marriage licence of October 1754 calls William Creasy a widower and the parish clerk of Framsden, and the second copy records the wedding itself on 29 October. [816]",
+    "note": "The index to the second copy reads the 1754 groom as “Geary”. The page itself plainly says Creasy."
    }
   ],
   "jobs": [
@@ -20035,7 +20050,12 @@
   "Index or transcript",
   "Original page, read twice independently",
   "Original page, read twice independently",
-  "Index or transcript"
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently"
  ],
  "leads": [
   {
@@ -21551,7 +21571,7 @@
   },
   {
    "title": "Thomas Creasy and Anne Easter",
-   "why": "A James Creasy was baptised at Framsden in June 1714, the son of Thomas and Anne. He is the better fit for the James who married Sarah Lancaster in 1742. The parish clerk buried in April 1802 was 87, which matches June 1714 exactly and misses the other James by a year. James and Sarah also named two daughters Esther, close to Anne’s surname, Easter. That is not proof. Ages at burial were often wrong by a year or more, and no record names the father of the James who married Sarah. Thomas’s own link to the boy baptised in 1682 rests on the name and place alone. The age of 87 no longer rests on one page. The bishop’s copy of the register, written out separately for the diocese, gives the same date, the same office and the same age, so a slip of the pen is less likely than it was. Against that, the parish clerk of Framsden in 1754 was a William Creasy, a widower who married Susan Martin that October. The office often passed inside a family, and that would fit the younger boy, the son of William and Martha.",
+   "why": "A James Creasy was baptised at Framsden in June 1714, the son of Thomas and Anne. He is the better fit for the James who married Sarah Lancaster in 1742. The parish clerk buried in April 1802 was 87, which matches June 1714 exactly and misses the other James by a year. James and Sarah also named two daughters Esther, close to Anne’s surname, Easter. That is not proof. Ages at burial were often wrong by a year or more, and no record names the father of the James who married Sarah. Thomas’s own link to the boy baptised in 1682 rests on the name and place alone. The age of 87 no longer rests on one page. The bishop’s copy of the register, written out separately for the diocese, gives the same date, the same office and the same age, so a slip of the pen is less likely than it was. Against that, the parish clerk of Framsden in 1754 was a William Creasy, a widower who married Susan Martin that October. The office often passed inside a family, and that would fit the younger boy, the son of William and Martha. The bishop’s copy bears that clerk out. Ann, wife of William Creasy, was buried at Framsden on 5 July 1753, which is why he was a widower, and the wedding itself is entered on 29 October 1754.",
    "proof": "A will, settlement paper or burial that ties the James of Charsfield to one of the two baptisms. Neither parish can supply one: Charsfield has deposited no overseers’ or settlement papers at all, and Framsden’s begin in 1807. What is left is in the searchroom at Ipswich, in Peter Northeast’s Framsden will transcripts and parish file, HD2448/1/1/186 and HD2448/2/209.",
    "people": [
     {
@@ -21646,7 +21666,7 @@
   },
   {
    "title": "The Framsden Creasys, back to 1595",
-   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet. Two printed tax lists show the family still at Framsden. Thomas Cressy and Lionel Creasy were charged ship money there in 1640. In the hearth tax of 1674 a William Cresie was on the list of people excused from paying, and a Widow Creesy had four hearths. Lionel’s wife Elizabeth had been buried in 1667, so the widow is not her. The lists do not say how these people were related, so the three links stay open. The name is older in the district than the Framsden registers show. A Thomas Cressey was sued in Chancery between 1558 and 1579 over property in Ashfield, Earl Soham and Monk Soham, all within five miles of Framsden, and a Thomas Creasey of Earl Soham left a will as a yeoman in 1589. Neither record names a son. No burial of this James as a child was seen at Framsden, so he may be the James buried there in September 1801. One thing favours this James over the other. The parish clerk of Framsden in 1754 was a William Creasy, and the clerk who died in 1802 was a James. If the office passed from father to son, the clerk was the son of a William, which is this boy and not the other.",
+   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet. Two printed tax lists show the family still at Framsden. Thomas Cressy and Lionel Creasy were charged ship money there in 1640. In the hearth tax of 1674 a William Cresie was on the list of people excused from paying, and a Widow Creesy had four hearths. Lionel’s wife Elizabeth had been buried in 1667, so the widow is not her. The lists do not say how these people were related, so the three links stay open. The name is older in the district than the Framsden registers show. A Thomas Cressey was sued in Chancery between 1558 and 1579 over property in Ashfield, Earl Soham and Monk Soham, all within five miles of Framsden, and a Thomas Creasey of Earl Soham left a will as a yeoman in 1589. Neither record names a son. No burial of this James as a child was seen at Framsden, so he may be the James buried there in September 1801. One thing favours this James over the other. The parish clerk of Framsden in 1754 was a William Creasy, and the clerk who died in 1802 was a James. If the office passed from father to son, the clerk was the son of a William, which is this boy and not the other. A William Creasy was himself buried at Framsden on 22 March 1739, and an Elisabeth Creasy, widow, on 20 November 1738. Neither entry gives an age, so it is not known whether the William buried in 1739 was this boy’s father or his elder brother, baptised in 1704.",
    "proof": "A record that ties the James of Charsfield to the 1715 baptism. The wills of Thomas Creasey of Earl Soham, 1589, and Thomas Creasey of Framsden, 1660, are both open at Suffolk Archives and have not been read.",
    "people": [
     {
@@ -25741,8 +25761,8 @@
     "536"
    ],
    "what": "A burial of either James Creasy before 1801",
-   "where": "Framsden burials, 1714 to 1801, page by page",
-   "result": "None seen. A few faint lines, mostly in 1739, 1744 and 1754, could not be read.",
+   "where": "Framsden burials, 1714 to 1801, page by page, and the bishop’s copies for 1738–39, 1739–40, 1744–45, 1753–54 and 1754–55",
+   "result": "None seen. The faint lines of 1739, 1744 and 1754 were read in the bishop’s copy, which is clear, and no James Creasy is among them.",
    "when": "26 December 2026"
   },
   {
@@ -25925,6 +25945,16 @@
    "what": "Gravestone inscriptions for Framsden churchyard",
    "where": "Suffolk Archives online catalogue",
    "result": "No transcript has been deposited.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "Which of the two boys became the parish clerk",
+   "where": "Framsden burials and marriages in the bishop’s copies, 1738 to 1755",
+   "result": "Not settled. The clerk of 1754 was a William Creasy, which keeps the office in the family of William and Martha, but no entry names his father or his brothers.",
    "when": "26 December 2026"
   }
  ]
