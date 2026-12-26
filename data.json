@@ -16505,7 +16505,8 @@
   "18 November 1742 · “James Creasy of Charsfeild Singleman & Sarah Lancaster of Brandeston Singlewoman were married november 18” · marriage, Brandeston, Suffolk; the bishop’s copy, written out separately for the diocese, page read · Ancestry image 62751_73022001099_3976-00002",
   "1560 to 1853 · every Brandeston entry under a surname beginning Cre- or Lanc- in the Suffolk bishops’ transcripts: one Creasy record, the 1742 marriage, and seven Lancaster records, all of them already held from the parish register · index entry only · Ancestry index to the Suffolk bishops’ transcripts",
   "26 January 1794 · William Bramble, son of Joseph and Ann; one copy enters the surname as Brambel · burial, Boldre, Hampshire · index entry only · Ancestry",
-  "1536 to 1812 · every Boldre entry under a surname beginning Bram-, and the wider sweep under Bra-, in the Hampshire parish registers · index entry only · Ancestry"
+  "1536 to 1812 · every Boldre entry under a surname beginning Bram-, and the wider sweep under Bra-, in the Hampshire parish registers · index entry only · Ancestry",
+  "1748 to 1749 · the Boldre marriages entered either side of Joseph Bramble’s, which give the home parish of everyone marrying in from outside: Ringwood, Minstead, Lymington, Eling, Brockenhurst and Milbrook · marriages, Boldre, Hampshire, page read · Ancestry image 62421_314054000109_1173-00122"
  ],
  "S": {
   "F": [
@@ -20107,7 +20108,8 @@
   "Original page, read twice independently",
   "Index or transcript",
   "Index or transcript",
-  "Index or transcript"
+  "Index or transcript",
+  "Original page, read twice independently"
  ],
  "leads": [
   {
@@ -22058,7 +22060,7 @@
   },
   {
    "title": "Louisa Bramble and the Lulworth Castle family",
-   "why": "Someone else’s online tree names Louisa as Sydney’s mother but shows no record for it. In the birth index for 1837 to 1915 only three Brambles have the name Augustine: Sydney, Louisa’s father Edward, and an Arthur born at Christchurch in 1881. Edward’s brother George was living at Christchurch that year, so a daughter of his is not ruled out. Louisa’s pension record gives forty years’ service in the Post Office from 1894 to 1934 and records no break. Sydney’s birth entry gives no mother’s maiden surname, which the index does for a married couple’s child. On the older end of the line, Boldre has been swept again under every spelling beginning Bram-, and the earliest Bramble there is a marriage of 1667, with nothing then until Joseph’s own marriage in 1748, so he came into the parish from somewhere else. Hampshire kept bishop’s copies of its registers as Suffolk did, but they are not published online, so the trick that worked in Suffolk cannot be used here.",
+   "why": "Someone else’s online tree names Louisa as Sydney’s mother but shows no record for it. In the birth index for 1837 to 1915 only three Brambles have the name Augustine: Sydney, Louisa’s father Edward, and an Arthur born at Christchurch in 1881. Edward’s brother George was living at Christchurch that year, so a daughter of his is not ruled out. Louisa’s pension record gives forty years’ service in the Post Office from 1894 to 1934 and records no break. Sydney’s birth entry gives no mother’s maiden surname, which the index does for a married couple’s child. On the older end of the line, Boldre has been swept again under every spelling beginning Bram-, and the earliest Bramble there is a marriage of 1667, with nothing then until Joseph’s own marriage in 1748, so he came into the parish from somewhere else. His marriage entry reads “Joseph Bramble & Anne Youngs both of ye Parish”, and the clerk names the home parish of everyone else marrying in from outside on the same page, so the words are meant and Joseph was living at Boldre by 1748. Nothing in the entry says the marriage was by licence, which points to banns, and banns leave no bond behind. Ancestry carries marriage bonds and allegations for Suffolk, Lancashire, Leicestershire and Nottinghamshire, but none for Hampshire. Hampshire kept bishop’s copies of its registers as Suffolk did, but they are not published online, so the trick that worked in Suffolk cannot be used here.",
    "proof": "Sydney’s 1903 birth entry, which should name his mother. His army service file at Kew is open to the public and may name his next of kin.",
    "people": [
     {
@@ -22282,6 +22284,13 @@
        "what": "No Bramble baptised at Boldre in the eighty years before his marriage, under any spelling.",
        "src": [
         836
+       ]
+      },
+      {
+       "when": "1748",
+       "what": "Living at Boldre by the time he married; the entry calls both of them of the parish.",
+       "src": [
+        837
        ]
       }
      ]
@@ -26073,6 +26082,16 @@
    "what": "A bishop’s copy of the Boldre register",
    "where": "The Ancestry card catalogue, every Hampshire collection",
    "result": "There is none. Ancestry publishes the Hampshire parish registers but no Hampshire bishop’s transcripts, so the second copy that settled several Suffolk questions is not available for the Bramble parishes. The originals are at the Hampshire Record Office in Winchester.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "A marriage licence bond or allegation for the 1748 Boldre marriage",
+   "where": "The Ancestry card catalogue, every collection of marriage licences, bonds and allegations",
+   "result": "There is none to search. Ancestry holds such collections for Suffolk, Lancashire, Leicestershire and Nottinghamshire only, and none for Hampshire. The register entry itself gives no sign of a licence and calls both parties of the parish, which is the ordinary wording after banns, so a bond probably never existed. Winchester diocese bonds are at the Hampshire Record Office for anyone who can visit.",
    "when": "26 December 2026"
   }
  ]
