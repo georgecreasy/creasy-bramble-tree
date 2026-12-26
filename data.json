@@ -15944,18 +15944,22 @@
   "80": {
    "id": "80",
    "name": "Thomas Howard",
-   "dates": "c. 1822 – after 1861 · Norwich",
+   "dates": "6 March 1823 – after 1861 · Norwich",
    "status": "Likely",
    "facts": [],
    "src": [
     "842",
     "845",
     "846",
-    "847"
+    "847",
+    "858",
+    "861",
+    "863"
    ],
    "partner": "81",
    "parents": [
-    "160"
+    "160",
+    "161"
    ],
    "gen": 7,
    "links": {
@@ -15971,15 +15975,25 @@
    },
    "job": "Bricklayer, later builder, at Norwich.",
    "vitals": {
+    "Born": "6 March 1823, St Helen’s parish, Norwich",
     "Married": "Rachel Sheedy, 20 March 1843, Thorpe Episcopi, Norfolk",
     "Work": "Bricklayer, later builder",
     "Home": "Thorpe Hamlet, then Norwich St Paul"
    },
    "story": [
+    "Thomas was born on 6 March 1823 and baptised three days later at St Helen, Norwich, the son of Charles and Esther Howard of St Helen’s parish; the register gives his father’s trade as a bricklayer. [858]",
     "Thomas was a bricklayer of Thorpe Hamlet when he married Rachel Sheedy at Thorpe Episcopi on 20 March 1843, after banns. He was of full age, a bachelor, and his father was Charles Howard, also a bricklayer. He could not write, and made his mark. [847]",
-    "He was a bricklayer still when his children Emma Ruth and Thomas Richard were baptised at St Helen, Norwich, in January 1860. [845] In 1861 he was 38, head of a house at Norwich St Paul with Rachel, five children and his wife’s mother. [846] By his son’s wedding in 1882 he is entered as a builder. [842]"
+    "He was a bricklayer still when his children Emma Ruth and Thomas Richard were baptised at St Helen, Norwich, in January 1860. [845] In 1861 he was 38, head of a house at Norwich St Paul with Rachel, five children and his wife’s mother. [846] By his son’s wedding in 1882 he is entered as a builder. [842]",
+    "It was the same church in which he would have his own children baptised thirty-seven years later. [858, 845]"
    ],
    "life": [
+    {
+     "when": "1823",
+     "what": "Born 6 March and baptised 9 March at St Helen, Norwich.",
+     "src": [
+      858
+     ]
+    },
     {
      "when": "1843",
      "what": "Married Rachel Sheedy at Thorpe Episcopi, and made his mark.",
@@ -16015,14 +16029,19 @@
    "proof": [
     {
      "who": [
-      "160"
+      "160",
+      "161"
      ],
      "src": [
-      847
+      858,
+      863,
+      847,
+      861
      ],
-     "says": "His marriage entry names his father."
+     "says": "The baptism of 9 March 1823 at St Helen, Norwich, names Thomas as the son of Charles and Esther Howard and gives his father’s trade as a bricklayer, which is the trade the 1843 marriage entry gives for the bridegroom’s father Charles Howard. Of every Thomas Howard baptised in Norfolk between 1819 and 1826, only one has a father called Charles and stands in Norwich. The birth date fits the age of 38 given in April 1861, and Charles was still a bricklayer in St Helen’s parish in 1851."
     }
-   ]
+   ],
+   "rival": "The 1843 marriage calls Thomas “of full age”, but by this baptism he was twenty when he married, not twenty-one."
   },
   "81": {
    "id": "81",
@@ -16215,14 +16234,18 @@
   "160": {
    "id": "160",
    "name": "Charles Howard",
-   "dates": "Bricklayer · by 1843",
+   "dates": "c. 1794 – after March 1851 · Norwich",
    "status": "Likely",
    "facts": [],
    "src": [
     "842",
-    "847"
+    "847",
+    "859",
+    "860",
+    "861",
+    "862"
    ],
-   "partner": null,
+   "partner": "161",
    "parents": [],
    "gen": 8,
    "links": {
@@ -16230,25 +16253,52 @@
      "80"
     ]
    },
-   "job": "Bricklayer, by 1843.",
+   "job": "Bricklayer, at Norwich.",
    "vitals": {
+    "Born": "About 1794, Norwich",
+    "Married": "Esther Artleton, 13 July 1814, St Michael at Plea, Norwich",
     "Work": "Bricklayer",
-    "Home": "Thorpe Hamlet, Norfolk, or nearby"
+    "Home": "St Helen’s parish, Norwich"
    },
    "story": [
-    "Charles Howard is named as the father of the bridegroom, and as a bricklayer, in the marriage entry of Thomas Howard and Rachel Sheedy at Thorpe Episcopi on 20 March 1843. [847] His son was a bricklayer at that wedding too, and a builder by 1882. [847, 842]"
+    "Charles Howard married Esther Artleton at St Michael at Plea, Norwich, on 13 July 1814. Both were of that parish, the marriage was after banns, and neither could write: each made a mark instead of a signature. [859, 860]",
+    "Eleven of their children were baptised at St Helen, Norwich, between 1814 and 1834. The first, Mary, was baptised two days after the wedding. [862]",
+    "He is named as a bricklayer in his son Thomas’s marriage entry of 1843. [847] In 1851 he was still in St Helen’s parish, aged 57, a bricklayer born in Norwich, with Esther at 53 entered as a bricklayer’s wife and a son of twelve already apprenticed to the trade. [861]"
    ],
    "life": [
+    {
+     "when": "1814",
+     "what": "Married Esther Artleton at St Michael at Plea, and made his mark.",
+     "src": [
+      859,
+      860
+     ]
+    },
+    {
+     "when": "1814 to 1834",
+     "what": "Eleven children baptised at St Helen, Norwich.",
+     "src": [
+      862
+     ]
+    },
     {
      "when": "1843",
      "what": "Named as the bridegroom’s father, a bricklayer.",
      "src": [
       847
      ]
+    },
+    {
+     "when": "1851",
+     "what": "Aged 57 at Norwich St Helen, a bricklayer.",
+     "src": [
+      861
+     ]
     }
    ],
    "leads": [
-    "Nothing else has been found for him. Whether he was alive in 1843 is not stated; the entry marks only the bride’s father as deceased."
+    "The Nathaniel of twelve in the 1851 house cannot be the Nathaniel Edward Knight baptised in December 1830, who would have been twenty. Either a second son was given the name, or the age is wrong.",
+    "Charles was born in Norwich about 1794. His own baptism has not been looked for; Howard is a common name there and it will need the parish registers rather than an index."
    ]
   },
   "162": {
@@ -16295,6 +16345,69 @@
    ],
    "leads": [
     "A Rachel Sheedy married Joseph Vantrieght at Thorpe Episcopi in July 1840. Whether she is his widow or another Rachel Sheedy is not known."
+   ]
+  },
+  "161": {
+   "id": "161",
+   "name": "Esther Artleton",
+   "dates": "c. 1798 – after March 1851 · Norwich",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "859",
+    "860",
+    "861",
+    "862",
+    "864"
+   ],
+   "partner": "160",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "160"
+    ],
+    "Child links": [
+     "80"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1798, Norwich",
+    "Married": "Charles Howard, 13 July 1814, St Michael at Plea, Norwich",
+    "Home": "St Helen’s parish, Norwich"
+   },
+   "story": [
+    "Esther Artleton married Charles Howard at St Michael at Plea, Norwich, on 13 July 1814. She was a spinster of that parish, and like her husband she made a mark rather than a signature. [859, 860]",
+    "Eleven of her children were baptised at St Helen, Norwich, over the twenty years that followed. [862]",
+    "In 1851 she was 53, born in Norwich, living in St Helen’s parish with Charles and four of their children; the enumerator gave her occupation as a bricklayer’s wife. [861] Her own parents are not known: no Artleton of any date appears in the Norfolk bishops’ transcripts, under that spelling or by sound. [864]"
+   ],
+   "life": [
+    {
+     "when": "1814",
+     "what": "Married Charles Howard at St Michael at Plea, and made her mark.",
+     "src": [
+      859,
+      860
+     ]
+    },
+    {
+     "when": "1814 to 1834",
+     "what": "Eleven children baptised at St Helen, Norwich.",
+     "src": [
+      862
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Aged 53 at Norwich St Helen.",
+     "src": [
+      861
+     ]
+    }
+   ],
+   "leads": [
+    "Artleton is a rare name and no Artleton at all appears in the Norfolk bishops’ transcripts, by that spelling or by sound, so it is probably a clerk’s rendering of something else. Her baptism would name her parents."
    ]
   }
  },
@@ -17155,7 +17268,14 @@
   "1886 to 1894 · every Skeet birth registered in England and Wales and every Skeet baptism in the Norfolk registers, searched for an Ada under the surname exactly and by sound · index entry only · General Register Office and Ancestry",
   "1891 and 1901 · every Skeet in the censuses of those years, and the Skeet households of Norwich, which stood in the parish of St Paul · index entry only · Ancestry",
   "July to September 1890 · Ada Eliza Tungate, the only Ada Eliza whose birth was registered in the Norwich district between 1887 and 1893; the 1901 census gives her living parents, Frederick and Maria W Tungate of Norwich · birth index and census · General Register Office and Ancestry",
-  "1908 to 1910 · every Howard marriage in the Norfolk church registers, which holds no Thomas Howard marrying an Ada · index entry only · Ancestry"
+  "1908 to 1910 · every Howard marriage in the Norfolk church registers, which holds no Thomas Howard marrying an Ada · index entry only · Ancestry",
+  "9 March 1823 · entry 320, “Thomas, Son of Charles & Esther Howard”, abode St Helen’s, the father’s trade “a Bricklayer”, born 6 March, baptised by J. W. Hancock, Clerk · baptism, St Helen, Norwich, page read · Ancestry image 4033342_00140",
+  "13 July 1814 · entry 3, “Charles Howard, Singleman, of this Parish, and Esther Artleton, Singlewoman, of this Parish, were married in this Church by Banns”, by W. Hancock, Minister; both made their marks; witnesses Thos William Stevenson, Hannah Stevenson and James Lucas · marriage, St Michael at Plea, Norwich, page read. The index dates this entry 1813, from the heading at the top of the page; the entry itself reads fourteen · Ancestry image 4143433_01550",
+  "June and July 1814 · banns 143, “Charles Howard Bachelor and Esther Artleton Spinster, both of this Parish”, published on 19 June, 26 June and 3 July 1814 by W. Hancock · banns book, St Michael at Plea, Norwich, page read · Ancestry image 4143433_01536",
+  "30 March 1851 · Charles Howard, 57, bricklayer, born Norwich, Esther, 53, entered as a bricklayer’s wife, and in the house Ellis, 18, William, 16, an apprentice to a carpenter, Nathaniel, 12, an apprentice to a bricklayer, and Samuel, 7 · census, Norwich St Helen, HO 107/1813 folio 249 page 10 schedule 43, page read · Ancestry image NFKHO107_1813_1814-0165",
+  "1814 to 1834 · the eleven children of Charles and Esther Howard baptised at St Helen, Norwich: Mary in July 1814, Elizabeth in June 1816, James in August 1817, a son in November 1819, John in October 1821, Thomas in March 1823, Everett in January 1827, Esther in February 1829, Nathaniel Edward Knight in December 1830, Alice in September 1832 and William Frederick in May 1834 · index entry only · Ancestry",
+  "1819 to 1826 · every Thomas Howard baptised in the Norfolk registers; of the eleven, only two have a father called Charles, and only one of those is at Norwich · index entry only · Ancestry",
+  "1579 to 1935 · every Artleton in the Norfolk bishops’ transcripts, searched by that spelling and by sound · index entry only · Ancestry"
  ],
  "S": {
   "F": [
@@ -19445,6 +19565,19 @@
     ],
     "title": "The grandmother in the corner of the page",
     "text": "The marriage of Thomas Howard and Rachel in Norwich could not be found, because nothing yet known gave her maiden name. [846] The 1861 census settled it from the last line of the household: after the five children came Rachel Sheedy, 74, mother-in-law. [846] With the surname in hand the wedding appeared at once, at Thorpe Episcopi in March 1843, and it named her father, Roger Sheedy, a publican already dead. [847] A woman listed in the corner of a page, with no occupation and no story of her own, carried the line back a generation."
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "160",
+     "161",
+     "80",
+     "81",
+     "40",
+     "41"
+    ],
+    "title": "Three weddings, and a family learning to write",
+    "text": "At St Michael at Plea in 1814 neither Charles Howard nor Esther Artleton could sign the register, and each made a mark instead. [859] At Thorpe Episcopi in 1843 their son Thomas made his mark too, but his bride Rachel Sheedy signed her own name. [847] At St Peter Mancroft in 1882 their grandson Thomas Richard Howard and his bride Eliza Wigger both signed. [842] Three weddings, three generations, and the marks give way to signatures."
    }
   ],
   "jobs": [
@@ -20797,6 +20930,13 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
+  "Original page, read twice independently",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript"
@@ -26475,6 +26615,100 @@
      "10"
     ]
    ]
+  },
+  {
+   "of": [
+    "160",
+    "161"
+   ],
+   "list": [
+    [
+     "Mary",
+     "baptised 15 July 1814, two days after her parents’ wedding",
+     [
+      862
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 20 June 1816",
+     [
+      862
+     ]
+    ],
+    [
+     "James",
+     "baptised 10 August 1817",
+     [
+      862
+     ]
+    ],
+    [
+     "a son",
+     "born 4 November and baptised 17 November 1819; the index reads the name as Karbs",
+     [
+      862
+     ]
+    ],
+    [
+     "John",
+     "born 21 September and baptised 7 October 1821",
+     [
+      862
+     ]
+    ],
+    [
+     "Thomas",
+     "born 6 March and baptised 9 March 1823",
+     [
+      858,
+      862
+     ],
+     "80"
+    ],
+    [
+     "Everett",
+     "baptised 3 January 1827",
+     [
+      862
+     ]
+    ],
+    [
+     "Esther",
+     "baptised 1 February 1829",
+     [
+      862
+     ]
+    ],
+    [
+     "Nathaniel Edward Knight",
+     "baptised 1 December 1830",
+     [
+      862
+     ]
+    ],
+    [
+     "Alice",
+     "baptised 19 September 1832",
+     [
+      862
+     ]
+    ],
+    [
+     "William Frederick",
+     "baptised 28 May 1834",
+     [
+      862
+     ]
+    ],
+    [
+     "Samuel",
+     "aged seven in the house in 1851",
+     [
+      861
+     ]
+    ]
+   ]
   }
  ],
  "searched": [
@@ -26996,6 +27230,16 @@
    "what": "The parents of Ada Eliza Skeet",
    "where": "Every Skeet birth registered in England and Wales and every Skeet baptism in the Norfolk registers from 1886 to 1894; the Skeet entries in the censuses of 1891 and 1901; the Norfolk church marriage registers from both surnames; and every Ada Eliza born in the Norwich district between 1887 and 1893",
    "result": "Not found, and the shape of the failure is worth recording. She gave her name as Skeet when she married in 1909, and Skeet stands as the maiden name on her children’s birth entries, yet there is no Skeet birth, no Skeet baptism and no Skeet census entry for a girl of her age anywhere, by that spelling or by sound. The 1911 census says she was born in St Martin’s parish, Norwich, about 1890. The only Ada Eliza whose birth was registered in that district in those years was a Tungate, and the 1901 census shows that girl at home with her own Tungate parents, so she is someone else. The Skeet households of Norwich in 1891 all stood in St Paul’s parish and none held a child of this name. Her 1909 marriage was not in any Norfolk church, checked from the Skeet side and again from the Howard side, so no register entry names her father. The likeliest reading is that she was registered at birth under a different surname. Her marriage certificate of 1909 would name her father and settle it.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "161"
+   ],
+   "what": "The parents of Esther Artleton",
+   "where": "Every Artleton in the Norfolk bishops’ transcripts, 1579 to 1935, by that spelling and by sound",
+   "result": "Not found. There is no Artleton at all in that collection, though the banns book and the marriage register of St Michael at Plea both write her name clearly that way in 1814. The surname is rare enough that it is probably a clerk’s rendering of another name, which is why an index search for it returns nothing. Her baptism, at Norwich about 1798, will have to be found by reading the registers rather than by searching an index.",
    "when": "26 December 2026"
   }
  ]
