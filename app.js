@@ -312,7 +312,7 @@ function fun(){
  let found='<div class="bars found">'+known.map(([n,c,t,p])=>'<div'+tip(p+' found, '+(t-c).toLocaleString('en-GB')+' still to find')+'><span>'+n+'</span><em><i><u style="width:'+p/t*100+'%"></u><u class=maybe style="width:'+(c-p)/t*100+'%"></u></i><b>'+c+' of '+t.toLocaleString('en-GB')+'</b></em></div>').join('')+'</div>'
  let old=[...L].filter(l=>!unproved(l.k)).sort((a,b)=>b.age-a.age)[0]
  let kinds=['All',...new Set(F.stories.map(s=>s.kind))]
- let stories=F.stories.filter(s=>mood==='All'||s.kind===mood).map(s=>'<article class="glass tale1"><small>'+s.kind+'</small><h3>'+esc(s.title)+'</h3><p>'+esc(s.text)+'</p>'+(s.note?'<p class=caution>'+esc(s.note)+'</p>':'')+'<div>'+s.ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(nice(k))+'</button>').join('')+'</div></article>').join('')
+ let stories=F.stories.filter(s=>mood==='All'||s.kind===mood).map(s=>'<article class="glass tale1"><small>'+s.kind+'</small><h3>'+esc(s.title)+'</h3><p>'+cited(s.text)+'</p>'+(s.note?'<p class=caution>'+esc(s.note)+'</p>':'')+'<div>'+s.ids.map(k=>'<button class=pill data-person="'+k+'">'+esc(nice(k))+'</button>').join('')+'</div></article>').join('')
  view.innerHTML='<h2>Fun facts</h2><p class=lead>Facts and figures from the records. Tap anyone to see their sources.</p><div class=figs>'
  +fig('Five overlapping lives','Each of these people was alive at the same time as the next. Hannah’s age in the 1871 census puts her birth in about 1789.',chain,1)
  +fig('Four generations of women','Everyone the line touches was alive on the day Karen was born. Edith’s death in 1958 comes from the family chart.',women,1)

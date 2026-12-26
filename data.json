@@ -15428,7 +15428,8 @@
    "src": [
     "729",
     "730",
-    "733"
+    "733",
+    "776"
    ],
    "partner": "536",
    "parents": [],
@@ -15473,7 +15474,8 @@
     }
    ],
    "leads": [
-    "Her baptism has not been looked for yet."
+    "Her baptism has not been looked for yet.",
+    "A Sarah Lancaster had a son James baptised at Framsden on 23 April 1737, with no father named. She may be this woman."
    ]
   }
  },
@@ -16246,8 +16248,14 @@
   "8 September 1685 · Elizabeth, daughter of Thomas and Elizabeth Creasy · baptism, Framsden, Suffolk, page read · Ancestry",
   "18 November 1748 · Joseph Bramble and Anne Youngs, both of the parish · marriage, Boldre, Hampshire, page read · Ancestry",
   "1749 to 1768 · Anne, Anne, William, Ruth, Joseph, John, Mary and Betty, children of Joseph and Anne Bramble · baptisms, Boldre, Hampshire · Ancestry",
-  "13 January 1771 · Joseph Bramble · burial, Boldre, Hampshire · Ancestry",
-  "30 September 1793 · Ann Bramble · burial, Boldre, Hampshire · Ancestry"
+  "13 January 1771 · Joseph Bramble · burial, Boldre, Hampshire, no age given, page read · Ancestry",
+  "30 September 1793 · Ann Bramble · burial, Boldre, Hampshire · Ancestry",
+  "June 1624, proved 12 October 1624 · Thomas Creasey the elder of Framsden, yeoman; wife Elizabeth, eldest son Thomas, sons James, John and Lionel, daughters Anne and Elizabeth Catchpole, and Lionel’s daughters Elizabeth and Mary · will, Suffolk Archives IC/AA1/60/119, read in the printed abstract, Wills of the Archdeaconry of Suffolk 1620–1624, no. 697",
+  "July 1621, November 1622 and 1 May 1625 · Elizabeth, Marie and Susan, daughters of Lionel Creasie · baptisms, Framsden, Suffolk, page read · Ancestry",
+  "10 May 1627 · Thomas Creasie and Margaret Sallowes of Stonham Aspal · marriage, Framsden, Suffolk, page read · Ancestry",
+  "12 June 1628, 15 May 1631 and 26 August 1638 · Thomas, Elizabeth and James, children of Thomas and Margaret Creasie · baptisms, Framsden, Suffolk, page read · Ancestry",
+  "30 November 1704 · William, son of William and Martha Creasy · baptism, Framsden, Suffolk, page read · Ancestry",
+  "23 April 1737 · James, son of Sarah Lancaster, no father named · baptism, Framsden, Suffolk, page read · Ancestry"
  ],
  "S": {
   "F": [
@@ -18233,6 +18241,33 @@
  "fun": {
   "stories": [
    {
+    "kind": "Names",
+    "title": "Six ways to spell Creasy",
+    "text": "Suffolk records have the name six ways. It is Creasie in a burial of 1624 [756], Creasye in a will of 1625 [753], Creasey in a marriage of 1663 [760], Cressy in a marriage of 1706 [737], Creasy in a marriage of 1782 [714] and Creacy in a birth index of 1863 [130].",
+    "ids": [
+     "268",
+     "16"
+    ],
+    "note": "The people in the records of 1624 to 1706 are not proven ancestors."
+   },
+   {
+    "kind": "Names",
+    "title": "One man, two spellings",
+    "text": "Samuel was baptised Creasy in 1794 [711], married as Creasey in 1818 [713], was Creasy in the 1851 census [248] and was buried as Creasey in 1869 [712]. At his father Joseph’s wedding in 1782 the groom is Creasy and the witness James is Creasey. [714]",
+    "ids": [
+     "134",
+     "268"
+    ]
+   },
+   {
+    "kind": "Names",
+    "title": "Creacy, Creasy, Creasey-Durrant",
+    "text": "George’s birth was indexed as Creacy in 1863 [130], his marriage as Creasy in 1885 [568], and the 1901 census has him as Creasey-Durrant. [237]",
+    "ids": [
+     "16"
+    ]
+   },
+   {
     "kind": "Losses",
     "title": "Mother and son, a day apart",
     "text": "Gordon Bramble died on 27 July 1959, aged 33. His mother Mabel died the next day. Both were buried at Thorpe St Andrew.",
@@ -19696,8 +19731,14 @@
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
   "Index or transcript",
+  "Original page, read once and not double-checked",
   "Index or transcript",
-  "Index or transcript"
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked"
  ],
  "leads": [
   {
@@ -21214,7 +21255,7 @@
   {
    "title": "Thomas Creasy and Anne Easter",
    "why": "A James Creasy was baptised at Framsden in June 1714, the son of Thomas and Anne. He fits the James who married Sarah Lancaster in 1742, and that couple named two daughters Esther. But another James was baptised at Framsden in 1715, and no record says which one married Sarah. Thomas’s own link to the boy baptised in 1682 rests on the name and place alone.",
-   "proof": "A will, settlement paper or burial that ties the James of Charsfield to one of the two baptisms.",
+   "proof": "A will, settlement paper or burial that ties the James of Charsfield to one of the two baptisms. Suffolk Archives has wills for two men called Thomas Creasy of Framsden, 1660 and 1707, which have not been read yet.",
    "people": [
     {
      "id": "1072",
@@ -21308,15 +21349,22 @@
   },
   {
    "title": "The Framsden Creasys, back to 1595",
-   "why": "This is the family of the other James, baptised in November 1715. In 1625 the widow Elizabeth named her children Lionel, James, John and Anne, and all four are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742.",
+   "why": "This is the family of the other James, baptised in November 1715. In 1624 the yeoman Thomas Creasey left a will naming his wife Elizabeth, his son Lionel and Lionel’s daughters Elizabeth and Mary, and both girls are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742. The will also names an eldest son Thomas. If he is the Thomas who married Margaret Sallowes in 1627, the other James may descend from the same couple, but no record shows that yet.",
    "proof": "A record that ties the James of Charsfield to the 1715 baptism.",
    "people": [
     {
      "id": "f1",
      "name": "William Creasy",
-     "dates": "A father by 1707 · Framsden",
+     "dates": "A father by 1704 · Framsden",
      "would": "Father of the James Creasy baptised in 1715",
      "life": [
+      {
+       "when": "1704",
+       "what": "Son William baptised.",
+       "src": [
+        775
+       ]
+      },
       {
        "when": "1707",
        "what": "Son Samuel baptised.",
@@ -21339,6 +21387,13 @@
      "dates": "Died 1719 · Framsden",
      "would": "Mother of the James Creasy baptised in 1715",
      "life": [
+      {
+       "when": "1704",
+       "what": "Son William baptised.",
+       "src": [
+        775
+       ]
+      },
       {
        "when": "1715",
        "what": "Son James baptised.",
@@ -21420,17 +21475,25 @@
        ]
       },
       {
+       "when": "1621",
+       "what": "First of nine children baptised.",
+       "src": [
+        772,
+        758
+       ]
+      },
+      {
+       "when": "1624",
+       "what": "Named in his father’s will, with his daughters Elizabeth and Mary.",
+       "src": [
+        771
+       ]
+      },
+      {
        "when": "1625",
        "what": "Named in his mother’s will.",
        "src": [
         753
-       ]
-      },
-      {
-       "when": "1627",
-       "what": "First of six children baptised.",
-       "src": [
-        758
        ]
       },
       {
@@ -21479,6 +21542,13 @@
       },
       {
        "when": "1624",
+       "what": "Made his will, as a yeoman. It names his wife, four sons and two daughters.",
+       "src": [
+        771
+       ]
+      },
+      {
+       "when": "1624",
        "what": "Buried at Framsden.",
        "src": [
         756
@@ -21500,6 +21570,13 @@
        ]
       },
       {
+       "when": "1624",
+       "what": "Named in her husband’s will, as executor with their son Thomas.",
+       "src": [
+        771
+       ]
+      },
+      {
        "when": "1625",
        "what": "Left her goods to her children by word of mouth.",
        "src": [
@@ -21511,6 +21588,57 @@
        "what": "Buried at Framsden.",
        "src": [
         757
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f9",
+     "name": "Thomas Creasy",
+     "dates": "Married 1627 · Framsden",
+     "would": "The eldest son named in the 1624 will",
+     "life": [
+      {
+       "when": "1627",
+       "what": "Married Margaret Sallowes at Framsden.",
+       "src": [
+        773
+       ]
+      },
+      {
+       "when": "1628",
+       "what": "Son Thomas baptised.",
+       "src": [
+        774
+       ]
+      },
+      {
+       "when": "1638",
+       "what": "Son James baptised.",
+       "src": [
+        774
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f10",
+     "name": "Margaret Sallowes",
+     "dates": "Married 1627 · Framsden",
+     "would": "Wife of the eldest son named in the 1624 will",
+     "life": [
+      {
+       "when": "1627",
+       "what": "Married Thomas Creasy at Framsden. She was of Stonham Aspal.",
+       "src": [
+        773
+       ]
+      },
+      {
+       "when": "1628",
+       "what": "Son Thomas baptised.",
+       "src": [
+        774
        ]
       }
      ]
@@ -25030,6 +25158,36 @@
    "where": "Hampshire registers index, and the wider Ancestry index, 1712 to 1732",
    "result": "None that fits. No Bramble is indexed at Boldre between 1667 and 1748.",
    "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "A burial, or a second wife, for either James Creasy",
+   "where": "Framsden baptisms and marriages to 1761, and burials 1742 to 1761",
+   "result": "None seen. One baptism line of November 1753 could not be read in full.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "A paper naming the James Creasy of Charsfield",
+   "where": "Suffolk Archives online catalogue",
+   "result": "None listed.",
+   "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "The baptism of the Joseph Bramble who married in 1748",
+   "where": "Milford baptisms 1707 to 1728 and Fawley baptisms 1725 to 1731, page by page, and the Beaulieu index",
+   "result": "No Joseph. There were Bramble families in all three parishes, but nothing ties him to them.",
+   "when": "26 December 2026"
   }
  ]
 }
