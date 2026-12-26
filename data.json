@@ -15369,7 +15369,8 @@
     "739",
     "729",
     "730",
-    "733"
+    "733",
+    "763"
    ],
    "partner": "537",
    "parents": [],
@@ -15415,7 +15416,7 @@
    ],
    "leads": [
     "A James Creasy, parish clerk, was buried at Framsden on 21 April 1802, aged 87. He may be this man.",
-    "A James, son of Thomas and Anne Creasy, was baptised at Framsden on 15 June 1714. He may be this man. Another James, son of William and Martha, was baptised there in November 1715."
+    "Two boys called James Creasy were baptised at Framsden: in June 1714, son of Thomas and Anne, and in November 1715, son of William and Martha. He may be one of them. The clerk’s age fits the first, if the clerk is this man. The Leads page has both families."
    ]
   },
   "537": {
@@ -16228,7 +16229,25 @@
   "1861 · James Bramble, 59, butler, born Blandford, in the household of Joseph Weld · census, Lulworth Castle, Dorset, RG 9/1346, page read · Ancestry",
   "1871 · James Bramble, retired servant, born Blandford, and Elizabeth, 75, born Swanage; Phoebe Saunders, widow, born Blandford, a lodger · census, Station Street, Lymington, Hampshire, RG 10/1173, page read · Ancestry",
   "5 August 1801 · James, son of Joseph and Pheby Bramble · baptism, Blandford Forum, Dorset, page read · Ancestry",
-  "13 January 1786 · Joseph Bramble of Lymington and Phebe · marriage, Boldre, Hampshire · Ancestry"
+  "13 January 1786 · Joseph Bramble of Lymington and Phebe · marriage, Boldre, Hampshire · Ancestry",
+  "September 1625 · Elizabeth Creasye of Framsden, widow; sons Lionel, James and John, daughter Anne Creasey and daughter Catchpole; administration to James, 14 January 1626 · will, Suffolk Archives IC/AA1/61/212, read in the printed abstract, Wills of the Archdeaconry of Suffolk 1625–1626, no. 211",
+  "28 April 1717 · Elizabeth Read of Framsden, widow; brothers William, Lyonel and John Creasy, and Elizabeth, daughter of brother William · will, read in the printed abstract, Fragmenta Genealogica, volume 2",
+  "9 March 1595, 30 July 1598, 11 November 1600 and 14 December 1603 · Lyonell, James, John and Ann, children of Thomas and Elizabeth Creasy · baptisms, Framsden, Suffolk, page read · Ancestry",
+  "September 1624 · Thomas Creasie · burial, Framsden, Suffolk, page read · Ancestry",
+  "November 1625 · Elizabeth Creasie, widow · burial, Framsden, Suffolk, page read · Ancestry",
+  "1627 to 1637 · Dinah, William, William, Lyonell and Margaret, and Alice, children of Lionel and Elizabeth Creasy · baptisms, Framsden, Suffolk, page read · Ancestry",
+  "26 January 1667 and 3 May 1672 · Elizabeth, wife of Lyonell Creasey, and Lyonell Creasie · burials, Framsden, Suffolk, page read · Ancestry",
+  "17 September 1663 · William Creasey and Francis Wythe · marriage, Framsden, Suffolk, page read · Ancestry",
+  "1664 to 1669 · Elizabeth, William, Dinah and Lionel, children of William and Frances Creasy · baptisms, Framsden, Suffolk, page read · Ancestry",
+  "2 February 1707 · Samuel, son of William and Martha Creasy · baptism, Framsden, Suffolk, page read · Ancestry",
+  "29 November 1715 · James, son of William and Martha Creasy · baptism, Framsden, Suffolk · Ancestry",
+  "1 December 1719 · Martha, wife of William Creasy · burial, Framsden, Suffolk, page read · Ancestry",
+  "3 December 1682 · Thomas, son of Mr Thomas Creasy and his wife · baptism, Framsden, Suffolk, page read · Ancestry",
+  "8 September 1685 · Elizabeth, daughter of Thomas and Elizabeth Creasy · baptism, Framsden, Suffolk, page read · Ancestry",
+  "18 November 1748 · Joseph Bramble and Anne Youngs, both of the parish · marriage, Boldre, Hampshire, page read · Ancestry",
+  "1749 to 1768 · Anne, Anne, William, Ruth, Joseph, John, Mary and Betty, children of Joseph and Anne Bramble · baptisms, Boldre, Hampshire · Ancestry",
+  "13 January 1771 · Joseph Bramble · burial, Boldre, Hampshire · Ancestry",
+  "30 September 1793 · Ann Bramble · burial, Boldre, Hampshire · Ancestry"
  ],
  "S": {
   "F": [
@@ -19660,6 +19679,24 @@
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -21176,7 +21213,7 @@
   },
   {
    "title": "Thomas Creasy and Anne Easter",
-   "why": "A James Creasy was baptised at Framsden in June 1714, the son of Thomas and Anne. He fits the James who married Sarah Lancaster in 1742, and that couple named two daughters Esther. But another James was baptised at Framsden in 1715, and no record says which one married Sarah.",
+   "why": "A James Creasy was baptised at Framsden in June 1714, the son of Thomas and Anne. He fits the James who married Sarah Lancaster in 1742, and that couple named two daughters Esther. But another James was baptised at Framsden in 1715, and no record says which one married Sarah. Thomas’s own link to the boy baptised in 1682 rests on the name and place alone.",
    "proof": "A will, settlement paper or burial that ties the James of Charsfield to one of the two baptisms.",
    "people": [
     {
@@ -21226,6 +21263,254 @@
        "what": "Son James baptised at Framsden.",
        "src": [
         739
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2144",
+     "name": "Mr Thomas Creasy",
+     "dates": "A father by 1682 · Framsden",
+     "would": "Father of Thomas Creasy",
+     "life": [
+      {
+       "when": "1682",
+       "what": "Son Thomas baptised at Framsden.",
+       "src": [
+        765
+       ]
+      },
+      {
+       "when": "1685",
+       "what": "Daughter Elizabeth baptised at Framsden.",
+       "src": [
+        766
+       ]
+      }
+     ]
+    },
+    {
+     "id": "2145",
+     "name": "Elizabeth, Thomas Creasy’s wife",
+     "dates": "A mother by 1685 · Framsden",
+     "would": "Mother of Thomas Creasy",
+     "life": [
+      {
+       "when": "1685",
+       "what": "Daughter Elizabeth baptised at Framsden.",
+       "src": [
+        766
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Framsden Creasys, back to 1595",
+   "why": "This is the family of the other James, baptised in November 1715. In 1625 the widow Elizabeth named her children Lionel, James, John and Anne, and all four are in the baptism register. In 1717 Elizabeth Read named brothers William, Lyonel and John Creasy, which fits the children of William and Frances. Three links are open: that the William who married Frances in 1663 was Lionel’s son, that the William who married Martha was their son, and that this James is the one who married Sarah Lancaster in 1742.",
+   "proof": "A record that ties the James of Charsfield to the 1715 baptism.",
+   "people": [
+    {
+     "id": "f1",
+     "name": "William Creasy",
+     "dates": "A father by 1707 · Framsden",
+     "would": "Father of the James Creasy baptised in 1715",
+     "life": [
+      {
+       "when": "1707",
+       "what": "Son Samuel baptised.",
+       "src": [
+        762
+       ]
+      },
+      {
+       "when": "1715",
+       "what": "Son James baptised.",
+       "src": [
+        763
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f2",
+     "name": "Martha, William Creasy’s wife",
+     "dates": "Died 1719 · Framsden",
+     "would": "Mother of the James Creasy baptised in 1715",
+     "life": [
+      {
+       "when": "1715",
+       "what": "Son James baptised.",
+       "src": [
+        763
+       ]
+      },
+      {
+       "when": "1719",
+       "what": "Buried at Framsden.",
+       "src": [
+        764
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f3",
+     "name": "William Creasy",
+     "dates": "Married 1663 · Framsden",
+     "would": "Father of the William Creasy who married Martha",
+     "life": [
+      {
+       "when": "1663",
+       "what": "Married Frances Wythe at Framsden.",
+       "src": [
+        760
+       ]
+      },
+      {
+       "when": "1664",
+       "what": "First of four children baptised.",
+       "src": [
+        761
+       ]
+      },
+      {
+       "when": "1717",
+       "what": "Elizabeth Read’s will names her brothers William, Lyonel and John Creasy.",
+       "src": [
+        754
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f4",
+     "name": "Frances Wythe",
+     "dates": "Married 1663 · Framsden",
+     "would": "Mother of the William Creasy who married Martha",
+     "life": [
+      {
+       "when": "1663",
+       "what": "Married William Creasy at Framsden.",
+       "src": [
+        760
+       ]
+      },
+      {
+       "when": "1669",
+       "what": "Son Lionel baptised.",
+       "src": [
+        761
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f5",
+     "name": "Lionel Creasy",
+     "dates": "1595 – 1672 · Framsden",
+     "would": "Father of the William Creasy who married Frances Wythe",
+     "life": [
+      {
+       "when": "1595",
+       "what": "Baptised at Framsden.",
+       "src": [
+        755
+       ]
+      },
+      {
+       "when": "1625",
+       "what": "Named in his mother’s will.",
+       "src": [
+        753
+       ]
+      },
+      {
+       "when": "1627",
+       "what": "First of six children baptised.",
+       "src": [
+        758
+       ]
+      },
+      {
+       "when": "1672",
+       "what": "Buried at Framsden.",
+       "src": [
+        759
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f6",
+     "name": "Elizabeth, Lionel Creasy’s wife",
+     "dates": "Died 1667 · Framsden",
+     "would": "Mother of the William Creasy who married Frances Wythe",
+     "life": [
+      {
+       "when": "1627",
+       "what": "Daughter Dinah baptised.",
+       "src": [
+        758
+       ]
+      },
+      {
+       "when": "1667",
+       "what": "Buried at Framsden.",
+       "src": [
+        759
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f7",
+     "name": "Thomas Creasy",
+     "dates": "Died 1624 · Framsden",
+     "would": "Father of Lionel Creasy",
+     "life": [
+      {
+       "when": "1595",
+       "what": "Son Lionel baptised at Framsden.",
+       "src": [
+        755
+       ]
+      },
+      {
+       "when": "1624",
+       "what": "Buried at Framsden.",
+       "src": [
+        756
+       ]
+      }
+     ]
+    },
+    {
+     "id": "f8",
+     "name": "Elizabeth, Thomas Creasy’s wife",
+     "dates": "Died 1625 · Framsden",
+     "would": "Mother of Lionel Creasy",
+     "life": [
+      {
+       "when": "1595",
+       "what": "Son Lionel baptised at Framsden.",
+       "src": [
+        755
+       ]
+      },
+      {
+       "when": "1625",
+       "what": "Left her goods to her children by word of mouth.",
+       "src": [
+        753
+       ]
+      },
+      {
+       "when": "1625",
+       "what": "Buried at Framsden.",
+       "src": [
+        757
        ]
       }
      ]
@@ -21415,6 +21700,64 @@
        "what": "Son James baptised at Blandford.",
        "src": [
         751
+       ]
+      }
+     ]
+    },
+    {
+     "id": "400",
+     "name": "Joseph Bramble",
+     "dates": "Married 1748 · Boldre",
+     "would": "Father of Joseph Bramble",
+     "life": [
+      {
+       "when": "1748",
+       "what": "Married Anne Youngs at Boldre.",
+       "src": [
+        767
+       ]
+      },
+      {
+       "when": "1749",
+       "what": "First of eight children baptised.",
+       "src": [
+        768
+       ]
+      },
+      {
+       "when": "1771",
+       "what": "A Joseph Bramble buried at Boldre.",
+       "src": [
+        769
+       ]
+      }
+     ]
+    },
+    {
+     "id": "401",
+     "name": "Anne Youngs",
+     "dates": "Married 1748 · Boldre",
+     "would": "Mother of Joseph Bramble",
+     "life": [
+      {
+       "when": "1748",
+       "what": "Married Joseph Bramble at Boldre.",
+       "src": [
+        767
+       ]
+      },
+      {
+       "when": "1749",
+       "what": "First of eight children baptised.",
+       "src": [
+        768
+       ]
+      },
+      {
+       "when": "1793",
+       "what": "An Ann Bramble buried at Boldre.",
+       "src": [
+        770
        ]
       }
      ]
@@ -24656,6 +24999,36 @@
    "what": "The baptism of Maria Garrod, about 1798",
    "where": "The Suffolk baptisms index",
    "result": "There is none at Witnesham, where the census says she was born.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "The death as a child of either James Creasy",
+   "where": "Framsden burials, 1714 to 1740",
+   "result": "None seen in the pages read. A few faint lines could not be read.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "536"
+   ],
+   "what": "The marriage of Thomas Creasy and Elizabeth",
+   "where": "Framsden marriages, 1575 to 1604",
+   "result": "Not there. No Creasy baptism was seen at Framsden before 1595.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "The baptism of the Joseph Bramble who married in 1748",
+   "where": "Hampshire registers index, and the wider Ancestry index, 1712 to 1732",
+   "result": "None that fits. No Bramble is indexed at Boldre between 1667 and 1748.",
    "when": "25 December 2026"
   }
  ]

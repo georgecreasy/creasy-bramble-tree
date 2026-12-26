@@ -64,7 +64,7 @@ const data=JSON.parse($('data').textContent)
 // Possible ancestors: the unproven people on the Leads tab. Off by default, and only ever drawn on the Fan and Tree.
 let possible=false
 const everyone=()=>Object.values(P).sort((a,b)=>a.gen-b.gen||parseInt(a.id)-parseInt(b.id))
-const ghosts=data.leads.flatMap(g=>g.people.filter(p=>!P[p.id]).map(p=>({...p,group:g,ghost:true,status:'Possible',gen:Math.floor(Math.log2(+p.id))+1,parents:[],links:{},facts:[],src:[...new Set(p.life.flatMap(l=>l.src.map(String)))],story:['Not proven to be family. '+g.why]})))
+const ghosts=data.leads.flatMap(g=>g.people.filter(p=>+p.id&&!P[p.id]).map(p=>({...p,group:g,ghost:true,status:'Possible',gen:Math.floor(Math.log2(+p.id))+1,parents:[],links:{},facts:[],src:[...new Set(p.life.flatMap(l=>l.src.map(String)))],story:['Not proven to be family. '+g.why]})))
 const ghostKids=[...new Set(ghosts.map(x=>String(x.id>>1)))].filter(k=>P[k]).map(k=>[k,P[k].parents])
 function setGhosts(on){
  if(on===!!P[ghosts[0]?.id])return
