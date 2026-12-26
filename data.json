@@ -2239,7 +2239,9 @@
      ]
     }
    ],
-   "leads": []
+   "leads": [
+    "A Charlotte Clow, daughter of Samuel and Mary, was baptised at Stratford St Andrew on 19 December 1802. The census says Charlotte was born at Melton, so this may be someone else."
+   ]
   },
   "78": {
    "id": "78",
@@ -2334,7 +2336,7 @@
   "79": {
    "id": "79",
    "name": "Dianna Hines",
-   "dates": "c. 1798 – after 1871",
+   "dates": "9 March 1797 – after 1871",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -2344,12 +2346,20 @@
     "107",
     "329",
     "438",
-    "439"
+    "439",
+    "724"
    ],
    "partner": "78",
-   "parents": [],
+   "parents": [
+    "158",
+    "159"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "158",
+     "159"
+    ],
     "Partner link": [
      "78"
     ],
@@ -2359,13 +2369,21 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1798, Tuddenham, Suffolk",
+    "Born": "9 March 1797, Tuddenham, Suffolk",
+    "Baptised": "23 April 1797, Tuddenham St Martin",
     "Married": "William Gooch, 24 May 1818, Sutton"
    },
    "story": [
-    "Dianna Hines married William Gooch at Sutton on 24 May 1818. [438] The birth index gives their daughter Mary Ann’s mother as Hines. [439] Dinah was at Sutton with William Gooch in 1851. [107] In 1861 she was 63 and gave her birthplace as Tuddenham. [329] In 1871 she was living with her daughter Mary Ann and George Mann. [106]"
+    "Dianna was born on 9 March 1797 and baptised at Tuddenham St Martin on 23 April, the daughter of William Hines and Elizabeth Curtis. [724] She married William Gooch at Sutton on 24 May 1818. [438] The birth index gives their daughter Mary Ann’s mother as Hines. [439] Dinah was at Sutton with William Gooch in 1851. [107] In 1861 she was 63 and gave her birthplace as Tuddenham. [329] In 1871 she was living with her daughter Mary Ann and George Mann. [106]"
    ],
    "life": [
+    {
+     "when": "1797",
+     "what": "Born on 9 March. Baptised at Tuddenham.",
+     "src": [
+      724
+     ]
+    },
     {
      "when": "1818",
      "what": "Married William Gooch at Sutton.",
@@ -2397,7 +2415,22 @@
    ],
    "leads": [
     "The death of a Diana Gooch, 80, was registered at Woodbridge in early 1877. It may be hers."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "158",
+      "159"
+     ],
+     "src": [
+      724,
+      329,
+      438
+     ],
+     "says": "The baptism names both, with her mother’s maiden name. In 1861 she gave her birthplace as Tuddenham. She is the only Diana Hines in the Suffolk baptisms index."
+    }
+   ],
+   "rival": "Her ages in the censuses make her about a year younger than the baptism does."
   },
   "26": {
    "id": "26",
@@ -7811,7 +7844,7 @@
   "134": {
    "id": "134",
    "name": "Samuel Creasy",
-   "dates": "c. 1793 – by Dec 1869",
+   "dates": "c. 1794 – July 1869",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -7820,12 +7853,22 @@
     "248",
     "249",
     "308",
-    "360"
+    "360",
+    "711",
+    "712",
+    "713"
    ],
    "partner": "135",
-   "parents": [],
+   "parents": [
+    "268",
+    "269"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "268",
+     "269"
+    ],
     "Partner link": [
      "135"
     ],
@@ -7835,16 +7878,24 @@
    },
    "job": "Sawyer, recorded in 1851.",
    "vitals": {
-    "Born": "About 1793, Framsden, Suffolk",
+    "Born": "Framsden, Suffolk",
+    "Baptised": "31 August 1794, Framsden",
     "Married": "13 December 1818, Framsden",
     "Work": "Sawyer",
-    "Died": "By December 1869"
+    "Died": "July 1869, Framsden"
    },
    "story": [
-    "Samuel married Maria at Framsden on 13 December 1818. [247] Their children were baptised there between 1819 and 1837. [249] In 1851 he was a sawyer of 58 at Framsden, with Maria and four children. [248] Maria was a widow by December 1869. [360]",
+    "Samuel was baptised at Framsden on 31 August 1794, the son of Joseph and Ann Creasy. [711] He married Maria Garrod at Framsden on 13 December 1818 and signed his name. [713] Their children were baptised there between 1819 and 1837. [249] In 1851 he was a sawyer of 58 at Framsden, with Maria and four children. [248] He was buried at Framsden on 24 July 1869, aged 76. [712]",
     "His son Jeremiah was tried for armed night poaching in 1870 and found not guilty. [308]"
    ],
    "life": [
+    {
+     "when": "1794",
+     "what": "Baptised at Framsden.",
+     "src": [
+      711
+     ]
+    },
     {
      "when": "1818",
      "what": "Married Maria at Framsden.",
@@ -7868,6 +7919,13 @@
      ]
     },
     {
+     "when": "1869",
+     "what": "Buried at Framsden, aged 76.",
+     "src": [
+      712
+     ]
+    },
+    {
      "when": "1870",
      "what": "His son Jeremiah cleared of armed night poaching.",
      "src": [
@@ -7876,10 +7934,25 @@
     }
    ],
    "leads": [
-    "A Samuel Creasy’s death was registered at Bosmere in 1869. It may be his.",
-    "The 2009 tree gives his birth as 1790. The 1851 census puts it about 1793.",
-    "A Samuel Creasy of Framsden was given 14 days’ hard labour in 1828 for leaving his family to the parish. Nothing shows it was him."
-   ]
+    "A Samuel Creasy of Framsden was given 14 days’ hard labour in 1828 for leaving his family to the parish. Nothing shows it was him.",
+    "The 2009 tree gives his birth as 1790. His baptism was in August 1794."
+   ],
+   "proof": [
+    {
+     "who": [
+      "268",
+      "269"
+     ],
+     "src": [
+      711,
+      248,
+      712,
+      713
+     ],
+     "says": "The bishop’s copy fills the gap in the parish register and names both. In 1851 he gave his birthplace as Framsden. A Joseph and a Mary Creasey were the witnesses at his wedding. Joseph also witnessed the wedding before it, so his name alone proves little."
+    }
+   ],
+   "rival": "His ages in 1851 and 1869 point to 1793, a year before the baptism. Another Samuel, son of Sarah Creasey, was baptised at Framsden in December 1787. He would have been 63 in 1851, not 58. What became of him is not known."
   },
   "135": {
    "id": "135",
@@ -8438,7 +8511,7 @@
   "71": {
    "id": "71",
    "name": "Mary Last",
-   "dates": "c. 1812 – after 1871",
+   "dates": "1 November 1811 – after 1871",
    "status": "Census",
    "facts": [],
    "src": [
@@ -8449,9 +8522,16 @@
     "708"
    ],
    "partner": "70",
-   "parents": [],
+   "parents": [
+    "142",
+    "143"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "142",
+     "143"
+    ],
     "Partner link": [
      "70"
     ],
@@ -8461,14 +8541,22 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1812, Gosbeck, Suffolk",
+    "Born": "1 November 1811, Gosbeck, Suffolk",
+    "Baptised": "1 December 1811, Gosbeck",
     "Married": "27 January 1835, Framsden"
    },
    "story": [
-    "Mary married Julius Caesar Goodwin at Framsden on 27 January 1835. [259] In 1851 she was 39, born at Gosbeck, with Sarah among her children. [260] In 1871 she was 59, at Framsden with Julius and Julia, 17. [261]",
+    "Mary was born on 1 November 1811 and baptised at Gosbeck on 1 December, the daughter of Thomas Last and Mary Coleby. [708] She married Julius Caesar Goodwin at Framsden on 27 January 1835. [259] In 1851 she was 39, born at Gosbeck, with Sarah among her children. [260] In 1871 she was 59, at Framsden with Julius and Julia, 17. [261]",
     "The death of a Mary Goodwin, 67, was registered at Bosmere in 1879. [491]"
    ],
    "life": [
+    {
+     "when": "1811",
+     "what": "Born on 1 November. Baptised at Gosbeck.",
+     "src": [
+      708
+     ]
+    },
     {
      "when": "1835",
      "what": "Married Julius Caesar Goodwin.",
@@ -8498,9 +8586,21 @@
      ]
     }
    ],
-   "leads": [
-    "A Mary, daughter of Thomas and Mary Last, was baptised at Gosbeck on 1 December 1811. The age and place fit. A second couple called Last had children there at the time, so this is not yet proven."
-   ]
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "142",
+      "143"
+     ],
+     "src": [
+      708,
+      260
+     ],
+     "says": "The baptism names both, with her mother’s maiden name. In 1851 Mary was 39 and gave her birthplace as Gosbeck. She is the only Mary Last found baptised there."
+    }
+   ],
+   "rival": "John and Mary Last also had a child at Gosbeck, in 1810. That child was Harriet."
   },
   "138": {
    "id": "138",
@@ -8511,7 +8611,9 @@
    "src": [
     "256",
     "274",
-    "489"
+    "489",
+    "727",
+    "728"
    ],
    "partner": "139",
    "parents": [],
@@ -8526,11 +8628,12 @@
    },
    "job": "Unknown.",
    "vitals": {
+    "Born": "Framsden, Suffolk",
     "Home": "Framsden, Suffolk"
    },
    "story": [
-    "Isaac and Hannah Fulcher’s daughter Eliza was baptised on 13 May 1819. [256] In 1861 Isaac was 71, at Framsden with Hannah. [274]",
-    "The death of a Isaac Fulcher, 75, was registered at Bosmere in 1861. [489]"
+    "Isaac and Hannah Fulcher’s daughter Eliza was baptised on 13 May 1819. [256] In 1851 he was at Framsden with Hannah, and gave it as his birthplace. [727] In 1861 Isaac was 71, at Framsden with Hannah. [274]",
+    "The death of an Isaac Fulcher, 75, was registered at Bosmere in 1861. [489] An Isaac Fulcher was buried at Framsden on 9 May that year. [728]"
    ],
    "life": [
     {
@@ -8538,6 +8641,13 @@
      "what": "Daughter Eliza baptised.",
      "src": [
       256
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "At Framsden with Hannah.",
+     "src": [
+      727
      ]
     },
     {
@@ -8549,7 +8659,7 @@
     },
     {
      "when": "1861",
-     "what": "The death of a Isaac Fulcher, 75, was registered at Bosmere in 1861.",
+     "what": "The death of an Isaac Fulcher, 75, was registered at Bosmere in 1861.",
      "src": [
       489
      ]
@@ -8560,7 +8670,7 @@
   "139": {
    "id": "139",
    "name": "Hannah Manning",
-   "dates": "c. 1789 – after 1871",
+   "dates": "1790 – after 1871",
    "status": "Census",
    "facts": [],
    "src": [
@@ -8568,12 +8678,20 @@
     "256",
     "273",
     "274",
-    "707"
+    "707",
+    "720"
    ],
    "partner": "138",
-   "parents": [],
+   "parents": [
+    "278",
+    "279"
+   ],
    "gen": 8,
    "links": {
+    "Parent links": [
+     "278",
+     "279"
+    ],
     "Partner link": [
      "138"
     ],
@@ -8583,12 +8701,20 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1789, Framsden, Suffolk"
+    "Born": "Framsden, Suffolk",
+    "Baptised": "25 April 1790, Framsden"
    },
    "story": [
-    "Hannah and Isaac Fulcher’s daughter Eliza was baptised on 13 May 1819. [256] The baptisms of two other children, in 1815 and 1833, give her maiden name as Manning. [273] In 1861 she was 70, at Framsden with Isaac. [274] In 1871 she was 82, living with Eliza and William Thurlow. [255]"
+    "Hannah was baptised at Framsden on 25 April 1790, the daughter of Thomas Manning and Mary Cullum. [707] She and Isaac Fulcher’s daughter Eliza was baptised on 13 May 1819. [256] The baptisms of two other children, in 1815 and 1833, give her maiden name as Manning. [273] In 1861 she was 70, at Framsden with Isaac. [274] In 1871 she was 82, living with Eliza and William Thurlow. [255]"
    ],
    "life": [
+    {
+     "when": "1790",
+     "what": "Baptised at Framsden.",
+     "src": [
+      707
+     ]
+    },
     {
      "when": "1815–33",
      "what": "Baptisms of her children name her as Hannah Manning.",
@@ -8611,9 +8737,23 @@
      ]
     }
    ],
-   "leads": [
-    "A Hannah, daughter of Thomas Manning and Mary, late Cullum, was baptised at Framsden on 25 April 1790. Her age fits, but other Hannah Mannings have not yet been ruled out."
-   ]
+   "leads": [],
+   "proof": [
+    {
+     "who": [
+      "278",
+      "279"
+     ],
+     "src": [
+      707,
+      273,
+      274,
+      720
+     ],
+     "says": "The baptism names both. Hannah’s age in 1861 fits. The only other Hannah Mannings baptised in Suffolk around then were at Sudbury and Eriswell, on the far side of the county."
+    }
+   ],
+   "rival": "No baptism of any other Hannah Manning has been found at Framsden."
   },
   "226": {
    "id": "226",
@@ -14762,6 +14902,397 @@
    "leads": [
     "Her own baptism has not been found."
    ]
+  },
+  "268": {
+   "id": "268",
+   "name": "Joseph Creasy",
+   "dates": "Married 1782 · Framsden",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "717",
+    "711",
+    "714"
+   ],
+   "partner": "269",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "269"
+    ],
+    "Child links": [
+     "134"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Anne Hunt, 16 December 1782, Framsden",
+    "Home": "Framsden, Suffolk"
+   },
+   "story": [
+    "Joseph married Anne Hunt at Framsden on 16 December 1782 and signed his name. [714] Their son Samuel was baptised there on 31 August 1794. [711]"
+   ],
+   "life": [
+    {
+     "when": "1782",
+     "what": "Married Anne Hunt at Framsden.",
+     "src": [
+      714
+     ]
+    },
+    {
+     "when": "1794",
+     "what": "Son Samuel baptised.",
+     "src": [
+      711
+     ]
+    }
+   ],
+   "leads": [
+    "A Joseph Creasy was buried at Framsden on 26 February 1829, born about 1751. He may be this man.",
+    "A Joseph, son of James and Sarah Creasy, was baptised at Charsfield on 7 October 1753. He may be this man."
+   ]
+  },
+  "269": {
+   "id": "269",
+   "name": "Anne Hunt",
+   "dates": "Married 1782 · Framsden",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "717",
+    "715",
+    "711",
+    "714"
+   ],
+   "partner": "268",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "268"
+    ],
+    "Child links": [
+     "134"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Joseph Creasy, 16 December 1782, Framsden",
+    "Home": "Framsden, Suffolk"
+   },
+   "story": [
+    "Anne married Joseph Creasy at Framsden on 16 December 1782 and signed with a cross. [714] Their son Samuel was baptised there on 31 August 1794. [711]"
+   ],
+   "life": [
+    {
+     "when": "1782",
+     "what": "Married Joseph Creasy at Framsden.",
+     "src": [
+      714
+     ]
+    },
+    {
+     "when": "1794",
+     "what": "Son Samuel baptised.",
+     "src": [
+      711
+     ]
+    }
+   ],
+   "leads": [
+    "The marriage entry calls her Hunt. The baptisms of her children call her Hind or Hines. Which is right is not known.",
+    "An Ann Creasy was buried at Framsden on 20 September 1821, born about 1763. She may be this woman."
+   ]
+  },
+  "278": {
+   "id": "278",
+   "name": "Thomas Manning",
+   "dates": "Banns 1787 · Framsden",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "707",
+    "718"
+   ],
+   "partner": "279",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "279"
+    ],
+    "Child links": [
+     "139"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Mary Cullum; banns August 1787, Framsden",
+    "Home": "Framsden, Suffolk"
+   },
+   "story": [
+    "The banns for Thomas Manning and Mary Cullum were read at Framsden from 26 August 1787. [718] Their daughter Hannah was baptised there on 25 April 1790. [707]"
+   ],
+   "life": [
+    {
+     "when": "1787",
+     "what": "Banns read with Mary Cullum.",
+     "src": [
+      718
+     ]
+    },
+    {
+     "when": "1790",
+     "what": "Daughter Hannah baptised.",
+     "src": [
+      707
+     ]
+    }
+   ],
+   "leads": [
+    "A Thomas Manning, born about 1763, was buried at Framsden on 23 September 1840. He may be this man."
+   ]
+  },
+  "279": {
+   "id": "279",
+   "name": "Mary Cullum",
+   "dates": "Banns 1787 · Framsden",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "707",
+    "718"
+   ],
+   "partner": "278",
+   "parents": [],
+   "gen": 9,
+   "links": {
+    "Partner link": [
+     "278"
+    ],
+    "Child links": [
+     "139"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Thomas Manning; banns August 1787, Framsden",
+    "Home": "Framsden, Suffolk"
+   },
+   "story": [
+    "The banns for Mary Cullum and Thomas Manning were read at Framsden from 26 August 1787. [718] Their daughter Hannah was baptised there on 25 April 1790. [707]"
+   ],
+   "life": [
+    {
+     "when": "1787",
+     "what": "Banns read with Thomas Manning.",
+     "src": [
+      718
+     ]
+    },
+    {
+     "when": "1790",
+     "what": "Daughter Hannah baptised.",
+     "src": [
+      707
+     ]
+    }
+   ],
+   "leads": [
+    "A Mary Manning, born about 1767, was buried at Framsden on 15 January 1827. She may be this woman."
+   ]
+  },
+  "142": {
+   "id": "142",
+   "name": "Thomas Last",
+   "dates": "Married 1808 · Gosbeck",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "708",
+    "722"
+   ],
+   "partner": "143",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "143"
+    ],
+    "Child links": [
+     "71"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Mary Coleby, 11 April 1808, Gosbeck",
+    "Home": "Gosbeck, Suffolk"
+   },
+   "story": [
+    "Thomas married Mary Coleby at Gosbeck on 11 April 1808. [722] Their daughter Mary was born on 1 November 1811 and baptised there. [708]"
+   ],
+   "life": [
+    {
+     "when": "1808",
+     "what": "Married Mary Coleby at Gosbeck.",
+     "src": [
+      722
+     ]
+    },
+    {
+     "when": "1811",
+     "what": "Daughter Mary baptised.",
+     "src": [
+      708
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "143": {
+   "id": "143",
+   "name": "Mary Coleby",
+   "dates": "Married 1808 · Gosbeck",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "708",
+    "722"
+   ],
+   "partner": "142",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "142"
+    ],
+    "Child links": [
+     "71"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Thomas Last, 11 April 1808, Gosbeck",
+    "Home": "Gosbeck, Suffolk"
+   },
+   "story": [
+    "Mary married Thomas Last at Gosbeck on 11 April 1808. [722] Their daughter Mary was born on 1 November 1811 and baptised there. [708]"
+   ],
+   "life": [
+    {
+     "when": "1808",
+     "what": "Married Thomas Last at Gosbeck.",
+     "src": [
+      722
+     ]
+    },
+    {
+     "when": "1811",
+     "what": "Daughter Mary baptised.",
+     "src": [
+      708
+     ]
+    }
+   ],
+   "leads": [
+    "Her baptism has not been found in the Suffolk index."
+   ]
+  },
+  "158": {
+   "id": "158",
+   "name": "William Hines",
+   "dates": "Married 1791 · Hollesley",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "724",
+    "725"
+   ],
+   "partner": "159",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "159"
+    ],
+    "Child links": [
+     "79"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "Elizabeth Curtis, 11 October 1791, Hollesley",
+    "Home": "Tuddenham, Suffolk"
+   },
+   "story": [
+    "William married Elizabeth Curtis at Hollesley on 11 October 1791. [725] Their daughter Diana was born on 9 March 1797 and baptised at Tuddenham St Martin. [724]"
+   ],
+   "life": [
+    {
+     "when": "1791",
+     "what": "Married Elizabeth Curtis at Hollesley.",
+     "src": [
+      725
+     ]
+    },
+    {
+     "when": "1797",
+     "what": "Daughter Diana baptised at Tuddenham.",
+     "src": [
+      724
+     ]
+    }
+   ],
+   "leads": []
+  },
+  "159": {
+   "id": "159",
+   "name": "Elizabeth Curtis",
+   "dates": "Married 1791 · Hollesley",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "724",
+    "725"
+   ],
+   "partner": "158",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "158"
+    ],
+    "Child links": [
+     "79"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "William Hines, 11 October 1791, Hollesley",
+    "Home": "Tuddenham, Suffolk"
+   },
+   "story": [
+    "Elizabeth married William Hines at Hollesley on 11 October 1791. [725] Their daughter Diana was born on 9 March 1797 and baptised at Tuddenham St Martin. [724]"
+   ],
+   "life": [
+    {
+     "when": "1791",
+     "what": "Married William Hines at Hollesley.",
+     "src": [
+      725
+     ]
+    },
+    {
+     "when": "1797",
+     "what": "Daughter Diana baptised at Tuddenham.",
+     "src": [
+      724
+     ]
+    }
+   ],
+   "leads": []
   }
  },
  "R": [
@@ -15472,9 +16003,27 @@
   "1911 to 1912 · every Thomas C. Howard, four in all; the only one in Norwich was registered in January to March 1912 · birth index · Ancestry",
   "27 January 1807 · Julius Caesar, natural son of Harriet Gooding · baptism, Framsden, Suffolk, page read · Ancestry image 62751_48021001450_1829-00047",
   "25 April 1790 · Hannah, daughter of Thomas Manning and Mary, late Cullum · baptism, Framsden, Suffolk, page read · Ancestry image 62751_48021001450_1829-00020",
-  "1 December 1811 · Mary, daughter of Thomas Last and Mary · baptism, Gosbeck, Suffolk, page read · Ancestry",
+  "1 December 1811 · Mary, born 1 November, daughter of Thomas Last and Mary, late Mary Coleby, spinster · baptism, Gosbeck, Suffolk, page read · Ancestry",
   "1 September 1833 · Edwin Gerrard, son of John Conrad and Mary Schild, Greek Street, tailor, born 16 June 1833 · baptism, St George, Hanover Square, page read · Ancestry image 61865_314054001181_17959-00018",
-  "15 September 1720 · Joseph, son of Robert Rudd and Jane · baptism, East Carleton, Norfolk, page read · Ancestry"
+  "15 September 1720 · Joseph, son of Robert Rudd and Jane · baptism, East Carleton, Norfolk, page read · Ancestry",
+  "31 August 1794 · Samuel, son of Joseph and Ann Creasy, late Hind · baptism, bishop’s copy of the Framsden register, Claydon Deanery 1794–1795, page read · Ancestry image 62751_48021001450_4062-00010",
+  "24 July 1869 · Samuel Creasey, 76 · burial, Framsden, Suffolk, no. 690, page read · Ancestry",
+  "13 December 1818 · Samuel Creasey, who signed, and Maria Garratt, who made a mark; witnesses Mary and Joseph Creasey · marriage, Framsden, Suffolk, no. 47, page read · Ancestry",
+  "16 December 1782 · Joseph Creasy, who signed, and Anne Hunt, who made a mark; James Creasey a witness · marriage, Framsden, Suffolk, no. 85, page read · Ancestry image 62751_48021001450_1831-00029",
+  "24 February 1796 · Mary, daughter of Joseph and Ann Creasy · baptism, bishop’s copy of the Framsden register, Claydon Deanery 1795–1796, page read · Ancestry image 62751_73022001099_4350-00011",
+  "1784 to 1792 · Joseph, Lancaster, Sophy, Sarah, Mary and James, children of Joseph and Anne Creasy · baptisms, Framsden, Suffolk · Ancestry",
+  "1821 and 1829 · Ann Creasy, born about 1763, buried 20 September 1821, and Joseph Creasy, born about 1751, buried 26 February 1829 · burials index, Framsden, Suffolk · Ancestry",
+  "26 August 1787 · Thomas Manning and Mary Cullum · banns, Framsden, Suffolk · Ancestry",
+  "1788 to 1806 · Mary, Sarah, Thomas, Susan and Fanny, children of Thomas and Mary Manning, late Cullum · baptisms, Framsden, Suffolk, page read · Ancestry",
+  "1788 to 1793 · every Hannah Manning baptised in Suffolk: Framsden, Sudbury and Eriswell · baptisms index · Ancestry",
+  "3 March 1795 and 17 January 1796 · two daughters called Elizabeth, of Thomas and Mary Manning, late Cullum · baptisms, bishop’s copies of the Framsden register, page read · Ancestry",
+  "11 April 1808 · Thomas Last and Mary Coleby · marriage, Gosbeck, Suffolk · Ancestry",
+  "1808 and 1809 · Thomas and James, children of Thomas and Mary Last · baptisms, Gosbeck, Suffolk · Ancestry",
+  "23 April 1797 · Diana, born 9 March, daughter of William Hines and Elizabeth, late Elizabeth Curtis, spinster · baptism, Tuddenham St Martin, Suffolk, page read · Ancestry image 53 of 90",
+  "11 October 1791 · William Hines and Elizabeth Curtis · marriage, Hollesley, Suffolk · Ancestry",
+  "1799 and 1801 · Mary and Sarah, daughters of William and Elizabeth Hines · baptisms, Tuddenham St Martin, Suffolk · Ancestry",
+  "1851 · Isaac Fulcher, about 67, born at Framsden, with Hannah · census, Framsden, Suffolk · Ancestry",
+  "9 May 1861 · Isaac Fulcher, born about 1786 · burials index, Framsden, Suffolk · Ancestry"
  ],
  "S": {
   "F": [
@@ -16037,6 +16586,20 @@
    "Gooch and Crisp",
    "Warner Gooch married Bridget Crisp.",
    "156 157"
+  ],
+  [
+   "16 Dec 1782",
+   "Framsden",
+   "Joseph Creasy marries Anne Hunt",
+   "He signed his name. She signed with a cross.",
+   "268 269"
+  ],
+  [
+   "31 Aug 1794",
+   "Framsden",
+   "Samuel Creasy baptised",
+   "The parish register has a gap here. The bishop’s copy names him.",
+   "134 268 269"
   ],
   [
    "17 Apr 1796",
@@ -17357,6 +17920,24 @@
    "lon": 1.0626,
    "match": [
     "Briston"
+   ]
+  },
+  {
+   "name": "Gosbeck",
+   "map": "s",
+   "lat": 52.153,
+   "lon": 1.144,
+   "match": [
+    "Gosbeck"
+   ]
+  },
+  {
+   "name": "Hollesley",
+   "map": "s",
+   "lat": 52.05,
+   "lon": 1.436,
+   "match": [
+    "Hollesley"
    ]
   }
  ],
@@ -18761,7 +19342,25 @@
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
   "Original page, read once and not double-checked",
-  "Original page, read once and not double-checked"
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript"
  ],
  "leads": [
   {
@@ -23062,6 +23661,196 @@
      "11"
     ]
    ]
+  },
+  {
+   "of": [
+    "268",
+    "269"
+   ],
+   "list": [
+    [
+     "Joseph",
+     "baptised 13 January 1784",
+     [
+      716
+     ]
+    ],
+    [
+     "Lancaster",
+     "baptised 29 May 1785",
+     [
+      716
+     ]
+    ],
+    [
+     "Sophy",
+     "baptised 22 February 1787",
+     [
+      716
+     ]
+    ],
+    [
+     "Sarah",
+     "baptised 14 February 1789",
+     [
+      716
+     ]
+    ],
+    [
+     "Mary",
+     "baptised 19 December 1790",
+     [
+      716
+     ]
+    ],
+    [
+     "James",
+     "baptised 17 June 1792",
+     [
+      716
+     ]
+    ],
+    [
+     "Samuel",
+     "baptised 31 August 1794",
+     [
+      711
+     ],
+     "134"
+    ],
+    [
+     "Mary",
+     "baptised 24 February 1796",
+     [
+      715
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "278",
+    "279"
+   ],
+   "list": [
+    [
+     "Mary",
+     "born 6 January 1788",
+     [
+      719
+     ]
+    ],
+    [
+     "Sarah",
+     "born 7 April 1789",
+     [
+      719
+     ]
+    ],
+    [
+     "Hannah",
+     "baptised 25 April 1790",
+     [
+      707
+     ],
+     "139"
+    ],
+    [
+     "Thomas",
+     "baptised 21 January 1792",
+     [
+      719
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 3 March 1795",
+     [
+      721
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 17 January 1796",
+     [
+      721
+     ]
+    ],
+    [
+     "Susan",
+     "baptised 9 October 1796",
+     [
+      719
+     ]
+    ],
+    [
+     "Fanny",
+     "baptised 2 June 1806",
+     [
+      719
+     ]
+    ]
+   ]
+  },
+  {
+   "of": [
+    "142",
+    "143"
+   ],
+   "list": [
+    [
+     "Thomas",
+     "baptised 17 July 1808",
+     [
+      723
+     ]
+    ],
+    [
+     "James",
+     "baptised 8 October 1809",
+     [
+      723
+     ]
+    ],
+    [
+     "Mary",
+     "born 1 November 1811",
+     [
+      708
+     ],
+     "71"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "158",
+    "159"
+   ],
+   "list": [
+    [
+     "Diana",
+     "born 9 March 1797",
+     [
+      724
+     ],
+     "79"
+    ],
+    [
+     "Mary",
+     "born 30 March 1799",
+     [
+      726
+     ]
+    ],
+    [
+     "Sarah",
+     "born 16 August 1801",
+     [
+      726
+     ]
+    ]
+   ]
   }
  ],
  "searched": [
@@ -23208,21 +23997,53 @@
   {
    "kind": "Searched and not found",
    "ids": [
-    "134"
-   ],
-   "what": "The baptism of Samuel Creasy, about 1793",
-   "where": "The Framsden register, 1790 to 1797",
-   "result": "It is not there. The register has no baptisms between June 1794 and February 1796.",
-   "when": "25 December 2026"
-  },
-  {
-   "kind": "Searched and not found",
-   "ids": [
     "141"
    ],
    "what": "The baptism of Harriet Gooding",
    "where": "The Framsden register, 1786 to 1797",
    "result": "It is not there.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "138"
+   ],
+   "what": "The baptism of Isaac Fulcher, about 1784 to 1790",
+   "where": "The Suffolk baptisms index",
+   "result": "There is none at Framsden. An Isaac was baptised at Clopton in 1789, but the census says he was born at Framsden.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "38",
+    "39"
+   ],
+   "what": "The marriage of George Mann and Mary Ann Gooch, about 1861",
+   "where": "The Suffolk marriages and banns index, under both names",
+   "result": "It is not there.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "36",
+    "37"
+   ],
+   "what": "The Cage and Foster marriage, about 1858",
+   "where": "The Suffolk marriages and banns index, under both names",
+   "result": "It is not there.",
+   "when": "25 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "135"
+   ],
+   "what": "The baptism of Maria Garrod, about 1798",
+   "where": "The Suffolk baptisms index",
+   "result": "There is none at Witnesham, where the census says she was born.",
    "when": "25 December 2026"
   }
  ]
