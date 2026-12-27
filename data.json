@@ -1016,7 +1016,9 @@
     "704",
     "870",
     "878",
-    "879"
+    "879",
+    "882",
+    "883"
    ],
    "partner": "10",
    "parents": [
@@ -1042,7 +1044,7 @@
    },
    "story": [
     "Winifred Hayes Brooker’s birth was registered at Mitford, the Dereham district, in summer 1910, with the mother’s maiden name Baxter. [449] In April 1911 she was eight months old at Northall Green, East Dereham, in a house headed by Robert Hayes, a single labourer on a farm of 27, who wrote the census schedule himself, signed it, and entered her as a daughter of the house. [143] [870] In June 1921 she was ten, living at 8 Saw Mills Road, Norwich, with her mother Faith. [701]",
-    "Winifred H. Brooker married Thomas C. Howard in Norwich in early 1933. [18] Sheila’s birth entry in 1937 gives Brooker as her mother’s maiden name. [7] In 1939 she and Thomas lived at 9 Valentine Street, Norwich. [700] She died in Norwich in July 1988. [703] No baptism for her has been found in the Norfolk registers, and her marriage of 1933 was in no church, so no register entry names her father. [879] [878]"
+    "Winifred H. Brooker married Thomas C. Howard in Norwich in early 1933. [18] Sheila’s birth entry in 1937 gives Brooker as her mother’s maiden name. [7] In 1939 she and Thomas lived at 9 Valentine Street, Norwich. [700] Her sister and brother were registered as Gladys Evelyn and Reginald John, the boy carrying the forename of their mother’s husband; she alone was given a surname for a middle name. [882] The 1921 form asked of every child under fifteen whether their parents were living, and against Winnie it says both alive, so her father was still living that June. [883] She died in Norwich in July 1988. [703] No baptism for her has been found in the Norfolk registers, and her marriage of 1933 was in no church, so no register entry names her father. [879] [878]"
    ],
    "life": [
     {
@@ -1072,6 +1074,13 @@
      "what": "Aged ten, in Norwich with her mother.",
      "src": [
       701
+     ]
+    },
+    {
+     "when": "1921",
+     "what": "Entered “both alive” in the column asking whether a child’s parents are living.",
+     "src": [
+      883
      ]
     },
     {
@@ -14787,7 +14796,7 @@
   "23": {
    "id": "23",
    "name": "Faith Eliza Baxter",
-   "dates": "c. 1885 – after June 1921",
+   "dates": "c. 1885 – 1966 · East Dereham and Norwich",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -14796,7 +14805,13 @@
     "147",
     "449",
     "701",
-    "870"
+    "870",
+    "881",
+    "883",
+    "884",
+    "885",
+    "886",
+    "887"
    ],
    "partner": null,
    "parents": [
@@ -14816,12 +14831,22 @@
    "job": "Housekeeper at Northall Green, East Dereham, 1911.",
    "vitals": {
     "Born": "About 1885, East Dereham, Norfolk",
-    "Work": "Housekeeper"
+    "Married": "John Henry Brooker, early 1906, Mitford district",
+    "Work": "Housekeeper",
+    "Died": "Late 1966, Norwich, aged 82"
    },
    "story": [
-    "In April 1911 Faith Brooker was a married housekeeper of 26 at Northall Green, East Dereham, with Gladys, Reginald and Winifred; the schedule records three children born alive to her and three still living. [143] [870] In June 1921 she was 36, living at 8 Saw Mills Road, Norwich, and signed the census form Faith Eliza Brooker. [701]"
+    "Faith Elizabeth Baxter married John Henry Brooker in the Mitford district in the first quarter of 1906, the same quarter in which her eldest child was registered. [881] No Brooker married a Baxter in any Norfolk church in those years, so the wedding was at a register office. [887]",
+    "In April 1911 Faith Brooker was a married housekeeper of 26 at Northall Green, East Dereham, with Gladys, Reginald and Winifred; the schedule records three children born alive to her and three still living. [143] [870] In June 1921 she was 36, living at 8 Saw Mills Road, Norwich, with Gladys, Winnie and three younger children, and she signed the census form Faith Eliza Brooker. [701] [883] She entered herself as married, struck out the word “Head” against her own name and wrote “Wife” in its place. [883] Four more children were registered to her between 1917 and 1921, each under the maiden name Baxter. [884] Her husband has not been found in the census of England in either 1911 or 1921. [885] She died at Norwich in the last quarter of 1966, aged 82. [886]"
    ],
    "life": [
+    {
+     "when": "1906",
+     "what": "Married John Henry Brooker in the Mitford district.",
+     "src": [
+      881
+     ]
+    },
     {
      "when": "1911",
      "what": "Housekeeper at Northall Green, aged 26.",
@@ -14830,15 +14855,29 @@
      ]
     },
     {
+     "when": "1917 to 1921",
+     "what": "Four more children registered, each under the maiden name Baxter.",
+     "src": [
+      884
+     ]
+    },
+    {
      "when": "1921",
      "what": "At 8 Saw Mills Road, Norwich, aged 36.",
      "src": [
       701
      ]
+    },
+    {
+     "when": "1966",
+     "what": "Died at Norwich, aged 82.",
+     "src": [
+      886
+     ]
     }
    ],
    "leads": [
-    "Paul Brooker’s family history says she married John Henry Brooker, a soldier, in 1906. The marriage entry has not been seen."
+    "Her husband John Henry Brooker has not been found in the census of England in either 1911 or 1921, and nothing yet found gives his age, his birthplace or his trade."
    ],
    "proof": [
     {
@@ -17449,7 +17488,14 @@
   "October to December 1972 · Robert Hayes, born 8 May 1883, aged 89 · death index, Norwich, volume 4b page 2059 · General Register Office",
   "1930 to 1936 · every Brooker marriage and every Brooker banns entry in the Norfolk church registers; not one is a Winifred · index entry only · Ancestry",
   "1907 to 1913 · every Brooker baptised in the Norfolk registers, and every Winifred baptised in the district of Dereham, searched for the baptism of Winifred Hayes Brooker · index entry only · Ancestry",
-  "1972 to 1974 · every Robert Hayes in the probate calendar of England and Wales; not one of them is of Norfolk · index entry only · Ancestry"
+  "1972 to 1974 · every Robert Hayes in the probate calendar of England and Wales; not one of them is of Norfolk · index entry only · Ancestry",
+  "January to March 1906 · Faith Elizabeth Baxter and John Henry Brooker, entered on the same page of the index · marriage index, Mitford district, Norfolk, volume 4b page 441 · General Register Office",
+  "1906 to 1910 · the three children registered to the Brookers in the Mitford district: Gladys Evelyn in the first quarter of 1906, Reginald John in the third quarter of 1908 and Winifred H in the third quarter of 1910 · birth index · Ancestry",
+  "19 June 1921 · Faith E Brooker, 36, married, born at East Dereham, at household duties; the word “Head” is struck out in the second column and “Wife” written in its place. Gladys, 15, single, assisting her; Winnie, 10, and the three youngest, Herbert, Muriel and Ronald, each entered “both alive” in the column asking whether a child’s parents are living; the three of school age attend St Miles, Oak Street. Signed at the foot “Faith Eliza Brooker” · census, 8 Saw Mills Road, Norwich, schedule 59, RG 15/9699, page read · Ancestry image 9699_0121",
+  "1917 to 1921 · four more children registered to a Brooker father and a Baxter mother, Muriel A at Mitford in 1917 and Irene M, Ronald A and Leonard B at Norwich in 1918, 1920 and 1921 · birth index · Ancestry",
+  "1911 and 1921 · every John Brooker and every John Henry Brooker in the censuses of England and Wales for both years; not one of them is in Norfolk · index entry only · Ancestry",
+  "October to December 1966 · Faith E Brooker, aged 82 · death index, Norwich Outer, volume 4b page 790 · General Register Office",
+  "1902 to 1910 · every Brooker marriage in the Norfolk church registers; the five are at Lowestoft, Morston, East Dereham, Boughton and Thetford, and none is to a Baxter · index entry only · Ancestry"
  ],
  "S": {
   "F": [
@@ -19762,7 +19808,7 @@
      "23"
     ],
     "title": "The form in his own hand",
-    "text": "The 1911 census schedule for Northall Green, East Dereham, was filled in by the head of the house himself, Robert Hayes, a single labourer on a farm of twenty seven. [870] He entered Faith Brooker, a married woman of twenty six, as his housekeeper, and her three children as his daughter, his son and his daughter. [870] The youngest of them, eight months old, he wrote down as Winifred Hayes Brooker, the name she had been registered under the summer before, with his own surname sitting in the middle of hers. [870] [449] At the foot of the page he signed it “Mr Robert Hayes”. [870] No record yet found says he was her father: she was never baptised in Norfolk, and her own marriage was in no church, so neither register names one. [879] [878]"
+    "text": "The 1911 census schedule for Northall Green, East Dereham, was filled in by the head of the house himself, Robert Hayes, a single labourer on a farm of twenty seven. [870] He entered Faith Brooker, a married woman of twenty six, as his housekeeper, and her three children as his daughter, his son and his daughter. [870] The youngest of them, eight months old, he wrote down as Winifred Hayes Brooker, the name she had been registered under the summer before, with his own surname sitting in the middle of hers. [870] [449] At the foot of the page he signed it “Mr Robert Hayes”. [870] Her sister and brother had been registered as Gladys Evelyn and Reginald John, the boy carrying the forename of their mother’s husband; she alone was given a surname for a middle name. [882] No record yet found says he was her father: she was never baptised in Norfolk, and her own marriage was in no church, so neither register names one. [879] [878]"
    }
   ],
   "jobs": [
@@ -21140,6 +21186,13 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -22030,8 +22083,8 @@
   },
   {
    "title": "Robert Hayes and his family",
-   "why": "Robert Hayes headed the house at Northall Green in 1911, Winifred was eight months old there, and Hayes is her middle name. The form that says so is in his own handwriting: he wrote the schedule, entered Faith as his housekeeper and her three children as his daughter, son and daughter, and signed the foot of it “Mr Robert Hayes”. He gave his own age as 27 and his condition as single, his work as labourer on a farm, and his birthplace as Lancashire. But Winifred’s birth was registered as Brooker, her mother was a married woman, and the same form calls Gladys and Reginald son and daughter too, though both were born before he can have known Faith. The schedule shows what the household looked like. It does not show whose the children were.\n\nHis life can now be followed from one end to the other. He was born on 8 May at Wigan in Lancashire, where his Norfolk parents had gone for work; the death index gives the year as 1883 and the 1939 Register as 1884, and the age he gave in 1911 fits 1883. Richard Hayes of Bramerton and Pamela Bullmore of Dilham had married in 1879 and were still at Dilham in 1881, and after Wigan they worked their way back through four Suffolk parishes and Great Melton before settling at East Dereham, where the 1901 census has Robert at sixteen, a carter for builders. In June 1921 he was back in his father’s house at 22 Baxter Row, East Dereham, thirty-nine and still single, entered as a soldier awaiting discharge; his father, a widower of sixty-three, was gardening for H H Aldiss the drapers, and his sister Lollie was in the sawmills at Hobbies. In the first months of 1924 he married Alice M Clarke at East Dereham. Nine children were registered between 1924 and 1938 to a Hayes father and a Clarke mother across the three adjoining districts of Mitford, Aylsham and St Faith’s, and by 1939 he was a cowman at a cottage on Hungate Common, serving as an air raid warden and a first aid man. He died at Norwich in the autumn of 1972, aged eighty nine.\n\nWhat cannot be done is to prove he was Winifred’s father, and three routes have now been closed. She was never baptised in Norfolk, so no baptism register names a father. Her 1933 marriage to Thomas Howard was in no church — there is no Winifred among the Brooker marriages and banns in the Norfolk registers — so no marriage entry names one either. And he left no will. That leaves her birth certificate of 1910, which, because her mother was married to another man, will most likely give that man’s name or none at all, and after that only DNA.",
-   "proof": "A record naming Winifred’s father, or a DNA match with the Hayes family.",
+   "why": "Robert Hayes headed the house at Northall Green in 1911, Winifred was eight months old there, and Hayes is her middle name. The form that says so is in his own handwriting: he wrote the schedule, entered Faith as his housekeeper and her three children as his daughter, son and daughter, and signed the foot of it “Mr Robert Hayes”. He gave his own age as 27 and his condition as single, his work as labourer on a farm, and his birthplace as Lancashire. But Winifred’s birth was registered as Brooker, her mother was a married woman, and the same form calls Gladys and Reginald son and daughter too, though both were born before he can have known Faith. The schedule shows what the household looked like. It does not show whose the children were.\n\nThe husband has now been looked at too, and he cuts both ways. Faith Elizabeth Baxter married John Henry Brooker in the Mitford district in the first quarter of 1906, the same quarter her eldest was registered, and not in any Norfolk church. He is in neither the 1911 nor the 1921 census of England, so where he was when Winifred was conceived in the autumn of 1909 is simply not known. But the marriage did not end: Faith was still calling herself his wife in 1921, when she struck out “Head” on her own census form and wrote “Wife” instead, and four more children were registered to her between 1917 and 1921. Against Winifred’s name on that form stands the answer “both alive” to the question whether a child’s parents are living, so whoever her father was, he was alive in June 1921; Robert Hayes was, and so, on that reading, was Brooker. And the registration itself calls her a Brooker, which is what a registrar would write for a married woman’s child.\n\nOne thing still points the other way, and it is the sharpest thing there is. The three children registered at Mitford are Gladys Evelyn, Reginald John and Winifred Hayes. The boy was given the forename of his mother’s husband. The youngest was given the surname of the man whose house they were living in.\n\nHis life can now be followed from one end to the other. He was born on 8 May at Wigan in Lancashire, where his Norfolk parents had gone for work; the death index gives the year as 1883 and the 1939 Register as 1884, and the age he gave in 1911 fits 1883. Richard Hayes of Bramerton and Pamela Bullmore of Dilham had married in 1879 and were still at Dilham in 1881, and after Wigan they worked their way back through four Suffolk parishes and Great Melton before settling at East Dereham, where the 1901 census has Robert at sixteen, a carter for builders. In June 1921 he was back in his father’s house at 22 Baxter Row, East Dereham, thirty-nine and still single, entered as a soldier awaiting discharge; his father, a widower of sixty-three, was gardening for H H Aldiss the drapers, and his sister Lollie was in the sawmills at Hobbies. In the first months of 1924 he married Alice M Clarke at East Dereham. Nine children were registered between 1924 and 1938 to a Hayes father and a Clarke mother across the three adjoining districts of Mitford, Aylsham and St Faith’s, and by 1939 he was a cowman at a cottage on Hungate Common, serving as an air raid warden and a first aid man. He died at Norwich in the autumn of 1972, aged eighty nine.\n\nWhat cannot be done is to prove he was Winifred’s father, and three routes have now been closed. She was never baptised in Norfolk, so no baptism register names a father. Her 1933 marriage to Thomas Howard was in no church — there is no Winifred among the Brooker marriages and banns in the Norfolk registers — so no marriage entry names one either. And he left no will. That leaves her birth certificate of 1910, which, because her mother was married to another man, will most likely give that man’s name or none at all, and after that only DNA.",
+   "proof": "Winifred’s birth certificate of 1910, which names her father or leaves the column blank, or a DNA match with the Hayes family.",
    "people": [
     {
      "id": "22",
@@ -27589,6 +27642,27 @@
    "what": "A will for Robert Hayes, which might name Winifred among his children",
    "where": "Every Robert Hayes in the probate calendar of England and Wales for 1972, 1973 and 1974",
    "result": "Not found. None of the thirteen is a Norfolk man, and a cowman with nine children at home is unlikely to have left an estate worth proving. With the baptism and the marriage both closed, no paper route to her father remains. Her birth certificate of 1910 is the last document, and because her mother was married it will most likely give the husband’s name or none; after that the question belongs to DNA.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "11",
+    "23"
+   ],
+   "what": "John Henry Brooker, Faith’s husband and Winifred’s registered father",
+   "where": "Every John Brooker and every John Henry Brooker in the censuses of England and Wales for 1911 and 1921",
+   "result": "Not found in Norfolk in either year, and no record yet found gives his age, his birthplace or his trade. The family history calls him a soldier, which would account for both absences, and soldiers serving overseas were not enumerated at home. The practical effect is that there is no way at present to say where he was in the autumn of 1909, when Winifred was conceived. What is certain is that the marriage went on: four more children were registered to Faith under her maiden name between 1917 and 1921, and she was still entering herself as his wife in June 1921.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "23"
+   ],
+   "what": "The marriage of Faith Baxter and John Henry Brooker, in a church register",
+   "where": "Every Brooker marriage in the Norfolk church registers between 1902 and 1910",
+   "result": "Not found. The five are at Lowestoft, Morston, East Dereham, Boughton and Thetford, and none is to a Baxter, so the 1906 wedding was at a register office. That makes three generations in a row married outside a church — Faith in 1906, Thomas Howard and Ada Skeet in 1909, and Winifred in 1933 — which is exactly why no register entry names a father anywhere along this line.",
    "when": "27 December 2026"
   }
  ]
