@@ -1149,7 +1149,11 @@
     "743",
     "740",
     "741",
-    "742"
+    "742",
+    "888",
+    "889",
+    "893",
+    "894"
    ],
    "partner": "13",
    "parents": [],
@@ -1173,9 +1177,9 @@
     "Died": "1969, Battle district, Sussex"
    },
    "story": [
-    "Sydney’s birth was registered at Marylebone in spring 1903, with no mother’s maiden name. [43] In 1911 he was seven, at school, and a visitor in the home of Thomas and Catherine Cooper at Sunninghill, Berkshire. [740] In June 1921 he was a driver in the Royal Garrison Artillery at Fort Wallington, Fareham. [741]",
-    "He married Mabel Smith at Hampstead in late 1924. [51] Their four children were registered at Andover and Woolwich between 1926 and 1935. [8, 52, 53, 54] The 1929 voters’ list for Sunninghill has him on the naval and military list, at St Catherine’s Lodge, South Ascot. [742] The National Archives holds an army service file for an S. A. Bramble born on 6 May 1903. [141]",
-    "His death was registered in the Battle district, Sussex, in 1969, and the entry gives the same birthday. [26]"
+    "Sydney’s birth was registered at Marylebone in spring 1903, with no mother’s maiden name. [43] In 1911 he was seven, at school, and entered as a visitor in the home of Thomas and Catherine Cooper at 1 Mary Cottages, Lower Village Road, South Ascot. [740] Thomas Cooper was a road foreman of forty four, born at Sandhurst; Catherine was fifty two, born at Frampton on Severn in Gloucestershire, and the form says they had been married twenty two years. [740] Neither of them was a Bramble by birth, and no record yet found connects either to his family. [740] In June 1921 he was a driver in the Royal Garrison Artillery at Fort Wallington, Fareham. [741]",
+    "He married Mabel Smith at Hampstead in late 1924. [51] Only one Bramble married in a church anywhere in London in the whole of that year, and she was Margaret Bramble at Poplar, so his own wedding was at a register office. [888] No Bramble of any date appears in the non-conformist registers of Westminster either, so no chapel baptism has been found for him. [889] Their four children were registered at Andover and Woolwich between 1926 and 1935. [8, 52, 53, 54] The 1929 voters’ list for Sunninghill has him on the naval and military list, at St Catherine’s Lodge, South Ascot. [742] The National Archives holds an army service file for an S. A. Bramble born on 6 May 1903. [141]",
+    "He is not in the register taken in September 1939: eleven Brambles in it were born in 1903 and none of them is him, which is what the register does with a man then serving. [893] His death was registered in the Battle district, Sussex, in 1969, and the entry gives the same birthday. [26] No will or administration was granted for him, nor for Louisa Bramble when she died in 1957. [894]"
    ],
    "life": [
     {
@@ -1188,6 +1192,13 @@
     {
      "when": "1911",
      "what": "Visitor with the Cooper family at Sunninghill.",
+     "src": [
+      740
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "A visitor in the Coopers’ cottage at South Ascot.",
      "src": [
       740
      ]
@@ -1224,6 +1235,13 @@
      ]
     },
     {
+     "when": "1939",
+     "what": "Not in the register; he was serving.",
+     "src": [
+      893
+     ]
+    },
+    {
      "when": "1969",
      "what": "Died, Battle district.",
      "src": [
@@ -1232,10 +1250,10 @@
     }
    ],
    "leads": [
-    "His parents are not proven. The Leads page has a possible mother, Louisa Bramble.",
-    "The 1911 census gives only the name Sidney Bramble. The Coopers’ later address, Catherine’s Lodge, matches Sydney’s in 1929.",
     "A Sidney A. Bramble married Ivy Longley at Battle in the summer of 1959. That may be him.",
-    "The army service file has not been read."
+    "The army service file has not been read.",
+    "His parents are not proven. The Leads page has a possible mother, Louisa Bramble. His 1903 birth entry is the one document that must name her.",
+    "The 1911 census gives only the name Sidney Bramble. Catherine Cooper was born in Gloucestershire and had been married since 1889, so the Coopers were a household he was boarded in, not kin. Their later address, Catherine’s Lodge, matches Sydney’s in 1929."
    ]
   },
   "13": {
@@ -1256,7 +1274,8 @@
     "55",
     "120",
     "369",
-    "370"
+    "370",
+    "892"
    ],
    "partner": "12",
    "parents": [
@@ -1288,7 +1307,7 @@
    },
    "story": [
     "In 1911 Mabel was seven and living in Kentish Town with her parents James and Emma, her sister Daisy and her grandmother Emma Crozier. [120] She married Sydney Bramble at Hampstead in late 1924. [51]",
-    "In 1939 she and Gordon were listed at the same address in the district around Norwich. [369] She died on 28 July 1959, aged 55, and was buried at Thorpe St Andrew. [55, 370]"
+    "In 1939 she and Gordon were listed at the same address in the district around Norwich. [369] The register puts her in the rural district of Blofield and Flegg, married, at unpaid domestic duties, with two of the children and without her husband, and enters her birth as 22 December 1906. [892] She died on 28 July 1959, aged 55, and was buried at Thorpe St Andrew. [55, 370]"
    ],
    "life": [
     {
@@ -1306,6 +1325,13 @@
      ]
     },
     {
+     "when": "1939",
+     "what": "In the rural district of Blofield and Flegg, without her husband.",
+     "src": [
+      892
+     ]
+    },
+    {
      "when": "1959",
      "what": "Died in the Acle district, aged 55.",
      "src": [
@@ -1314,7 +1340,7 @@
     }
    ],
    "leads": [
-    "The family chart gives her death as 1957. The death index says 1959."
+    "The family chart gives her death as 1957. The death index says 1959. The register of 1939 gives her birth as 22 December 1906, where the 1911 census and her death entry both point to 1904."
    ],
    "proof": [
     {
@@ -17348,7 +17374,7 @@
   "6 June 1706 · Thomas Cressy and Anne Easter, both single and of Framsden · marriage, St Mary le Tower, Ipswich, page read · Ancestry",
   "5 March 1707 · Thomas, son of Thomas Creasy · baptism, Framsden, Suffolk, written as 1706 in the old calendar, page read · Ancestry",
   "15 June 1714 · James, son of Thomas and Anne Creasy · baptism, Framsden, Suffolk, page read · Ancestry",
-  "1911 · Thomas Cooper, road foreman, with his wife Catherine, two sons, a lodger and Sidney Bramble, 7, a visitor at school, born London · census, Sunninghill, Berkshire, page read · Ancestry",
+  "1911 · Thomas Cooper, 44, a road foreman born at Sandhurst in Berkshire; his wife Catherine, 52, born at Frampton on Severn in Gloucestershire, married twenty two years; their sons Thomas, 19, and Benjamin, 17; John Allen, 56, a lodger; and Sidney Bramble, 7, a visitor, at school, born in London · census, 1 Mary Cottages, Lower Village Road, South Ascot, Sunninghill, Berkshire, piece 6703, page read · Ancestry",
   "19 June 1921 · Sidney Augustine Bramble, 18 years 1 month, single, born London, driver, Royal Garrison Artillery, Fort Wallington · census, Fareham, Hampshire, RG 15/5372 · Ancestry",
   "1929 · Sydney Augustine Bramble, on the naval and military list, St Catherine’s Lodge, South Ascot · voters’ list, Sunninghill, Berkshire, no. 192, page read · Ancestry",
   "1947 to 1954 · Thomas Isaiah Cooper, Catherine’s Lodge · voters’ lists, Sunninghill, Berkshire · Ancestry",
@@ -17495,7 +17521,14 @@
   "1917 to 1921 · four more children registered to a Brooker father and a Baxter mother, Muriel A at Mitford in 1917 and Irene M, Ronald A and Leonard B at Norwich in 1918, 1920 and 1921 · birth index · Ancestry",
   "1911 and 1921 · every John Brooker and every John Henry Brooker in the censuses of England and Wales for both years; not one of them is in Norfolk · index entry only · Ancestry",
   "October to December 1966 · Faith E Brooker, aged 82 · death index, Norwich Outer, volume 4b page 790 · General Register Office",
-  "1902 to 1910 · every Brooker marriage in the Norfolk church registers; the five are at Lowestoft, Morston, East Dereham, Boughton and Thetford, and none is to a Baxter · index entry only · Ancestry"
+  "1902 to 1910 · every Brooker marriage in the Norfolk church registers; the five are at Lowestoft, Morston, East Dereham, Boughton and Thetford, and none is to a Baxter · index entry only · Ancestry",
+  "1924 · every Bramble married in a church in London; the only one in the whole year is Margaret Bramble, at All Saints, Poplar, on 8 June · church marriage register index, London · Ancestry",
+  "1841 to 1964 · every Bramble in the non-conformist baptism, marriage and burial registers of Westminster; there is not one of any date · Ancestry",
+  "19 June 1921 · Louisa Mary Victoria Bramble, 47, single, head of the house and its only occupant, born at Hackney, a civil service clerk employed by the Post Office as a sorting clerk and telegraphist, at work at the post office in the town; the schedule is answered in the name of Miss Bramble · census, 64 High Street, Newton-le-Willows, Newton in Makerfield, Lancashire, schedule 50 · index entry read in full · Ancestry",
+  "1911 · every Bramble in the census of England with Louisa among their names; there are nine, and not one of them was born at Hackney about 1874 · index entry only · Ancestry",
+  "29 September 1939 · Mabel M Bramble, married, at unpaid domestic duties, with two of the children, in the rural district of Blofield and Flegg, Norfolk, schedule 107; her birth is entered as 22 December 1906 · 1939 Register · index entry read in full · Ancestry",
+  "29 September 1939 · every Bramble in the register born in 1903; there are eleven, and none of them is Sydney · index entry only · Ancestry",
+  "1957 and 1969 · the probate calendar of England and Wales; neither Louisa Mary Victoria Bramble nor Sydney Augustine Bramble appears in it, so no will or administration was granted for either · index entry only · Ancestry"
  ],
  "S": {
   "F": [
@@ -19809,6 +19842,15 @@
     ],
     "title": "The form in his own hand",
     "text": "The 1911 census schedule for Northall Green, East Dereham, was filled in by the head of the house himself, Robert Hayes, a single labourer on a farm of twenty seven. [870] He entered Faith Brooker, a married woman of twenty six, as his housekeeper, and her three children as his daughter, his son and his daughter. [870] The youngest of them, eight months old, he wrote down as Winifred Hayes Brooker, the name she had been registered under the summer before, with his own surname sitting in the middle of hers. [870] [449] At the foot of the page he signed it “Mr Robert Hayes”. [870] Her sister and brother had been registered as Gladys Evelyn and Reginald John, the boy carrying the forename of their mother’s husband; she alone was given a surname for a middle name. [882] No record yet found says he was her father: she was never baptised in Norfolk, and her own marriage was in no church, so neither register names one. [879] [878]"
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "12"
+    ],
+    "title": "The visitor who stayed eighteen years",
+    "text": "On census night in 1911 a boy of seven was written into a road foreman’s cottage at 1 Mary Cottages, Lower Village Road, South Ascot, in the column for visitors. [740] His name was Sidney Bramble, he was at school, and he had been born in London; nobody else in the house was called Bramble, and the head and his wife had been married twenty two years. [740] Eighteen years later he was still at that family’s address, by then grown and on the naval and military part of the Sunninghill voters’ list. [742] The Coopers were living at Catherine’s Lodge, South Ascot, into the 1950s. [743] Whatever brought him there at seven, he was still connected to it as a married soldier with children of his own. [742] [8]",
+    "note": "No record yet found says why he was in that house, or who placed him there."
    }
   ],
   "jobs": [
@@ -21190,6 +21232,13 @@
   "Index or transcript",
   "Index or transcript",
   "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
@@ -23203,8 +23252,8 @@
   },
   {
    "title": "Louisa Bramble and the Lulworth Castle family",
-   "why": "Someone else’s online tree names Louisa as Sydney’s mother but shows no record for it. In the birth index for 1837 to 1915 only three Brambles have the name Augustine: Sydney, Louisa’s father Edward, and an Arthur born at Christchurch in 1881. Edward’s brother George was living at Christchurch that year, so a daughter of his is not ruled out. Louisa’s pension record gives forty years’ service in the Post Office from 1894 to 1934 and records no break. Sydney’s birth entry gives no mother’s maiden surname, which the index does for a married couple’s child. On the older end of the line, Boldre has been swept again under every spelling beginning Bram-, and the earliest Bramble there is a marriage of 1667, with nothing then until Joseph’s own marriage in 1748, so he came into the parish from somewhere else. His marriage entry reads “Joseph Bramble & Anne Youngs both of ye Parish”, and the clerk names the home parish of everyone else marrying in from outside on the same page, so the words are meant and Joseph was living at Boldre by 1748. Nothing in the entry says the marriage was by licence, which points to banns, and banns leave no bond behind. Ancestry carries marriage bonds and allegations for Suffolk, Lancashire, Leicestershire and Nottinghamshire, but none for Hampshire. Hampshire bishop’s copies are published, inside the parish register collection rather than as a collection of their own, but for Boldre they begin only in 1780, far too late to help with a birth in the 1710s or 1720s. Lymington, the market town next to Boldre and the home parish of three of the men marrying at Boldre on the same page as Joseph, has now been swept too, under every spelling beginning Bram- and then Bra-. It has no Bramble baptism at all, only two burials: Thomas Bramble in June 1786 and a Joseph Bramble in January 1789. That second one needs watching rather than believing: the Joseph who married Phoebe in 1786 is called “of Lymington” in his marriage entry, and this tree has him fathering James at Blandford Forum in 1801, which a death in 1789 would rule out. The burial gives no age and no description, so it cannot be shown to be him or not to be him.",
-   "proof": "Sydney’s 1903 birth entry, which should name his mother. His army service file at Kew is open to the public and may name his next of kin.",
+   "why": "Someone else’s online tree names Louisa as Sydney’s mother but shows no record for it. In the birth index for 1837 to 1915 only three Brambles have the name Augustine: Sydney, Louisa’s father Edward, and an Arthur born at Christchurch in 1881. Edward’s brother George was living at Christchurch that year, so a daughter of his is not ruled out. Louisa’s pension record gives forty years’ service in the Post Office from 1894 to 1934 and records no break. Sydney’s birth entry gives no mother’s maiden surname, which the index does for a married couple’s child. On the older end of the line, Boldre has been swept again under every spelling beginning Bram-, and the earliest Bramble there is a marriage of 1667, with nothing then until Joseph’s own marriage in 1748, so he came into the parish from somewhere else. His marriage entry reads “Joseph Bramble & Anne Youngs both of ye Parish”, and the clerk names the home parish of everyone else marrying in from outside on the same page, so the words are meant and Joseph was living at Boldre by 1748. Nothing in the entry says the marriage was by licence, which points to banns, and banns leave no bond behind. Ancestry carries marriage bonds and allegations for Suffolk, Lancashire, Leicestershire and Nottinghamshire, but none for Hampshire. Hampshire bishop’s copies are published, inside the parish register collection rather than as a collection of their own, but for Boldre they begin only in 1780, far too late to help with a birth in the 1710s or 1720s. Lymington, the market town next to Boldre and the home parish of three of the men marrying at Boldre on the same page as Joseph, has now been swept too, under every spelling beginning Bram- and then Bra-. It has no Bramble baptism at all, only two burials: Thomas Bramble in June 1786 and a Joseph Bramble in January 1789. That second one needs watching rather than believing: the Joseph who married Phoebe in 1786 is called “of Lymington” in his marriage entry, and this tree has him fathering James at Blandford Forum in 1801, which a death in 1789 would rule out. The burial gives no age and no description, so it cannot be shown to be him or not to be him. Four things have now been tried and have all come back empty. There is no church wedding for Sydney and Mabel: only one Bramble married in a London church in the whole of 1924, and she was somebody else, so the Hampstead marriage of that December was at a register office, which names no fathers in any index. There is no chapel baptism: the non-conformist registers of Westminster hold no Bramble of any date. There is no will on either side, Louisa’s in 1957 or Sydney’s in 1969, so no executor or legatee ties the two names together on paper. And the household he grew up in has been shown not to be a family one: Catherine Cooper was born at Frampton on Severn in Gloucestershire, was fifty two in 1911 and had been married to a Berkshire road foreman since 1889, which puts her outside a birth entry that records no mother’s maiden surname at all. What the census has added instead is Louisa herself, found for the first time between her childhood and her pension. In June 1921 she was forty seven, single, head of her own house and its only occupant, at 64 High Street in Newton-le-Willows, a sorting clerk and telegraphist at the town post office, answering her own schedule as Miss Bramble. A woman in the Post Office had to give up her place if she married, and this one never did. That is the circumstance in which a child is registered away from home and boarded out, and it is consistent with the claim; it is not evidence for it. She cannot be found in the 1911 census at all, under any of the nine Brambles named Louisa.",
+   "proof": "Sydney’s 1903 birth entry at St Marylebone, which must name his mother and will say whether a father was named. Failing that, his army service file at Kew, which should name a next of kin, or a DNA match with the Lulworth Brambles.",
    "people": [
     {
      "id": "25",
@@ -23231,6 +23280,20 @@
        "what": "Retired from the post office at Newton-le-Willows after 40 years.",
        "src": [
         744
+       ]
+      },
+      {
+       "when": "1911",
+       "what": "Not found in the census of England.",
+       "src": [
+        891
+       ]
+      },
+      {
+       "when": "1921",
+       "what": "Single, 47, living alone at 64 High Street, Newton-le-Willows, a Post Office sorting clerk.",
+       "src": [
+        890
        ]
       }
      ]
@@ -27663,6 +27726,56 @@
    "what": "The marriage of Faith Baxter and John Henry Brooker, in a church register",
    "where": "Every Brooker marriage in the Norfolk church registers between 1902 and 1910",
    "result": "Not found. The five are at Lowestoft, Morston, East Dereham, Boughton and Thetford, and none is to a Baxter, so the 1906 wedding was at a register office. That makes three generations in a row married outside a church — Faith in 1906, Thomas Howard and Ada Skeet in 1909, and Winifred in 1933 — which is exactly why no register entry names a father anywhere along this line.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "A church marriage for Sydney Bramble and Mabel Smith",
+   "where": "Every Bramble marriage in the church registers of London for 1924",
+   "result": "Not there. One Bramble married in a London church that year and she was Margaret, at Poplar, in June. The Hampstead marriage was at a register office, and that is the fourth generation in this tree to marry outside a church.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "A chapel baptism for Sydney Bramble",
+   "where": "The non-conformist baptism, marriage and burial registers of Westminster, 1841 to 1964",
+   "result": "Not there, and no Bramble of any date is in them.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "Sydney Bramble in the register of September 1939",
+   "where": "The 1939 Register, every Bramble born in 1903",
+   "result": "Not there. Eleven Brambles in the register were born that year and none is him. Men on service were not entered.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "A will or administration for Sydney Bramble or for Louisa Bramble",
+   "where": "The probate calendar of England and Wales, 1957 and 1969",
+   "result": "Neither is in it, so no will connects the two names.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12"
+   ],
+   "what": "Louisa Mary Victoria Bramble in the 1911 census",
+   "where": "Every Bramble in the census of England with Louisa among their names",
+   "result": "Not there. There are nine and none was born at Hackney about 1874, though she is in the 1921 census, alone at Newton-le-Willows.",
    "when": "27 December 2026"
   }
  ]
