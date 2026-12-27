@@ -1013,7 +1013,10 @@
     "700",
     "701",
     "703",
-    "704"
+    "704",
+    "870",
+    "878",
+    "879"
    ],
    "partner": "10",
    "parents": [
@@ -1038,8 +1041,8 @@
     "Died": "July 1988, Norwich"
    },
    "story": [
-    "Winifred Hayes Brooker’s birth was registered at Mitford, the Dereham district, in summer 1910, with the mother’s maiden name Baxter. [449] In April 1911 she was eight months old, at Northall Green, East Dereham. [143] In June 1921 she was ten, living at 8 Saw Mills Road, Norwich, with her mother Faith. [701]",
-    "Winifred H. Brooker married Thomas C. Howard in Norwich in early 1933. [18] Sheila’s birth entry in 1937 gives Brooker as her mother’s maiden name. [7] In 1939 she and Thomas lived at 9 Valentine Street, Norwich. [700] She died in Norwich in July 1988. [703]"
+    "Winifred Hayes Brooker’s birth was registered at Mitford, the Dereham district, in summer 1910, with the mother’s maiden name Baxter. [449] In April 1911 she was eight months old at Northall Green, East Dereham, in a house headed by Robert Hayes, a single labourer on a farm of 27, who wrote the census schedule himself, signed it, and entered her as a daughter of the house. [143] [870] In June 1921 she was ten, living at 8 Saw Mills Road, Norwich, with her mother Faith. [701]",
+    "Winifred H. Brooker married Thomas C. Howard in Norwich in early 1933. [18] Sheila’s birth entry in 1937 gives Brooker as her mother’s maiden name. [7] In 1939 she and Thomas lived at 9 Valentine Street, Norwich. [700] She died in Norwich in July 1988. [703] No baptism for her has been found in the Norfolk registers, and her marriage of 1933 was in no church, so no register entry names her father. [879] [878]"
    ],
    "life": [
     {
@@ -1055,6 +1058,13 @@
      "what": "Aged eight months at Northall Green, East Dereham.",
      "src": [
       143
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "Eight months old in a house headed by Robert Hayes, who wrote and signed the schedule.",
+     "src": [
+      870
      ]
     },
     {
@@ -1087,7 +1097,7 @@
     }
    ],
    "leads": [
-    "Her father may be Robert Hayes, who headed the house at Northall Green in 1911. No record names her father, so he is on the Leads page."
+    "Her father may be Robert Hayes, who headed the house at Northall Green in 1911 and gave her his surname as her middle name. No record names her father. The baptism registers, the marriage registers and the probate calendar have all now been searched without result, so the Leads page sets out what is left."
    ],
    "proof": [
     {
@@ -14785,7 +14795,8 @@
     "143",
     "147",
     "449",
-    "701"
+    "701",
+    "870"
    ],
    "partner": null,
    "parents": [
@@ -14808,7 +14819,7 @@
     "Work": "Housekeeper"
    },
    "story": [
-    "In April 1911 Faith Brooker was a married housekeeper of 26 at Northall Green, East Dereham, with Gladys, Reginald and Winifred. [143] In June 1921 she was 36, living at 8 Saw Mills Road, Norwich, and signed the census form Faith Eliza Brooker. [701]"
+    "In April 1911 Faith Brooker was a married housekeeper of 26 at Northall Green, East Dereham, with Gladys, Reginald and Winifred; the schedule records three children born alive to her and three still living. [143] [870] In June 1921 she was 36, living at 8 Saw Mills Road, Norwich, and signed the census form Faith Eliza Brooker. [701]"
    ],
    "life": [
     {
@@ -17427,7 +17438,18 @@
   "31 May 1784 · entry 126, “Thomas Howard of this Parish Singleman and Ann Spaden of this Parish Singlewoman were Married in this Church by Banns”, by Thomas Wigg Hancock; both made their marks; witnesses Thomas Gaebold, who also made a mark, and Stephen Stangroome; duty paid three shillings · marriage, St Helen, Norwich, page read · Ancestry image 4033342_00199",
   "1784 to 1801 · the children of Thomas and Ann Howard baptised at St Helen, Norwich: Thomas in August 1784, John in March 1787, Ann in April 1788, a second John in May 1791, Charles in March 1794, James in July 1797 and Elizabeth in December 1801 · index entry only · Ancestry",
   "1784 to 1804 · every Charles Howard baptised in the Norfolk registers; of the eight, seven are in country parishes or at Thetford and Great Yarmouth, and only one is in the city of Norwich · index entry only · Ancestry",
-  "19 September 1832 · the daughter of Charles and Esther Howard baptised at St Helen is entered as Alice Spaden Howard, carrying her grandmother’s maiden name as a middle name · index entry only · Ancestry"
+  "19 September 1832 · the daughter of Charles and Esther Howard baptised at St Helen is entered as Alice Spaden Howard, carrying her grandmother’s maiden name as a middle name · index entry only · Ancestry",
+  "2 April 1911 · Robert Hayes, 27, head, single, a labourer on a farm, born in Lancashire; Faith Brooker, 26, housekeeper, married, with three children born alive and three still living, born at Dereham; and Gladys, 5, Reginald, 2, and Winifred Hayes Brooker, eight months, all born at Dereham; five rooms. The schedule is written throughout in one hand and signed at the foot “Mr Robert Hayes”, postal address Northall Green Dereham · census, Northall Green, East Dereham, RG 14 piece 11520, page read · Ancestry image rg14_11520_0499_03",
+  "1901 · Robert Hayes, about 16, a carter for builders, born at Wigan in Lancashire, son of Richard and Pamley Hayes, with seven brothers and sisters born at South Elmham and Kirby in Suffolk, at Howe, Great Melton and East Dereham · census, East Dereham · index entry only, which reads the birthplace “Urgan” · Ancestry",
+  "19 June 1921 · Mr R Hayes, 63 years and 2 months, widower, born at Bramerton, Norfolk, a labourer in a garden, employed by H H Aldiss, drapers, of Commercial Road, Dereham; Robert Hayes, son, 39 years and 2 months, single, born at Wigan, Lancashire, entered “soldier awaiting discharge”; and Lollie Hayes, daughter, 18 years and 7 months, single, born at Dereham, a labourer at the sawmills of Hobbies Ltd, Norwich Road · census, 22 Baxter Row, East Dereham, schedule 136, page read · Ancestry image 9800_0275. Ancestry indexes the head as Robert; the entry itself gives only the initial R, and Robert is the line below it",
+  "1911 · Richard Hayes, about 51, born at Bramerton, head of a house at East Dereham, with Pemily, about 12, Hubert, about 10, and Charllottie, about 8 · census, East Dereham · index entry only · Ancestry",
+  "January to March 1924 · Robert Hayes and Alice M Clarke · marriage index, Mitford district, Norfolk · Ancestry",
+  "1924 to 1938 · nine births registered to a father named Hayes and a mother whose maiden name was Clarke, in the three adjoining Norfolk districts of Mitford, Aylsham and St Faith’s · birth index · Ancestry",
+  "29 September 1939 · Robert Hayes, born 8 May 1884, married, a cowman, and Alice M Hayes, born 1896, at a cottage on Hungate Common; his civil defence duties are entered as first aid and air raid warden · 1939 Register, St Faith’s and Aylsham, schedule 76 · index entry only · Ancestry",
+  "October to December 1972 · Robert Hayes, born 8 May 1883, aged 89 · death index, Norwich, volume 4b page 2059 · General Register Office",
+  "1930 to 1936 · every Brooker marriage and every Brooker banns entry in the Norfolk church registers; not one is a Winifred · index entry only · Ancestry",
+  "1907 to 1913 · every Brooker baptised in the Norfolk registers, and every Winifred baptised in the district of Dereham, searched for the baptism of Winifred Hayes Brooker · index entry only · Ancestry",
+  "1972 to 1974 · every Robert Hayes in the probate calendar of England and Wales; not one of them is of Norfolk · index entry only · Ancestry"
  ],
  "S": {
   "F": [
@@ -19732,6 +19754,15 @@
     ],
     "title": "Four weddings, and a family learning to write",
     "text": "At St Helen in 1784 neither Thomas Howard nor Ann Spaden could sign the register, and nor could one of their witnesses; each made a mark. [866] At St Michael at Plea in 1814 their son Charles and his bride Esther Artleton made marks too. [859] At Thorpe Episcopi in 1843 Charles’s son Thomas made his mark, but his bride Rachel Sheedy signed her own name. [847] At St Peter Mancroft in 1882 their son Thomas Richard Howard and his bride Eliza Wigger both signed. [842] Four weddings, four generations, and the marks give way to signatures."
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "11",
+     "23"
+    ],
+    "title": "The form in his own hand",
+    "text": "The 1911 census schedule for Northall Green, East Dereham, was filled in by the head of the house himself, Robert Hayes, a single labourer on a farm of twenty seven. [870] He entered Faith Brooker, a married woman of twenty six, as his housekeeper, and her three children as his daughter, his son and his daughter. [870] The youngest of them, eight months old, he wrote down as Winifred Hayes Brooker, the name she had been registered under the summer before, with his own surname sitting in the middle of hers. [870] [449] At the foot of the page he signed it “Mr Robert Hayes”. [870] No record yet found says he was her father: she was never baptised in Norfolk, and her own marriage was in no church, so neither register names one. [879] [878]"
    }
   ],
   "jobs": [
@@ -21098,6 +21129,17 @@
   "Original page, read twice independently",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -21988,34 +22030,72 @@
   },
   {
    "title": "Robert Hayes and his family",
-   "why": "Robert headed the house at Northall Green in 1911. Winifred was eight months old there, and Hayes is her middle name. But her birth was registered as Brooker, and her mother was married to a Mr Brooker. The census form calls all three of Faith’s children “son” or “daughter”, so it does not show whose they were.",
+   "why": "Robert Hayes headed the house at Northall Green in 1911, Winifred was eight months old there, and Hayes is her middle name. The form that says so is in his own handwriting: he wrote the schedule, entered Faith as his housekeeper and her three children as his daughter, son and daughter, and signed the foot of it “Mr Robert Hayes”. He gave his own age as 27 and his condition as single, his work as labourer on a farm, and his birthplace as Lancashire. But Winifred’s birth was registered as Brooker, her mother was a married woman, and the same form calls Gladys and Reginald son and daughter too, though both were born before he can have known Faith. The schedule shows what the household looked like. It does not show whose the children were.\n\nHis life can now be followed from one end to the other. He was born on 8 May at Wigan in Lancashire, where his Norfolk parents had gone for work; the death index gives the year as 1883 and the 1939 Register as 1884, and the age he gave in 1911 fits 1883. Richard Hayes of Bramerton and Pamela Bullmore of Dilham had married in 1879 and were still at Dilham in 1881, and after Wigan they worked their way back through four Suffolk parishes and Great Melton before settling at East Dereham, where the 1901 census has Robert at sixteen, a carter for builders. In June 1921 he was back in his father’s house at 22 Baxter Row, East Dereham, thirty-nine and still single, entered as a soldier awaiting discharge; his father, a widower of sixty-three, was gardening for H H Aldiss the drapers, and his sister Lollie was in the sawmills at Hobbies. In the first months of 1924 he married Alice M Clarke at East Dereham. Nine children were registered between 1924 and 1938 to a Hayes father and a Clarke mother across the three adjoining districts of Mitford, Aylsham and St Faith’s, and by 1939 he was a cowman at a cottage on Hungate Common, serving as an air raid warden and a first aid man. He died at Norwich in the autumn of 1972, aged eighty nine.\n\nWhat cannot be done is to prove he was Winifred’s father, and three routes have now been closed. She was never baptised in Norfolk, so no baptism register names a father. Her 1933 marriage to Thomas Howard was in no church — there is no Winifred among the Brooker marriages and banns in the Norfolk registers — so no marriage entry names one either. And he left no will. That leaves her birth certificate of 1910, which, because her mother was married to another man, will most likely give that man’s name or none at all, and after that only DNA.",
    "proof": "A record naming Winifred’s father, or a DNA match with the Hayes family.",
    "people": [
     {
      "id": "22",
      "name": "Robert Hayes",
-     "dates": "East Dereham · 1911",
+     "dates": "8 May 1883 – autumn 1972 · Wigan and Norfolk",
      "would": "Father of Winifred H Brooker",
      "life": [
+      {
+       "when": "1883",
+       "what": "Born on 8 May at Wigan, Lancashire.",
+       "src": [
+        871,
+        877
+       ]
+      },
       {
        "when": "1901",
        "what": "A builders’ carter at East Dereham, aged 16.",
        "src": [
-        304
+        304,
+        871
        ]
       },
       {
        "when": "1911",
-       "what": "Labourer on a farm, Northall Green.",
+       "what": "Head of the house at Northall Green, single, a labourer on a farm; he wrote and signed the schedule himself.",
        "src": [
-        143
+        870
+       ]
+      },
+      {
+       "when": "1921",
+       "what": "Back in his father’s house at 22 Baxter Row, East Dereham, single at 39 and awaiting discharge from the army.",
+       "src": [
+        872
        ]
       },
       {
        "when": "1924",
-       "what": "Reportedly married another woman at East Dereham.",
+       "what": "Married Alice M Clarke at East Dereham.",
        "src": [
-        144
+        874
+       ]
+      },
+      {
+       "when": "1924 to 1938",
+       "what": "Nine children registered in the Mitford, Aylsham and St Faith’s districts.",
+       "src": [
+        875
+       ]
+      },
+      {
+       "when": "1939",
+       "what": "A cowman at a cottage on Hungate Common, and an air raid warden.",
+       "src": [
+        876
+       ]
+      },
+      {
+       "when": "1972",
+       "what": "Died at Norwich in the autumn, aged 89, and left no will.",
+       "src": [
+        877,
+        880
        ]
       }
      ]
@@ -22023,7 +22103,7 @@
     {
      "id": "44",
      "name": "Richard Edward Tilney Hayes",
-     "dates": "c. 1860 · Bramerton",
+     "dates": "c. 1858 – after June 1921 · Bramerton",
      "would": "Father of Robert Hayes",
      "life": [
       {
@@ -22053,13 +22133,27 @@
        "src": [
         304
        ]
+      },
+      {
+       "when": "1911",
+       "what": "Head of a house at East Dereham, aged about 51.",
+       "src": [
+        873
+       ]
+      },
+      {
+       "when": "1921",
+       "what": "A widower of 63 at 22 Baxter Row, East Dereham, gardening for H H Aldiss the drapers.",
+       "src": [
+        872
+       ]
       }
      ]
     },
     {
      "id": "45",
      "name": "Pamela Elizabeth Bullmore",
-     "dates": "c. 1860 · Dilham",
+     "dates": "c. 1860 – before June 1921 · Dilham",
      "would": "Mother of Robert Hayes",
      "life": [
       {
@@ -22081,6 +22175,13 @@
        "what": "At Dilham with Richard and Samuel, 1.",
        "src": [
         357
+       ]
+      },
+      {
+       "when": "1921",
+       "what": "Dead by June, when Richard was entered a widower.",
+       "src": [
+        872
        ]
       }
      ]
@@ -27459,6 +27560,36 @@
    "where": "Every Artleton in the Norfolk bishops’ transcripts, 1579 to 1935, by that spelling and by sound",
    "result": "Not found. There is no Artleton at all in that collection, though the banns book and the marriage register of St Michael at Plea both write her name clearly that way in 1814. The surname is rare enough that it is probably a clerk’s rendering of another name, which is why an index search for it returns nothing. Her baptism, at Norwich about 1798, will have to be found by reading the registers rather than by searching an index.",
    "when": "26 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "11"
+   ],
+   "what": "A baptism for Winifred Hayes Brooker, which would name her father",
+   "where": "Every Brooker baptised in the Norfolk registers between 1907 and 1913, and every Winifred baptised in the Dereham district in those years",
+   "result": "Not found. There is no baptism for her under either surname, so the one kind of register that routinely names a father has nothing to give. Her mother was a married woman living in another man’s house, which may be reason enough that the child was never taken to church.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "11"
+   ],
+   "what": "A marriage entry for Winifred Hayes Brooker, which would name her father",
+   "where": "Every Brooker marriage and every Brooker banns entry in the Norfolk church registers between 1930 and 1936",
+   "result": "Not found. Her marriage to Thomas Charles Howard was registered at Norwich in the first quarter of 1933, but it was not in a church, so no register entry names her father. This is the second generation in a row to marry outside a church and leave the line blank: his own parents did the same in 1909.",
+   "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "11"
+   ],
+   "what": "A will for Robert Hayes, which might name Winifred among his children",
+   "where": "Every Robert Hayes in the probate calendar of England and Wales for 1972, 1973 and 1974",
+   "result": "Not found. None of the thirteen is a Norfolk man, and a cowman with nine children at home is unlikely to have left an estate worth proving. With the baptism and the marriage both closed, no paper route to her father remains. Her birth certificate of 1910 is the last document, and because her mother was married it will most likely give the husband’s name or none; after that the question belongs to DNA.",
+   "when": "27 December 2026"
   }
  ]
 }
