@@ -1153,12 +1153,19 @@
     "888",
     "889",
     "893",
-    "894"
+    "894",
+    "895",
+    "896"
    ],
    "partner": "13",
-   "parents": [],
+   "parents": [
+    "25"
+   ],
    "gen": 4,
    "links": {
+    "Parent links": [
+     "25"
+    ],
     "Partner link": [
      "13"
     ],
@@ -1171,13 +1178,13 @@
    },
    "job": "Soldier, Royal Garrison Artillery, recorded in 1921.",
    "vitals": {
-    "Born": "6 May 1903, Marylebone, London",
+    "Born": "6 May 1903, Queen Charlotte’s Hospital, Marylebone, London",
     "Married": "Late 1924, Hampstead",
     "Work": "Soldier, Royal Garrison Artillery",
     "Died": "1969, Battle district, Sussex"
    },
    "story": [
-    "Sydney’s birth was registered at Marylebone in spring 1903, with no mother’s maiden name. [43] In 1911 he was seven, at school, and entered as a visitor in the home of Thomas and Catherine Cooper at 1 Mary Cottages, Lower Village Road, South Ascot. [740] Thomas Cooper was a road foreman of forty four, born at Sandhurst; Catherine was fifty two, born at Frampton on Severn in Gloucestershire, and the form says they had been married twenty two years. [740] Neither of them was a Bramble by birth, and no record yet found connects either to his family. [740] In June 1921 he was a driver in the Royal Garrison Artillery at Fort Wallington, Fareham. [741]",
+    "Sydney was born on 6 May 1903 at Queen Charlotte’s Hospital on Marylebone Road, and his birth was registered three days later. [895] The register names no father and gives no rank or profession for one; his mother was Louise Mary Victoria Bramble, a typewriter, of Ashton-in-Makerfield in Lancashire, and she gave the information herself. [895] That is why the General Register Office’s own index carries no mother’s maiden surname for him: the column is empty in the register itself. [896] In 1911 he was seven, at school, and entered as a visitor in the home of Thomas and Catherine Cooper at 1 Mary Cottages, Lower Village Road, South Ascot. [740] Thomas Cooper was a road foreman of forty four, born at Sandhurst; Catherine was fifty two, born at Frampton on Severn in Gloucestershire, and the form says they had been married twenty two years. [740] Neither of them was a Bramble by birth, and no record yet found connects either to his family. [740] In June 1921 he was a driver in the Royal Garrison Artillery at Fort Wallington, Fareham. [741]",
     "He married Mabel Smith at Hampstead in late 1924. [51] Only one Bramble married in a church anywhere in London in the whole of that year, and she was Margaret Bramble at Poplar, so his own wedding was at a register office. [888] No Bramble of any date appears in the non-conformist registers of Westminster either, so no chapel baptism has been found for him. [889] Their four children were registered at Andover and Woolwich between 1926 and 1935. [8, 52, 53, 54] The 1929 voters’ list for Sunninghill has him on the naval and military list, at St Catherine’s Lodge, South Ascot. [742] The National Archives holds an army service file for an S. A. Bramble born on 6 May 1903. [141]",
     "He is not in the register taken in September 1939: eleven Brambles in it were born in 1903 and none of them is him, which is what the register does with a man then serving. [893] His death was registered in the Battle district, Sussex, in 1969, and the entry gives the same birthday. [26] No will or administration was granted for him, nor for Louisa Bramble when she died in 1957. [894]"
    ],
@@ -1187,6 +1194,20 @@
      "what": "Birth registered at Marylebone.",
      "src": [
       43
+     ]
+    },
+    {
+     "when": "1903",
+     "what": "Born at Queen Charlotte’s Hospital, Marylebone Road.",
+     "src": [
+      895
+     ]
+    },
+    {
+     "when": "1903",
+     "what": "Registered by his mother, Louise Mary Victoria Bramble; no father named.",
+     "src": [
+      895
      ]
     },
     {
@@ -1252,8 +1273,18 @@
    "leads": [
     "A Sidney A. Bramble married Ivy Longley at Battle in the summer of 1959. That may be him.",
     "The army service file has not been read.",
-    "His parents are not proven. The Leads page has a possible mother, Louisa Bramble. His 1903 birth entry is the one document that must name her.",
     "The 1911 census gives only the name Sidney Bramble. Catherine Cooper was born in Gloucestershire and had been married since 1889, so the Coopers were a household he was boarded in, not kin. Their later address, Catherine’s Lodge, matches Sydney’s in 1929."
+   ],
+   "proof": [
+    {
+     "who": [
+      "25"
+     ],
+     "src": [
+      895
+     ],
+     "says": "The register of his birth names her as his mother, and she gave the information herself. No father is named."
+    }
    ]
   },
   "13": {
@@ -16632,6 +16663,382 @@
    "leads": [
     "Spaden is an uncommon name. Her baptism, at Norwich or nearby in the 1750s or 1760s, would name her parents."
    ]
+  },
+  "25": {
+   "id": "25",
+   "name": "Louisa Mary Victoria Bramble",
+   "dates": "20 April 1874 – 1957",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "744",
+    "745",
+    "746",
+    "747",
+    "890",
+    "891",
+    "894",
+    "895"
+   ],
+   "partner": null,
+   "parents": [
+    "50",
+    "51"
+   ],
+   "gen": 5,
+   "links": {
+    "Parent links": [
+     "50",
+     "51"
+    ],
+    "Child links": [
+     "12"
+    ]
+   },
+   "job": "Typewriter in 1903; sorting clerk and telegraphist in the Post Office, 1894 to 1934.",
+   "vitals": {
+    "Born": "20 April 1874, Hackney, London",
+    "Work": "Post Office sorting clerk and telegraphist",
+    "Home": "64 High Street, Newton-le-Willows, Lancashire",
+    "Died": "1957"
+   },
+   "story": [
+    "Louisa Mary Victoria Bramble was born on 20 April 1874 and her birth was registered at Hackney that spring. [745] In 1881 she was six, at Lower Lane in Ashton in Makerfield in Lancashire, entered as the daughter of Edward Bramble, a butler born at Lulworth in Dorset, and his wife Jane. [747]",
+    "On 6 May 1903 she gave birth to a son at Queen Charlotte’s Hospital on Marylebone Road in London. [895] She registered him herself three days later as Sydney Augustine, gave her own address as Ashton Cross, Ashton-in-Makerfield, and her occupation as typewriter; no father is named in the entry. [895] The register spells her forename Louise. [895]",
+    "She served forty years in the Post Office, from 1894 to 1934, and retired as a sorting clerk and telegraphist at Newton-le-Willows. [744] In June 1921 she was forty seven, single, head of her own house and its only occupant at 64 High Street, Newton-le-Willows, and the schedule is answered in the name of Miss Bramble. [890] She cannot be found in the census of 1911 under any of the nine Brambles named Louisa. [891] She died in 1957, and no will or administration was granted. [894]"
+   ],
+   "life": [
+    {
+     "when": "1874",
+     "what": "Born 20 April; birth registered at Hackney.",
+     "src": [
+      745
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "Aged six at Ashton in Makerfield with her parents.",
+     "src": [
+      747
+     ]
+    },
+    {
+     "when": "1894",
+     "what": "Entered the Post Office.",
+     "src": [
+      744
+     ]
+    },
+    {
+     "when": "1903",
+     "what": "Gave birth to Sydney at Queen Charlotte’s Hospital and registered him herself.",
+     "src": [
+      895
+     ]
+    },
+    {
+     "when": "1911",
+     "what": "Not found in the census of England.",
+     "src": [
+      891
+     ]
+    },
+    {
+     "when": "1921",
+     "what": "Single, 47, alone at 64 High Street, Newton-le-Willows.",
+     "src": [
+      890
+     ]
+    },
+    {
+     "when": "1934",
+     "what": "Retired after forty years in the Post Office.",
+     "src": [
+      744
+     ]
+    },
+    {
+     "when": "1957",
+     "what": "Died. No will or administration.",
+     "src": [
+      894
+     ]
+    }
+   ],
+   "leads": [
+    "Nothing yet found names Sydney’s father.",
+    "Her death in 1957 has not been traced to a place.",
+    "No record yet found says who looked after Sydney in Berkshire, or why he was boarded with the Coopers at South Ascot."
+   ],
+   "proof": [
+    {
+     "who": [
+      "50",
+      "51"
+     ],
+     "src": [
+      747,
+      745,
+      746
+     ],
+     "says": "The census of 1881 enters her at six as the daughter of Edward, head of the house, and Jane his wife; her birth was registered at Hackney in the spring after their marriage there."
+    }
+   ]
+  },
+  "50": {
+   "id": "50",
+   "name": "Edward Augustine Bramble",
+   "dates": "1839 – after 1881",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "746",
+    "747",
+    "748",
+    "749"
+   ],
+   "partner": "51",
+   "parents": [
+    "100",
+    "101"
+   ],
+   "gen": 6,
+   "links": {
+    "Parent links": [
+     "100",
+     "101"
+    ],
+    "Partner link": [
+     "51"
+    ],
+    "Child links": [
+     "25"
+    ]
+   },
+   "job": "Domestic servant and butler, 1881.",
+   "vitals": {
+    "Baptised": "13 November 1839, Lulworth Castle chapel, Dorset",
+    "Married": "Early 1874, Hackney, London",
+    "Work": "Domestic servant and butler",
+    "Home": "Lower Lane, Ashton in Makerfield, Lancashire"
+   },
+   "story": [
+    "Edward Augustine Bramble was baptised on 13 November 1839 in the Roman Catholic chapel at Lulworth Castle in Dorset, the son of James and Elizabeth Bramble. [748] He married Jane Jaillet at Hackney in the first quarter of 1874. [746]",
+    "In 1881 he was forty two and head of a house at Lower Lane in Ashton in Makerfield in Lancashire, a domestic servant and butler, with Jane and their daughter Louisa. [747] His father had been a butler at Lulworth Castle twenty years before. [749]"
+   ],
+   "life": [
+    {
+     "when": "1839",
+     "what": "Baptised in the chapel at Lulworth Castle.",
+     "src": [
+      748
+     ]
+    },
+    {
+     "when": "1874",
+     "what": "Married Jane Jaillet at Hackney.",
+     "src": [
+      746
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "Butler, head of the house at Ashton in Makerfield.",
+     "src": [
+      747
+     ]
+    }
+   ],
+   "leads": [
+    "Neither his death nor any census after 1881 has been found.",
+    "He is one of only three Brambles in the birth index for 1837 to 1915 to carry the name Augustine; his grandson Sydney is another."
+   ],
+   "proof": [
+    {
+     "who": [
+      "100",
+      "101"
+     ],
+     "src": [
+      748
+     ],
+     "says": "His baptism in the chapel at Lulworth Castle names James and Elizabeth Bramble as his parents."
+    }
+   ]
+  },
+  "51": {
+   "id": "51",
+   "name": "Jane Jaillet",
+   "dates": "m. 1874 · Hackney",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "745",
+    "746",
+    "747"
+   ],
+   "partner": "50",
+   "parents": [],
+   "gen": 6,
+   "links": {
+    "Partner link": [
+     "50"
+    ],
+    "Child links": [
+     "25"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "France",
+    "Married": "Early 1874, Hackney, London",
+    "Home": "Lower Lane, Ashton in Makerfield, Lancashire"
+   },
+   "story": [
+    "Jane Jaillet married Edward Bramble at Hackney in the first quarter of 1874. [746] Their daughter Louisa’s birth was registered there that spring. [745] In 1881 she was forty, living with Edward and Louisa at Lower Lane in Ashton in Makerfield, and the census says she was born in France. [747]"
+   ],
+   "life": [
+    {
+     "when": "1874",
+     "what": "Married Edward Bramble at Hackney.",
+     "src": [
+      746
+     ]
+    },
+    {
+     "when": "1874",
+     "what": "Daughter Louisa born.",
+     "src": [
+      745
+     ]
+    },
+    {
+     "when": "1881",
+     "what": "At Ashton in Makerfield, aged forty, born in France.",
+     "src": [
+      747
+     ]
+    }
+   ],
+   "leads": [
+    "Nothing is known of her family, or where in France she was born."
+   ]
+  },
+  "100": {
+   "id": "100",
+   "name": "James Bramble",
+   "dates": "about 1801 – after 1871",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "748",
+    "749",
+    "750"
+   ],
+   "partner": "101",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "101"
+    ],
+    "Child links": [
+     "50"
+    ]
+   },
+   "job": "Butler at Lulworth Castle, 1861.",
+   "vitals": {
+    "Born": "About 1801, Blandford Forum, Dorset",
+    "Work": "Butler",
+    "Home": "Lulworth Castle, Dorset, then Lymington, Hampshire"
+   },
+   "story": [
+    "James Bramble was born at Blandford in Dorset about 1801. [749] He and Elizabeth had their son Edward Augustine baptised in the Roman Catholic chapel at Lulworth Castle on 13 November 1839. [748]",
+    "In 1861 he was fifty nine and a butler in the household of Joseph Weld at Lulworth Castle. [749] By 1871 he was a retired servant in Station Street at Lymington in Hampshire, with Elizabeth, then seventy five and born at Swanage; a widow named Phoebe Saunders, born at Blandford, was lodging with them. [750]"
+   ],
+   "life": [
+    {
+     "when": "1801",
+     "what": "Born at Blandford, Dorset.",
+     "src": [
+      749
+     ]
+    },
+    {
+     "when": "1839",
+     "what": "Son Edward Augustine baptised at Lulworth Castle.",
+     "src": [
+      748
+     ]
+    },
+    {
+     "when": "1861",
+     "what": "Butler at Lulworth Castle.",
+     "src": [
+      749
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "Retired servant at Lymington.",
+     "src": [
+      750
+     ]
+    }
+   ],
+   "leads": [
+    "A James, son of Joseph and Pheby Bramble, was baptised at Blandford Forum on 5 August 1801. He may be this man. The Leads page carries that line and the Boldre Brambles behind it.",
+    "No marriage has been found for him and Elizabeth."
+   ]
+  },
+  "101": {
+   "id": "101",
+   "name": "Elizabeth, James Bramble’s wife",
+   "dates": "about 1796 · Swanage",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "748",
+    "750"
+   ],
+   "partner": "100",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "100"
+    ],
+    "Child links": [
+     "50"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1796, Swanage, Dorset",
+    "Home": "Lulworth, Dorset, then Lymington, Hampshire"
+   },
+   "story": [
+    "Elizabeth and James Bramble had their son Edward Augustine baptised in the Roman Catholic chapel at Lulworth Castle on 13 November 1839. [748] In 1871 she was seventy five, born at Swanage in Dorset, and living with James in Station Street at Lymington. [750]"
+   ],
+   "life": [
+    {
+     "when": "1839",
+     "what": "Son Edward Augustine baptised at Lulworth Castle.",
+     "src": [
+      748
+     ]
+    },
+    {
+     "when": "1871",
+     "what": "At Lymington, aged seventy five, born at Swanage.",
+     "src": [
+      750
+     ]
+    }
+   ],
+   "leads": [
+    "Her maiden name is not known, and no marriage has been found."
+   ]
   }
  },
  "R": [
@@ -17381,7 +17788,7 @@
   "March 1934 · Louisa Mary Victoria Bramble, born 20 April 1874, sorting clerk and telegraphist, Newton-le-Willows, 40 years’ service · Royal Mail pension record, page read · Ancestry",
   "1874 · Louisa Mary V. Bramble · birth index, April to June, Hackney · Ancestry",
   "1874 · Edward Bramble and Jane Jaillet · marriage index, January to March, Hackney, volume 1b, page 568a · Ancestry",
-  "1881 · Edward Bramble, about 42, born Lulworth, Dorset, with Jane, born in France, and Louisa, 6, born Hackney · census, Ashton-in-Makerfield, Lancashire · Ancestry",
+  "1881 · Edward Bramble, 42, head, a domestic servant and butler born at Lulworth in Dorset; his wife Jane, 40, born in France; and their daughter Louisa, 6, born at Hackney · census, Lower Lane, Ashton in Makerfield, Lancashire, in the Wigan registration district, piece 3784, folio 14, page 24 · index entry read in full · Ancestry",
   "13 November 1839 · Edwardus Augustinus, son of James and Elizabeth Bramble · baptism, Roman Catholic chapel, Lulworth Castle, Dorset · Ancestry",
   "1861 · James Bramble, 59, butler, born Blandford, in the household of Joseph Weld · census, Lulworth Castle, Dorset, RG 9/1346, page read · Ancestry",
   "1871 · James Bramble, retired servant, born Blandford, and Elizabeth, 75, born Swanage; Phoebe Saunders, widow, born Blandford, a lodger · census, Station Street, Lymington, Hampshire, RG 10/1173, page read · Ancestry",
@@ -17528,7 +17935,9 @@
   "1911 · every Bramble in the census of England with Louisa among their names; there are nine, and not one of them was born at Hackney about 1874 · index entry only · Ancestry",
   "29 September 1939 · Mabel M Bramble, married, at unpaid domestic duties, with two of the children, in the rural district of Blofield and Flegg, Norfolk, schedule 107; her birth is entered as 22 December 1906 · 1939 Register · index entry read in full · Ancestry",
   "29 September 1939 · every Bramble in the register born in 1903; there are eleven, and none of them is Sydney · index entry only · Ancestry",
-  "1957 and 1969 · the probate calendar of England and Wales; neither Louisa Mary Victoria Bramble nor Sydney Augustine Bramble appears in it, so no will or administration was granted for either · index entry only · Ancestry"
+  "1957 and 1969 · the probate calendar of England and Wales; neither Louisa Mary Victoria Bramble nor Sydney Augustine Bramble appears in it, so no will or administration was granted for either · index entry only · Ancestry",
+  "6 May 1903 · Sydney Augustine, boy, born at Queen Charlotte’s Hospital, Marylebone Road; the column for the father’s name is empty and so is the column for his rank or profession; the mother is Louise Mary Victoria Bramble, typewriter, of Ashton-in-Makerfield; she gave the information herself, entered as mother, of Ashton Cross, Ashton-in-Makerfield; registered 9 May 1903 · birth register, St Marylebone, entry 229, volume 01A page 544 · digital image of the register page read twice · General Register Office",
+  "1903 · Sydney Augustine Bramble, June quarter, St Marylebone, volume 01A, page 544; the column for the mother’s maiden surname is empty · online birth index, searched and read · General Register Office"
  ],
  "S": {
   "F": [
@@ -19851,6 +20260,16 @@
     "title": "The visitor who stayed eighteen years",
     "text": "On census night in 1911 a boy of seven was written into a road foreman’s cottage at 1 Mary Cottages, Lower Village Road, South Ascot, in the column for visitors. [740] His name was Sidney Bramble, he was at school, and he had been born in London; nobody else in the house was called Bramble, and the head and his wife had been married twenty two years. [740] Eighteen years later he was still at that family’s address, by then grown and on the naval and military part of the Sunninghill voters’ list. [742] The Coopers were living at Catherine’s Lodge, South Ascot, into the 1950s. [743] Whatever brought him there at seven, he was still connected to it as a married soldier with children of his own. [742] [8]",
     "note": "No record yet found says why he was in that house, or who placed him there."
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "12",
+     "25"
+    ],
+    "title": "The column the registrar left empty",
+    "text": "When Sydney Augustine Bramble was registered at St Marylebone on 9 May 1903, the registrar wrote nothing in the column headed “Name and surname of father”, and nothing in the one headed “Rank or profession of father”. [895] The informant was his mother, Louise Mary Victoria Bramble, a typewriter, who had come down from Ashton-in-Makerfield in Lancashire and given birth at Queen Charlotte’s Hospital on Marylebone Road. [895] Because that column is empty in the register, the General Register Office’s index records no mother’s maiden surname for him. [896] The surname he carried all his life was hers. [895]",
+    "note": "Four generations of this family in a row married or registered outside a church. Sydney’s own wedding in 1924 was at a register office too."
    }
   ],
   "jobs": [
@@ -21242,6 +21661,8 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
   "Index or transcript"
  ],
  "leads": [
@@ -23251,310 +23672,6 @@
    ]
   },
   {
-   "title": "Louisa Bramble and the Lulworth Castle family",
-   "why": "Someone else’s online tree names Louisa as Sydney’s mother but shows no record for it. In the birth index for 1837 to 1915 only three Brambles have the name Augustine: Sydney, Louisa’s father Edward, and an Arthur born at Christchurch in 1881. Edward’s brother George was living at Christchurch that year, so a daughter of his is not ruled out. Louisa’s pension record gives forty years’ service in the Post Office from 1894 to 1934 and records no break. Sydney’s birth entry gives no mother’s maiden surname, which the index does for a married couple’s child. On the older end of the line, Boldre has been swept again under every spelling beginning Bram-, and the earliest Bramble there is a marriage of 1667, with nothing then until Joseph’s own marriage in 1748, so he came into the parish from somewhere else. His marriage entry reads “Joseph Bramble & Anne Youngs both of ye Parish”, and the clerk names the home parish of everyone else marrying in from outside on the same page, so the words are meant and Joseph was living at Boldre by 1748. Nothing in the entry says the marriage was by licence, which points to banns, and banns leave no bond behind. Ancestry carries marriage bonds and allegations for Suffolk, Lancashire, Leicestershire and Nottinghamshire, but none for Hampshire. Hampshire bishop’s copies are published, inside the parish register collection rather than as a collection of their own, but for Boldre they begin only in 1780, far too late to help with a birth in the 1710s or 1720s. Lymington, the market town next to Boldre and the home parish of three of the men marrying at Boldre on the same page as Joseph, has now been swept too, under every spelling beginning Bram- and then Bra-. It has no Bramble baptism at all, only two burials: Thomas Bramble in June 1786 and a Joseph Bramble in January 1789. That second one needs watching rather than believing: the Joseph who married Phoebe in 1786 is called “of Lymington” in his marriage entry, and this tree has him fathering James at Blandford Forum in 1801, which a death in 1789 would rule out. The burial gives no age and no description, so it cannot be shown to be him or not to be him. Four things have now been tried and have all come back empty. There is no church wedding for Sydney and Mabel: only one Bramble married in a London church in the whole of 1924, and she was somebody else, so the Hampstead marriage of that December was at a register office, which names no fathers in any index. There is no chapel baptism: the non-conformist registers of Westminster hold no Bramble of any date. There is no will on either side, Louisa’s in 1957 or Sydney’s in 1969, so no executor or legatee ties the two names together on paper. And the household he grew up in has been shown not to be a family one: Catherine Cooper was born at Frampton on Severn in Gloucestershire, was fifty two in 1911 and had been married to a Berkshire road foreman since 1889, which puts her outside a birth entry that records no mother’s maiden surname at all. What the census has added instead is Louisa herself, found for the first time between her childhood and her pension. In June 1921 she was forty seven, single, head of her own house and its only occupant, at 64 High Street in Newton-le-Willows, a sorting clerk and telegraphist at the town post office, answering her own schedule as Miss Bramble. A woman in the Post Office had to give up her place if she married, and this one never did. That is the circumstance in which a child is registered away from home and boarded out, and it is consistent with the claim; it is not evidence for it. She cannot be found in the 1911 census at all, under any of the nine Brambles named Louisa.",
-   "proof": "Sydney’s 1903 birth entry at St Marylebone, which must name his mother and will say whether a father was named. Failing that, his army service file at Kew, which should name a next of kin, or a DNA match with the Lulworth Brambles.",
-   "people": [
-    {
-     "id": "25",
-     "name": "Louisa Mary Victoria Bramble",
-     "dates": "20 April 1874 – 1957",
-     "would": "Mother of Sydney Bramble",
-     "life": [
-      {
-       "when": "1874",
-       "what": "Birth registered at Hackney.",
-       "src": [
-        745
-       ]
-      },
-      {
-       "when": "1881",
-       "what": "With her parents at Ashton-in-Makerfield.",
-       "src": [
-        747
-       ]
-      },
-      {
-       "when": "1934",
-       "what": "Retired from the post office at Newton-le-Willows after 40 years.",
-       "src": [
-        744
-       ]
-      },
-      {
-       "when": "1911",
-       "what": "Not found in the census of England.",
-       "src": [
-        891
-       ]
-      },
-      {
-       "when": "1921",
-       "what": "Single, 47, living alone at 64 High Street, Newton-le-Willows, a Post Office sorting clerk.",
-       "src": [
-        890
-       ]
-      }
-     ]
-    },
-    {
-     "id": "50",
-     "name": "Edward Augustine Bramble",
-     "dates": "Born 1839 · Lulworth",
-     "would": "Father of Louisa Bramble",
-     "life": [
-      {
-       "when": "1839",
-       "what": "Baptised in the Catholic chapel at Lulworth Castle.",
-       "src": [
-        748
-       ]
-      },
-      {
-       "when": "1874",
-       "what": "Married Jane Jaillet at Hackney.",
-       "src": [
-        746
-       ]
-      },
-      {
-       "when": "1881",
-       "what": "At Ashton-in-Makerfield, Lancashire.",
-       "src": [
-        747
-       ]
-      }
-     ]
-    },
-    {
-     "id": "51",
-     "name": "Jane Jaillet",
-     "dates": "Born in France",
-     "would": "Mother of Louisa Bramble",
-     "life": [
-      {
-       "when": "1874",
-       "what": "Married Edward Bramble at Hackney.",
-       "src": [
-        746
-       ]
-      },
-      {
-       "when": "1881",
-       "what": "At Ashton-in-Makerfield, Lancashire.",
-       "src": [
-        747
-       ]
-      }
-     ]
-    },
-    {
-     "id": "100",
-     "name": "James Bramble",
-     "dates": "1801 – after 1871",
-     "would": "Father of Edward Bramble",
-     "life": [
-      {
-       "when": "1801",
-       "what": "Baptised at Blandford Forum.",
-       "src": [
-        751
-       ]
-      },
-      {
-       "when": "1839",
-       "what": "Son Edward baptised.",
-       "src": [
-        748
-       ]
-      },
-      {
-       "when": "1861",
-       "what": "Butler at Lulworth Castle.",
-       "src": [
-        749
-       ]
-      },
-      {
-       "when": "1871",
-       "what": "Retired servant at Lymington.",
-       "src": [
-        750
-       ]
-      }
-     ]
-    },
-    {
-     "id": "101",
-     "name": "Elizabeth, James Bramble’s wife",
-     "dates": "Born at Swanage",
-     "would": "Mother of Edward Bramble",
-     "life": [
-      {
-       "when": "1839",
-       "what": "Son Edward baptised.",
-       "src": [
-        748
-       ]
-      },
-      {
-       "when": "1871",
-       "what": "At Lymington, aged 75.",
-       "src": [
-        750
-       ]
-      }
-     ]
-    },
-    {
-     "id": "200",
-     "name": "Joseph Bramble",
-     "dates": "Married 1786 · Boldre",
-     "would": "Father of James Bramble",
-     "life": [
-      {
-       "when": "1786",
-       "what": "Married Phoebe at Boldre.",
-       "src": [
-        752
-       ]
-      },
-      {
-       "when": "1801",
-       "what": "Son James baptised at Blandford.",
-       "src": [
-        751
-       ]
-      },
-      {
-       "when": "1789",
-       "what": "A Joseph Bramble was buried at Lymington, the parish his own marriage entry gives for him.",
-       "src": [
-        838
-       ]
-      }
-     ]
-    },
-    {
-     "id": "201",
-     "name": "Phoebe, Joseph Bramble’s wife",
-     "dates": "Married 1786 · Boldre",
-     "would": "Mother of James Bramble",
-     "life": [
-      {
-       "when": "1786",
-       "what": "Married Joseph Bramble at Boldre.",
-       "src": [
-        752
-       ]
-      },
-      {
-       "when": "1801",
-       "what": "Son James baptised at Blandford.",
-       "src": [
-        751
-       ]
-      }
-     ]
-    },
-    {
-     "id": "400",
-     "name": "Joseph Bramble",
-     "dates": "Married 1748 · Boldre",
-     "would": "Father of Joseph Bramble",
-     "life": [
-      {
-       "when": "1748",
-       "what": "Married Anne Youngs at Boldre.",
-       "src": [
-        767
-       ]
-      },
-      {
-       "when": "1749",
-       "what": "First of eight children baptised.",
-       "src": [
-        768
-       ]
-      },
-      {
-       "when": "1771",
-       "what": "A Joseph Bramble buried at Boldre.",
-       "src": [
-        769
-       ]
-      },
-      {
-       "when": "1794",
-       "what": "Son William buried at Boldre.",
-       "src": [
-        835
-       ]
-      },
-      {
-       "when": "1667 to 1748",
-       "what": "No Bramble baptised at Boldre in the eighty years before his marriage, under any spelling.",
-       "src": [
-        836
-       ]
-      },
-      {
-       "when": "1748",
-       "what": "Living at Boldre by the time he married; the entry calls both of them of the parish.",
-       "src": [
-        837
-       ]
-      },
-      {
-       "when": "1536 to 1812",
-       "what": "No Bramble baptised at Lymington either, the market town next to Boldre; the only Brambles there are a Thomas buried in 1786 and a Joseph in 1789.",
-       "src": [
-        840,
-        839
-       ]
-      },
-      {
-       "when": "1780 to 1812",
-       "what": "The Boldre bishop’s copies begin too late to reach him.",
-       "src": [
-        841
-       ]
-      }
-     ]
-    },
-    {
-     "id": "401",
-     "name": "Anne Youngs",
-     "dates": "Married 1748 · Boldre",
-     "would": "Mother of Joseph Bramble",
-     "life": [
-      {
-       "when": "1748",
-       "what": "Married Joseph Bramble at Boldre.",
-       "src": [
-        767
-       ]
-      },
-      {
-       "when": "1749",
-       "what": "First of eight children baptised.",
-       "src": [
-        768
-       ]
-      },
-      {
-       "when": "1793",
-       "what": "An Ann Bramble buried at Boldre.",
-       "src": [
-        770
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "title": "The Lancasters of Easton",
    "why": "William and Margaret Lancaster were having children at Easton, a nearby village, from 1671 to 1685. Thomas Lancaster of Brandeston named his first son Joseph and his fourth Robert, and William and Margaret had sons with both names. No baptism of a Thomas was found at Easton, but its registers have a gap from 1674 to 1676. The names and the place are the only links so far. Another Lancaster, William, married Mary Scutt at Brandeston in November 1698. A William Lancaster, a cordwainer, was the subject of a removal order from Brandeston to Letheringham two months earlier. How he was related to Thomas is not known.",
    "proof": "A baptism, will or settlement paper that names Thomas’s father. The two settlement papers for William Lancaster, at Suffolk Archives, have not been read.",
@@ -23716,6 +23833,158 @@
        "what": "Discharged from the Royal Horse Artillery aged 30.",
        "src": [
         806
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Brambles of Blandford and Boldre",
+   "why": "The line is now proven back to James and Elizabeth Bramble, whose son Edward Augustine was baptised at Lulworth Castle in 1839. What lies behind James is not. He was born at Blandford in Dorset about 1801, and a James, son of Joseph and Pheby Bramble, was baptised at Blandford Forum on 5 August 1801. The forenames match the Joseph Bramble who married a Phebe at Boldre in Hampshire on 13 January 1786, and the name is rare in Dorset, but no record yet read joins the baptised child to the butler at Lulworth Castle. Behind that, Boldre has been swept again under every spelling beginning Bram-, and the earliest Bramble there is a marriage of 1667, with nothing then until Joseph’s own marriage in 1748, so he came into the parish from somewhere else. His marriage entry reads “Joseph Bramble & Anne Youngs both of ye Parish”, and the clerk names the home parish of everyone else marrying in from outside on the same page, so the words are meant and Joseph was living at Boldre by 1748. Nothing in the entry says the marriage was by licence, which points to banns, and banns leave no bond behind. Ancestry carries marriage bonds and allegations for Suffolk, Lancashire, Leicestershire and Nottinghamshire, but none for Hampshire. Hampshire bishop’s copies are published inside the parish register collection rather than as a collection of their own, but for Boldre they begin only in 1780, far too late to help with a birth in the 1710s or 1720s. Lymington, the market town next to Boldre and the home parish of three of the men marrying at Boldre on the same page as Joseph, has been swept too, under every spelling beginning Bram- and then Bra-. It has no Bramble baptism at all, only two burials: Thomas Bramble in June 1786 and a Joseph Bramble in January 1789. That second one needs watching rather than believing: the Joseph who married Phoebe in 1786 is called “of Lymington” in his marriage entry, and this line has him fathering James at Blandford Forum in 1801, which a death in 1789 would rule out. The burial gives no age and no description, so it cannot be shown to be him or not to be him.",
+   "proof": "The Blandford Forum register for 1801 read in full, to see whether the entry gives the father’s trade or abode; a marriage for James and Elizabeth, which would give his father’s name; or the Dorset and Hampshire registers read for a second James Bramble born at Blandford about 1801.",
+   "people": [
+    {
+     "id": "200",
+     "name": "Joseph Bramble",
+     "dates": "Married 1786 · Boldre",
+     "would": "Father of James Bramble",
+     "life": [
+      {
+       "when": "1786",
+       "what": "Married Phoebe at Boldre.",
+       "src": [
+        752
+       ]
+      },
+      {
+       "when": "1801",
+       "what": "Son James baptised at Blandford.",
+       "src": [
+        751
+       ]
+      },
+      {
+       "when": "1789",
+       "what": "A Joseph Bramble was buried at Lymington, the parish his own marriage entry gives for him.",
+       "src": [
+        838
+       ]
+      }
+     ]
+    },
+    {
+     "id": "201",
+     "name": "Phoebe, Joseph Bramble’s wife",
+     "dates": "Married 1786 · Boldre",
+     "would": "Mother of James Bramble",
+     "life": [
+      {
+       "when": "1786",
+       "what": "Married Joseph Bramble at Boldre.",
+       "src": [
+        752
+       ]
+      },
+      {
+       "when": "1801",
+       "what": "Son James baptised at Blandford.",
+       "src": [
+        751
+       ]
+      }
+     ]
+    },
+    {
+     "id": "400",
+     "name": "Joseph Bramble",
+     "dates": "Married 1748 · Boldre",
+     "would": "Father of Joseph Bramble",
+     "life": [
+      {
+       "when": "1748",
+       "what": "Married Anne Youngs at Boldre.",
+       "src": [
+        767
+       ]
+      },
+      {
+       "when": "1749",
+       "what": "First of eight children baptised.",
+       "src": [
+        768
+       ]
+      },
+      {
+       "when": "1771",
+       "what": "A Joseph Bramble buried at Boldre.",
+       "src": [
+        769
+       ]
+      },
+      {
+       "when": "1794",
+       "what": "Son William buried at Boldre.",
+       "src": [
+        835
+       ]
+      },
+      {
+       "when": "1667 to 1748",
+       "what": "No Bramble baptised at Boldre in the eighty years before his marriage, under any spelling.",
+       "src": [
+        836
+       ]
+      },
+      {
+       "when": "1748",
+       "what": "Living at Boldre by the time he married; the entry calls both of them of the parish.",
+       "src": [
+        837
+       ]
+      },
+      {
+       "when": "1536 to 1812",
+       "what": "No Bramble baptised at Lymington either, the market town next to Boldre; the only Brambles there are a Thomas buried in 1786 and a Joseph in 1789.",
+       "src": [
+        840,
+        839
+       ]
+      },
+      {
+       "when": "1780 to 1812",
+       "what": "The Boldre bishop’s copies begin too late to reach him.",
+       "src": [
+        841
+       ]
+      }
+     ]
+    },
+    {
+     "id": "401",
+     "name": "Anne Youngs",
+     "dates": "Married 1748 · Boldre",
+     "would": "Mother of Joseph Bramble",
+     "life": [
+      {
+       "when": "1748",
+       "what": "Married Joseph Bramble at Boldre.",
+       "src": [
+        767
+       ]
+      },
+      {
+       "when": "1749",
+       "what": "First of eight children baptised.",
+       "src": [
+        768
+       ]
+      },
+      {
+       "when": "1793",
+       "what": "An Ann Bramble buried at Boldre.",
+       "src": [
+        770
        ]
       }
      ]
@@ -27144,6 +27413,38 @@
      ]
     ]
    ]
+  },
+  {
+   "of": [
+    "50",
+    "51"
+   ],
+   "list": [
+    [
+     "Louisa Mary Victoria",
+     "born 20 April 1874",
+     [
+      745
+     ],
+     "25"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "100",
+    "101"
+   ],
+   "list": [
+    [
+     "Edward Augustine",
+     "baptised 13 November 1839",
+     [
+      748
+     ],
+     "50"
+    ]
+   ]
   }
  ],
  "searched": [
@@ -27777,6 +28078,17 @@
    "where": "Every Bramble in the census of England with Louisa among their names",
    "result": "Not there. There are nine and none was born at Hackney about 1874, though she is in the 1921 census, alone at Newton-le-Willows.",
    "when": "27 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "12",
+    "25"
+   ],
+   "what": "a father for Sydney Bramble",
+   "where": "his birth register entry of 9 May 1903, St Marylebone, read from the register image",
+   "result": "Both father’s columns are blank. The entry names only his mother, who gave the information herself.",
+   "when": "29 December 2026"
   }
  ]
 }
