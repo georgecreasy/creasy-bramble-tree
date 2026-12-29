@@ -16797,7 +16797,9 @@
     "748",
     "749",
     "901",
-    "902"
+    "902",
+    "904",
+    "905"
    ],
    "partner": "51",
    "parents": [
@@ -16827,6 +16829,7 @@
    },
    "story": [
     "Edward Augustine Bramble was baptised on 13 November 1839 in the Roman Catholic chapel at Lulworth Castle in Dorset, the son of James and Elizabeth Bramble. [748] He married Jane Jaillet at Hackney in the first quarter of 1874. [746]",
+    "He was the third of three brothers born at Lulworth: Joseph on 17 July 1835 and George on 6 December 1836, both baptised in the castle chapel within two days of being born. [904, 905]",
     "In 1881 he was forty two and head of a house at Lower Lane in Ashton in Makerfield in Lancashire, a domestic servant and butler, with Jane and their daughter Louisa. [747] His father had been a butler at Lulworth Castle twenty years before. [749]",
     "He died in the summer of 1898, aged fifty nine, in the Wigan registration district that holds Ashton-in-Makerfield. [901] Jane outlived him by eleven years and died in the same district in the autumn of 1909, aged seventy one. [902]"
    ],
@@ -16947,7 +16950,7 @@
   "100": {
    "id": "100",
    "name": "James Bramble",
-   "dates": "about 1801 – after 1871",
+   "dates": "about 1801 – 1877",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -16957,7 +16960,14 @@
     "751",
     "897",
     "898",
-    "900"
+    "900",
+    "752",
+    "904",
+    "905",
+    "906",
+    "907",
+    "908",
+    "912"
    ],
    "partner": "101",
    "parents": [
@@ -16980,13 +16990,17 @@
    "job": "Butler at Lulworth Castle, 1861.",
    "vitals": {
     "Born": "About 1801, Blandford Forum, Dorset",
+    "Married": "18 September 1834, St Marylebone, London",
     "Work": "Butler",
-    "Home": "Lulworth Castle, Dorset, then Lymington, Hampshire"
+    "Home": "Lulworth Castle, Dorset, then Lymington, Hampshire",
+    "Buried": "13 October 1877, Boldre, Hampshire"
    },
    "story": [
     "James Bramble was born at Blandford in Dorset about 1801. [749] He and Elizabeth had their son Edward Augustine baptised in the Roman Catholic chapel at Lulworth Castle on 13 November 1839. [748]",
+    "He married Elizabeth Soper at St Marylebone on Marylebone Road in London on 18 September 1834. Both were of that parish, he a bachelor and she a spinster, and they married by licence rather than by banns. Both signed their own names, and the witnesses were Thomas Soper and a Wm Geo. Paul. [906] No allegation for that licence has been found among the twenty nine Brambles in the marriage bonds and allegations of London and Surrey. [912] Their first son was born at Lulworth less than a year later, in July 1835. [904]",
     "In June 1841 he was at East Lulworth with Elizabeth and three sons: Joseph, five, George, four, and Edward, one. [897]",
-    "In 1861 he was fifty nine and a butler in the household of Joseph Weld at Lulworth Castle. [749] By 1871 he was a retired servant in Station Street at Lymington in Hampshire, with Elizabeth, then seventy five and born at Swanage; a widow named Phoebe Saunders, born at Blandford, was lodging with them. [750]"
+    "In 1861 he was fifty nine and a butler in the household of Joseph Weld at Lulworth Castle. [749] By 1871 he was a retired servant in Station Street at Lymington in Hampshire, with Elizabeth, then seventy five and born at Swanage; a widow named Phoebe Saunders, born at Blandford, was lodging with them. [750]",
+    "He died at Lymington and was buried at Boldre, the next parish, on 13 October 1877, aged seventy seven. [907] Boldre is where a Joseph Bramble of Lymington had married a Phebe in 1786, and where a Joseph Bramble was buried in June 1813 aged fifty three. [752, 908]"
    ],
    "life": [
     {
@@ -16994,6 +17008,27 @@
      "what": "Born at Blandford, Dorset.",
      "src": [
       749
+     ]
+    },
+    {
+     "when": "1834",
+     "what": "Married Elizabeth Soper by licence at St Marylebone, London.",
+     "src": [
+      906
+     ]
+    },
+    {
+     "when": "1835",
+     "what": "Son Joseph born at Lulworth.",
+     "src": [
+      904
+     ]
+    },
+    {
+     "when": "1836",
+     "what": "Son George born at Lulworth.",
+     "src": [
+      905
      ]
     },
     {
@@ -17030,11 +17065,18 @@
      "src": [
       900
      ]
+    },
+    {
+     "when": "1877",
+     "what": "Buried at Boldre, Hampshire, aged 77.",
+     "src": [
+      907
+     ]
     }
    ],
    "leads": [
     "A James, son of Joseph and Pheby Bramble, was baptised at Blandford Forum on 5 August 1801. He may be this man. The Leads page carries that line and the Boldre Brambles behind it.",
-    "No marriage has been found for him and Elizabeth."
+    "The Boldre burial of a Joseph Bramble in 1813, aged fifty three, is the right age for his father but carries no description."
    ],
    "proof": [
     {
@@ -17055,7 +17097,7 @@
   },
   "101": {
    "id": "101",
-   "name": "Elizabeth, James Bramble’s wife",
+   "name": "Elizabeth Soper",
    "dates": "about 1796 – after 1871",
    "status": "Likely",
    "facts": [],
@@ -17063,7 +17105,11 @@
     "748",
     "750",
     "897",
-    "903"
+    "903",
+    "904",
+    "905",
+    "906",
+    "911"
    ],
    "partner": "100",
    "parents": [],
@@ -17079,13 +17125,36 @@
    "job": "Unknown.",
    "vitals": {
     "Born": "About 1796, Swanage, Dorset",
+    "Married": "18 September 1834, St Marylebone, London",
     "Home": "Lulworth, Dorset, then Lymington, Hampshire"
    },
    "story": [
-    "Elizabeth and James Bramble had their son Edward Augustine baptised in the Roman Catholic chapel at Lulworth Castle on 13 November 1839. [748] In 1871 she was seventy five, born at Swanage in Dorset, and living with James in Station Street at Lymington. [750]",
-    "In June 1841 she was at East Lulworth with James and their sons Joseph, George and Edward. [897] No marriage for her and James has been found in the Dorset registers, where only eleven Brambles appear in the marriages and banns of 1813 to 1921. [903]"
+    "Elizabeth Soper married James Bramble at St Marylebone on Marylebone Road in London on 18 September 1834, by licence; she was a spinster of that parish and signed her own name, and one of the witnesses was a Thomas Soper. [906] The Lulworth Castle register gives her maiden name as Soaper at the baptism of her son Joseph in 1835 and again at George’s in 1836. [904, 905]",
+    "In June 1841 she was at East Lulworth with James and their sons Joseph, George and Edward. [897] No marriage for her and James has been found in the Dorset registers, where only eleven Brambles appear in the marriages and banns of 1813 to 1921. [903]",
+    "She was born at Swanage in Dorset about 1796, by her age in 1871. [750] Only two Elizabeth Sopers were baptised at Swanage, one in May 1794 to William and Elizabeth and one in May 1803 to John and Ruth; neither has yet been shown to be her. [911]"
    ],
    "life": [
+    {
+     "when": "1834",
+     "what": "Married James Bramble by licence at St Marylebone, London.",
+     "src": [
+      906
+     ]
+    },
+    {
+     "when": "1835",
+     "what": "Son Joseph born at Lulworth.",
+     "src": [
+      904
+     ]
+    },
+    {
+     "when": "1836",
+     "what": "Son George born at Lulworth.",
+     "src": [
+      905
+     ]
+    },
     {
      "when": "1839",
      "what": "Son Edward Augustine baptised at Lulworth Castle.",
@@ -17109,7 +17178,8 @@
     }
    ],
    "leads": [
-    "Her maiden name is not known, and no marriage has been found."
+    "The register of 1834 gives no ages, so her year of birth rests on the censuses, which do not agree: about 1796 by her age in 1871, about 1802 to 1806 by the rounded age in 1841.",
+    "The Elizabeth Soper baptised at Swanage on 10 May 1794, daughter of William and Elizabeth, is the better fit of the two for her age."
    ]
   },
   "200": {
@@ -17122,7 +17192,10 @@
     "751",
     "752",
     "898",
-    "899"
+    "899",
+    "907",
+    "908",
+    "909"
    ],
    "partner": "201",
    "parents": [],
@@ -17142,7 +17215,9 @@
    },
    "story": [
     "Joseph Bramble and his wife Pheby had five children entered in the register of Blandford Forum between 1789 and 1801: Joseph baptised on 22 November 1789, Phobe on 2 November 1794 and James on 5 August 1801, with a Joseph buried in October 1789 and an Elizabeth in February 1798. [898] They are the only Brambles of any spelling in that register before 1813. [898]",
-    "Their son James, baptised on 5 August 1801, is the only James Bramble baptised in the town in the whole of it. [751, 898] A Joseph Bramble of Lymington married a Phebe at Boldre in Hampshire on 13 January 1786, three years before the first of the Blandford baptisms. [752]"
+    "Their eldest was Ann, baptised at Boldre on 29 January 1787, a year after the marriage there and two years before the first of the Blandford baptisms. [909]",
+    "Their son James, baptised on 5 August 1801, is the only James Bramble baptised in the town in the whole of it. [751, 898] A Joseph Bramble of Lymington married a Phebe at Boldre in Hampshire on 13 January 1786, three years before the first of the Blandford baptisms. [752]",
+    "A Joseph Bramble was buried at Boldre on 29 June 1813, aged fifty three, which would put his birth about 1760. [908] Boldre is also where James Bramble of Lymington, this Joseph’s son by this reading, was buried in 1877. [907]"
    ],
    "life": [
     {
@@ -17150,6 +17225,13 @@
      "what": "A Joseph Bramble of Lymington married a Phebe at Boldre. The forenames match.",
      "src": [
       752
+     ]
+    },
+    {
+     "when": "1787",
+     "what": "Daughter Ann baptised at Boldre.",
+     "src": [
+      909
      ]
     },
     {
@@ -17179,11 +17261,19 @@
      "src": [
       751
      ]
+    },
+    {
+     "when": "1813",
+     "what": "A Joseph Bramble buried at Boldre, aged 53.",
+     "src": [
+      908
+     ]
     }
    ],
    "leads": [
     "The Boldre marriage of 1786 matches on forenames and on nothing else yet. The Leads page carries the Boldre line behind it.",
-    "No burial has been found for him at Blandford."
+    "No burial has been found for him at Blandford.",
+    "The Boldre burial of 1813 is the right age for him but gives no abode or description, so it cannot be shown to be him."
    ]
   },
   "201": {
@@ -17197,7 +17287,8 @@
     "898",
     "899",
     "900",
-    "903"
+    "903",
+    "909"
    ],
    "partner": "200",
    "parents": [],
@@ -17217,9 +17308,17 @@
    },
    "story": [
     "Pheby was the wife of Joseph Bramble, and the Blandford Forum register names her as the mother of Joseph in 1789, Phobe in 1794 and James in 1801. [898] The clerk spells her Pheby in 1789 and 1801 and Phebe in 1794. [899, 751]",
+    "Her eldest was Ann, baptised at Boldre on 29 January 1787. [909]",
     "Her daughter Phobe, baptised in November 1794, may be the Phoebe Saunders, widow, aged seventy six and born at Blandford, who was lodging with James Bramble at Lymington in 1871. [899, 900] No marriage joining a Phoebe Bramble to a Saunders has been found in Dorset. [903]"
    ],
    "life": [
+    {
+     "when": "1787",
+     "what": "Daughter Ann baptised at Boldre.",
+     "src": [
+      909
+     ]
+    },
     {
      "when": "1789",
      "what": "Son Joseph baptised at Blandford Forum.",
@@ -18150,7 +18249,16 @@
   "1871 · James Bramble, 69, head, born at Blandford in Dorset; Elizabeth, 75, wife; and Phoebe Saunders, 76, lodger · census, Lymington, Hampshire, schedule 65, piece 1173, folio 60, page 14 · index entry read in full · Ancestry",
   "June quarter 1898 · Edward Bramble, 59 · death index, Wigan, Lancashire, volume 8c, page 97 · General Register Office",
   "September quarter 1909 · Jane Bramble, 71 · death index, Wigan, Lancashire, volume 8c, page 77 · General Register Office",
-  "1813 to 1921 · every Bramble in the marriages and banns of Dorset; there are eleven, and none of them is James Bramble of Lulworth, nor a Phoebe Bramble marrying a Saunders · marriage and banns index, searched in full · Ancestry"
+  "1813 to 1921 · every Bramble in the marriages and banns of Dorset; there are eleven, and none of them is James Bramble of Lulworth, nor a Phoebe Bramble marrying a Saunders · marriage and banns index, searched in full · Ancestry",
+  "Born 17 July 1835, baptised 19 July · Josephus, son of Jacobi Bramble and Elizabethae Soaper · Roman Catholic chapel, Lulworth Castle, Dorset · index of the register, FHL film 942 B4C v. 6 · Ancestry",
+  "Born 6 December 1836, baptised 7 December · Georgius, son of Jacobi Bramble and Elizabethae Soaper · Roman Catholic chapel, Lulworth Castle, Dorset · index of the register, FHL film 942 B4C v. 6 · Ancestry",
+  "18 September 1834 · James Bramble of this parish, bachelor, and Elizabeth Soper of this parish, spinster, married by licence; both signed their own names; witnesses Thomas Soper and Wm Geo. Paul · marriage, St Marylebone, Marylebone Road, Westminster, entry 340, register page read · Ancestry",
+  "13 October 1877 · James Bramble of Lymington, 77 · burial, Boldre, Hampshire · bishop’s transcript · Ancestry",
+  "29 June 1813 · Joseph Bramble, 53 · burial, Boldre, Hampshire · bishop’s transcript · Ancestry",
+  "29 January 1787 · Ann, daughter of Jos. and Phoebe Bramble · baptism, Boldre, Hampshire · Ancestry",
+  "1749 to 1769 · the eight children of Joseph and Anne Bramble baptised at Boldre: Anne in 1749, Anne in 1752, William in 1755, Ruth in 1757, John in 1762, Mary in 1765, Betty in 1768 and Joseph on 9 March 1769. None of them is a Joseph born about 1760 · parish register index, searched in full · Ancestry",
+  "1794 and 1803 · the only two Elizabeth Sopers baptised at Swanage, Dorset: 10 May 1794, daughter of William and Elizabeth, and 15 May 1803, daughter of John and Ruth · parish register index, searched in full · Ancestry",
+  "1597 to 1921 · every Bramble in the marriage bonds and allegations of London and Surrey; there are twenty nine and not one of them is dated 1834 · index, searched in full · Ancestry"
  ],
  "S": {
   "F": [
@@ -20483,6 +20591,17 @@
     "title": "The column the registrar left empty",
     "text": "When Sydney Augustine Bramble was registered at St Marylebone on 9 May 1903, the registrar wrote nothing in the column headed “Name and surname of father”, and nothing in the one headed “Rank or profession of father”. [895] The informant was his mother, Louise Mary Victoria Bramble, a typewriter, who had come down from Ashton-in-Makerfield in Lancashire and given birth at Queen Charlotte’s Hospital on Marylebone Road. [895] Because that column is empty in the register, the General Register Office’s index records no mother’s maiden surname for him. [896] The surname he carried all his life was hers. [895]",
     "note": "Four generations of this family in a row married or registered outside a church. Sydney’s own wedding in 1924 was at a register office too."
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "12",
+     "100",
+     "101"
+    ],
+    "title": "Marylebone Road, twice",
+    "text": "On 18 September 1834 James Bramble, a bachelor, married Elizabeth Soper, a spinster, in the parish church of St Marylebone on Marylebone Road. They married by licence rather than by banns, both of them signed their own names, and a Thomas Soper stood witness. [906] Sixty nine years later their great-grandson Sydney was born on the same road, at Queen Charlotte’s Hospital, and registered at St Marylebone with no father named. [895] Between those two entries the family went from Dorset to Lancashire and back to London without anyone writing down why. [897, 747]",
+    "note": "The marriage register of 1834 records no ages and no fathers. That form of entry did not arrive until civil registration in 1837."
    }
   ],
   "jobs": [
@@ -21878,6 +21997,15 @@
   "Original page, read twice independently",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read once and not double-checked",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
@@ -24061,8 +24189,8 @@
   },
   {
    "title": "The Boldre Brambles behind Joseph",
-   "why": "Joseph and Pheby Bramble of Blandford Forum are now in the tree, on the strength of there being only one James Bramble baptised in that town and only one Bramble family in its register. What stands behind them is a Hampshire question. A Joseph Bramble of Lymington married a Phebe at Boldre on 13 January 1786, three years before the first Blandford baptism, and the forenames match; nothing else yet joins the two couples. Boldre has been swept under every spelling beginning Bram-, and the earliest Bramble there is a marriage of 1667, with nothing then until Joseph’s own marriage in 1748, so he came into the parish from somewhere else. That 1748 entry reads “Joseph Bramble & Anne Youngs both of ye Parish”, and the clerk names the home parish of everyone else marrying in from outside on the same page, so the words are meant and Joseph was living at Boldre by 1748. Nothing in the entry says the marriage was by licence, which points to banns, and banns leave no bond behind. Ancestry carries marriage bonds and allegations for Suffolk, Lancashire, Leicestershire and Nottinghamshire, but none for Hampshire. Hampshire bishop’s copies are published inside the parish register collection rather than as a collection of their own, but for Boldre they begin only in 1780, far too late to help with a birth in the 1710s or 1720s. Lymington, the market town next to Boldre and the home parish of three of the men marrying at Boldre on the same page as Joseph, has been swept too, under every spelling beginning Bram- and then Bra-. It has no Bramble baptism at all, only two burials: Thomas Bramble in June 1786 and a Joseph Bramble in January 1789. That second one needs watching rather than believing: the Joseph who married Phoebe in 1786 is called “of Lymington” in his marriage entry, and this line has him fathering James at Blandford Forum in 1801, which a death in 1789 would rule out. The burial gives no age and no description, so it cannot be shown to be him or not to be him.",
-   "proof": "The Blandford Forum register for 1789 to 1801 read page by page, to see whether the entries give Joseph’s trade or abode and whether they call him a newcomer; or a Blandford burial or settlement paper naming where he came from.",
+   "why": "Joseph and Pheby Bramble of Blandford Forum are now in the tree, on the strength of there being only one James Bramble baptised in that town and only one Bramble family in its register. What stands behind them is a Hampshire question. A Joseph Bramble of Lymington married a Phebe at Boldre on 13 January 1786, three years before the first Blandford baptism, and the forenames match. Their eldest daughter Ann was baptised at Boldre in January 1787, a year after that wedding and two years before the first Blandford baptism, so the couple who married at Boldre and the couple at Blandford are the same people. What is still open is where that Joseph himself came from. A Joseph Bramble was buried at Boldre on 29 June 1813 aged fifty three, which would put his birth about 1760; his son James was buried in the same churchyard in 1877. But the eight children of Joseph and Anne Bramble baptised at Boldre between 1749 and 1769 are Anne, Anne, William, Ruth, John, Mary, Betty and a Joseph baptised on 9 March 1769, and a Joseph born in 1769 would have been sixteen at the 1786 wedding and forty four at the 1813 burial. There is no Joseph born about 1760 in that family, so the Blandford Joseph was not baptised at Boldre either. Boldre has been swept under every spelling beginning Bram-, and the earliest Bramble there is a marriage of 1667, with nothing then until Joseph’s own marriage in 1748, so he came into the parish from somewhere else. That 1748 entry reads “Joseph Bramble & Anne Youngs both of ye Parish”, and the clerk names the home parish of everyone else marrying in from outside on the same page, so the words are meant and Joseph was living at Boldre by 1748. Nothing in the entry says the marriage was by licence, which points to banns, and banns leave no bond behind. Ancestry carries marriage bonds and allegations for Suffolk, Lancashire, Leicestershire and Nottinghamshire, but none for Hampshire. Hampshire bishop’s copies are published inside the parish register collection rather than as a collection of their own, but for Boldre they begin only in 1780, far too late to help with a birth in the 1710s or 1720s. Lymington, the market town next to Boldre and the home parish of three of the men marrying at Boldre on the same page as Joseph, has been swept too, under every spelling beginning Bram- and then Bra-. It has no Bramble baptism at all, only two burials: Thomas Bramble in June 1786 and a Joseph Bramble in January 1789. That second one needs watching rather than believing: the Joseph who married Phoebe in 1786 is called “of Lymington” in his marriage entry, and this line has him fathering James at Blandford Forum in 1801, which a death in 1789 would rule out. The burial gives no age and no description, so it cannot be shown to be him or not to be him.",
+   "proof": "The Boldre burial register for June 1813 read on the page, to see whether the entry gives an abode; or a settlement, apprenticeship or militia paper naming where Joseph Bramble of Lymington was born.",
    "people": [
     {
      "id": "400",
@@ -24125,6 +24253,13 @@
        "what": "The Boldre bishop’s copies begin too late to reach him.",
        "src": [
         841
+       ]
+      },
+      {
+       "when": "1749 to 1769",
+       "what": "His eight children baptised at Boldre: Anne, Anne, William, Ruth, John, Mary, Betty and Joseph in March 1769. None was born about 1760.",
+       "src": [
+        910
        ]
       }
      ]
@@ -27607,16 +27742,16 @@
    "list": [
     [
      "Joseph",
-     "born about 1836",
+     "born 17 July 1835",
      [
-      897
+      904
      ]
     ],
     [
      "George",
-     "born about 1837",
+     "born 6 December 1836",
      [
-      897
+      905
      ]
     ],
     [
@@ -27627,6 +27762,43 @@
       897
      ],
      "50"
+    ]
+   ]
+  },
+  {
+   "of": [
+    "200",
+    "201"
+   ],
+   "list": [
+    [
+     "Ann",
+     "baptised 29 January 1787, Boldre",
+     [
+      909
+     ]
+    ],
+    [
+     "Joseph",
+     "baptised 22 November 1789",
+     [
+      898
+     ]
+    ],
+    [
+     "Phobe",
+     "baptised 2 November 1794",
+     [
+      899
+     ]
+    ],
+    [
+     "James",
+     "baptised 5 August 1801",
+     [
+      751
+     ],
+     "100"
     ]
    ]
   }
@@ -28303,6 +28475,27 @@
    "what": "a second James Bramble born at Blandford about 1801",
    "where": "the Blandford Forum register to 1812 and the censuses of 1851 and 1871",
    "result": "There is only one, and only one Bramble family in the town.",
+   "when": "29 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "100",
+    "101"
+   ],
+   "what": "the allegation for the licence of 1834",
+   "where": "the marriage bonds and allegations of London and Surrey, 1597 to 1921",
+   "result": "Twenty nine Brambles and none of them dated 1834. The allegation will be in the Faculty Office or Bishop of London series, which is not in this index.",
+   "when": "29 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "200"
+   ],
+   "what": "a Joseph Bramble born about 1760 among the Boldre baptisms",
+   "where": "the Boldre register, 1749 to 1769",
+   "result": "Joseph and Anne Bramble had eight children there and none was born about 1760. The Joseph of Blandford was not baptised at Boldre.",
    "when": "29 December 2026"
   }
  ]
