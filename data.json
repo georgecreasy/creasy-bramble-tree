@@ -17471,7 +17471,14 @@
     "922",
     "923",
     "928",
-    "929"
+    "929",
+    "930",
+    "931",
+    "932",
+    "933",
+    "934",
+    "935",
+    "936"
    ],
    "partner": "202",
    "parents": [],
@@ -17491,7 +17498,8 @@
    },
    "story": [
     "Elizabeth Cox married William Soper at Swanage in Dorset on 13 November 1780. [923] The register names her as the mother of Thomas in 1781 and of Elizabeth in 1795. [921, 920]",
-    "She was not baptised at Swanage, and the Purbeck registers have been swept for her without success: of every Cox girl christened Elizabeth or Betty in the eleven Purbeck parishes with transcribed registers, not one both lived and was of an age to marry in 1780 and bear a child in 1795, apart from a single candidate at Corfe Castle. [917, 928] That one was baptised there on 25 December 1753, daughter of Robert and Mary Cox, and never appears again in the parish, but nothing ties her to the Swanage wedding beyond her age and the three miles between the two churches. [929]"
+    "She was living at Swanage when she married, though she was not baptised there. The Swanage register names the home parish of one of the parties in thirty nine of the two hundred and one weddings between 1769 and 1790, and names none for her or for William, which is how it entered a couple who both belonged to the parish. [930, 917]",
+    "Her baptism has been looked for in thirteen parishes of Purbeck and its edge, and one candidate is left standing. Of the Cox girls christened Elizabeth or Betty, the Swanage Betty of 1759 was buried in 1766, the Langton Matravers Betty of 1745 in 1762 and the Steeple Betty of 1747 in 1778; of the two Elizabeths at Langton Matravers, one married Joseph Sanders in 1769 and an Elizabeth Cox was buried in that parish six months before this wedding. [936, 931, 932, 933] The one who had neither died nor married by November 1780 was baptised at Corfe Castle on Christmas Day 1753, daughter of Robert Cox and Mary Wiseman, three miles up the road, and nothing beyond that elimination puts her at Swanage. [935, 934]"
    ],
    "life": [
     {
@@ -18451,7 +18459,14 @@
   "16 April 1738 · Thomas Soper married Ann Cole at Swanage, Dorset · parish register transcript, Dorset Online Parish Clerks",
   "19 January 1804 · William Soper, aged eighty six, buried at Swanage, Dorset; born about 1718 and so not the William baptised there in 1744 · parish register transcript, Dorset Online Parish Clerks",
   "1580 to 1800 · every Cox baptism in the Isle of Purbeck parishes with transcribed registers: Swanage, Studland, Corfe Castle, Langton Matravers, Worth Matravers, Church Knowle, Steeple, Kimmeridge, Arne, East Stoke and Wareham. Of the girls christened Elizabeth or Betty, none both survived and was of an age to marry in 1780 and bear a child in 1795, save one at Corfe Castle; the Betty baptised at Swanage in 1759 was buried there in 1766 · parish register transcript, Dorset Online Parish Clerks",
-  "25 December 1753 · Elizabeth, daughter of Robert and Mary Cox, baptised at Corfe Castle, Dorset; she appears again in neither the marriages nor the burials of that parish · parish register transcript, Dorset Online Parish Clerks"
+  "25 December 1753 · Elizabeth, daughter of Robert and Mary Cox, baptised at Corfe Castle, Dorset; she appears again in neither the marriages nor the burials of that parish · parish register transcript, Dorset Online Parish Clerks",
+  "1769 to 1790 · the 201 marriages at Swanage, Dorset. In 39 of them the register names the parish one of the parties came from, such as of Corfe, of Langton, of Winfrith or of St Mary’s Wareham, and in 162 it names none, the pair being of Swanage itself. The entry of 13 November 1780 names no parish for either William Soper or Elizabeth Cox · parish register transcript, Dorset Online Parish Clerks",
+  "22 February 1762 · Betty Cox buried at Langton Matravers, Dorset; the Betty baptised there on 2 November 1745 to Joseph and Jane, and so about sixteen · parish register transcript, Dorset Online Parish Clerks",
+  "September 1778 · Betty Cox buried at Steeple, Dorset; the Betty baptised there in December 1747 to Robert and Jane, and so about thirty · parish register transcript, Dorset Online Parish Clerks",
+  "7 July 1769 and 16 May 1780 · Elizabeth Cox of Langton Matravers, spinster, married Joseph Sanders there by licence with the consent of parents; and an Elizabeth Cox was buried in the same parish on 16 May 1780. Two Elizabeth Coxes were baptised at Langton Matravers, in 1735 and 1736, both to John and Ann · parish register transcript, Dorset Online Parish Clerks",
+  "December 1742 · Robert Cox married Mary Wiseman at Wareham, Dorset, six months before the first child of a Robert and Mary Cox was baptised at Corfe Castle · parish register transcript, Dorset Online Parish Clerks",
+  "1743 to 1757 · the children of Robert and Mary Cox baptised at Corfe Castle, Dorset: Thomas in June 1743, Susanna in August 1745, Jane in September 1750, Elizabeth on 25 December 1753 and a daughter whose name is not given in February 1757. Robert Cox married a Mary Rabbets at Corfe Castle in 1758 · parish register transcript, Dorset Online Parish Clerks",
+  "1735 to 1780 · the marriages and burials of the Purbeck parishes, read for every Cox girl christened Elizabeth or Betty. The Swanage Betty of 1759 was buried in 1766, the Langton Matravers Betty of 1745 in 1762 and the Steeple Betty of 1747 in 1778; of the two Langton Matravers Elizabeths, one married Joseph Sanders in 1769 and an Elizabeth Cox was buried in that parish in May 1780. The Elizabeth baptised at Corfe Castle in 1753 is the only one left who had neither died nor married by November 1780 · parish register transcript, Dorset Online Parish Clerks"
  ],
  "S": {
   "F": [
@@ -22230,6 +22245,13 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -24580,43 +24602,85 @@
    ]
   },
   {
-   "title": "Robert and Mary Cox of Corfe Castle",
-   "why": "The Elizabeth Cox who married William Soper at Swanage in 1780 was not baptised in that parish, and of every Cox girl christened Elizabeth or Betty in the Purbeck registers only one fits her by age and survival: the Elizabeth baptised at Corfe Castle on Christmas Day 1753 to Robert and Mary Cox. Corfe Castle is three miles from Swanage and she appears in neither its marriages nor its burials afterwards. Age and distance are the whole of it.",
-   "proof": "A Swanage banns entry naming her parish, or a Corfe Castle burial or marriage that removes her from the running.",
+   "title": "Robert Cox and Mary Wiseman of Corfe Castle",
+   "why": "Elizabeth Cox, who married William Soper at Swanage in 1780, was living in that parish but was not baptised there. Thirteen parishes have now been read, and of every Cox girl christened Elizabeth or Betty in them, she is the only one who had neither been buried nor married by the date of the wedding: baptised at Corfe Castle on Christmas Day 1753 to Robert Cox and Mary Wiseman, who had married at Wareham in December 1742. Corfe Castle is three miles from Swanage and girls went that far into service as a matter of course. It is elimination and nothing else; no record places her at Swanage, and a baptism outside the thirteen parishes would undo it.",
+   "proof": "A settlement examination or removal order for the Soper household at Swanage, which would state her parish of settlement outright, or a Corfe Castle burial for her that takes her out of the running.",
    "people": [
     {
      "id": "406",
      "name": "Robert Cox",
-     "dates": "Corfe Castle · 1743 to 1757",
+     "dates": "Corfe Castle · 1742 to 1758",
      "would": "the father of Elizabeth Cox, if the Corfe Castle baptism is hers",
      "life": [
+      {
+       "when": "1742",
+       "what": "Married Mary Wiseman at Wareham.",
+       "src": [
+        934
+       ]
+      },
       {
        "when": "1743",
        "what": "Son Thomas baptised at Corfe Castle.",
        "src": [
-        929
+        935
+       ]
+      },
+      {
+       "when": "1745",
+       "what": "Daughter Susanna baptised at Corfe Castle.",
+       "src": [
+        935
+       ]
+      },
+      {
+       "when": "1750",
+       "what": "Daughter Jane baptised at Corfe Castle.",
+       "src": [
+        935
        ]
       },
       {
        "when": "1753",
        "what": "Daughter Elizabeth baptised at Corfe Castle.",
        "src": [
-        929
+        935
+       ]
+      },
+      {
+       "when": "1757",
+       "what": "A daughter baptised at Corfe Castle, her name not entered.",
+       "src": [
+        935
+       ]
+      },
+      {
+       "when": "1758",
+       "what": "A Robert Cox married Mary Rabbets at Corfe Castle.",
+       "src": [
+        935
        ]
       }
      ]
     },
     {
      "id": "407",
-     "name": "Mary Cox",
-     "dates": "Corfe Castle · 1743 to 1757",
+     "name": "Mary Wiseman",
+     "dates": "Wareham and Corfe Castle · 1742 to 1757",
      "would": "the mother of Elizabeth Cox, if the Corfe Castle baptism is hers",
      "life": [
+      {
+       "when": "1742",
+       "what": "Married Robert Cox at Wareham.",
+       "src": [
+        934
+       ]
+      },
       {
        "when": "1753",
        "what": "Daughter Elizabeth baptised at Corfe Castle.",
        "src": [
-        929
+        935
        ]
       }
      ]
@@ -28889,6 +28953,26 @@
    "what": "any other Soper baptism at Swanage, to explain the Thomas Soper who witnessed the marriage of 1834",
    "where": "the baptism registers of Swanage, Dorset, 1563 to 1823",
    "result": "Three Soper households appear and no other. The only Thomas baptised to William and Elizabeth was buried as a child in May 1781, and John and Ruth had no son of the name, so the witness of 1834 was not baptised at Swanage.",
+   "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "203"
+   ],
+   "what": "a banns entry or a statement of her home parish for the Swanage marriage of 1780",
+   "where": "the marriage register of Swanage, Dorset, as transcribed from the original; Swanage has no separate banns book among the transcripts",
+   "result": "The entry gives the date, the two names and the two witnesses, and nothing else. It names no parish for either party, which in that register means both belonged to Swanage: of the 201 Swanage marriages between 1769 and 1790, thirty nine name the home parish of one of the parties and the rest name none. She was therefore resident at Swanage in 1780, which tells us where she was living and not where she was born.",
+   "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "203"
+   ],
+   "what": "what became of the other Elizabeth and Betty Coxes of Purbeck, to see which of them could still have married in November 1780",
+   "where": "the marriage and burial registers of Swanage, Langton Matravers, Worth Matravers, Church Knowle, Studland, Steeple, Corfe Castle, Wareham and Morden",
+   "result": "All but one are accounted for. Betty of Swanage, baptised 1759, was buried in 1766; Betty of Langton Matravers, baptised 1745, was buried in 1762; Betty of Steeple, baptised 1747, was buried in 1778; of the two Langton Matravers Elizabeths of 1735 and 1736, one married Joseph Sanders there in 1769 and an Elizabeth Cox was buried in the parish in May 1780. The Corfe Castle Elizabeth of 1753 is the only one with no marriage and no burial. Outside Purbeck proper, a Betty Cox baptised at Morden in 1763 is also unaccounted for, but she would have been sixteen.",
    "when": "30 December 2026"
   }
  ]
