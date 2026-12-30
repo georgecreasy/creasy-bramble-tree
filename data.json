@@ -14962,7 +14962,9 @@
    "src": [
     "145",
     "146",
-    "147"
+    "147",
+    "937",
+    "938"
    ],
    "partner": "47",
    "parents": [],
@@ -14982,7 +14984,7 @@
     "Work": "Farm labourer"
    },
    "story": [
-    "In 1861 William was 15, in Robert Hudson’s house at Woodgate, Swanton Morley. [146] He married Harriet Barber at Swanton Morley on 31 July 1866 and signed with a cross. [145] In 1921 he was 75, a retired farm labourer at East Dereham, with Harriet and their grandson Reginald. [147]"
+    "A family historian descended from him has published an account of the certificates he holds: it gives William born on 8 January 1846 in the union workhouse at Gressenhall, the illegitimate son of an Eliza Baxter, and says the marriage register of 1866 enters his father as a labourer named William Bennett, which would explain the middle name he carried all his life. [937] That writer cautions in the same breath that an invented father was the ordinary way to cover illegitimacy at a wedding, so the name is a lead and not a fact. [937] In 1861 William was 15, in Robert Hudson’s house at Woodgate, Swanton Morley, entered with Eliza and with a Faith Baxter of 12 as grandchildren of the householder. [146, 938] He married Harriet Barber at Swanton Morley on 31 July 1866 and signed with a cross. [145] In 1921 he was 75, a retired farm labourer at East Dereham, with Harriet and their grandson Reginald. [147]"
    ],
    "life": [
     {
@@ -15008,7 +15010,7 @@
     }
    ],
    "leads": [
-    "His mother may be Eliza Baxter. She is on the Leads page."
+    "His mother may be Eliza Baxter, and his father may be the William Bennett named at his wedding. Both are on the Leads page."
    ]
   },
   "47": {
@@ -15020,7 +15022,8 @@
    "src": [
     "145",
     "147",
-    "359"
+    "359",
+    "938"
    ],
    "partner": "46",
    "parents": [],
@@ -15039,7 +15042,7 @@
     "Married": "31 July 1866, Swanton Morley, Norfolk"
    },
    "story": [
-    "In 1851 Harriet was four, born at Gressenhall, living with her grandparents James and Jemima Barber at Swanton Morley. [359] She married William Baxter there on 31 July 1866. [145] In 1921 she was 74, at East Dereham with William. [147]"
+    "In 1851 Harriet was four, born at Gressenhall, living with her grandparents James and Jemima Barber at Swanton Morley. [359] The same published account that covers her husband says she too was born in the union workhouse there, which is what being entered at four in her grandparents’ house would fit. [938] She married William Baxter there on 31 July 1866. [145] In 1921 she was 74, at East Dereham with William. [147]"
    ],
    "life": [
     {
@@ -17232,7 +17235,8 @@
     "899",
     "907",
     "908",
-    "909"
+    "909",
+    "939"
    ],
    "partner": "201",
    "parents": [],
@@ -17251,7 +17255,7 @@
     "Home": "Blandford Forum, Dorset"
    },
    "story": [
-    "Joseph Bramble and his wife Pheby had five children entered in the register of Blandford Forum between 1789 and 1801: Joseph baptised on 22 November 1789, Phobe on 2 November 1794 and James on 5 August 1801, with a Joseph buried in October 1789 and an Elizabeth in February 1798. [898] They are the only Brambles of any spelling in that register before 1813. [898]",
+    "Joseph Bramble and his wife Pheby had five children entered in the register of Blandford Forum between 1789 and 1801: Joseph baptised on 22 November 1789, Phobe on 2 November 1794 and James on 5 August 1801, with a Joseph buried in October 1789 and an Elizabeth in February 1798. [898] They are the only Brambles of any spelling in that register before 1813, and the registers from 1814 to 1861 have now been read in full and hold not one Bramble either, so the family had gone from the town and the burials of Joseph and Pheby are not there to find. [898, 939]",
     "Their eldest was Ann, baptised at Boldre on 29 January 1787, a year after the marriage there and two years before the first of the Blandford baptisms. [909]",
     "Their son James, baptised on 5 August 1801, is the only James Bramble baptised in the town in the whole of it. [751, 898] A Joseph Bramble of Lymington married a Phebe at Boldre in Hampshire on 13 January 1786, three years before the first of the Blandford baptisms. [752]",
     "A Joseph Bramble was buried at Boldre on 29 June 1813, aged fifty three, which would put his birth about 1760. [908] Boldre is also where James Bramble of Lymington, this Joseph’s son by this reading, was buried in 1877. [907]"
@@ -18466,7 +18470,10 @@
   "7 July 1769 and 16 May 1780 · Elizabeth Cox of Langton Matravers, spinster, married Joseph Sanders there by licence with the consent of parents; and an Elizabeth Cox was buried in the same parish on 16 May 1780. Two Elizabeth Coxes were baptised at Langton Matravers, in 1735 and 1736, both to John and Ann · parish register transcript, Dorset Online Parish Clerks",
   "December 1742 · Robert Cox married Mary Wiseman at Wareham, Dorset, six months before the first child of a Robert and Mary Cox was baptised at Corfe Castle · parish register transcript, Dorset Online Parish Clerks",
   "1743 to 1757 · the children of Robert and Mary Cox baptised at Corfe Castle, Dorset: Thomas in June 1743, Susanna in August 1745, Jane in September 1750, Elizabeth on 25 December 1753 and a daughter whose name is not given in February 1757. Robert Cox married a Mary Rabbets at Corfe Castle in 1758 · parish register transcript, Dorset Online Parish Clerks",
-  "1735 to 1780 · the marriages and burials of the Purbeck parishes, read for every Cox girl christened Elizabeth or Betty. The Swanage Betty of 1759 was buried in 1766, the Langton Matravers Betty of 1745 in 1762 and the Steeple Betty of 1747 in 1778; of the two Langton Matravers Elizabeths, one married Joseph Sanders in 1769 and an Elizabeth Cox was buried in that parish in May 1780. The Elizabeth baptised at Corfe Castle in 1753 is the only one left who had neither died nor married by November 1780 · parish register transcript, Dorset Online Parish Clerks"
+  "1735 to 1780 · the marriages and burials of the Purbeck parishes, read for every Cox girl christened Elizabeth or Betty. The Swanage Betty of 1759 was buried in 1766, the Langton Matravers Betty of 1745 in 1762 and the Steeple Betty of 1747 in 1778; of the two Langton Matravers Elizabeths, one married Joseph Sanders in 1769 and an Elizabeth Cox was buried in that parish in May 1780. The Elizabeth baptised at Corfe Castle in 1753 is the only one left who had neither died nor married by November 1780 · parish register transcript, Dorset Online Parish Clerks",
+  "Paul Brooker, The Baxter-Hudson Enigma · paulbrooker.posthaven.com · a published account, not a record. He writes that he bought the birth certificate from the General Register Office and that it gives William Bennett Baxter born on 8 January 1846 in the union workhouse at Gressenhall, the illegitimate son of an Eliza Baxter, and that the Swanton Morley marriage register of 1866 enters his father as a labourer named William Bennett. He adds the warning himself that people born illegitimate often gave an invented father at their weddings",
+  "Paul Brooker, The Baxter-Hudson Enigma · paulbrooker.posthaven.com · the same account dates the third reading of the banns of John Hudson and Eliza Baxter to 29 December 1860 and says no marriage followed at Swanton Morley; gives Faith, baptised there as Faith Hudson on Christmas Eve 1848 to John and Eliza Hudson, as William’s sister; and states that Harriet Barber was born in the same workhouse at Gressenhall",
+  "1814 to 1861 · the baptism, marriage and burial registers of Blandford Forum, Dorset, with the Congregational and Protestant Dissenters’ baptisms. They hold 2,411 entries and not one person of the name Bramble, Bramble or Brumble in any spelling · parish register transcript, Dorset Online Parish Clerks"
  ],
  "S": {
   "F": [
@@ -22252,6 +22259,9 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
+  "Index or transcript",
+  "Book, directory or website",
+  "Book, directory or website",
   "Index or transcript"
  ],
  "leads": [
@@ -23332,9 +23342,24 @@
   },
   {
    "title": "Behind William Baxter and Harriet Barber",
-   "why": "William and Harriet are proven. Their mothers are named only in a published family history, and nobody further back can be added until those two links are proven.",
-   "proof": "William’s birth certificate of 1846 and Harriet’s of 1847.",
+   "why": "William and Harriet are proven. Behind them the research already runs eleven generations, to a Harris marriage at Swanton Morley in 1702, and every bit of it waits on two links that no record in hand establishes: who bore William in 1846 and who bore Harriet in 1847.\n\nA family historian descended from this couple has published his own account of it. He writes that he bought William’s birth certificate from the General Register Office and that it names Eliza Baxter and no father, William being born in the union workhouse at Gressenhall on 8 January 1846; that the Swanton Morley marriage register of 1866 enters a labourer named William Bennett as the father, which would account for the middle name; and that Harriet was born in the same workhouse. He warns in the same piece that an invented father was the ordinary cover for illegitimacy at a wedding, so the Bennett name proves nothing by itself. His account of the 1861 household is the strongest part of it: Eliza Baxter entered as an unmarried servant to Robert Hudson, with William of 15 and a Faith Baxter of 12 beside her, both of them written down as the householder’s grandchildren. Banns for Eliza and the householder’s son John Hudson were read for the third time on 29 December 1860 and no marriage followed.\n\nNone of that is a record read here. It is one researcher’s report of certificates in his own drawer, and it is the reason the two links are still links and not facts. Two certificates would settle both.",
+   "proof": "William’s birth certificate of 1846 and Harriet’s of 1847, from the General Register Office, which name the mother in each case and either name a father or leave the column empty.",
    "people": [
+    {
+     "id": "92",
+     "name": "William Bennett",
+     "dates": "Named 1866 · Swanton Morley",
+     "would": "the father of William Bennett Baxter, if the name entered at the wedding was a real one",
+     "life": [
+      {
+       "when": "1866",
+       "what": "Entered as a labourer, father of the bridegroom, in the Swanton Morley marriage register.",
+       "src": [
+        937
+       ]
+      }
+     ]
+    },
     {
      "id": "93",
      "name": "Eliza Baxter",
@@ -28973,6 +28998,18 @@
    "what": "what became of the other Elizabeth and Betty Coxes of Purbeck, to see which of them could still have married in November 1780",
    "where": "the marriage and burial registers of Swanage, Langton Matravers, Worth Matravers, Church Knowle, Studland, Steeple, Corfe Castle, Wareham and Morden",
    "result": "All but one are accounted for. Betty of Swanage, baptised 1759, was buried in 1766; Betty of Langton Matravers, baptised 1745, was buried in 1762; Betty of Steeple, baptised 1747, was buried in 1778; of the two Langton Matravers Elizabeths of 1735 and 1736, one married Joseph Sanders there in 1769 and an Elizabeth Cox was buried in the parish in May 1780. The Corfe Castle Elizabeth of 1753 is the only one with no marriage and no burial. Outside Purbeck proper, a Betty Cox baptised at Morden in 1763 is also unaccounted for, but she would have been sixteen.",
+   "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "200",
+    "201",
+    "100"
+   ],
+   "what": "the Bramble family of Blandford Forum after 1813, and any burial for Joseph or Pheby Bramble",
+   "where": "the baptism, marriage and burial registers of Blandford Forum, Dorset, 1814 to 1861, with the Congregational and Protestant Dissenters’ baptisms",
+   "result": "Two thousand four hundred and eleven entries hold not one Bramble of any spelling. The family had gone from the town before the registers of 1814 begin, which fits James being at Lulworth and in London, and it means the burials of Joseph and Pheby are not there to be found. The Blandford registers before 1814, which would hold the baptisms of Joseph, Pheby and James, are not among the transcripts and remain at Dorset History Centre.",
    "when": "30 December 2026"
   }
  ]
