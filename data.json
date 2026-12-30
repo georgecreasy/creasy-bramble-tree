@@ -16999,7 +16999,7 @@
     "James Bramble was born at Blandford in Dorset about 1801. [749] He and Elizabeth had their son Edward Augustine baptised in the Roman Catholic chapel at Lulworth Castle on 13 November 1839. [748]",
     "He married Elizabeth Soper at St Marylebone on Marylebone Road in London on 18 September 1834. Both were of that parish, he a bachelor and she a spinster, and they married by licence rather than by banns. Both signed their own names, and the witnesses were Thomas Soper and a Wm Geo. Paul. [906] No allegation for that licence has been found among the twenty nine Brambles in the marriage bonds and allegations of London and Surrey. [912] Their first son was born at Lulworth less than a year later, in July 1835. [904]",
     "In June 1841 he was at East Lulworth with Elizabeth and three sons: Joseph, five, George, four, and Edward, one. [897]",
-    "In 1861 he was fifty nine and a butler in the household of Joseph Weld at Lulworth Castle. [749] By 1871 he was a retired servant in Station Street at Lymington in Hampshire, with Elizabeth, then seventy five and born at Swanage; a widow named Phoebe Saunders, born at Blandford, was lodging with them. [750]",
+    "In 1861 he was fifty nine and a butler in the household of Joseph Weld at Lulworth Castle. [749] By 1871 he was a retired servant in Station Street at Lymington in Hampshire, with Elizabeth, then seventy five and born at Swanage; a widow named Phoebe Saunders, seventy six and born at Blandford, was lodging with them and was entered as of independent means. [750]",
     "He died at Lymington and was buried at Boldre, the next parish, on 13 October 1877, aged seventy seven. [907] Boldre is where a Joseph Bramble of Lymington had married a Phebe in 1786, and where a Joseph Bramble was buried in June 1813 aged fifty three. [752, 908]"
    ],
    "life": [
@@ -17109,12 +17109,22 @@
     "904",
     "905",
     "906",
-    "911"
+    "911",
+    "913",
+    "915",
+    "916"
    ],
    "partner": "100",
-   "parents": [],
+   "parents": [
+    "202",
+    "203"
+   ],
    "gen": 7,
    "links": {
+    "Parent links": [
+     "202",
+     "203"
+    ],
     "Partner link": [
      "100"
     ],
@@ -17131,9 +17141,16 @@
    "story": [
     "Elizabeth Soper married James Bramble at St Marylebone on Marylebone Road in London on 18 September 1834, by licence; she was a spinster of that parish and signed her own name, and one of the witnesses was a Thomas Soper. [906] The Lulworth Castle register gives her maiden name as Soaper at the baptism of her son Joseph in 1835 and again at George’s in 1836. [904, 905]",
     "In June 1841 she was at East Lulworth with James and their sons Joseph, George and Edward. [897] No marriage for her and James has been found in the Dorset registers, where only eleven Brambles appear in the marriages and banns of 1813 to 1921. [903]",
-    "She was born at Swanage in Dorset about 1796, by her age in 1871. [750] Only two Elizabeth Sopers were baptised at Swanage, one in May 1794 to William and Elizabeth and one in May 1803 to John and Ruth; neither has yet been shown to be her. [911]"
+    "She was born at Swanage in Dorset about 1796, by her age in 1871. [750] Only two Elizabeth Sopers were baptised at Swanage: one on 10 May 1794 to William Soper and Elizabeth Cox, and one in May 1803 to John and Ruth. [911] The 1794 baptism is the one that fits her age, and the Thomas Soper who witnessed her wedding in 1834 matches a brother baptised at Swanage on 11 March 1781; John and Ruth had no son of that name. [916, 915, 906]"
    ],
    "life": [
+    {
+     "when": "1794",
+     "what": "Baptised at Swanage, daughter of William Soper and Elizabeth Cox.",
+     "src": [
+      916
+     ]
+    },
     {
      "when": "1834",
      "what": "Married James Bramble by licence at St Marylebone, London.",
@@ -17180,7 +17197,23 @@
    "leads": [
     "The register of 1834 gives no ages, so her year of birth rests on the censuses, which do not agree: about 1796 by her age in 1871, about 1802 to 1806 by the rounded age in 1841.",
     "The Elizabeth Soper baptised at Swanage on 10 May 1794, daughter of William and Elizabeth, is the better fit of the two for her age."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "202",
+      "203"
+     ],
+     "src": [
+      750,
+      916,
+      913,
+      915
+     ],
+     "says": "The census page of 1871 gives Elizabeth Bramble as seventy five and born at Swanage, in the enumerator’s own hand. Only two Elizabeth Sopers were baptised at Swanage: this one in 1794, who would then be seventy six, and one in 1803 to John and Ruth, who would be sixty eight. The first witness at her marriage in 1834 was a Thomas Soper, and of the two Soper households only William and Elizabeth had a son of that name."
+    }
+   ],
+   "rival": "No record says outright that this is the same Elizabeth. The case rests on elimination and on two corroborations, her age and the brother who witnessed her wedding. The Swanage register as indexed also leaves thirteen years between the two children of William and Elizabeth, so it may be incomplete, and a third Elizabeth Soper could be missing from it."
   },
   "200": {
    "id": "200",
@@ -17288,7 +17321,8 @@
     "899",
     "900",
     "903",
-    "909"
+    "909",
+    "918"
    ],
    "partner": "200",
    "parents": [],
@@ -17309,7 +17343,7 @@
    "story": [
     "Pheby was the wife of Joseph Bramble, and the Blandford Forum register names her as the mother of Joseph in 1789, Phobe in 1794 and James in 1801. [898] The clerk spells her Pheby in 1789 and 1801 and Phebe in 1794. [899, 751]",
     "Her eldest was Ann, baptised at Boldre on 29 January 1787. [909]",
-    "Her daughter Phobe, baptised in November 1794, may be the Phoebe Saunders, widow, aged seventy six and born at Blandford, who was lodging with James Bramble at Lymington in 1871. [899, 900] No marriage joining a Phoebe Bramble to a Saunders has been found in Dorset. [903]"
+    "Her daughter Phobe, baptised in November 1794, may be the Phoebe Saunders, widow, aged seventy six and born at Blandford, who was lodging with James Bramble at Lymington in 1871. [899, 900] No marriage joining a Phoebe Bramble to a Saunders has been found in Dorset, nor anywhere in the marriages of England, where the only Phoebe Bramble to marry at all is a Phebe who married a Frederick James at Portsea in 1862. [903, 918]"
    ],
    "life": [
     {
@@ -17343,6 +17377,134 @@
    ],
    "leads": [
     "Her maiden name is not known. If the Boldre marriage of 1786 is hers, the register there gives only the forename Phebe."
+   ]
+  },
+  "202": {
+   "id": "202",
+   "name": "William Soper",
+   "dates": "Swanage · 1780 to 1794",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "906",
+    "913",
+    "914",
+    "915",
+    "916"
+   ],
+   "partner": "203",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "203"
+    ],
+    "Child links": [
+     "101"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "8 November 1780, Swanage",
+    "Home": "Swanage, Dorset"
+   },
+   "story": [
+    "William Soper married Elizabeth Cox at Swanage in Dorset on 8 November 1780, the banns standing in the register three days before the wedding. [914] Their son Thomas was baptised at Swanage on 11 March 1781 and their daughter Elizabeth on 10 May 1794. [915, 916]",
+    "Theirs is one of only two Soper households in the Swanage register, and the only one with a son named Thomas. [913] A Thomas Soper was the first witness when Elizabeth married James Bramble at St Marylebone in 1834. [906]",
+    "A William Soper was buried at Swanage on 19 January 1804, but the register gives no age and he cannot yet be told apart from others of the name. [913]"
+   ],
+   "life": [
+    {
+     "when": "1780",
+     "what": "Married Elizabeth Cox at Swanage.",
+     "src": [
+      914
+     ]
+    },
+    {
+     "when": "1781",
+     "what": "Son Thomas baptised at Swanage.",
+     "src": [
+      915
+     ]
+    },
+    {
+     "when": "1794",
+     "what": "Daughter Elizabeth baptised at Swanage.",
+     "src": [
+      916
+     ]
+    },
+    {
+     "when": "1804",
+     "what": "A William Soper buried at Swanage.",
+     "src": [
+      913
+     ]
+    }
+   ],
+   "leads": [
+    "Nothing yet gives his trade or his abode; the Swanage entries are a printed index with no image behind them.",
+    "No baptism has been looked for yet, so his own parents are open."
+   ]
+  },
+  "203": {
+   "id": "203",
+   "name": "Elizabeth Cox",
+   "dates": "Swanage · 1780 to 1794",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "914",
+    "915",
+    "916",
+    "917"
+   ],
+   "partner": "202",
+   "parents": [],
+   "gen": 8,
+   "links": {
+    "Partner link": [
+     "202"
+    ],
+    "Child links": [
+     "101"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Married": "8 November 1780, Swanage",
+    "Home": "Swanage, Dorset"
+   },
+   "story": [
+    "Elizabeth Cox married William Soper at Swanage in Dorset on 8 November 1780. [914] The register names her as the mother of Thomas in 1781 and of Elizabeth in 1794. [915, 916]",
+    "She was not baptised at Swanage. No Elizabeth Cox appears in the register before the marriage, and the only one in it was baptised in 1802 to George and Charlotte, so she came into the parish from somewhere else. [917]"
+   ],
+   "life": [
+    {
+     "when": "1780",
+     "what": "Married William Soper at Swanage.",
+     "src": [
+      914
+     ]
+    },
+    {
+     "when": "1781",
+     "what": "Son Thomas baptised at Swanage.",
+     "src": [
+      915
+     ]
+    },
+    {
+     "when": "1794",
+     "what": "Daughter Elizabeth baptised at Swanage.",
+     "src": [
+      916
+     ]
+    }
+   ],
+   "leads": [
+    "Her own parish is unknown, and the Cox name is common along that coast."
    ]
   }
  },
@@ -18258,7 +18420,13 @@
   "29 January 1787 · Ann, daughter of Jos. and Phoebe Bramble · baptism, Boldre, Hampshire · Ancestry",
   "1749 to 1769 · the eight children of Joseph and Anne Bramble baptised at Boldre: Anne in 1749, Anne in 1752, William in 1755, Ruth in 1757, John in 1762, Mary in 1765, Betty in 1768 and Joseph on 9 March 1769. None of them is a Joseph born about 1760 · parish register index, searched in full · Ancestry",
   "1794 and 1803 · the only two Elizabeth Sopers baptised at Swanage, Dorset: 10 May 1794, daughter of William and Elizabeth, and 15 May 1803, daughter of John and Ruth · parish register index, searched in full · Ancestry",
-  "1597 to 1921 · every Bramble in the marriage bonds and allegations of London and Surrey; there are twenty nine and not one of them is dated 1834 · index, searched in full · Ancestry"
+  "1597 to 1921 · every Bramble in the marriage bonds and allegations of London and Surrey; there are twenty nine and not one of them is dated 1834 · index, searched in full · Ancestry",
+  "1538 to 1812 · every Soper in the register of Swanage, Dorset; twenty one entries and two households of the name. William Soper married Elizabeth Cox on 8 November 1780 and had Thomas baptised 11 March 1781 and Elizabeth on 10 May 1794. John Soper married Ruth on 6 February 1798 and had John, John, Elizabeth, Richard, Anne and Joseph between 1799 and 1812, and no son named Thomas. A John Soper was buried in 1800 and a William Soper in 1804, neither with an age · parish register index, searched in full · Ancestry",
+  "8 November 1780 · William Soper and Elizabeth Cox married at Swanage, Dorset, with banns entered on 5 November; the index reads his surname as Loper and offers Soper as the alternative · parish register index · Ancestry",
+  "11 March 1781 · Thomas, son of Wm and Elizabeth Soper, baptised at Swanage, Dorset · parish register index · Ancestry",
+  "10 May 1794 · Elizabeth, daughter of William and Elizabeth Soper, baptised at Swanage, Dorset · parish register index · Ancestry",
+  "1538 to 1812 · no Elizabeth Cox baptised at Swanage, Dorset before the marriage of 1780; the only one in the register was baptised on 20 June 1802 to George and Charlotte · parish register index, searched in full · Ancestry",
+  "1538 to 1973 · every Phoebe Bramble of any spelling in the marriages of England; the only one is a Phebe Bramble who married a Frederick James at Portsea in Hampshire on 26 August 1862 · marriage index, searched in full · Ancestry"
  ],
  "S": {
   "F": [
@@ -20602,6 +20770,15 @@
     "title": "Marylebone Road, twice",
     "text": "On 18 September 1834 James Bramble, a bachelor, married Elizabeth Soper, a spinster, in the parish church of St Marylebone on Marylebone Road. They married by licence rather than by banns, both of them signed their own names, and a Thomas Soper stood witness. [906] Sixty nine years later their great-grandson Sydney was born on the same road, at Queen Charlotte’s Hospital, and registered at St Marylebone with no father named. [895] Between those two entries the family went from Dorset to Lancashire and back to London without anyone writing down why. [897, 747]",
     "note": "The marriage register of 1834 records no ages and no fathers. That form of entry did not arrive until civil registration in 1837."
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "101",
+     "202"
+    ],
+    "title": "The witness who was her brother",
+    "text": "When James Bramble and Elizabeth Soper married at St Marylebone in September 1834, the first of the two witnesses signed himself Thomas Soper. [906] A Thomas Soper had been baptised at Swanage in Dorset on 11 March 1781, thirteen years before the Elizabeth Soper baptised there to the same William and Elizabeth. [915, 916] Of the only two Soper households in that register, theirs is the one with a son of that name. [913] The bride said in 1871 that she had been born at Swanage. [750]"
    }
   ],
   "jobs": [
@@ -21849,7 +22026,7 @@
   "Index or transcript",
   "Index or transcript",
   "Original page, read once and not double-checked",
-  "Original page, read once and not double-checked",
+  "Original page, read twice independently",
   "Original page, read once and not double-checked",
   "Index or transcript",
   "Index or transcript",
@@ -22006,6 +22183,12 @@
   "Index or transcript",
   "Index or transcript",
   "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
@@ -27801,6 +27984,29 @@
      "100"
     ]
    ]
+  },
+  {
+   "of": [
+    "202",
+    "203"
+   ],
+   "list": [
+    [
+     "Thomas",
+     "baptised 11 March 1781",
+     [
+      915
+     ]
+    ],
+    [
+     "Elizabeth",
+     "baptised 10 May 1794",
+     [
+      916
+     ],
+     "101"
+    ]
+   ]
   }
  ],
  "searched": [
@@ -28497,6 +28703,26 @@
    "where": "the Boldre register, 1749 to 1769",
    "result": "Joseph and Anne Bramble had eight children there and none was born about 1760. The Joseph of Blandford was not baptised at Boldre.",
    "when": "29 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "203"
+   ],
+   "what": "a baptism for Elizabeth Cox",
+   "where": "the register of Swanage, Dorset, before the marriage of 1780",
+   "result": "None. She married into the parish from somewhere else, and her own parish is still unknown.",
+   "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "201"
+   ],
+   "what": "a marriage joining Phoebe Bramble to a Saunders",
+   "where": "the marriages of England, 1538 to 1973",
+   "result": "Only one Phoebe Bramble marries in the whole index, at Portsea in 1862. The widow lodging at Lymington in 1871 is still unproved as James Bramble’s sister.",
+   "when": "30 December 2026"
   }
  ]
 }
