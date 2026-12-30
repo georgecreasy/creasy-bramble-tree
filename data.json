@@ -2054,12 +2054,23 @@
     "332",
     "497",
     "498",
-    "570"
+    "570",
+    "284",
+    "333",
+    "940",
+    "941"
    ],
    "partner": "39",
-   "parents": [],
+   "parents": [
+    "76",
+    "77"
+   ],
    "gen": 6,
    "links": {
+    "Parent links": [
+     "76",
+     "77"
+    ],
     "Partner link": [
      "39"
     ],
@@ -2076,7 +2087,7 @@
     "Died": "29 March 1916, at the Post Office, aged 76"
    },
    "story": [
-    "In 1851 George was 11, at Sutton, listed as the brother of Edgar Turner. [285] His marriage to Mary Ann Gooch was registered at Woodbridge in late 1861. [570] In 1871 he was a farm labourer at Sutton. [106] By 1875 he was the village shopkeeper and postmaster. [135] In 1885 he was a witness in the case against George Knappett. [136]",
+    "George was one year old at Sutton in 1841, in the house of John Man and Sarah Man, with three Turner boys who were Sarah’s by an earlier marriage. [940, 284] In 1851 he was eleven and the parents were gone: he and the two younger Turners were living with Edgar, the eldest, and all three were entered as his brothers. [941, 285] His marriage to Mary Ann Gooch was registered at Woodbridge in late 1861. [570] In 1871 he was a farm labourer at Sutton. [106] By 1875 he was the village shopkeeper and postmaster. [135] In 1885 he was a witness in the case against George Knappett. [136]",
     "Robert Skipper was still the postmaster in 1865. [498] In 1883 George was listed again as shopkeeper and postmaster. Letters came in from Woodbridge at 6.50 in the morning, and the box closed at seven in the evening. [497]",
     "In 1911 he was 71, a widower and still sub-postmaster. [106] He died at the Post Office on 29 March 1916, aged 76. [137] His smallholding in Post Office Lane was put up for auction that July. [138]"
    ],
@@ -2155,7 +2166,24 @@
    ],
    "leads": [
     "In 1841 a George, one, was at Sutton with John and Sarah Man and three Turner boys. They may be his parents."
-   ]
+   ],
+   "proof": [
+    {
+     "who": [
+      "76",
+      "77"
+     ],
+     "src": [
+      940,
+      284,
+      941,
+      333,
+      285
+     ],
+     "says": "In 1841 George Man, aged one, was in the house of John Man and Sarah Man at Sutton with Edgar, John and William Turner. In 1851 those same three Turner boys and George were together again in Edgar Turner’s own house, and the enumerator entered all three of the younger ones as his brothers. A shared brother means a shared mother, and the mother is Sarah, who had married a Turner at Sutton in 1822 and whose Turner sons were born from 1825. George alone of the four carries the name Man, and he was a one year old in John Man’s household."
+    }
+   ],
+   "rival": "No record states either relationship outright. The census of 1841 gives no relationships at all, and the 1851 entry gives George’s relationship to Edgar Turner, not to John Man; that John was his father rests on the surname he bore in that man’s house as an infant. No marriage of John Man and the widow Turner has been found, and the Woodbridge birth index of those years holds a John Mann of 1839 whose mother’s maiden name was Turner but no George. George’s own birth certificate would settle both links."
   },
   "39": {
    "id": "39",
@@ -14797,7 +14825,8 @@
     "853",
     "854",
     "855",
-    "857"
+    "857",
+    "943"
    ],
    "partner": "20",
    "parents": [],
@@ -14819,7 +14848,7 @@
    "story": [
     "Ada’s marriage to Thomas Charles Howard was registered in Norwich in early 1909. [451] In 1911 she was 21 and had been married two years, living at 14 Branford Road, Norwich, with Thomas and their three small daughters. That return gives her birthplace: the parish of St Martin, in Norwich. [853]",
     "In June 1921 she was 31, living at 78 Northumberland Street, Norwich, with Thomas and their children. [702] Her two eldest daughters, Emma and Ada, were born before the wedding, which both censuses show. [853, 702]",
-    "Who her parents were is not known. No birth, baptism or census entry for an Ada Skeet of her age has been found anywhere, under the surname exactly or by sound, though she gave the name Skeet at her wedding and it stands as her maiden name on each of her children’s birth entries. [854, 855, 450] Her marriage was not in any Norfolk church, which the registers confirm from her surname and from his, so no register entry names her father. [852, 857]"
+    "Who her parents were is not known. No birth, baptism or census entry for an Ada Skeet of her age has been found anywhere, under the surname exactly or by sound, though she gave the name Skeet at her wedding and it stands as her maiden name on each of her children’s birth entries. [854, 855, 450] Searching the other way about, by her forenames instead of her surname, does no better: ten people in the whole census of 1901 were indexed as Ada Eliza and born about 1890, and not one of them in Norfolk. [943] Her marriage was not in any Norfolk church, which the registers confirm from her surname and from his, so no register entry names her father. [852, 857]"
    ],
    "life": [
     {
@@ -17532,6 +17561,139 @@
    "leads": [
     "Her own parish is unknown. The one Purbeck candidate of the right age was baptised at Corfe Castle in 1753 to Robert and Mary Cox, and nothing yet connects her to the Swanage marriage."
    ]
+  },
+  "76": {
+   "id": "76",
+   "name": "John Man",
+   "dates": "Sutton · 1838 to 1841",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "284",
+    "307",
+    "492",
+    "940",
+    "941",
+    "942"
+   ],
+   "partner": "77",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "77"
+    ],
+    "Child links": [
+     "38"
+    ]
+   },
+   "job": "Labourer.",
+   "vitals": {
+    "Born": "About 1811",
+    "Home": "Sutton, Suffolk"
+   },
+   "story": [
+    "John Man was a labourer of Sutton in Suffolk. In March 1838 a John Mann of Sutton, labourer, was charged by his wife Sarah with a breach of the peace, which is probably this couple. [307]",
+    "In the census of 1841 he was thirty, in a house at Sutton with Sarah, forty, their son George, one, and three Turner boys: Edgar sixteen, John ten and William five. [940, 284] The Turner children were Sarah’s by an earlier marriage, and George is the only child in the house who carries the name Man. [941]",
+    "He had gone by 1851, when George was living with his eldest half brother and no Man household remains at Sutton. [941] No marriage for him and Sarah has been found, in the civil index of 1837 to 1841 or in the Suffolk transcripts. [942]"
+   ],
+   "life": [
+    {
+     "when": "1838",
+     "what": "Charged by his wife Sarah with a breach of the peace at Sutton.",
+     "src": [
+      307
+     ]
+    },
+    {
+     "when": "1839",
+     "what": "A John Mann registered at Woodbridge, mother’s maiden name Turner.",
+     "src": [
+      492
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Sutton, aged thirty, with Sarah, George and three Turner boys.",
+     "src": [
+      940,
+      284
+     ]
+    }
+   ],
+   "leads": [
+    "No marriage has been found for him and Sarah, in the civil registers or in the Suffolk parish transcripts.",
+    "He is not at Sutton in 1851 and no burial has been looked for yet."
+   ]
+  },
+  "77": {
+   "id": "77",
+   "name": "Sarah Man",
+   "dates": "Sutton · 1822 to 1841",
+   "status": "Likely",
+   "facts": [],
+   "src": [
+    "284",
+    "307",
+    "333",
+    "940",
+    "941"
+   ],
+   "partner": "76",
+   "parents": [],
+   "gen": 7,
+   "links": {
+    "Partner link": [
+     "76"
+    ],
+    "Child links": [
+     "38"
+    ]
+   },
+   "job": "Unknown.",
+   "vitals": {
+    "Born": "About 1801",
+    "Home": "Sutton, Suffolk"
+   },
+   "story": [
+    "Sarah was born about 1801. She had three sons named Turner before she had George: a Zechariah Turner married a Sarah Saunders at Sutton on 11 August 1822, three years before the eldest of them was born, and that is very likely her. [333]",
+    "In 1841 she was forty, at Sutton with John Man, their son George of one, and Edgar, John and William Turner. [940, 284] Ten years later the three Turner boys and George were under one roof again, in Edgar’s own house, and the enumerator wrote all three of the younger ones down as his brothers. That shared word is what makes Sarah the mother of all four. [941]"
+   ],
+   "life": [
+    {
+     "when": "1822",
+     "what": "Probably married Zechariah Turner at Sutton.",
+     "src": [
+      333
+     ]
+    },
+    {
+     "when": "1838",
+     "what": "Charged her husband John with a breach of the peace at Sutton.",
+     "src": [
+      307
+     ]
+    },
+    {
+     "when": "1841",
+     "what": "At Sutton with John Man, George and three Turner boys.",
+     "src": [
+      940,
+      284
+     ]
+    },
+    {
+     "when": "1851",
+     "what": "Gone from Sutton; her sons are together in Edgar’s house.",
+     "src": [
+      941
+     ]
+    }
+   ],
+   "leads": [
+    "Her maiden name is probably Saunders, from the Turner marriage of 1822, but nothing yet proves that marriage is hers.",
+    "She is not at Sutton in 1851 and no burial has been looked for yet."
+   ]
   }
  },
  "R": [
@@ -18473,7 +18635,11 @@
   "1735 to 1780 · the marriages and burials of the Purbeck parishes, read for every Cox girl christened Elizabeth or Betty. The Swanage Betty of 1759 was buried in 1766, the Langton Matravers Betty of 1745 in 1762 and the Steeple Betty of 1747 in 1778; of the two Langton Matravers Elizabeths, one married Joseph Sanders in 1769 and an Elizabeth Cox was buried in that parish in May 1780. The Elizabeth baptised at Corfe Castle in 1753 is the only one left who had neither died nor married by November 1780 · parish register transcript, Dorset Online Parish Clerks",
   "Paul Brooker, The Baxter-Hudson Enigma · paulbrooker.posthaven.com · a published account, not a record. He writes that he bought the birth certificate from the General Register Office and that it gives William Bennett Baxter born on 8 January 1846 in the union workhouse at Gressenhall, the illegitimate son of an Eliza Baxter, and that the Swanton Morley marriage register of 1866 enters his father as a labourer named William Bennett. He adds the warning himself that people born illegitimate often gave an invented father at their weddings",
   "Paul Brooker, The Baxter-Hudson Enigma · paulbrooker.posthaven.com · the same account dates the third reading of the banns of John Hudson and Eliza Baxter to 29 December 1860 and says no marriage followed at Swanton Morley; gives Faith, baptised there as Faith Hudson on Christmas Eve 1848 to John and Eliza Hudson, as William’s sister; and states that Harriet Barber was born in the same workhouse at Gressenhall",
-  "1814 to 1861 · the baptism, marriage and burial registers of Blandford Forum, Dorset, with the Congregational and Protestant Dissenters’ baptisms. They hold 2,411 entries and not one person of the name Bramble, Bramble or Brumble in any spelling · parish register transcript, Dorset Online Parish Clerks"
+  "1814 to 1861 · the baptism, marriage and burial registers of Blandford Forum, Dorset, with the Congregational and Protestant Dissenters’ baptisms. They hold 2,411 entries and not one person of the name Bramble, Bramble or Brumble in any spelling · parish register transcript, Dorset Online Parish Clerks",
+  "1841 · one household at Sutton, Suffolk: John Man 30, Sarah Man 40, George Man 1, Edgar Turner 16, John Turner 10 and William Turner 5 · census, piece 1041 book 14 folio 17 page 3 · Ancestry",
+  "1851 · the household of Edgar Turner at Sutton, Suffolk: Edgar 26 the head, his wife Mary 25, their children Edgar 4, Sarah Ann 2 and Boaz six months, and with them John Turner 20, William Turner 14 and George Man 11, all three entered as his brothers, and a lodger · census, piece 1801 folio 437 page 7, schedule 25 · Ancestry",
+  "1837 to 1841 · the marriage of John Man and Sarah Turner, looked for in the civil registration index of England and Wales and in the marriage transcripts of Suffolk; the Woodbridge district holds no such entry · index entry only · Ancestry",
+  "1901 · every person in the census of England indexed with the forenames Ada Eliza and born about 1890. There are ten, in Liverpool, London, Hampshire, Buckinghamshire and Essex, and not one of them in Norfolk · index entry only · Ancestry"
  ],
  "S": {
   "F": [
@@ -20826,6 +20992,16 @@
     ],
     "title": "The witness who was not her brother",
     "text": "When James Bramble and Elizabeth Soper married at St Marylebone in September 1834, the first of the two witnesses signed himself Thomas Soper, and a Thomas Soper had been baptised at Swanage in March 1781 to the William and Elizabeth Soper who look like her parents. [906, 921] A brother standing up for his sister: it was the one piece of evidence that turned a coincidence of surname into a family. Then the burial register of the same parish settled it the other way. Thomas Soper, child, buried 19 May 1781, nine weeks after his christening. [922] Whoever signed the book in London fifty three years later, it was not him, and the identification now rests on her own word that she was born at Swanage and on the fact that only two Elizabeth Sopers were ever baptised there. [750, 919]"
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "38",
+     "76",
+     "77"
+    ],
+    "title": "The house of brothers",
+    "text": "In 1841 there were six people in a cottage at Sutton in Suffolk: John Man, thirty, Sarah, forty, their baby George, and Sarah’s three sons by her first husband, Edgar, John and William Turner, aged sixteen, ten and five. [940] Ten years later the cottage is gone from the record and so are John and Sarah. Edgar, the eldest, is twenty six and head of his own house, with a wife, three small children of his own, and his three younger brothers living with him: John at twenty, William at fourteen and George at eleven. [941] The enumerator wrote the same word against all three. Brother. It is the only reason we know whose son George was, and the boy who was taken in grew up to keep the village post office for forty years. [135, 137]"
    }
   ],
   "jobs": [
@@ -22262,6 +22438,10 @@
   "Index or transcript",
   "Book, directory or website",
   "Book, directory or website",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript"
  ],
  "leads": [
@@ -22529,85 +22709,6 @@
        "what": "Son Nelson baptised.",
        "src": [
         272
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "title": "John and Sarah Man",
-   "why": "George, aged one, was in their house at Sutton in 1841. That census does not state relationships. A John Mann, whose mother’s maiden name was Turner, was registered at Woodbridge in 1839. He may be George under another first name.",
-   "proof": "George Mann’s birth or marriage certificate.",
-   "people": [
-    {
-     "id": "76",
-     "name": "John Man",
-     "dates": "c. 1810 · Sutton",
-     "would": "Father of George Mann",
-     "life": [
-      {
-       "when": "1838",
-       "what": "Probably the couple in court, after Sarah charged John with a breach of the peace.",
-       "src": [
-        307
-       ]
-      },
-      {
-       "when": "1839",
-       "what": "A John Mann registered at Woodbridge, mother’s maiden name Turner.",
-       "src": [
-        492
-       ]
-      },
-      {
-       "when": "1841",
-       "what": "At Sutton with Sarah, George and the Turner boys.",
-       "src": [
-        284
-       ]
-      }
-     ]
-    },
-    {
-     "id": "77",
-     "name": "Sarah Man",
-     "dates": "c. 1801 · Sutton",
-     "would": "Mother of George Mann",
-     "life": [
-      {
-       "when": "1822",
-       "what": "Probably married Zechariah Turner at Sutton.",
-       "src": [
-        333
-       ]
-      },
-      {
-       "when": "1838",
-       "what": "Probably the couple in court, after Sarah charged John with a breach of the peace.",
-       "src": [
-        307
-       ]
-      },
-      {
-       "when": "1839",
-       "what": "A John Mann registered at Woodbridge, mother’s maiden name Turner.",
-       "src": [
-        492
-       ]
-      },
-      {
-       "when": "1841",
-       "what": "At Sutton with John Man, George and three Turner boys.",
-       "src": [
-        284
-       ]
-      },
-      {
-       "when": "1851",
-       "what": "George is with Edgar Turner, his brother.",
-       "src": [
-        285
        ]
       }
      ]
@@ -28242,6 +28343,23 @@
      "101"
     ]
    ]
+  },
+  {
+   "of": [
+    "76",
+    "77"
+   ],
+   "list": [
+    [
+     "George",
+     "baptised about 1840, at Sutton",
+     [
+      940,
+      284
+     ],
+     "38"
+    ]
+   ]
   }
  ],
  "searched": [
@@ -29010,6 +29128,27 @@
    "what": "the Bramble family of Blandford Forum after 1813, and any burial for Joseph or Pheby Bramble",
    "where": "the baptism, marriage and burial registers of Blandford Forum, Dorset, 1814 to 1861, with the Congregational and Protestant Dissenters’ baptisms",
    "result": "Two thousand four hundred and eleven entries hold not one Bramble of any spelling. The family had gone from the town before the registers of 1814 begin, which fits James being at Lulworth and in London, and it means the burials of Joseph and Pheby are not there to be found. The Blandford registers before 1814, which would hold the baptisms of Joseph, Pheby and James, are not among the transcripts and remain at Dorset History Centre.",
+   "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "76",
+    "77"
+   ],
+   "what": "the marriage of John Man to Sarah, the widowed Sarah Turner",
+   "where": "the civil registration marriage index of England and Wales for 1837 to 1841 and the Suffolk marriage transcripts, for the Woodbridge district and Sutton",
+   "result": "Nothing. Their son George was born about 1840 and a John Mann with a mother of maiden name Turner was registered at Woodbridge in 1839, so a wedding between 1836 and 1840 is what would be expected. If it fell before July 1837 it is in the Sutton parish register and not in the civil index at all.",
+   "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "21"
+   ],
+   "what": "Ada Eliza Skeet as a child, searched by her forenames instead of her surname",
+   "where": "the census of England of 1901, every person indexed with the forenames Ada Eliza and born about 1890, whatever the surname",
+   "result": "Ten in the whole of England, and none of them in Norfolk. Taken with the Skeet sweeps already made, nothing in 1901 answers to the girl who said in 1911 that she was twenty one and born in St Martin’s parish at Norwich. She was either indexed under a single forename or she was not called Ada in that house.",
    "when": "30 December 2026"
   }
  ]
