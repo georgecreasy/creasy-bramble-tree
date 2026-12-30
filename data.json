@@ -17112,7 +17112,11 @@
     "911",
     "913",
     "915",
-    "916"
+    "916",
+    "919",
+    "920",
+    "921",
+    "922"
    ],
    "partner": "100",
    "parents": [
@@ -17141,14 +17145,14 @@
    "story": [
     "Elizabeth Soper married James Bramble at St Marylebone on Marylebone Road in London on 18 September 1834, by licence; she was a spinster of that parish and signed her own name, and one of the witnesses was a Thomas Soper. [906] The Lulworth Castle register gives her maiden name as Soaper at the baptism of her son Joseph in 1835 and again at George’s in 1836. [904, 905]",
     "In June 1841 she was at East Lulworth with James and their sons Joseph, George and Edward. [897] No marriage for her and James has been found in the Dorset registers, where only eleven Brambles appear in the marriages and banns of 1813 to 1921. [903]",
-    "She was born at Swanage in Dorset about 1796, by her age in 1871. [750] Only two Elizabeth Sopers were baptised at Swanage: one on 10 May 1794 to William Soper and Elizabeth Cox, and one in May 1803 to John and Ruth. [911] The 1794 baptism is the one that fits her age, and the Thomas Soper who witnessed her wedding in 1834 matches a brother baptised at Swanage on 11 March 1781; John and Ruth had no son of that name. [916, 915, 906]"
+    "She was born at Swanage in Dorset about 1796, by her age in 1871. [750] Only two Elizabeth Sopers were baptised at Swanage: one to William Soper and Elizabeth Cox, and one in May 1803 to John and Ruth. [911, 919] Hers is the first, which a transcript made from the register itself dates 10 May 1795 where the online index gives 1794. [920] The Thomas Soper who witnessed her wedding in 1834 was at first taken for her brother, but the brother of that name was buried at Swanage as a child nine weeks after his baptism, so the witness was someone else and is still unaccounted for. [921, 922, 906]"
    ],
    "life": [
     {
-     "when": "1794",
+     "when": "1795",
      "what": "Baptised at Swanage, daughter of William Soper and Elizabeth Cox.",
      "src": [
-      916
+      920
      ]
     },
     {
@@ -17196,7 +17200,7 @@
    ],
    "leads": [
     "The register of 1834 gives no ages, so her year of birth rests on the censuses, which do not agree: about 1796 by her age in 1871, about 1802 to 1806 by the rounded age in 1841.",
-    "The Elizabeth Soper baptised at Swanage on 10 May 1794, daughter of William and Elizabeth, is the better fit of the two for her age."
+    "The Elizabeth Soper baptised at Swanage on 10 May 1795, daughter of William and Elizabeth, is the better fit of the two for her age; the online index dates that baptism a year earlier than the transcript taken from the register."
    ],
    "proof": [
     {
@@ -17206,14 +17210,14 @@
      ],
      "src": [
       750,
-      916,
-      913,
-      915
+      920,
+      919,
+      922
      ],
-     "says": "The census page of 1871 gives Elizabeth Bramble as seventy five and born at Swanage, in the enumerator’s own hand. Only two Elizabeth Sopers were baptised at Swanage: this one in 1794, who would then be seventy six, and one in 1803 to John and Ruth, who would be sixty eight. The first witness at her marriage in 1834 was a Thomas Soper, and of the two Soper households only William and Elizabeth had a son of that name."
+     "says": "The census page of 1871 gives Elizabeth Bramble as seventy five and born at Swanage, in the enumerator’s own hand. Only two Elizabeth Sopers were baptised at Swanage in the whole register: this one in 1795, who would then be seventy six, and one in 1803 to John and Ruth, who would be sixty eight. The case is elimination and age alone. The Thomas Soper who witnessed her wedding once seemed to corroborate it, but that brother was buried as an infant in 1781 and the witness cannot be him."
     }
    ],
-   "rival": "No record says outright that this is the same Elizabeth. The case rests on elimination and on two corroborations, her age and the brother who witnessed her wedding. The Swanage register as indexed also leaves thirteen years between the two children of William and Elizabeth, so it may be incomplete, and a third Elizabeth Soper could be missing from it."
+   "rival": "No record says outright that this is the same Elizabeth, and the one corroboration the case used to have has been taken away: the brother Thomas who appeared to witness her wedding in 1834 was buried at Swanage as a child in 1781. What is left is her own statement that she was born at Swanage and the fact that only two Elizabeth Sopers were ever baptised there. Fourteen years separate the two children of William and Elizabeth, which two independent transcripts both show, so the register is not obviously defective, but a third Elizabeth Soper could still be missing from it."
   },
   "200": {
    "id": "200",
@@ -17382,7 +17386,7 @@
   "202": {
    "id": "202",
    "name": "William Soper",
-   "dates": "Swanage · 1780 to 1794",
+   "dates": "Swanage · 1780 to 1795",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -17390,7 +17394,16 @@
     "913",
     "914",
     "915",
-    "916"
+    "916",
+    "919",
+    "920",
+    "921",
+    "922",
+    "923",
+    "924",
+    "925",
+    "926",
+    "927"
    ],
    "partner": "203",
    "parents": [],
@@ -17409,56 +17422,56 @@
     "Home": "Swanage, Dorset"
    },
    "story": [
-    "William Soper married Elizabeth Cox at Swanage in Dorset on 8 November 1780, the banns standing in the register three days before the wedding. [914] Their son Thomas was baptised at Swanage on 11 March 1781 and their daughter Elizabeth on 10 May 1794. [915, 916]",
-    "Theirs is one of only two Soper households in the Swanage register, and the only one with a son named Thomas. [913] A Thomas Soper was the first witness when Elizabeth married James Bramble at St Marylebone in 1834. [906]",
-    "A William Soper was buried at Swanage on 19 January 1804, but the register gives no age and he cannot yet be told apart from others of the name. [913]"
+    "William Soper married Elizabeth Cox at Swanage in Dorset on 13 November 1780, the witnesses being Robert Cox and William Curtis, who stood together at nine Swanage weddings in seven years and so show no kinship to the couple. [923, 924] The online index dates the wedding the 8th and notes banns on the 5th. [914] Their son Thomas was baptised on 11 March 1781 and buried as a child on 19 May the same year, and their daughter Elizabeth was baptised on 10 May 1795. [921, 922, 920]",
+    "Theirs is one of only two Soper households in the Swanage register, and the fourteen years between their two children stands in the register itself and is not an artefact of the index. [919]",
+    "He was most likely the William Soper baptised at Swanage on 27 December 1744, son of Thomas Soper and Ann Cole, who had married in the parish on 16 April 1738; that is the only William Soper baptised there in the whole register. [925, 926, 919] It is not settled, because another William Soper was buried at Swanage on 19 January 1804 aged eighty six, which makes him a man born about 1718 and a second of the name in the parish. [927]"
    ],
    "life": [
     {
      "when": "1780",
      "what": "Married Elizabeth Cox at Swanage.",
      "src": [
-      914
+      923
      ]
     },
     {
      "when": "1781",
-     "what": "Son Thomas baptised at Swanage.",
+     "what": "Son Thomas baptised at Swanage in March and buried there in May.",
      "src": [
-      915
+      921,
+      922
      ]
     },
     {
-     "when": "1794",
+     "when": "1795",
      "what": "Daughter Elizabeth baptised at Swanage.",
      "src": [
-      916
-     ]
-    },
-    {
-     "when": "1804",
-     "what": "A William Soper buried at Swanage.",
-     "src": [
-      913
+      920
      ]
     }
    ],
    "leads": [
-    "Nothing yet gives his trade or his abode; the Swanage entries are a printed index with no image behind them.",
-    "No baptism has been looked for yet, so his own parents are open."
+    "Nothing yet gives his trade or his abode.",
+    "His own baptism is probably the Swanage one of 27 December 1744, which would make Thomas Soper and Ann Cole his parents, but a second William Soper was living in the parish and the two cannot yet be told apart."
    ]
   },
   "203": {
    "id": "203",
    "name": "Elizabeth Cox",
-   "dates": "Swanage · 1780 to 1794",
+   "dates": "Swanage · 1780 to 1795",
    "status": "Likely",
    "facts": [],
    "src": [
     "914",
     "915",
     "916",
-    "917"
+    "917",
+    "920",
+    "921",
+    "922",
+    "923",
+    "928",
+    "929"
    ],
    "partner": "202",
    "parents": [],
@@ -17477,34 +17490,35 @@
     "Home": "Swanage, Dorset"
    },
    "story": [
-    "Elizabeth Cox married William Soper at Swanage in Dorset on 8 November 1780. [914] The register names her as the mother of Thomas in 1781 and of Elizabeth in 1794. [915, 916]",
-    "She was not baptised at Swanage. No Elizabeth Cox appears in the register before the marriage, and the only one in it was baptised in 1802 to George and Charlotte, so she came into the parish from somewhere else. [917]"
+    "Elizabeth Cox married William Soper at Swanage in Dorset on 13 November 1780. [923] The register names her as the mother of Thomas in 1781 and of Elizabeth in 1795. [921, 920]",
+    "She was not baptised at Swanage, and the Purbeck registers have been swept for her without success: of every Cox girl christened Elizabeth or Betty in the eleven Purbeck parishes with transcribed registers, not one both lived and was of an age to marry in 1780 and bear a child in 1795, apart from a single candidate at Corfe Castle. [917, 928] That one was baptised there on 25 December 1753, daughter of Robert and Mary Cox, and never appears again in the parish, but nothing ties her to the Swanage wedding beyond her age and the three miles between the two churches. [929]"
    ],
    "life": [
     {
      "when": "1780",
      "what": "Married William Soper at Swanage.",
      "src": [
-      914
+      923
      ]
     },
     {
      "when": "1781",
-     "what": "Son Thomas baptised at Swanage.",
+     "what": "Son Thomas baptised at Swanage in March and buried there in May.",
      "src": [
-      915
+      921,
+      922
      ]
     },
     {
-     "when": "1794",
+     "when": "1795",
      "what": "Daughter Elizabeth baptised at Swanage.",
      "src": [
-      916
+      920
      ]
     }
    ],
    "leads": [
-    "Her own parish is unknown, and the Cox name is common along that coast."
+    "Her own parish is unknown. The one Purbeck candidate of the right age was baptised at Corfe Castle in 1753 to Robert and Mary Cox, and nothing yet connects her to the Swanage marriage."
    ]
   }
  },
@@ -18426,7 +18440,18 @@
   "11 March 1781 · Thomas, son of Wm and Elizabeth Soper, baptised at Swanage, Dorset · parish register index · Ancestry",
   "10 May 1794 · Elizabeth, daughter of William and Elizabeth Soper, baptised at Swanage, Dorset · parish register index · Ancestry",
   "1538 to 1812 · no Elizabeth Cox baptised at Swanage, Dorset before the marriage of 1780; the only one in the register was baptised on 20 June 1802 to George and Charlotte · parish register index, searched in full · Ancestry",
-  "1538 to 1973 · every Phoebe Bramble of any spelling in the marriages of England; the only one is a Phebe Bramble who married a Frederick James at Portsea in Hampshire on 26 August 1862 · marriage index, searched in full · Ancestry"
+  "1538 to 1973 · every Phoebe Bramble of any spelling in the marriages of England; the only one is a Phebe Bramble who married a Frederick James at Portsea in Hampshire on 26 August 1862 · marriage index, searched in full · Ancestry",
+  "1563 to 1823 · every Soper in the baptism registers of Swanage, Dorset. Thomas Soper and Ann had Hannah in 1739, Mary in 1741 and William on 27 December 1744; William and Elizabeth had Thomas in 1781 and Elizabeth in 1795; John and Ruth had six children between 1799 and 1812 and no son named Thomas. There is no other Soper baptism in the register · parish register transcript, Dorset Online Parish Clerks",
+  "10 May 1795 · Elizabeth, daughter of William and Elizabeth Soper, baptised at Swanage, Dorset; the transcript made from the register dates it 1795, where the online index gives 1794 · parish register transcript, Dorset Online Parish Clerks",
+  "11 March 1781 · Thomas, son of William and Elizabeth Soper, baptised at Swanage, Dorset · parish register transcript, Dorset Online Parish Clerks",
+  "19 May 1781 · Thomas Soper, child, buried at Swanage, Dorset, nine weeks after his baptism · parish register transcript, Dorset Online Parish Clerks",
+  "13 November 1780 · William Soper married Elizabeth Cox at Swanage, Dorset, the witnesses Robert Cox and William Curtis; the transcript made from the register dates it 13 November, where the online index gives the 8th · parish register transcript, Dorset Online Parish Clerks",
+  "1778 to 1784 · Robert Cox and William Curtis stood as the witnesses at nine weddings at Swanage, Dorset, in seven years, so neither name shows a kinship to the couple before them · parish register transcript, Dorset Online Parish Clerks",
+  "27 December 1744 · William, son of Thomas and Ann Soper, baptised at Swanage, Dorset; the only William Soper baptised in the parish in the whole register · parish register transcript, Dorset Online Parish Clerks",
+  "16 April 1738 · Thomas Soper married Ann Cole at Swanage, Dorset · parish register transcript, Dorset Online Parish Clerks",
+  "19 January 1804 · William Soper, aged eighty six, buried at Swanage, Dorset; born about 1718 and so not the William baptised there in 1744 · parish register transcript, Dorset Online Parish Clerks",
+  "1580 to 1800 · every Cox baptism in the Isle of Purbeck parishes with transcribed registers: Swanage, Studland, Corfe Castle, Langton Matravers, Worth Matravers, Church Knowle, Steeple, Kimmeridge, Arne, East Stoke and Wareham. Of the girls christened Elizabeth or Betty, none both survived and was of an age to marry in 1780 and bear a child in 1795, save one at Corfe Castle; the Betty baptised at Swanage in 1759 was buried there in 1766 · parish register transcript, Dorset Online Parish Clerks",
+  "25 December 1753 · Elizabeth, daughter of Robert and Mary Cox, baptised at Corfe Castle, Dorset; she appears again in neither the marriages nor the burials of that parish · parish register transcript, Dorset Online Parish Clerks"
  ],
  "S": {
   "F": [
@@ -20777,8 +20802,8 @@
      "101",
      "202"
     ],
-    "title": "The witness who was her brother",
-    "text": "When James Bramble and Elizabeth Soper married at St Marylebone in September 1834, the first of the two witnesses signed himself Thomas Soper. [906] A Thomas Soper had been baptised at Swanage in Dorset on 11 March 1781, thirteen years before the Elizabeth Soper baptised there to the same William and Elizabeth. [915, 916] Of the only two Soper households in that register, theirs is the one with a son of that name. [913] The bride said in 1871 that she had been born at Swanage. [750]"
+    "title": "The witness who was not her brother",
+    "text": "When James Bramble and Elizabeth Soper married at St Marylebone in September 1834, the first of the two witnesses signed himself Thomas Soper, and a Thomas Soper had been baptised at Swanage in March 1781 to the William and Elizabeth Soper who look like her parents. [906, 921] A brother standing up for his sister: it was the one piece of evidence that turned a coincidence of surname into a family. Then the burial register of the same parish settled it the other way. Thomas Soper, child, buried 19 May 1781, nine weeks after his christening. [922] Whoever signed the book in London fifty three years later, it was not him, and the identification now rests on her own word that she was born at Swanage and on the fact that only two Elizabeth Sopers were ever baptised there. [750, 919]"
    }
   ],
   "jobs": [
@@ -22183,6 +22208,17 @@
   "Index or transcript",
   "Index or transcript",
   "Original page, read once and not double-checked",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
@@ -24472,6 +24508,115 @@
        "what": "An Ann Bramble buried at Boldre.",
        "src": [
         770
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Thomas Soper and Ann Cole of Swanage",
+   "why": "William Soper, who married Elizabeth Cox at Swanage in 1780, is probably the William baptised there on 27 December 1744 to Thomas Soper and Ann Cole; it is the only baptism of the name in the register. The doubt is a second William Soper, buried in the parish in 1804 aged eighty six and so born about 1718, who is not in the register either and cannot be placed.",
+   "proof": "A burial entry giving the 1780 bridegroom an age, or a settlement or apprenticeship paper naming his father.",
+   "people": [
+    {
+     "id": "404",
+     "name": "Thomas Soper",
+     "dates": "Swanage · 1738 to 1744",
+     "would": "the father of William Soper, if the 1744 baptism is his",
+     "life": [
+      {
+       "when": "1738",
+       "what": "Married Ann Cole at Swanage.",
+       "src": [
+        926
+       ]
+      },
+      {
+       "when": "1739",
+       "what": "Daughter Hannah baptised at Swanage.",
+       "src": [
+        919
+       ]
+      },
+      {
+       "when": "1741",
+       "what": "Daughter Mary baptised at Swanage.",
+       "src": [
+        919
+       ]
+      },
+      {
+       "when": "1744",
+       "what": "Son William baptised at Swanage.",
+       "src": [
+        925
+       ]
+      }
+     ]
+    },
+    {
+     "id": "405",
+     "name": "Ann Cole",
+     "dates": "Swanage · 1738 to 1744",
+     "would": "the mother of William Soper, if the 1744 baptism is his",
+     "life": [
+      {
+       "when": "1738",
+       "what": "Married Thomas Soper at Swanage.",
+       "src": [
+        926
+       ]
+      },
+      {
+       "when": "1744",
+       "what": "Son William baptised at Swanage.",
+       "src": [
+        925
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Robert and Mary Cox of Corfe Castle",
+   "why": "The Elizabeth Cox who married William Soper at Swanage in 1780 was not baptised in that parish, and of every Cox girl christened Elizabeth or Betty in the Purbeck registers only one fits her by age and survival: the Elizabeth baptised at Corfe Castle on Christmas Day 1753 to Robert and Mary Cox. Corfe Castle is three miles from Swanage and she appears in neither its marriages nor its burials afterwards. Age and distance are the whole of it.",
+   "proof": "A Swanage banns entry naming her parish, or a Corfe Castle burial or marriage that removes her from the running.",
+   "people": [
+    {
+     "id": "406",
+     "name": "Robert Cox",
+     "dates": "Corfe Castle · 1743 to 1757",
+     "would": "the father of Elizabeth Cox, if the Corfe Castle baptism is hers",
+     "life": [
+      {
+       "when": "1743",
+       "what": "Son Thomas baptised at Corfe Castle.",
+       "src": [
+        929
+       ]
+      },
+      {
+       "when": "1753",
+       "what": "Daughter Elizabeth baptised at Corfe Castle.",
+       "src": [
+        929
+       ]
+      }
+     ]
+    },
+    {
+     "id": "407",
+     "name": "Mary Cox",
+     "dates": "Corfe Castle · 1743 to 1757",
+     "would": "the mother of Elizabeth Cox, if the Corfe Castle baptism is hers",
+     "life": [
+      {
+       "when": "1753",
+       "what": "Daughter Elizabeth baptised at Corfe Castle.",
+       "src": [
+        929
        ]
       }
      ]
@@ -27993,16 +28138,17 @@
    "list": [
     [
      "Thomas",
-     "baptised 11 March 1781",
+     "baptised 11 March 1781, buried 19 May 1781",
      [
-      915
+      921,
+      922
      ]
     ],
     [
      "Elizabeth",
-     "baptised 10 May 1794",
+     "baptised 10 May 1795",
      [
-      916
+      920
      ],
      "101"
     ]
@@ -28722,6 +28868,27 @@
    "what": "a marriage joining Phoebe Bramble to a Saunders",
    "where": "the marriages of England, 1538 to 1973",
    "result": "Only one Phoebe Bramble marries in the whole index, at Portsea in 1862. The widow lodging at Lymington in 1871 is still unproved as James Bramble’s sister.",
+   "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "203"
+   ],
+   "what": "the baptism of Elizabeth Cox, who married William Soper at Swanage in 1780",
+   "where": "the transcribed baptism registers of the Isle of Purbeck: Swanage, Studland, Corfe Castle, Langton Matravers, Worth Matravers, Church Knowle, Steeple, Kimmeridge, Arne, East Stoke and Wareham",
+   "result": "Every Cox baptism in those parishes was read. Of the girls christened Elizabeth or Betty, the Swanage Betty of 1759 was buried in 1766, those at Langton Matravers in 1745 and Steeple in 1747 would have been forty nine and forty seven at the birth of her daughter in 1795, and the Langton Matravers Elizabeths of 1735 and 1736 are older still. One candidate is left, at Corfe Castle in 1753, and nothing but her age connects her.",
+   "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "101",
+    "202"
+   ],
+   "what": "any other Soper baptism at Swanage, to explain the Thomas Soper who witnessed the marriage of 1834",
+   "where": "the baptism registers of Swanage, Dorset, 1563 to 1823",
+   "result": "Three Soper households appear and no other. The only Thomas baptised to William and Elizabeth was buried as a child in May 1781, and John and Ruth had no son of the name, so the witness of 1834 was not baptised at Swanage.",
    "when": "30 December 2026"
   }
  ]
