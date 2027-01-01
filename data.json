@@ -272,7 +272,13 @@
     "6",
     "16",
     "17",
-    "59"
+    "59",
+    "944",
+    "945",
+    "946",
+    "947",
+    "948",
+    "949"
    ],
    "partner": "5",
    "parents": [
@@ -299,11 +305,14 @@
    "vitals": {
     "Born": "2 July 1932, Forehoe district, Norfolk",
     "Married": "12 November 1955, Norwich",
-    "Died": "2 November 1966, aged 34"
+    "Home": "12 Smithdale Road, New Costessey",
+    "Died": "2 November 1966, aged 34, at 22a Magdalen Street, Norwich"
    },
    "story": [
-    "Raymond and his twin sister Joycelyn were born on 2 July 1932. [59] Their births are on the same page of the Forehoe register, with the mother’s maiden name Cage. [5, 6] His brothers Harold and Donald had been registered at Blything, Suffolk. [16, 17]",
-    "He married Sheila Howard at Jessop Road Church, Norwich, on 12 November 1955. [3, 59] He died on 2 November 1966, aged 34. [59]"
+    "Raymond and his twin sister Joycelyn were born on 2 July 1932, and their births are on the same page of the Forehoe register with the mother’s maiden name Cage. [59, 5, 6] The 1939 Register gives Joycelyn that same birthday, which is the first time the date has been found anywhere but the family chart. [946] His brothers Harold and Donald had been registered at Blything in Suffolk. [16, 17]",
+    "In September 1939 the family was at a house called Newhaven in Smithdale Road, Costessey, in the rural district of Forehoe and Henstead: his father Frederick, a bus driver, his mother Nelly, his brother Harold, Joycelyn, who was entered as a student, and two lines that the register keeps officially closed. [944, 945, 946] Raymond was seven, and his is one of those two closed lines, so his own entry cannot be read. [944]",
+    "He married Sheila Howard on 12 November 1955 at the church in Jessopp Road, Norwich, which is a nonconformist chapel and not a parish church; his twin had married in the Baptist chapel at Old Costessey two years before. [3, 59, 949] He died on 2 November 1966 and the death was registered at Norwich that quarter, his age given as 34. [948, 59]",
+    "He left no will. Administration of his estate was granted at Norwich on 30 November 1966 to his widow, Sheila Faith Creasy, and the calendar gives his address as 12 Smithdale Road, New Costessey, the same street he had been brought up in, and his estate as £2,544. [947] It also records that he died not at home but at 22a Magdalen Street in the city. [947]"
    ],
    "life": [
     {
@@ -323,6 +332,14 @@
      ]
     },
     {
+     "when": "1939",
+     "what": "Aged seven at Newhaven, Smithdale Road, Costessey; his own entry is closed.",
+     "src": [
+      944,
+      946
+     ]
+    },
+    {
      "when": "1955",
      "what": "Married Sheila Howard on 12 November.",
      "src": [
@@ -336,10 +353,18 @@
      "src": [
       59
      ]
+    },
+    {
+     "when": "1966",
+     "what": "Administration granted at Norwich on 30 November to his widow; estate £2,544.",
+     "src": [
+      947
+     ]
     }
    ],
    "leads": [
-    "No record of his work or cause of death has been found."
+    "His work is still not known. The death certificate, Norwich volume 4b page 751, would give his occupation and the cause of death.",
+    "His own line in the 1939 Register is officially closed. Closures are lifted on proof of death, and he died in 1966."
    ],
    "proof": [
     {
@@ -364,7 +389,8 @@
    "src": [
     "5",
     "6",
-    "59"
+    "59",
+    "946"
    ],
    "partner": "",
    "parents": [],
@@ -381,7 +407,8 @@
     "Died": "30 October 2006, aged 74"
    },
    "story": [
-    "Joycelyn was Raymond’s twin, born on 2 July 1932. [59] She married Albert Frank Kirby at the Baptist Chapel, Old Costessey, on 22 August 1953. [59] She died on 30 October 2006. [59]"
+    "Joycelyn was Raymond’s twin, born on 2 July 1932. [59] She married Albert Frank Kirby at the Baptist Chapel, Old Costessey, on 22 August 1953. [59] She died on 30 October 2006. [59]",
+    "In September 1939 she was seven, entered as a student at Newhaven, Smithdale Road, Costessey, and the register carries her later married name, Kirby. [946]"
    ],
    "life": [
     {
@@ -390,6 +417,13 @@
      "src": [
       5,
       6
+     ]
+    },
+    {
+     "when": "1939",
+     "what": "Aged seven at Newhaven, Smithdale Road, Costessey.",
+     "src": [
+      946
      ]
     },
     {
@@ -412,7 +446,7 @@
   },
   "5": {
    "id": "5",
-   "name": "Sheila F Howard",
+   "name": "Sheila Faith Howard",
    "dates": "b. 1937",
    "status": "Family",
    "facts": [],
@@ -422,7 +456,8 @@
     "3",
     "7",
     "59",
-    "18"
+    "18",
+    "947"
    ],
    "partner": "4",
    "parents": [
@@ -448,7 +483,8 @@
     "Married": "12 November 1955, Norwich"
    },
    "story": [
-    "Sheila’s birth was registered in Norwich in late 1937, with the mother’s maiden name Brooker. [7] She married Raymond Creasy at Jessop Road Church, Norwich, on 12 November 1955. [3, 59]"
+    "Sheila’s birth was registered in Norwich in late 1937, with the mother’s maiden name Brooker. [7] She married Raymond Creasy at Jessop Road Church, Norwich, on 12 November 1955. [3, 59]",
+    "The grant of administration after Raymond’s death names her as Sheila Faith Creasy, widow, which gives her middle name in full for the first time. [947]"
    ],
    "life": [
     {
@@ -464,6 +500,13 @@
      "src": [
       3,
       59
+     ]
+    },
+    {
+     "when": "1966",
+     "what": "Granted administration of Raymond’s estate at Norwich on 30 November.",
+     "src": [
+      947
      ]
     }
    ],
@@ -693,7 +736,9 @@
     "128",
     "133",
     "237",
-    "238"
+    "238",
+    "944",
+    "945"
    ],
    "partner": "9",
    "parents": [
@@ -713,7 +758,7 @@
      "4"
     ]
    },
-   "job": "Unknown.",
+   "job": "Bus driver.",
    "vitals": {
     "Born": "10 June 1899, Winston, Suffolk",
     "Married": "22 January 1925, All Saints, Sutton",
@@ -722,7 +767,8 @@
    "story": [
     "Frederick was born on 10 June 1899. [59] His birth was registered in the Bosmere district, with the mother’s maiden name Thurlow. [128] In 1901 he was at Winston, aged 1, with his parents George and Jane and five other children. [237]",
     "His mother died in June 1907. [133] In 1911 he was at Keethes Farm, Mickfield, with his father, his brother Harry and his sister Alice. [238]",
-    "He married Nellie Cage at All Saints, Sutton, on 22 January 1925. [11, 59] Harold and Donald were registered at Blything in 1926 and 1927. [16, 17] The twins, Raymond and Joycelyn, were registered at Forehoe, Norfolk, in 1932. [5, 6] He died in Norwich on 15 January 1962, aged 62. [13, 59]"
+    "He married Nellie Cage at All Saints, Sutton, on 22 January 1925. [11, 59] Harold and Donald were registered at Blything in 1926 and 1927. [16, 17] The twins, Raymond and Joycelyn, were registered at Forehoe, Norfolk, in 1932. [5, 6] He died in Norwich on 15 January 1962, aged 62. [13, 59]",
+    "In September 1939 he was a bus driver, living at a house called Newhaven in Smithdale Road, Costessey, with Nelly and the children, and the register gives his birthday as 10 June 1899, which until now rested only on the family chart. [945, 944]"
    ],
    "life": [
     {
@@ -778,6 +824,14 @@
      ]
     },
     {
+     "when": "1939",
+     "what": "Bus driver, at Newhaven, Smithdale Road, Costessey.",
+     "src": [
+      945,
+      944
+     ]
+    },
+    {
      "when": "1962",
      "what": "Died in Norwich on 15 January.",
      "src": [
@@ -817,7 +871,8 @@
     "14",
     "15",
     "59",
-    "105"
+    "105",
+    "944"
    ],
    "partner": "8",
    "parents": [
@@ -860,6 +915,13 @@
      "src": [
       11,
       59
+     ]
+    },
+    {
+     "when": "1939",
+     "what": "At Newhaven, Smithdale Road, Costessey, with Frederick and the children.",
+     "src": [
+      944
      ]
     },
     {
@@ -18639,7 +18701,13 @@
   "1841 · one household at Sutton, Suffolk: John Man 30, Sarah Man 40, George Man 1, Edgar Turner 16, John Turner 10 and William Turner 5 · census, piece 1041 book 14 folio 17 page 3 · Ancestry",
   "1851 · the household of Edgar Turner at Sutton, Suffolk: Edgar 26 the head, his wife Mary 25, their children Edgar 4, Sarah Ann 2 and Boaz six months, and with them John Turner 20, William Turner 14 and George Man 11, all three entered as his brothers, and a lodger · census, piece 1801 folio 437 page 7, schedule 25 · Ancestry",
   "1837 to 1841 · the marriage of John Man and Sarah Turner, looked for in the civil registration index of England and Wales and in the marriage transcripts of Suffolk; the Woodbridge district holds no such entry · index entry only · Ancestry",
-  "1901 · every person in the census of England indexed with the forenames Ada Eliza and born about 1890. There are ten, in Liverpool, London, Hampshire, Buckinghamshire and Essex, and not one of them in Norfolk · index entry only · Ancestry"
+  "1901 · every person in the census of England indexed with the forenames Ada Eliza and born about 1890. There are ten, in Liverpool, London, Hampshire, Buckinghamshire and Essex, and not one of them in Norfolk · index entry only · Ancestry",
+  "29 September 1939 · the household at “Newhaven”, Smithdale Road, Costessey, in the rural district of Forehoe and Henstead: Frederick J Creasy, Nelly F Creasy, Harold L Creasy, Joycelyn M Creasy, and two entries that are kept officially closed · 1939 Register, schedule 170 · Ancestry",
+  "29 September 1939 · Frederick J Creasy, born 10 June 1899, married, bus driver, of “Newhaven”, Smithdale Road, Costessey · 1939 Register, schedule 170 line 36 · Ancestry",
+  "29 September 1939 · Joycelyn M Creasy, born 2 July 1932, single, student, of “Newhaven”, Smithdale Road, Costessey; the entry also carries her later married name, Kirby · 1939 Register, schedule 170 line 41 · Ancestry",
+  "30 November 1966 · administration of the estate of Raymond Frank Creasy of 12 Smithdale Road, New Costessey, who died on 2 November 1966 at 22a Magdalen Street, Norwich, granted at Norwich to Sheila Faith Creasy, widow; estate £2,544 · National Probate Calendar 1966 · Ancestry",
+  "October to December 1966 · Raymond F Creasy, aged 34 · death index, Norwich, volume 4b page 751 · General Register Office",
+  "The church in Jessopp Road, Norwich is today St Peter’s, a United Reformed and Methodist partnership, and The National Archives lists its records under the Congregational and United Reformed denomination · nationalarchives.gov.uk and urc.org.uk"
  ],
  "S": {
   "F": [
@@ -21002,6 +21070,15 @@
     ],
     "title": "The house of brothers",
     "text": "In 1841 there were six people in a cottage at Sutton in Suffolk: John Man, thirty, Sarah, forty, their baby George, and Sarah’s three sons by her first husband, Edgar, John and William Turner, aged sixteen, ten and five. [940] Ten years later the cottage is gone from the record and so are John and Sarah. Edgar, the eldest, is twenty six and head of his own house, with a wife, three small children of his own, and his three younger brothers living with him: John at twenty, William at fourteen and George at eleven. [941] The enumerator wrote the same word against all three. Brother. It is the only reason we know whose son George was, and the boy who was taken in grew up to keep the village post office for forty years. [135, 137]"
+   },
+   {
+    "kind": "Records",
+    "ids": [
+     "4",
+     "8"
+    ],
+    "title": "The road he never left",
+    "text": "In the autumn of 1939 the Creasys were living in a house called Newhaven in Smithdale Road at Costessey, outside Norwich. Frederick drove buses, Nelly kept the house, and among the children were the seven year old twins, Raymond and Joycelyn. [944, 945, 946] Twenty seven years later the probate calendar records Raymond Frank Creasy of 12 Smithdale Road, New Costessey, dead at thirty four, with no will and an estate of £2,544 that his widow was granted at Norwich that month. [947] He had left the house he was born in and moved a few doors up the same road. [944, 947] The one thing the calendar holds that the family chart never did is where he died: not at home, but at 22a Magdalen Street in the city. [947]"
    }
   ],
   "jobs": [
@@ -22442,7 +22519,13 @@
   "Index or transcript",
   "Index or transcript",
   "Index or transcript",
-  "Index or transcript"
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Index or transcript",
+  "Original page, read twice independently",
+  "Index or transcript",
+  "Book, directory or website"
  ],
  "leads": [
   {
@@ -29150,6 +29233,26 @@
    "where": "the census of England of 1901, every person indexed with the forenames Ada Eliza and born about 1890, whatever the surname",
    "result": "Ten in the whole of England, and none of them in Norfolk. Taken with the Skeet sweeps already made, nothing in 1901 answers to the girl who said in 1911 that she was twenty one and born in St Martin’s parish at Norwich. She was either indexed under a single forename or she was not called Ada in that house.",
    "when": "30 December 2026"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "4"
+   ],
+   "what": "Raymond’s own line in the 1939 Register",
+   "where": "the household at Newhaven, Smithdale Road, Costessey, schedule 170",
+   "result": "Two of the six entries in that house are marked officially closed and his is one of them, so his occupation and exact birthday are hidden. A closure is lifted on proof of death, and he died in 1966, so this one can be opened on application.",
+   "when": "1 January 2027"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "4"
+   ],
+   "what": "a will for Raymond",
+   "where": "the National Probate Calendar for 1966 and 1967",
+   "result": "There is none. What was granted was an administration, which is what follows when a man dies without having made a will, and it went to his widow.",
+   "when": "1 January 2027"
   }
  ]
 }
