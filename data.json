@@ -2120,7 +2120,8 @@
     "284",
     "333",
     "940",
-    "941"
+    "941",
+    "951"
    ],
    "partner": "39",
    "parents": [
@@ -2149,11 +2150,18 @@
     "Died": "29 March 1916, at the Post Office, aged 76"
    },
    "story": [
-    "George was one year old at Sutton in 1841, in the house of John Man and Sarah Man, with three Turner boys who were Sarah’s by an earlier marriage. [940, 284] In 1851 he was eleven and the parents were gone: he and the two younger Turners were living with Edgar, the eldest, and all three were entered as his brothers. [941, 285] His marriage to Mary Ann Gooch was registered at Woodbridge in late 1861. [570] In 1871 he was a farm labourer at Sutton. [106] By 1875 he was the village shopkeeper and postmaster. [135] In 1885 he was a witness in the case against George Knappett. [136]",
+    "George was one year old at Sutton in 1841, in the house of John Man and Sarah Man, with three Turner boys who were Sarah’s by an earlier marriage. [940, 284] In 1851 he was eleven and both his parents were dead: John was buried at Sutton on 22 June 1847 and Sarah on 27 November the same year, which left George an orphan at seven. [951] He and the two younger Turners were living with Edgar, the eldest, and all three were entered as his brothers. [941, 285] His marriage to Mary Ann Gooch was registered at Woodbridge in late 1861. [570] In 1871 he was a farm labourer at Sutton. [106] By 1875 he was the village shopkeeper and postmaster. [135] In 1885 he was a witness in the case against George Knappett. [136]",
     "Robert Skipper was still the postmaster in 1865. [498] In 1883 George was listed again as shopkeeper and postmaster. Letters came in from Woodbridge at 6.50 in the morning, and the box closed at seven in the evening. [497]",
     "In 1911 he was 71, a widower and still sub-postmaster. [106] He died at the Post Office on 29 March 1916, aged 76. [137] His smallholding in Post Office Lane was put up for auction that July. [138]"
    ],
    "life": [
+    {
+     "when": "1847",
+     "what": "Orphaned at seven; both parents buried at Sutton.",
+     "src": [
+      951
+     ]
+    },
     {
      "when": "1851",
      "what": "Aged 11, living with his brother Edgar Turner.",
@@ -17627,7 +17635,7 @@
   "76": {
    "id": "76",
    "name": "John Man",
-   "dates": "Sutton · 1838 to 1841",
+   "dates": "Sutton · 1809 to 1847",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -17636,7 +17644,8 @@
     "492",
     "940",
     "941",
-    "942"
+    "942",
+    "951"
    ],
    "partner": "77",
    "parents": [],
@@ -17651,13 +17660,14 @@
    },
    "job": "Labourer.",
    "vitals": {
-    "Born": "About 1811",
-    "Home": "Sutton, Suffolk"
+    "Born": "About 1809",
+    "Home": "Sutton, Suffolk",
+    "Died": "Buried at Sutton, 22 June 1847, aged 38"
    },
    "story": [
     "John Man was a labourer of Sutton in Suffolk. In March 1838 a John Mann of Sutton, labourer, was charged by his wife Sarah with a breach of the peace, which is probably this couple. [307]",
     "In the census of 1841 he was thirty, in a house at Sutton with Sarah, forty, their son George, one, and three Turner boys: Edgar sixteen, John ten and William five. [940, 284] The Turner children were Sarah’s by an earlier marriage, and George is the only child in the house who carries the name Man. [941]",
-    "He had gone by 1851, when George was living with his eldest half brother and no Man household remains at Sutton. [941] No marriage for him and Sarah has been found, in the civil index of 1837 to 1841 or in the Suffolk transcripts. [942]"
+    "He did not go anywhere. He was buried at Sutton on 22 June 1847, of that parish, aged thirty-eight. [951] By 1851 George was living with his eldest half brother and no Man household remains at Sutton. [941] No marriage for him and Sarah has been found, in the civil index of 1837 to 1841 or in the Suffolk transcripts. [942]"
    ],
    "life": [
     {
@@ -17681,6 +17691,13 @@
       940,
       284
      ]
+    },
+    {
+     "when": "1847",
+     "what": "Buried at Sutton on 22 June, aged thirty-eight.",
+     "src": [
+      951
+     ]
     }
    ],
    "leads": [
@@ -17691,7 +17708,7 @@
   "77": {
    "id": "77",
    "name": "Sarah Man",
-   "dates": "Sutton · 1822 to 1841",
+   "dates": "Sutton · 1797 to 1847",
    "status": "Likely",
    "facts": [],
    "src": [
@@ -17699,7 +17716,10 @@
     "307",
     "333",
     "940",
-    "941"
+    "941",
+    "950",
+    "951",
+    "952"
    ],
    "partner": "76",
    "parents": [],
@@ -17714,19 +17734,21 @@
    },
    "job": "Unknown.",
    "vitals": {
-    "Born": "About 1801",
-    "Home": "Sutton, Suffolk"
+    "Born": "About 1797",
+    "Home": "Sutton, Suffolk",
+    "Died": "Buried at Sutton, 27 November 1847, aged 50"
    },
    "story": [
-    "Sarah was born about 1801. She had three sons named Turner before she had George: a Zechariah Turner married a Sarah Saunders at Sutton on 11 August 1822, three years before the eldest of them was born, and that is very likely her. [333]",
-    "In 1841 she was forty, at Sutton with John Man, their son George of one, and Edgar, John and William Turner. [940, 284] Ten years later the three Turner boys and George were under one roof again, in Edgar’s own house, and the enumerator wrote all three of the younger ones down as his brothers. That shared word is what makes Sarah the mother of all four. [941]"
+    "Sarah was born about 1797. She had three sons named Turner before she had George: a Zachariah Turner married a Sarah Saunders at Sutton on 11 August 1822, three years before the eldest of them was born, and that is very likely her. [333] The entry itself has now been read. He was a widower of the parish and she a singlewoman of the parish; they were married in the church by banns by Robert Field, the vicar; she could not write, and signed with her mark. The witnesses were Stephen Saunders, who signed his own name in a good clear hand, and Mary Anna Withers, who made her mark. [950] Whatever Stephen was to her, no Saunders at all was baptised, married or buried at Sutton in the registers that survive, from 1538 down to 1924, so she came into the parish from somewhere else and her own baptism is still to be found. [952]",
+    "In 1841 she was forty, at Sutton with John Man, their son George of one, and Edgar, John and William Turner. [940, 284] Ten years later the three Turner boys and George were under one roof again, in Edgar’s own house, and the enumerator wrote all three of the younger ones down as his brothers. That shared word is what makes Sarah the mother of all four. [941] She did not live to see them under that roof. She was buried at Sutton on 27 November 1847, aged fifty, five months after John, and the vicar who wrote her name in the register was the same Robert Field who had married her there twenty five years before. [951]"
    ],
    "life": [
     {
      "when": "1822",
-     "what": "Probably married Zechariah Turner at Sutton.",
+     "what": "Married Zachariah Turner at Sutton, a widower, she a singlewoman.",
      "src": [
-      333
+      333,
+      950
      ]
     },
     {
@@ -17745,8 +17767,15 @@
      ]
     },
     {
+     "when": "1847",
+     "what": "Buried at Sutton on 27 November, aged fifty.",
+     "src": [
+      951
+     ]
+    },
+    {
      "when": "1851",
-     "what": "Gone from Sutton; her sons are together in Edgar’s house.",
+     "what": "Dead three years; her four sons are together in Edgar’s house.",
      "src": [
       941
      ]
@@ -18707,7 +18736,10 @@
   "29 September 1939 · Joycelyn M Creasy, born 2 July 1932, single, student, of “Newhaven”, Smithdale Road, Costessey; the entry also carries her later married name, Kirby · 1939 Register, schedule 170 line 41 · Ancestry",
   "30 November 1966 · administration of the estate of Raymond Frank Creasy of 12 Smithdale Road, New Costessey, who died on 2 November 1966 at 22a Magdalen Street, Norwich, granted at Norwich to Sheila Faith Creasy, widow; estate £2,544 · National Probate Calendar 1966 · Ancestry",
   "October to December 1966 · Raymond F Creasy, aged 34 · death index, Norwich, volume 4b page 751 · General Register Office",
-  "The church in Jessopp Road, Norwich is today St Peter’s, a United Reformed and Methodist partnership, and The National Archives lists its records under the Congregational and United Reformed denomination · nationalarchives.gov.uk and urc.org.uk"
+  "The church in Jessopp Road, Norwich is today St Peter’s, a United Reformed and Methodist partnership, and The National Archives lists its records under the Congregational and United Reformed denomination · nationalarchives.gov.uk and urc.org.uk",
+  "Sutton, Suffolk, marriage register 1813 to 1837, page 15, entry 45, 11 August 1822 · Ancestry",
+  "Sutton, Suffolk, burial register, page 18, entries 143 and 144, June and November 1847 · Ancestry",
+  "Suffolk parish register indexes, baptisms, marriages and burials 1538 to 1812 and baptisms 1813 to 1924, searched for the name Saunders at Sutton · Ancestry"
  ],
  "S": {
   "F": [
@@ -21079,6 +21111,16 @@
     ],
     "title": "The road he never left",
     "text": "In the autumn of 1939 the Creasys were living in a house called Newhaven in Smithdale Road at Costessey, outside Norwich. Frederick drove buses, Nelly kept the house, and among the children were the seven year old twins, Raymond and Joycelyn. [944, 945, 946] Twenty seven years later the probate calendar records Raymond Frank Creasy of 12 Smithdale Road, New Costessey, dead at thirty four, with no will and an estate of £2,544 that his widow was granted at Norwich that month. [947] He had left the house he was born in and moved a few doors up the same road. [944, 947] The one thing the calendar holds that the family chart never did is where he died: not at home, but at 22a Magdalen Street in the city. [947]"
+   },
+   {
+    "kind": "Losses",
+    "title": "Numbers 143 and 144",
+    "text": "John Man was buried at Sutton on 22 June 1847, aged thirty-eight. Sarah was buried there on 27 November, aged fifty. Their entries stand one above the other in the register, numbers 143 and 144, five months apart, in the same vicar’s hand. [951] Their son George was seven years old. When the enumerator called four years later the boy was in his eldest half brother’s house, set down with the two younger Turners as Edgar’s brothers. [941]",
+    "ids": [
+     "38",
+     "76",
+     "77"
+    ]
    }
   ],
   "jobs": [
@@ -22525,7 +22567,10 @@
   "Index or transcript",
   "Original page, read twice independently",
   "Index or transcript",
-  "Book, directory or website"
+  "Book, directory or website",
+  "Original page, read once and not double-checked",
+  "Original page, read once and not double-checked",
+  "Index or transcript"
  ],
  "leads": [
   {
@@ -29292,6 +29337,46 @@
    "what": "a child of Raymond’s outside his marriage",
    "where": "every Creasy birth registered in Norfolk between 1950 and 1970, with the mother’s maiden name read off each entry, and the whole marriage index of England and Wales from 1916 to 2005 for the couples behind them",
    "result": "Four are Raymond and Sheila’s, their mother’s maiden name Howard. Six belong to three other Norfolk couples, each with a marriage to match: Creasy and Elvin, Creasy and Jeeves, and Creasy and Miller, the last of these Raymond’s own brother Donald. One more is a girl registered in the Dereham district in the first quarter of 1965 whose mother’s maiden name has no Creasy marriage behind it anywhere in the index. She may well be living, so she is not named here, and nothing connects her to Raymond rather than to any other Creasy man. Her birth certificate would name her father outright.",
+   "when": "1 January 2027"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "77"
+   ],
+   "what": "the family Sarah Saunders came from",
+   "where": "the Suffolk parish register indexes for Sutton, baptisms, marriages and burials 1538 to 1812 and baptisms 1813 to 1924",
+   "result": "Not one person named Saunders appears at Sutton in either, although the same indexes carry the Turners and the Mans of that village. She married there in 1822 as a woman of the parish, which needed only four weeks’ residence, so she was almost certainly in service there rather than born there.",
+   "when": "1 January 2027"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "77"
+   ],
+   "what": "the baptism of Sarah Saunders, born about 1797",
+   "where": "the Suffolk registers of 1538 to 1812, for that name born between 1790 and 1810",
+   "result": "Two in the whole county, at Earl Stonham and at Bacton, both more than twenty miles from Sutton and neither with anything to tie it to her.",
+   "when": "1 January 2027"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "77"
+   ],
+   "what": "the burial of Zachariah Turner, Sarah’s first husband, who must have died between 1837 and 1841",
+   "where": "the Suffolk burial registers of 1813 to 1999",
+   "result": "No Zachariah or Zechariah Turner is indexed anywhere in the county, under either spelling.",
+   "when": "1 January 2027"
+  },
+  {
+   "kind": "Searched and not found",
+   "ids": [
+    "77"
+   ],
+   "what": "Stephen Saunders, who witnessed her marriage and is the likeliest link to her own family",
+   "where": "the census of 1851, for that name anywhere near Sutton",
+   "result": "The only two in Suffolk were both at Bury St Edmunds, forty miles away, one born in Norfolk and one at Horringer. Neither can be him.",
    "when": "1 January 2027"
   }
  ]
